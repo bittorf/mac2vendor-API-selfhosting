@@ -3974,11 +3974,10 @@ company_id			Organization
 				Bellevue WA 98006
 				UNITED STATES
 
-00-02-84   (hex)		Alstom T&D P&C
-000284     (base 16)		Alstom T&D P&C
+00-02-84   (hex)		AREVA T&D
+000284     (base 16)		AREVA T&D
 				Avenue de Figuieres BP 75
 				34975 LATTES Cedex
-				FRANCE
 				FRANCE
 
 00-02-85   (hex)		Riverstone Networks
@@ -8645,8 +8644,8 @@ company_id			Organization
 00-05-4F   (hex)		PRIVATE
 00054F     (base 16)		 
 				 
-00-05-50   (hex)		Digi-Tech Communications Limited
-000550     (base 16)		Digi-Tech Communications Limited
+00-05-50   (hex)		Vcomms Limited
+000550     (base 16)		Vcomms Limited
 				PO Box 20002
 				Wellington South
 				NEW ZEALAND
@@ -18450,8 +18449,8 @@ company_id			Organization
 
 00-0B-86   (hex)		Aruba Networks
 000B86     (base 16)		Aruba Networks
-				180 Great Oaks Blvd. Suite B
-				San Jose CA 95119
+				1322 Crossman Avenue
+				Sunnyvale CA 94089
 				UNITED STATES
 
 00-0B-87   (hex)		American Reliance Inc.
@@ -29675,6 +29674,131 @@ company_id			Organization
 001296     (base 16)		Addlogix
 				43 Tesla Way
 				Irvine CA 92618
+				UNITED STATES
+
+00-12-97   (hex)		O2Micro, Inc.
+001297     (base 16)		O2Micro, Inc.
+				3118 Patrick Henry Drive
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-12-98   (hex)		MICO ELECTRIC(SHENZHEN) LIMITED
+001298     (base 16)		MICO ELECTRIC(SHENZHEN) LIMITED
+				21/F Block A, Hailrun Complex, 6021 ShenNan Blvd., ShenZhen, PR China.
+				SHENZHEN GUANGDONG 518040
+				CHINA
+
+00-12-99   (hex)		Ktech Telecommunications Inc
+001299     (base 16)		Ktech Telecommunications Inc
+				21540 Prairie Street Unit B
+				Chatsworth CA 91311
+				UNITED STATES
+
+00-12-9A   (hex)		IRT Electronics Pty Ltd
+00129A     (base 16)		IRT Electronics Pty Ltd
+				26 Hotham Parade
+				Artarmon NSW 2064
+				AUSTRALIA
+
+00-12-9B   (hex)		E2S Electronic Engineering Solutions, S.L.
+00129B     (base 16)		E2S Electronic Engineering Solutions, S.L.
+				Sant Ferran 10
+				Barcelona  08031
+				SPAIN
+
+00-12-9C   (hex)		Yulinet
+00129C     (base 16)		Yulinet
+				11F, Samhomoolsan B/D 275-6, Yangjae-dong
+				Seocho Seoul 137-941
+				KOREA, REPUBLIC OF
+
+00-12-9D   (hex)		FIRST INTERNATIONAL COMPUTER DO BRASIL LTDA
+00129D     (base 16)		FIRST INTERNATIONAL COMPUTER DO BRASIL LTDA
+				RUA PE. GARCIA VELHO, 73
+				CONJUNTO 62
+				SAO PAULO SP 09230-330
+				BRAZIL
+
+00-12-9E   (hex)		Surf Communications Inc.
+00129E     (base 16)		Surf Communications Inc.
+				Room 313, 3F, Bldg.52, No. 195, Chung Hsing Rd., Sec 4, Chutung, HsinChu, Taiwan
+				HsinChu  310
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-9F   (hex)		RAE Systems, Inc.
+00129F     (base 16)		RAE Systems, Inc.
+				1339 Moffett Park Drive
+				Sunnyvale California 94089
+				UNITED STATES
+
+00-12-A0   (hex)		NeoMeridian Sdn Bhd
+0012A0     (base 16)		NeoMeridian Sdn Bhd
+				3A-1, Perdana The Place
+				Jalan PJU 8/5G
+				Bandar Damansara Perdana Selangor 47820
+				MALAYSIA
+
+00-12-A1   (hex)		BluePacket Communications Co., Ltd.
+0012A1     (base 16)		BluePacket Communications Co., Ltd.
+				10F-1, No. 420, Sec. 1, Keelung Rd., 110,
+				Taipei  110
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-A2   (hex)		VITA
+0012A2     (base 16)		VITA
+				PO Box 19658
+				Fountain Hills AZ 85269
+				UNITED STATES
+
+00-12-A3   (hex)		Trust International B.V.
+0012A3     (base 16)		Trust International B.V.
+				Laan van Barcelona 600
+				Dordrecht Zuid holland 3317 DD
+				NETHERLANDS
+
+00-12-A4   (hex)		ThingMagic, LLC
+0012A4     (base 16)		ThingMagic, LLC
+				One Broadway
+				14th Floor
+				Cambridge MA 02142
+				UNITED STATES
+
+00-12-A5   (hex)		Stargen, Inc.
+0012A5     (base 16)		Stargen, Inc.
+				225 Cedar Hill Street
+				Marlborough MA 01752
+				UNITED STATES
+
+00-12-A6   (hex)		Lake Technology Ltd
+0012A6     (base 16)		Lake Technology Ltd
+				Level 6
+				136 Chalmers Street
+				Surry Hills NSW 2010
+				AUSTRALIA
+
+00-12-A7   (hex)		ISR TECHNOLOGIES Inc
+0012A7     (base 16)		ISR TECHNOLOGIES Inc
+				1100, rue Notre-Dame Ouest
+				Montreal Quebec H3C 1K3
+				CANADA
+
+00-12-A8   (hex)		intec GmbH
+0012A8     (base 16)		intec GmbH
+				Rahmedestr. 90
+				Luedenscheid NRW 58507
+				GERMANY
+
+00-12-A9   (hex)		3COM EUROPE LTD
+0012A9     (base 16)		3COM EUROPE LTD
+				3COM CENTRE
+				BOUNDARY WAY
+				HEMEL HEMPSTEAD HERTS. HP2 7YU
+				UNITED KINGDOM
+
+00-12-AA   (hex)		IEE, Inc.
+0012AA     (base 16)		IEE, Inc.
+				7740 Lemona Avenue
+				Van Nuys, CA 91405
 				UNITED STATES
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
@@ -45643,10 +45767,10 @@ company_id			Organization
 				Tokyo 136  
 				JAPAN
 
-00-E0-26   (hex)		EASTMAN KODAK CO.
-00E026     (base 16)		EASTMAN KODAK CO.
-				11633 SORRENTO VALLEY RD
-				SAN DIEGO CA 92121
+00-E0-26   (hex)		Redlake MASD LLC
+00E026     (base 16)		Redlake MASD LLC
+				3440 E. Britannia Dr.
+				Tuscon AZ 86706
 				UNITED STATES
 
 00-E0-27   (hex)		DUX, INC.
