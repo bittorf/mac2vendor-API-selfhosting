@@ -22528,9 +22528,12 @@ company_id			Organization
 				Lane Cove NSW 2066
 				AUSTRALIA
 
-00-0E-1A   (hex)		PRIVATE
-000E1A     (base 16)		 
-				 
+00-0E-1A   (hex)		JPS Communications
+000E1A     (base 16)		JPS Communications
+				5800 Departure Drive
+				Raleigh NC 27616
+				UNITED STATES
+
 00-0E-1B   (hex)		IAV GmbH
 000E1B     (base 16)		IAV GmbH
 				Carnotstr. 1
@@ -28892,6 +28895,55 @@ company_id			Organization
 				PO Box 929
 				Middlebury CT 06762
 				UNITED STATES
+
+00-12-1A   (hex)		Techno Soft Systemnics Inc.
+00121A     (base 16)		Techno Soft Systemnics Inc.
+				2-5-17, Ebisu-nishi, Naniwa-ku,
+				Osaka  556-0003
+				JAPAN
+
+00-12-1B   (hex)		Sound Devices, LLC
+00121B     (base 16)		Sound Devices, LLC
+				300 Wengel Drive
+				Reedsburg WI 53959
+				UNITED STATES
+
+00-12-1C   (hex)		PARROT S.A.
+00121C     (base 16)		PARROT S.A.
+				174, quai de Jemmapes
+				PARIS  75010
+				FRANCE
+
+00-12-1D   (hex)		Netfabric Corporation
+00121D     (base 16)		Netfabric Corporation
+				67 Federal Road
+				Suite 300
+				Brookfield CT 06804
+				UNITED STATES
+
+00-12-1E   (hex)		Juniper Networks, Inc.
+00121E     (base 16)		Juniper Networks, Inc.
+				1194 N. Mathilda Avenue
+				Sunnyvale CA 94010
+				UNITED STATES
+
+00-12-1F   (hex)		Harding Intruments
+00121F     (base 16)		Harding Intruments
+				9431-41Ave
+				Edmonton AB T6E 5X7
+				CANADA
+
+00-12-20   (hex)		Cadco Systems
+001220     (base 16)		Cadco Systems
+				2363 Merritt Dr
+				Garland Texas 75041
+				UNITED STATES
+
+00-12-21   (hex)		B.Braun Melsungen AG
+001221     (base 16)		B.Braun Melsungen AG
+				Schwarzenberger Weg 73-79
+				Melsungen Hessen 34212
+				GERMANY
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
