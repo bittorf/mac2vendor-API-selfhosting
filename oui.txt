@@ -1338,7 +1338,8 @@ company_id			Organization
 0000F0     (base 16)		SAMSUNG ELECTRONICS CO., LTD.
 				416, MAETAN-3DONG, PALDAL-GU
 				SUWON CITY, KYUNGKI-DO
-				KOREA 442-742
+				442-742
+				KOREA, REPUBLIC OF
 
 00-00-F1   (hex)		MAGNA COMPUTER CORPORATION
 0000F1     (base 16)		MAGNA COMPUTER CORPORATION
@@ -9766,7 +9767,7 @@ company_id			Organization
 
 00-06-00   (hex)		Toshiba Teli Corporation
 000600     (base 16)		Toshiba Teli Corporation
-				4-7-1 Asahigoaka, Hino-Shi,
+				 4-7-1 Asahigaoka, Hino-Shi,
 				Tokyo 191-0065
 				JAPAN
 
@@ -30136,9 +30137,8 @@ company_id			Organization
 
 00-12-E0   (hex)		Codan Limited
 0012E0     (base 16)		Codan Limited
-				105 Factory Road
-				Oxley
-				Brisbane Queensland 4075
+				81 Graves Street
+				Newton South 5074
 				AUSTRALIA
 
 00-12-E1   (hex)		Alliant Networks, Inc
@@ -30164,6 +30164,113 @@ company_id			Organization
 				Daimlerstr. 13
 				Schwaebisch Hall  74523
 				GERMANY
+
+00-12-E5   (hex)		Time America, Inc.
+0012E5     (base 16)		Time America, Inc.
+				51 W. 3rd Street #310
+				Tempe AZ 85281
+				UNITED STATES
+
+00-12-E6   (hex)		SPECTEC COMPUTER CO., LTD.
+0012E6     (base 16)		SPECTEC COMPUTER CO., LTD.
+				6F., No. 92, Nanking E. Rd. Sec. 5,
+				Taipei  105
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-E7   (hex)		Projectek Networking Electronics Corp.
+0012E7     (base 16)		Projectek Networking Electronics Corp.
+				5F-9, No. 16, Lane 609, Sec. 5, Chungshin Rd.,
+				Sanchung, Taipei  241
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-E8   (hex)		Fraunhofer IMS
+0012E8     (base 16)		Fraunhofer IMS
+				Finkenstrasse 61
+				Duisburg NRW 47057
+				GERMANY
+
+00-12-E9   (hex)		Abbey Systems Ltd
+0012E9     (base 16)		Abbey Systems Ltd
+				Level 4, 220 Willis St
+				PO Box 27-497
+				Wellington  6030
+				NEW ZEALAND
+
+00-12-EA   (hex)		Trane
+0012EA     (base 16)		Trane
+				4833 White Bear Parkway
+				St. Paul MN 55110
+				UNITED STATES
+
+00-12-EB   (hex)		R2DI, LLC
+0012EB     (base 16)		R2DI, LLC
+				2575 NE Kathryn St.
+				Suite 14
+				Hillsboro OR 97124
+				UNITED STATES
+
+00-12-EC   (hex)		Movacolor b.v.
+0012EC     (base 16)		Movacolor b.v.
+				Koperslagersstraat 31
+				Sneek Friesland 8601 WL
+				NETHERLANDS
+
+00-12-ED   (hex)		AVG Advanced Technologies
+0012ED     (base 16)		AVG Advanced Technologies
+				4140 Utica Ridge Road
+				Bettendorf IA 52722
+				UNITED STATES
+
+00-12-EE   (hex)		Sony Ericsson Mobile Communications AB
+0012EE     (base 16)		Sony Ericsson Mobile Communications AB
+				Nya Vattentornet
+				Lund SE 221 88
+				SWEDEN
+
+00-12-EF   (hex)		OneAccess SA
+0012EF     (base 16)		OneAccess SA
+				28 rue de la Redoute
+				Fontenay aux Roses  92260
+				FRANCE
+
+00-12-F0   (hex)		Intel Corporate
+0012F0     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-tech 2/3
+				Kulim Hi-Tech Park
+				Kulim Kedah 09000
+				MALAYSIA
+
+00-12-F1   (hex)		IFOTEC
+0012F1     (base 16)		IFOTEC
+				ZAC Champfeuillet
+				BP247
+				VOIRON  38507
+				FRANCE
+
+00-12-F2   (hex)		Foundry Networks
+0012F2     (base 16)		Foundry Networks
+				2100 Gold Street
+				PO Box 649100
+				San Jose CA 95164
+				UNITED STATES
+
+00-12-F3   (hex)		connectBlue AB
+0012F3     (base 16)		connectBlue AB
+				Isbergs gata 3
+				Malmoe  SE-211 19
+				SWEDEN
+
+00-12-F4   (hex)		Belco International Co.,Ltd.
+0012F4     (base 16)		Belco International Co.,Ltd.
+				212, Yeokok-Dong, Wonmi-gu
+				Puchun-Si Kyongki-Do 420-100
+				KOREA, REPUBLIC OF
+
+00-12-F5   (hex)		Prolificx Ltd
+0012F5     (base 16)		Prolificx Ltd
+				PO Box 76204
+				Manukau City  1702
+				NEW ZEALAND
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -34677,6 +34784,7 @@ company_id			Organization
 0040F4     (base 16)		CAMEO COMMUNICATIONS, INC.
 				71 SPITBROOK ROAD, STE #410
 				NASHUA NH 030603
+				UNITED STATES
 
 00-40-F5   (hex)		OEM ENGINES
 0040F5     (base 16)		OEM ENGINES
