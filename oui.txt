@@ -778,10 +778,11 @@ company_id			Organization
 				9 NORTH OLNEY
 				CHERRY HILL NJ 08003
 
-00-00-8C   (hex)		ALLOY COMPUTER PRODUCTS, INC.
-00008C     (base 16)		ALLOY COMPUTER PRODUCTS, INC.
-				25 PORTER ROAD
-				LITTLETON MA 01460-1410
+00-00-8C   (hex)		Alloy Computer Products (Australia) Pty Ltd
+00008C     (base 16)		Alloy Computer Products (Australia) Pty Ltd
+				Unit 4/585 Blackburn Road
+				Notting Hill Victoria 3168
+				AUSTRALIA
 
 00-00-8D   (hex)		VERDIX CORPORATION
 00008D     (base 16)		VERDIX CORPORATION
@@ -1128,10 +1129,10 @@ company_id			Organization
 				SUGINAMI-KU, TOKYO 168
 				JAPAN
 
-00-00-CD   (hex)		Centrecom Systems, Ltd.
-0000CD     (base 16)		Centrecom Systems, Ltd.
-				Unit 2, 242 Ferry Road
-				PO Box 10 290 CHRISTCHURCH 8030
+00-00-CD   (hex)		Allied Telesyn Research Ltd.
+0000CD     (base 16)		Allied Telesyn Research Ltd.
+				27 Nazareth Avenue
+				Christchurch  
 				NEW ZEALAND
 
 00-00-CE   (hex)		MEGADATA CORP.
@@ -1468,7 +1469,7 @@ company_id			Organization
 				3F-1, No. 134, Sec. 3
 				Chung Shin Road
 				Hsin Tien, Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-09   (hex)		Nagano Japan Radio Co., Ltd.
 000109     (base 16)		Nagano Japan Radio Co., Ltd.
@@ -1481,7 +1482,7 @@ company_id			Organization
 				16F, No. 75 Hsin Tai Wu Road
 				Sec. 1, Hsi Chih
 				Taipei Hsien 221  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-0B   (hex)		Space CyberLink, Inc.
 00010B     (base 16)		Space CyberLink, Inc.
@@ -1507,7 +1508,7 @@ company_id			Organization
 00010E     (base 16)		Bri-Link Technologies Co., Ltd
 				2F, No. 63, Chow-Tze Street
 				Taipei 114  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-0F   (hex)		Nishan Systems, Inc.
 00010F     (base 16)		Nishan Systems, Inc.
@@ -1648,7 +1649,7 @@ company_id			Organization
 				21F, 88, Sec.1
 				Hsin Tai Wu Road, Hsichih
 				Taipei Hsien 221  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-25   (hex)		YAESU MUSEN CO., LTD.
 000125     (base 16)		YAESU MUSEN CO., LTD.
@@ -1679,7 +1680,7 @@ company_id			Organization
 000129     (base 16)		DFI Inc.
 				100, Huan-Ho Street
 				Hsi-Chih City Taipei Hsien 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-2A   (hex)		Telematica Sistems Inteligente
 00012A     (base 16)		Telematica Sistems Inteligente
@@ -1715,7 +1716,7 @@ company_id			Organization
 				2FL, 2, Lane 235, Bao-Chiao Road
 				Hsin-Tien
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-30   (hex)		Extreme Networks
 000130     (base 16)		Extreme Networks
@@ -1761,7 +1762,7 @@ company_id			Organization
 				626, Bldg.53, 195-56 Sec.4
 				Chung Hsing Rd Chutung, Hsinchu
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-37   (hex)		IT Farm Corporation
 000137     (base 16)		IT Farm Corporation
@@ -1775,7 +1776,7 @@ company_id			Organization
 				9F, No. 129, Hsing Te Rd,
 				Sanchung City  Taipei Hsien
 				241 TAIWAN 241 TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-39   (hex)		Point Multimedia Systems
 000139     (base 16)		Point Multimedia Systems
@@ -1829,7 +1830,7 @@ company_id			Organization
 				12F-3, 333, Sec.1
 				Kuang-Fu Road Hsinchu
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-41   (hex)		CABLE PRINT
 000141     (base 16)		CABLE PRINT
@@ -1911,7 +1912,7 @@ company_id			Organization
 				7, FU Hsing St. Tue Cheng Ind.
 				Dist. Taipei
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-4E   (hex)		WIN Enterprises, Inc.
 00014E     (base 16)		WIN Enterprises, Inc.
@@ -1950,7 +1951,7 @@ company_id			Organization
 				4F, No.9 Lane 130, Min-Chyuan Rd.
 				Hsin-Tien Taipei
 				231 TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-54   (hex)		G3M Corporation
 000154     (base 16)		G3M Corporation
@@ -1963,7 +1964,7 @@ company_id			Organization
 				4F, 1, Prosperity 1st Road
 				Science-Based Industrial Park Hsin-Chu
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-56   (hex)		FIREWIREDIRECT.COM, INC.
 000156     (base 16)		FIREWIREDIRECT.COM, INC.
@@ -2242,7 +2243,7 @@ company_id			Organization
 				6F, 88, Sec.1, Hsin Tai
 				Wu Road, Hsichih Taipei Hsien 221
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-81   (hex)		Nortel Networks
 000181     (base 16)		Nortel Networks
@@ -2407,7 +2408,7 @@ company_id			Organization
 				5/7 Alley 8, Lane 45
 				Poaltsin Road Hsintien City
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-9A   (hex)		LEUNIG GmbH
 00019A     (base 16)		LEUNIG GmbH
@@ -2472,7 +2473,7 @@ company_id			Organization
 				10F, No. 11, Ln.3.,
 				Tsao Ti Wei, Shenkeng Taipei
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-A4   (hex)		Microlink Corporation
 0001A4     (base 16)		Microlink Corporation
@@ -2498,14 +2499,14 @@ company_id			Organization
 				8F-5, NO. 130 SZE WEI ROAD
 				HSINCHU
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-A8   (hex)		Welltech Computer Co., Ltd.
 0001A8     (base 16)		Welltech Computer Co., Ltd.
 				13F-4, no. 150, Jian Yi Road
 				Chung-Ho 235,  Taipei
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-A9   (hex)		BMW AG
 0001A9     (base 16)		BMW AG
@@ -2559,7 +2560,7 @@ company_id			Organization
 				3F No. 8, Lane 130, Min Chuan Rd., Hsint
 				City, Taipei Hsein 231,
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-B1   (hex)		General Bandwidth
 0001B1     (base 16)		General Bandwidth
@@ -2605,7 +2606,7 @@ company_id			Organization
 				6F-1, NO. 15, LANE 360
 				NEI-HU RD., SECT. 1, TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-B8   (hex)		Netsensity, Inc.
 0001B8     (base 16)		Netsensity, Inc.
@@ -2787,7 +2788,7 @@ company_id			Organization
 				3Fl, No.3, Alley 9, Lane 45,
 				Baohsing Rd. Hsintien City, Taipei Count
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-D3   (hex)		PAXCOMM, Inc.
 0001D3     (base 16)		PAXCOMM, Inc.
@@ -2841,7 +2842,7 @@ company_id			Organization
 				2F, No. 3, Prosperity Road 1,
 				Science-Based Industrial Park, Hsinchu,
 				Hsinchu Taiwan
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-DB   (hex)		Freecom Technologies GmbH
 0001DB     (base 16)		Freecom Technologies GmbH
@@ -2886,7 +2887,7 @@ company_id			Organization
 				TSAC TI WEI, WAN SHUN TSUN,
 				SHEN KENG HSIANG, TAIPEI HSIEN TAIWAN (2
 				CHINA
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-E2   (hex)		Ando Electric Corporation
 0001E2     (base 16)		Ando Electric Corporation
@@ -2950,7 +2951,7 @@ company_id			Organization
 0001EB     (base 16)		C-COM Corporation
 				3F, No. 48, Park Ave. II SBIP
 				Hsinchu Taiwan Hsinchu Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-EC   (hex)		Ericsson Group
 0001EC     (base 16)		Ericsson Group
@@ -2977,7 +2978,7 @@ company_id			Organization
 				No. 2, Wu-Kung 5 Rd., Wu-Ku
 				Ind. Park, Hsinchuang, Taipei Shien
 				Taiwan Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-F0   (hex)		Tridium, Inc.
 0001F0     (base 16)		Tridium, Inc.
@@ -3058,7 +3059,7 @@ company_id			Organization
 				10F, No. 100, Min-Chyuan Road
 				Hsin-Tien, Taipei
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-01-FC   (hex)		Keyence Corporation
 0001FC     (base 16)		Keyence Corporation
@@ -3203,7 +3204,7 @@ company_id			Organization
 				No. 1, Min-Chuan Street
 				Tu-Cheng Industrial Park Taipei Hsien,
 				Taiwan Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-12   (hex)		SierraCom
 000212     (base 16)		SierraCom
@@ -3249,7 +3250,7 @@ company_id			Organization
 				1 Fl., No. 26, Industry East 9th Road
 				Science-based Industrial Park Hsin-Chu
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-19   (hex)		Paralon Technologies
 000219     (base 16)		Paralon Technologies
@@ -3308,7 +3309,7 @@ company_id			Organization
 				12F-12, No. 79, Sec. 1 Hsin Tai Wu Rd.
 				HSICHI, Taipei County
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-22   (hex)		Chromisys, Inc.
 000222     (base 16)		Chromisys, Inc.
@@ -3424,7 +3425,7 @@ company_id			Organization
 				No. 20, Creation Rd. 1,
 				Science-Based Industrial Park,
 				Hsinchu Taiwan, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-33   (hex)		Mantra Communications, Inc.
 000233     (base 16)		Mantra Communications, Inc.
@@ -3510,7 +3511,7 @@ company_id			Organization
 				581, Juikuang Rd.,
 				Neihu, Taipei, (114)
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-40   (hex)		Seedek Co., Ltd.
 000240     (base 16)		Seedek Co., Ltd.
@@ -3543,7 +3544,7 @@ company_id			Organization
 				6F, No. 125, Sec. 2, Datung Rd.
 				Shijr, Taipei County, 221
 				Taiwan Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-45   (hex)		Lampus Co, Ltd.
 000245     (base 16)		Lampus Co, Ltd.
@@ -3557,7 +3558,7 @@ company_id			Organization
 				11F, No. 111-7, Hsing De Rd.,
 				San Chung City,
 				Taipei Hsien Taiwan, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-47   (hex)		Great Dragon Information Technology (Group) Co., Ltd.
 000247     (base 16)		Great Dragon Information Technology (Group) Co., Ltd.
@@ -3704,9 +3705,12 @@ company_id			Organization
 				CHINA CHINA 215300
 				CHINA
 
-00-02-5D   (hex)		PRIVATE
-00025D     (base 16)		 
-				 
+00-02-5D   (hex)		Calix Networks
+00025D     (base 16)		Calix Networks
+				1035 North McDowell Blvd.
+				Petaluma CA 94954
+				UNITED STATES
+
 00-02-5E   (hex)		High Technology Ltd
 00025E     (base 16)		High Technology Ltd
 				Chongqing Jinghong
@@ -3739,7 +3743,7 @@ company_id			Organization
 				5H. No. 21 Wu-gong 5 Rd,
 				Hsing Chuang,
 				Taipei Hsien Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-63   (hex)		UPS Manufacturing SRL
 000263     (base 16)		UPS Manufacturing SRL
@@ -3799,7 +3803,7 @@ company_id			Organization
 				4F-1, No. 66, Sec 2,
 				Nan Kan Rd., Lu-Chu Hsing, Tao Yuan
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-6C   (hex)		Philips CFT
 00026C     (base 16)		Philips CFT
@@ -3827,7 +3831,7 @@ company_id			Organization
 				2F, No. 531, Chung-Cheng Rd.,
 				Hsin-Tien City, Taipei County,
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-70   (hex)		Crewave Co., Ltd.
 000270     (base 16)		Crewave Co., Ltd.
@@ -3846,7 +3850,7 @@ company_id			Organization
 000272     (base 16)		CC&C Technologies, Inc.
 				8F, 150, Chien I Rd., Chung Ho City,
 				Taipei County 235 Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-73   (hex)		Coriolis Networks
 000273     (base 16)		Coriolis Networks
@@ -3872,7 +3876,7 @@ company_id			Organization
 000276     (base 16)		Primax Electronics Ltd.
 				No. 669, Ruey Kuang Road, Neihu
 				Taipei Taiwan, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-77   (hex)		Cash Systemes Industrie
 000277     (base 16)		Cash Systemes Industrie
@@ -3900,7 +3904,7 @@ company_id			Organization
 				4F-3 No. 125 Lane 235,
 				Pao Chiao Road Hsin Tien City,
 				Taipei TAIWAN, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-7B   (hex)		Amplify Net, Inc.
 00027B     (base 16)		Amplify Net, Inc.
@@ -4001,7 +4005,7 @@ company_id			Organization
 				5F-1, 5 Hsin-An Road Hsinchu,
 				Science Based Industrial Park,
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-8B   (hex)		VDSL Systems OY
 00028B     (base 16)		VDSL Systems OY
@@ -4021,7 +4025,7 @@ company_id			Organization
 				No. 26 Wu-Chuan 7th Road,
 				Wu-Ku Industrial Park
 				Taipei Taiwan, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-8E   (hex)		Rapid 5 Networks, Inc.
 00028E     (base 16)		Rapid 5 Networks, Inc.
@@ -4081,7 +4085,7 @@ company_id			Organization
 				9F, No.171, Sec. 2, Tatung Rd.,
 				Hsichih City, Taipei Hsien 221,
 				Taiwan Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-97   (hex)		C-COR.net
 000297     (base 16)		C-COR.net
@@ -4116,9 +4120,12 @@ company_id			Organization
 				SWEDEN
 				SWEDEN
 
-00-02-9C   (hex)		PRIVATE
-00029C     (base 16)		 
-				 
+00-02-9C   (hex)		3COM
+00029C     (base 16)		3COM
+				405 SPRING HILL ROAD
+				SHARON NH 03458
+				UNITED STATES
+
 00-02-9D   (hex)		Merix Corp.
 00029D     (base 16)		Merix Corp.
 				Jin-Su Building, 49-16
@@ -4217,7 +4224,7 @@ company_id			Organization
 				6F-3, Lane 360
 				Neihu Road, Section 1 Neihu, Taipei,
 				Taiwan
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-AC   (hex)		3PAR data
 0002AC     (base 16)		3PAR data
@@ -4289,7 +4296,7 @@ company_id			Organization
 				No. 116-2 Guang-Fu Rd.
 				Sea 1, San Chung,
 				Taipei Taipei R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-B7   (hex)		Watanabe Electric Industry Co., Ltd.
 0002B7     (base 16)		Watanabe Electric Industry Co., Ltd.
@@ -4355,7 +4362,7 @@ company_id			Organization
 				4F-2, No. 2, Ruey Kuang Rd.,
 				Nei Hu Dist., Taipei 114
 				Taiwan Taiwan R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-C1   (hex)		Innovative Electronic Designs, Inc.
 0002C1     (base 16)		Innovative Electronic Designs, Inc.
@@ -4454,7 +4461,7 @@ company_id			Organization
 0002CF     (base 16)		ZyGate Communications, Inc.
 				2F, No.48, Lung-Chin Road
 				Lung-Tan, Tanyuan,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-D0   (hex)		Comdial Corporation
 0002D0     (base 16)		Comdial Corporation
@@ -4466,7 +4473,7 @@ company_id			Organization
 0002D1     (base 16)		Vivotek, Inc.
 				5F-1, 168-1, Lien-Chen Rd,
 				Chung-Ho, Taipei County,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-D2   (hex)		Workstation AG
 0002D2     (base 16)		Workstation AG
@@ -4546,7 +4553,7 @@ company_id			Organization
 				No. 20 Kuang Fu Road,
 				Hsin Chu Industrial Park, Hu Kou,
 				Hsin Chu 303  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-DE   (hex)		Astrodesign, Inc.
 0002DE     (base 16)		Astrodesign, Inc.
@@ -4666,7 +4673,7 @@ company_id			Organization
 0002F0     (base 16)		AME Optimedia Technology Co., Ltd.
 				17F-2, 79 Hsin Tai Wu Road, Sec. 1,
 				Hsi-Chih, Taipei Hsien
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-02-F1   (hex)		Pinetron Co., Ltd.
 0002F1     (base 16)		Pinetron Co., Ltd.
@@ -4790,7 +4797,7 @@ company_id			Organization
 				10F, No. 222-1, Sec. 3
 				Ta-Tung Rd., Hsi-Chih
 				Taipei Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-04   (hex)		Pacific Broadband Communications
 000304     (base 16)		Pacific Broadband Communications
@@ -4835,7 +4842,7 @@ company_id			Organization
 00030A     (base 16)		Argus Technologies
 				8F, No. 183, Kang Chien Rd.
 				114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-0B   (hex)		Hunter Technology, Inc.
 00030B     (base 16)		Hunter Technology, Inc.
@@ -4855,7 +4862,7 @@ company_id			Organization
 				No. 24, Pei Yuan Rd., Chung
 				Li Industrial Park, Chung
 				Li City  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-0E   (hex)		Core Communications Co., Ltd.
 00030E     (base 16)		Core Communications Co., Ltd.
@@ -4946,7 +4953,7 @@ company_id			Organization
 00031B     (base 16)		Cellvision Systems, Inc.
 				3F-1, 75, Hsin Taiwu Road, Sec. 1
 				Hsichih, Taipei,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-1C   (hex)		Svenska Hardvarufabriken AB
 00031C     (base 16)		Svenska Hardvarufabriken AB
@@ -4958,7 +4965,7 @@ company_id			Organization
 00031D     (base 16)		Taiwan Commate Computer, Inc.
 				8F, No. 94, Sec 1,
 				Shin Tai Wu Rd. Hsi Chih, Taipei Hsien,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-1E   (hex)		Optranet, Inc.
 00031E     (base 16)		Optranet, Inc.
@@ -4984,7 +4991,7 @@ company_id			Organization
 000321     (base 16)		Reco Research Co., Ltd.
 				No. 47-1, Sec. 2,
 				Kuang Fu Rd.,San Chung City, Taipei,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-22   (hex)		IDIS Co., Ltd.
 000322     (base 16)		IDIS Co., Ltd.
@@ -5009,7 +5016,7 @@ company_id			Organization
 000325     (base 16)		Arima Computer Corp.
 				6th Fl., No. 327,
 				Sung-lung Rd., Taipei City,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-26   (hex)		Iwasaki Information Systems Co., Ltd.
 000326     (base 16)		Iwasaki Information Systems Co., Ltd.
@@ -5031,7 +5038,7 @@ company_id			Organization
 				2F, No. 7, Industry E. Rd. 9,
 				Science Based Industrial Park,
 				Hsinchu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-2A   (hex)		UniData Communication Systems, Inc.
 00032A     (base 16)		UniData Communication Systems, Inc.
@@ -5056,7 +5063,7 @@ company_id			Organization
 				5F, No. 221,
 				Chung Yang Rd.
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-2E   (hex)		Scope Information Management, Ltd.
 00032E     (base 16)		Scope Information Management, Ltd.
@@ -5069,7 +5076,7 @@ company_id			Organization
 00032F     (base 16)		Global Sun Technology, Inc.
 				No. 13, Tung Yuan Rd.,
 				Jung Li Industrial Park Jung Li City
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-30   (hex)		Imagenics, Co., Ltd.
 000330     (base 16)		Imagenics, Co., Ltd.
@@ -5299,14 +5306,14 @@ company_id			Organization
 000353     (base 16)		Mitac, Inc.
 				No. 2, Chung-Hsiao Street
 				Chitu Keelung, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-54   (hex)		Fiber Logic Communications
 000354     (base 16)		Fiber Logic Communications
 				5F-3, No. 9, Prosperity Road One,
 				Science-Based Industrial Park,
 				Hsinchu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-55   (hex)		TeraBeam Internet Systems
 000355     (base 16)		TeraBeam Internet Systems
@@ -5358,7 +5365,7 @@ company_id			Organization
 				4F, No. 12, Lane 94, Tsao Ti Wzi
 				Shen Keng Hsiang, Taipei Hsien
 				222
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-5D   (hex)		Bosung Hi-Net Co., Ltd.
 00035D     (base 16)		Bosung Hi-Net Co., Ltd.
@@ -5374,8 +5381,8 @@ company_id			Organization
 				Washington DC 20004
 				UNITED STATES
 
-00-03-5F   (hex)		Schuehle Mess - und. Kontrollsysteme
-00035F     (base 16)		Schuehle Mess - und. Kontrollsysteme
+00-03-5F   (hex)		Prueftechnik Condition Monitoring GmbH & Co. KG
+00035F     (base 16)		Prueftechnik Condition Monitoring GmbH & Co. KG
 				Franz-Bayer-Str. 14
 				D-88213 Ravensburg
 				GERMANY
@@ -5385,7 +5392,7 @@ company_id			Organization
 				6F, No. 30, Alley 18, Lane 478
 				Jai Guang Road, Nei-Hu
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-61   (hex)		Widcomm, Inc.
 000361     (base 16)		Widcomm, Inc.
@@ -5399,7 +5406,7 @@ company_id			Organization
 				12F, No 166 Chien-Yi Road
 				Chung-Ho City, Taipei County
 				235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-63   (hex)		Miraesys Co., Ltd.
 000363     (base 16)		Miraesys Co., Ltd.
@@ -5469,7 +5476,7 @@ company_id			Organization
 00036D     (base 16)		Runtop, Inc.
 				1, Lane 21, Hsin Hua Road, Kueishan
 				Industrial Park, Taoyuan City,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-6E   (hex)		Nicon Systems (Pty) Limited
 00036E     (base 16)		Nicon Systems (Pty) Limited
@@ -5502,7 +5509,7 @@ company_id			Organization
 				5F-3, No. 31-1, Lane 169,
 				Kang Ning St., Hsi-Chin City, Taipei Hsi
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-73   (hex)		Aselsan A.S
 000373     (base 16)		Aselsan A.S
@@ -5547,7 +5554,7 @@ company_id			Organization
 				17F-3, No. 295, Kwang Fu Rd.,
 				Sec. 2, Hsinchu,
 				TAIWAN R.O.C. 300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-7A   (hex)		Taiyo Yuden Co., Ltd.
 00037A     (base 16)		Taiyo Yuden Co., Ltd.
@@ -5581,7 +5588,7 @@ company_id			Organization
 00037E     (base 16)		PORTech Communications, Inc.
 				150, Shiang-Shung N. Rd.,
 				Taichung Taiwan 403, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-7F   (hex)		Atheros Communications, Inc.
 00037F     (base 16)		Atheros Communications, Inc.
@@ -5589,9 +5596,13 @@ company_id			Organization
 				Sunnyvale CA 94085
 				UNITED STATES
 
-00-03-80   (hex)		PRIVATE
-000380     (base 16)		 
-				 
+00-03-80   (hex)		SSH Communications Security Corp.
+000380     (base 16)		SSH Communications Security Corp.
+				Fredrikinkatu 42
+				Fin 0100 Helsinki
+				FINLAND
+				FINLAND
+
 00-03-81   (hex)		Ingenico International
 000381     (base 16)		Ingenico International
 				1/9 Apollo Street
@@ -5645,7 +5656,7 @@ company_id			Organization
 				7F, No. 111, Hsing De Rd.,
 				Sanchung, Taipei,
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-89   (hex)		Plantronics
 000389     (base 16)		Plantronics
@@ -5778,7 +5789,7 @@ company_id			Organization
 00039D     (base 16)		BENQ CORPORATION
 				3F, 489, Sec. 2, Tiding Ave.,
 				Neihu Taipei 114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-9E   (hex)		Tera System Co., Ltd.
 00039E     (base 16)		Tera System Co., Ltd.
@@ -5839,14 +5850,14 @@ company_id			Organization
 				13F No. 100 Ming Chuan Road
 				Hsin Tien, Taipei,
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-A8   (hex)		IDOT Computers, Inc.
 0003A8     (base 16)		IDOT Computers, Inc.
 				3F., No. 137, Lane 235
 				Pao-Chiao Road, Hsin-Tien Taipei Country
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-A9   (hex)		AXCENT Media AG
 0003A9     (base 16)		AXCENT Media AG
@@ -5897,7 +5908,7 @@ company_id			Organization
 0003B0     (base 16)		Xsense Technology Corp.
 				11 F, 232, Sec. 3, ChengTeh Rd.
 				Taipei TAIWAN, 103
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-B1   (hex)		Abbott Laboratories HPD
 0003B1     (base 16)		Abbott Laboratories HPD
@@ -5917,21 +5928,21 @@ company_id			Organization
 				6F-4, No. 81 Hsin Tai
 				Wu Rd., Sec. 1 Hsih-Chih, Taipei Hsien,
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-B4   (hex)		Macrotek International Corp.
 0003B4     (base 16)		Macrotek International Corp.
 				2F, No. 28, Lane 46
 				Kwang Fu 6 Road,
 				Taipei Taipei TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-B5   (hex)		Entra Technology Co.
 0003B5     (base 16)		Entra Technology Co.
 				Fl. 3, No. 5, Alley 2,
 				Su-Wei Lane, Chung-Cheng Rd., Hsin-Dien,
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-B6   (hex)		QSI Corporation
 0003B6     (base 16)		QSI Corporation
@@ -6067,7 +6078,7 @@ company_id			Organization
 				23, R&D Road 2
 				Science-Based Industrial Park
 				Hsin-Chu TAIWAN Hsin-Chu TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-CA   (hex)		MTS Systems Corp.
 0003CA     (base 16)		MTS Systems Corp.
@@ -6100,7 +6111,7 @@ company_id			Organization
 				2F, No. 9, Lane 235, Pao-Chiao Rd.,
 				Hsien Tien City, Taipei Hsien 231
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-CF   (hex)		Muxcom, Inc.
 0003CF     (base 16)		Muxcom, Inc.
@@ -6226,7 +6237,7 @@ company_id			Organization
 				9F, No. 175, Ta-Tung Road, Sec. 1
 				Hsi-Chih, Taipei Hsien,
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-E2   (hex)		Comspace Corporation
 0003E2     (base 16)		Comspace Corporation
@@ -6287,7 +6298,7 @@ company_id			Organization
 				2F, No. 41, Lane 76,
 				Rui Kuang Rd., Nei Hu 114
 				Taipei Taipei TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-03-EB   (hex)		Atrica
 0003EB     (base 16)		Atrica
@@ -6532,7 +6543,7 @@ company_id			Organization
 				11-1, No. 675, Sec. 1, King-kuo Rd.,
 				Hsinchu,
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-10   (hex)		Spinnaker Networks, Inc.
 000410     (base 16)		Spinnaker Networks, Inc.
@@ -6707,7 +6718,7 @@ company_id			Organization
 				Room 3, 1F, No. 1396,
 				Chung Cheng Rd. Taoyuan City, Taoyuan Hs
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-2A   (hex)		Wireless Networks, Inc.
 00042A     (base 16)		Wireless Networks, Inc.
@@ -6794,14 +6805,14 @@ company_id			Organization
 000436     (base 16)		ELANsat Technologies, Inc.
 				No. 11, Lane 19, Pateh Road,
 				Hsinchu TAIWAN, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-37   (hex)		Powin Information Technology, Inc.
 000437     (base 16)		Powin Information Technology, Inc.
 				8F, No. 70, Zhou-Z St.
 				114 Nei-Hu Taipei
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-38   (hex)		Nortel Networks
 000438     (base 16)		Nortel Networks
@@ -7013,7 +7024,7 @@ company_id			Organization
 				2 Fl., No. 5, Alley 22,
 				Lane 513, Jui Kuang Road,
 				Nei Hu Taipei, TAIWAN 114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-58   (hex)		Fusion X Co., Ltd.
 000458     (base 16)		Fusion X Co., Ltd.
@@ -7067,28 +7078,28 @@ company_id			Organization
 				5F-7, No. 130, Chien Kang Road,
 				Chung Ho City, Taipei
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-60   (hex)		Knilink Technology, Inc.
 000460     (base 16)		Knilink Technology, Inc.
 				10F, #96, Hsin Tai Wu Rd.,
 				Sec. 1, Hsi Chih, Taipei Hsien,
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-61   (hex)		EPOX Computer Co., Ltd.
 000461     (base 16)		EPOX Computer Co., Ltd.
 				11F, #346, Chung San Rd.
 				Sec. 2, Chung Ho City, Taipei Hsien 235
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-62   (hex)		DAKOS Data & Communication Co., Ltd.
 000462     (base 16)		DAKOS Data & Communication Co., Ltd.
 				2nd Floor Bethel Building 324-1
 				Yangjae-dong Seocho-gu Seoul R.O.K.
 				Zip code: 137-130
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-63   (hex)		Philips Communication Security & Imaging
 000463     (base 16)		Philips Communication Security & Imaging
@@ -7194,7 +7205,7 @@ company_id			Organization
 				3F-1, 66 Nankan Rd.,
 				Sec. 2 Lu Chu, Tao-Yuan
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-73   (hex)		Photonex Corporation
 000473     (base 16)		Photonex Corporation
@@ -7232,7 +7243,7 @@ company_id			Organization
 				4th Floor, No. 118, Sector 2
 				Chung Hsiao East Road
 				Taipei City Taipei City TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-79   (hex)		Radius Co., Ltd.
 000479     (base 16)		Radius Co., Ltd.
@@ -7307,7 +7318,7 @@ company_id			Organization
 				8F-3, No. 125, Lane 235
 				Pao-Chiao Rd., Hsintien,
 				Taipei TAIWAN, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-84   (hex)		Amann GmbH
 000484     (base 16)		Amann GmbH
@@ -7539,7 +7550,7 @@ company_id			Organization
 				4F-3, No. 18, Lane 609
 				Chung-Hsin Rd., Sec. 5 San Chung City,
 				Taipei Hsien, TAIWAN R.O.C
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-A8   (hex)		Broadmax Technologies, Inc.
 0004A8     (base 16)		Broadmax Technologies, Inc.
@@ -7677,7 +7688,7 @@ company_id			Organization
 				4F, No. 3, Lane 123,
 				Pao Chung Rd., Hsien Tien City, Taipei
 				TAIWAN 231 TAIWAN 231 R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-BD   (hex)		Motorola BCS
 0004BD     (base 16)		Motorola BCS
@@ -7723,8 +7734,8 @@ company_id			Organization
 				94537 Orly Cedex France
 				FRANCE
 
-00-04-C4   (hex)		Allen & Health
-0004C4     (base 16)		Allen & Health
+00-04-C4   (hex)		Allen & Health Limited
+0004C4     (base 16)		Allen & Health Limited
 				Kernick Industrial Estate, Penryn
 				Cornwall England TR10 9LU
 				UNITED KINGDOM
@@ -7836,7 +7847,7 @@ company_id			Organization
 				6F, No. 1, Pau-Sheng Road
 				Yung Ho City, Taipei,
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-D5   (hex)		Hitachi Communication Systems, Inc.
 0004D5     (base 16)		Hitachi Communication Systems, Inc.
@@ -7871,7 +7882,7 @@ company_id			Organization
 				Rm 7, 11 Fl., No. 398,
 				Huan-Pei Road, Chung-Li,
 				Taoyuan Taoyuan TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-DA   (hex)		Relax Technology, Inc.
 0004DA     (base 16)		Relax Technology, Inc.
@@ -7885,7 +7896,7 @@ company_id			Organization
 				4F, No. 15 Industry E. Rd., IX
 				Science-Based Industrial Park
 				Hsinchu Hsinchu Taiwan
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-DC   (hex)		Nortel Networks
 0004DC     (base 16)		Nortel Networks
@@ -7937,7 +7948,7 @@ company_id			Organization
 				No. 1 Creation Rd. III,
 				SBIP
 				Hsinchu Hsinchu TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-E4   (hex)		Daeryung Ind., Inc.
 0004E4     (base 16)		Daeryung Ind., Inc.
@@ -8003,7 +8014,7 @@ company_id			Organization
 				8F, No.192, Sec.2, Chung Hsing Rd.,
 				Hsin Tien City, Taipei Hsien
 				Taiwan Taiwan ROC
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-EE   (hex)		Lincoln Electric Company
 0004EE     (base 16)		Lincoln Electric Company
@@ -8049,7 +8060,7 @@ company_id			Organization
 0004F4     (base 16)		Infinite Electronics Inc.
 				No.478-1, Sec 2
 				Ching Hai Road 407, Tai Chung
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-04-F5   (hex)		SnowShore Networks, Inc.
 0004F5     (base 16)		SnowShore Networks, Inc.
@@ -8167,7 +8178,7 @@ company_id			Organization
 000507     (base 16)		Fine Appliance Corp.
 				7Fl., No. 499,
 				Chung-Cheng Rd., Hsintien, Taipei
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-08   (hex)		Inetcam, Inc.
 000508     (base 16)		Inetcam, Inc.
@@ -8292,13 +8303,13 @@ company_id			Organization
 00051B     (base 16)		Magic Control Technology Corporation
 				6F, No. 120-11 Chung Shan Rd.
 				Sec 3, Chung Ho Taipei
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-1C   (hex)		Xnet Technology Corp.
 00051C     (base 16)		Xnet Technology Corp.
 				9F-16, No. 12, Lane 609,
 				Sec. 5, Chung Hsin Road, San Chung City,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-1D   (hex)		Airocon, Inc.
 00051D     (base 16)		Airocon, Inc.
@@ -8355,7 +8366,7 @@ company_id			Organization
 000525     (base 16)		Puretek Industrial Co., Ltd.
 				No. 14, 4 Flr. Lane 235
 				Pao Chiao Road Hsin Tien, Taipei Hsien
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-26   (hex)		IPAS GmbH
 000526     (base 16)		IPAS GmbH
@@ -8561,10 +8572,10 @@ company_id			Organization
 				Shrewsbury NJ 07702
 				UNITED STATES
 
-00-05-46   (hex)		KDD Network Systems Co., Ltd.
-000546     (base 16)		KDD Network Systems Co., Ltd.
+00-05-46   (hex)		K-Solutions Inc.
+000546     (base 16)		K-Solutions Inc.
 				2-3-1, Nishishinjunku-ku,
-				Tokyo 163-0907,
+				Tokyo 163-0907
 				JAPAN
 
 00-05-47   (hex)		Starent Networks
@@ -8756,7 +8767,7 @@ company_id			Organization
 				No. 62, Lane 205, Nan-San Road,
 				Sec. 2, Lu-Chu Hsiang,
 				Taoyuan Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-66   (hex)		Secui.com Corporation
 000566     (base 16)		Secui.com Corporation
@@ -8792,7 +8803,7 @@ company_id			Organization
 				12F, No. 86, Hsin Tai Wu Rd.,
 				Sec. 1, Hsi-Chih, Taipei Hsien,
 				221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-6C   (hex)		Hung Chang Co., Ltd.
 00056C     (base 16)		Hung Chang Co., Ltd.
@@ -8810,7 +8821,7 @@ company_id			Organization
 00056E     (base 16)		National Enhance Technology, Inc.
 				2F, No. 196-3, Tatung Rd., Sec. 3,
 				Hsi Chih, Taipei Hsien,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-6F   (hex)		Innomedia Technologies Pvt. Ltd.
 00056F     (base 16)		Innomedia Technologies Pvt. Ltd.
@@ -8988,13 +8999,13 @@ company_id			Organization
 				1F, No. 7, Lane 242,
 				Hu Liin Street
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-8B   (hex)		IPmental, Inc.
 00058B     (base 16)		IPmental, Inc.
 				8F-9, No. 35, Hsin Tai Rd.
 				Juibei, Hsinchu
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-8C   (hex)		Opentech Inc.
 00058C     (base 16)		Opentech Inc.
@@ -9114,7 +9125,7 @@ company_id			Organization
 00059E     (base 16)		Zinwell Corporation
 				7F, No.512, Yuan-Shan Road
 				Chang-ho city Taipei Hsien
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-9F   (hex)		Yotta Networks, Inc.
 00059F     (base 16)		Yotta Networks, Inc.
@@ -9208,8 +9219,8 @@ company_id			Organization
 
 00-05-AD   (hex)		Topspin Communications, Inc.
 0005AD     (base 16)		Topspin Communications, Inc.
-				2460 Embarcadero Way
-				Palo Alto CA 94303
+				515 Ellis Street
+				Mountain View CA 94043
 				UNITED STATES
 
 00-05-AE   (hex)		Mediaport USA
@@ -9255,7 +9266,7 @@ company_id			Organization
 				2F, No. 2, Alley 1, Sze-Wei Lane
 				Chung-Cheng Rd., Hsintien, Taipei
 				23138
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-B5   (hex)		Broadcom Technologies
 0005B5     (base 16)		Broadcom Technologies
@@ -9274,7 +9285,7 @@ company_id			Organization
 0005B7     (base 16)		Arbor Technology Corp.
 				5F, No. 738, Zhong Zheng Rd.,
 				Zhong Ho 235, Taipei,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-B8   (hex)		Electronic Design Associates, Inc.
 0005B8     (base 16)		Electronic Design Associates, Inc.
@@ -9324,7 +9335,7 @@ company_id			Organization
 0005BF     (base 16)		JustEzy Technology, Inc.
 				5F, No. 324, Sec. 1, Junghua Rd.
 				Hsinchu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-C0   (hex)		Digital Network Alacarte Co., Ltd.
 0005C0     (base 16)		Digital Network Alacarte Co., Ltd.
@@ -9395,7 +9406,7 @@ company_id			Organization
 				HSINCHU SBIP SUBSIDIARY
 				No. 25 R&D 1st Rd. Science-Based Industr
 				Hsin-chu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-CB   (hex)		ROIS Technologies, Inc.
 0005CB     (base 16)		ROIS Technologies, Inc.
@@ -9408,7 +9419,7 @@ company_id			Organization
 0005CC     (base 16)		Sumtel Communications, Inc.
 				1F, No. 173, Gung Yuan Road,
 				Hsinchu City  30054
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-CD   (hex)		Denon, Ltd.
 0005CD     (base 16)		Denon, Ltd.
@@ -9421,7 +9432,7 @@ company_id			Organization
 0005CE     (base 16)		Prolink Microsystems Corporation
 				6F, No. 349, Yang-Kuang St.
 				Nei-Hu Taipei, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-05-CF   (hex)		Thunder River Technologies, Inc.
 0005CF     (base 16)		Thunder River Technologies, Inc.
@@ -9754,7 +9765,7 @@ company_id			Organization
 				B1-2, No. 361, Fu-Xing First Road
 				Guei-Shan Hsiang,
 				Tao-Yuan 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-03   (hex)		Baker Hughes Inc.
 000603     (base 16)		Baker Hughes Inc.
@@ -9787,7 +9798,7 @@ company_id			Organization
 				8F-2, No. 94, Pao-Chung Rd.
 				Hsin-Tien City,
 				Taipei Hsien, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-08   (hex)		At-Sky SAS
 000608     (base 16)		At-Sky SAS
@@ -9856,7 +9867,7 @@ company_id			Organization
 				8F, No. 47, Lane 2,
 				Sec. 2, Kuang Fu Rd.,
 				Hsinchu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-13   (hex)		Kawasaki Microelectronics Incorporated
 000613     (base 16)		Kawasaki Microelectronics Incorporated
@@ -9895,14 +9906,14 @@ company_id			Organization
 				No. 114, Floor 13, Sec. 1,
 				Hsin Tai Wu Road, Shijr City,
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-19   (hex)		Connection Technology Systems
 000619     (base 16)		Connection Technology Systems
 				18F-6, No. 79, Sec. 1,
 				Hsin Tai Wu Rd.
 				Hsinchih Taipei, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-1A   (hex)		Zetari Inc.
 00061A     (base 16)		Zetari Inc.
@@ -9963,7 +9974,7 @@ company_id			Organization
 				2F No. 666 Jing Ping Road,
 				Chung Ho City,
 				Taipei Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-23   (hex)		MGE UPS Systems France
 000623     (base 16)		MGE UPS Systems France
@@ -10117,11 +10128,10 @@ company_id			Organization
 				Chino CA 91710
 				UNITED STATES
 
-00-06-3B   (hex)		Lineo Canada Corp.
-00063B     (base 16)		Lineo Canada Corp.
-				195 The West Mall, Suite 608
-				Toronto, Ontario
-				M9C 5K1
+00-06-3B   (hex)		Arcturus Networks, Inc.
+00063B     (base 16)		Arcturus Networks, Inc.
+				116 Spadina Avenue, Suite 100
+				Toronto Ontario M5V 2K6
 				CANADA
 
 00-06-3C   (hex)		NMI Electronics Ltd
@@ -10174,7 +10184,7 @@ company_id			Organization
 				1F., No. 8, Alley 35, Lane 91,
 				Sec. 1, Nei-Hu Road,
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-44   (hex)		NEIX Inc.
 000644     (base 16)		NEIX Inc.
@@ -10245,14 +10255,14 @@ company_id			Organization
 00064E     (base 16)		Broad Net Technology Inc.
 				5F, No.58, Lane 188, Rui Kuang Road
 				Neihu District, Taipei 114,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-4F   (hex)		PRO-NETS Technology Corporation
 00064F     (base 16)		PRO-NETS Technology Corporation
 				Pao-Chung Road,
 				No. 92, 10F-1
 				Hsin Tien Taipei, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-50   (hex)		Tiburon Networks, Inc.
 000650     (base 16)		Tiburon Networks, Inc.
@@ -10367,7 +10377,7 @@ company_id			Organization
 				Innovation Incubator, NTHU,
 				101, Sec. 2, Kuang Fu Road,
 				Hsinchu 30013, 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-62   (hex)		MBM Technology Ltd.
 000662     (base 16)		MBM Technology Ltd.
@@ -10439,7 +10449,7 @@ company_id			Organization
 				12F, No. 278 Ho Ping E. Rd.,
 				Sec. 3
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-6D   (hex)		Compuprint S.P.A.
 00066D     (base 16)		Compuprint S.P.A.
@@ -10451,7 +10461,7 @@ company_id			Organization
 00066E     (base 16)		Delta Electronics, Inc.
 				11F, 266 Wen-Hwa 2nd Road,
 				Sec. 1, Linkou, Taipei Hsien 244
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-6F   (hex)		Korea Data Systems
 00066F     (base 16)		Korea Data Systems
@@ -10535,7 +10545,7 @@ company_id			Organization
 				6F-15, No. 12, Lane 609, Sec. 5
 				Chung Hsin Rd., San Chung City
 				Taipei Hsien 241  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-7C   (hex)		CISCO SYSTEMS, INC.
 00067C     (base 16)		CISCO SYSTEMS, INC.
@@ -10617,7 +10627,7 @@ company_id			Organization
 				3F, No. 53, Lane 258
 				Zui-Kuang Rd., Nei-Hu
 				Taipei  114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-89   (hex)		yLez Technologies Pte Ltd
 000689     (base 16)		yLez Technologies Pte Ltd
@@ -10686,7 +10696,7 @@ company_id			Organization
 				8F-2, No.5, Alley22, Lane 513,
 				Ruei-Guang Rd., Nei-Hu Dist.,
 				Taipei 114  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-94   (hex)		Mobillian Corporation
 000694     (base 16)		Mobillian Corporation
@@ -10726,7 +10736,7 @@ company_id			Organization
 000699     (base 16)		Vida Design Co.
 				10F, No. 278 Ho Ping E. Rd.,
 				Sec. 3, Taipei
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-9A   (hex)		e & Tel
 00069A     (base 16)		e & Tel
@@ -10779,8 +10789,8 @@ company_id			Organization
 				Tustin CA 92780
 				UNITED STATES
 
-00-06-A2   (hex)		Transilica, Inc.
-0006A2     (base 16)		Transilica, Inc.
+00-06-A2   (hex)		Microtune, Inc.
+0006A2     (base 16)		Microtune, Inc.
 				6440 Lusk Blvd., Suite D205
 				San Diego CA 92121
 				UNITED STATES
@@ -10841,7 +10851,7 @@ company_id			Organization
 				No. 20, Park Ave. II,
 				Science Based Industrial Park,
 				Hsinchu  300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-AC   (hex)		Intersoft Co.
 0006AC     (base 16)		Intersoft Co.
@@ -11185,7 +11195,7 @@ company_id			Organization
 0006E2     (base 16)		Ceemax Technology Co., Ltd.
 				5f-7, 736, Chung Cheng Rd.,
 				Chung Ho Taipei Hsien,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-E3   (hex)		Quantitative Imaging Corporation
 0006E3     (base 16)		Quantitative Imaging Corporation
@@ -11298,7 +11308,7 @@ company_id			Organization
 0006F4     (base 16)		Prime Electronics & Satellitics Inc.
 				69, Tung-Yuan Rd.,
 				Chung-Li City, Taoyuan
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-F8   (hex)		PRIVATE
 0006F8     (base 16)		 
@@ -11335,7 +11345,7 @@ company_id			Organization
 0006FD     (base 16)		Comjet Information Systems Corp.
 				7Fl., No. 103, Fen Liao Street
 				Nei-Hu, Taipei
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-06-FE   (hex)		Celion Networks, Inc.
 0006FE     (base 16)		Celion Networks, Inc.
@@ -11664,7 +11674,7 @@ company_id			Organization
 				5F, #135, Lane 235, Pao Chiao Road
 				Hsin-Tien City
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-33   (hex)		DANCONTROL Engineering
 000733     (base 16)		DANCONTROL Engineering
@@ -11689,7 +11699,7 @@ company_id			Organization
 				7F, No. 352, Sec. 2
 				Chung-Shan Rd., Chung-Ho City
 				Taipei Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-37   (hex)		Soriya Co. Ltd.
 000737     (base 16)		Soriya Co. Ltd.
@@ -11991,13 +12001,13 @@ company_id			Organization
 000765     (base 16)		Jade Quantum Technologies, Inc.
 				5F, No. 116, Hsien Fu Rd.,
 				Taoyuan,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-66   (hex)		Chou Chin Industrial Co., Ltd.
 000766     (base 16)		Chou Chin Industrial Co., Ltd.
 				9F, #35, Chiau An St. Chung Ho City,
 				Taipei Hsien
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-67   (hex)		Yuxing Electronics Company Limited
 000767     (base 16)		Yuxing Electronics Company Limited
@@ -12172,7 +12182,7 @@ company_id			Organization
 000783     (base 16)		SynCom Network, Inc.
 				4F, No. 31, Hsintai Road, Chupei City,
 				Hsinchu Hsien,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-84   (hex)		Cisco Systems Inc.
 000784     (base 16)		Cisco Systems Inc.
@@ -12218,7 +12228,7 @@ company_id			Organization
 				No. 24-1, Industry East 4 Rd.,
 				Science Based Industrial Park,
 				Hsin-Chu,  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-8B   (hex)		Wegener Communications, Inc.
 00078B     (base 16)		Wegener Communications, Inc.
@@ -12248,7 +12258,7 @@ company_id			Organization
 00078F     (base 16)		Emkay Innovative Products
 				53, Pao Hsing Rd., Hsintien City
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-90   (hex)		Tri-M Technologies (s) Limited
 000790     (base 16)		Tri-M Technologies (s) Limited
@@ -12283,7 +12293,7 @@ company_id			Organization
 				No. 22, Alley 38, Lane 91,
 				Sec. 1, Nei Hu Road
 				Taipei  114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-96   (hex)		LSI Systems, Inc.
 000796     (base 16)		LSI Systems, Inc.
@@ -12327,7 +12337,7 @@ company_id			Organization
 00079C     (base 16)		Golden Electronics Technology Co., Ltd.
 				No. 29, 21st Road,
 				Taichung Industrial Park, Taichung
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-9D   (hex)		Musashi Co., Ltd.
 00079D     (base 16)		Musashi Co., Ltd.
@@ -12580,7 +12590,7 @@ company_id			Organization
 				7F, 2, Rei Kuang Road,
 				Nei Hu,
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-07-C5   (hex)		Gcom, Inc.
 0007C5     (base 16)		Gcom, Inc.
@@ -13163,7 +13173,7 @@ company_id			Organization
 00081F     (base 16)		Pou Yuen Tech Corp. Ltd.
 				16F, No. 107, Sect. 3, Taichung Keng Rd.
 				Taichung City 407,
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-20   (hex)		Cisco Systems Inc.
 000820     (base 16)		Cisco Systems Inc.
@@ -13181,7 +13191,7 @@ company_id			Organization
 000822     (base 16)		InPro Comm
 				11F, No. 93 Shuei-Yuan Street
 				Hsinchu, 300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-23   (hex)		Texa Corp.
 000823     (base 16)		Texa Corp.
@@ -13302,7 +13312,7 @@ company_id			Organization
 000854     (base 16)		Netronix, Inc.
 				3F-1, No. 31, Hsin-Tai Road,
 				Chupei City, Hsinchu Hsien
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-55   (hex)		NASA-Goddard Space Flight Center
 000855     (base 16)		NASA-Goddard Space Flight Center
@@ -13510,7 +13520,7 @@ company_id			Organization
 000875     (base 16)		Acorp Electronics Corp.
 				8F, No.111-6,Shing Teh Rd,
 				San Chung Taipei Hsien 241
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-76   (hex)		SDSystem
 000876     (base 16)		SDSystem
@@ -13649,7 +13659,7 @@ company_id			Organization
 00088C     (base 16)		Quanta Network Systems Inc.
 				13, 13F, Sec. 2, Pei-Tou Rd
 				Taipei  112
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-8D   (hex)		Sigma-Links Inc.
 00088D     (base 16)		Sigma-Links Inc.
@@ -13682,7 +13692,7 @@ company_id			Organization
 000891     (base 16)		Lyan Inc.
 				5F-1, NO.51, SEC.2, KEELUNG RD.
 				TAIPEI  110
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-92   (hex)		EM Solutions
 000892     (base 16)		EM Solutions
@@ -13741,7 +13751,7 @@ company_id			Organization
 				4F, No. 22, Chung-Hsing Rd. Shi-Chi City
 				Taipei Hsien, 221,
 				Taipei  221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-9C   (hex)		Elecs Industry Co., Ltd.
 00089C     (base 16)		Elecs Industry Co., Ltd.
@@ -13780,7 +13790,7 @@ company_id			Organization
 				No.15, Park Avenue II, Science-Based Ind
 				Hsin-Chu City,
 				Hsin-Chu  300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-A2   (hex)		ADI Engineering, Inc.
 0008A2     (base 16)		ADI Engineering, Inc.
@@ -13872,8 +13882,8 @@ company_id			Organization
 				41836 Hueckelhoven-Baal NRW 41836
 				GERMANY
 
-00-08-B1   (hex)		Aviancommunications
-0008B1     (base 16)		Aviancommunications
+00-08-B1   (hex)		ProQuent Systems
+0008B1     (base 16)		ProQuent Systems
 				67 Forest Street
 				Marlboro MA 01752
 				UNITED STATES
@@ -13902,7 +13912,7 @@ company_id			Organization
 				N0.400, 10F-7 HUANPEI RD.,
 				CHUNG LI CITY TW, ROC.
 				CHUNG LI  320-61
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-B6   (hex)		RouteFree, Inc.
 0008B6     (base 16)		RouteFree, Inc.
@@ -13914,7 +13924,7 @@ company_id			Organization
 0008B7     (base 16)		HIT Incorporated
 				4F, 8, Lane 235, Pao-Chiao Road,
 				Shin Tien Taipei 231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-B8   (hex)		E.F. Johnson
 0008B8     (base 16)		E.F. Johnson
@@ -14031,7 +14041,7 @@ company_id			Organization
 0008CA     (base 16)		TwinHan Technology Co.,Ltd
 				13F-6,No 79,Sec 1,Hsin Tai Wu RD.,Hsi-Ch
 				Taipei Hsien  221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-CB   (hex)		Zeta Broadband Inc.
 0008CB     (base 16)		Zeta Broadband Inc.
@@ -14250,7 +14260,7 @@ company_id			Organization
 0008ED     (base 16)		ST&T Instrument Corp.
 				16 Shing-Gong Road, Yung-Kung Industrial
 				Yung-Kung Tainan 710
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-EE   (hex)		Logic Product Development
 0008EE     (base 16)		Logic Product Development
@@ -14291,7 +14301,7 @@ company_id			Organization
 				6F, No. 33, Lane 155, Sec. 3, Pei Shen R
 				Saen Keng Shiang, Taipei
 				Taipei Taiwan 222
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-08-F5   (hex)		YESTECHNOLOGY Co.,Ltd.
 0008F5     (base 16)		YESTECHNOLOGY Co.,Ltd.
@@ -14410,7 +14420,7 @@ company_id			Organization
 000908     (base 16)		VTech Technology Corp.
 				2F-2, No. 124, Chung Cheng Rd., Shihlin
 				Taipei  11141
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-09   (hex)		Telenor Connect A/S
 000909     (base 16)		Telenor Connect A/S
@@ -14422,7 +14432,7 @@ company_id			Organization
 00090A     (base 16)		SnedFar Technology Co., Ltd.
 				15FL., No.866-2, Jung Jeng Rd.,
 				Junghe Taipei 235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-0B   (hex)		MTL  Instruments PLC
 00090B     (base 16)		MTL  Instruments PLC
@@ -14443,7 +14453,7 @@ company_id			Organization
 00090E     (base 16)		Helix Technology Inc.
 				5F, No. 6, Sec 1, Jung-Shing Rd., Wugu-S
 				Taipei  248
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-0F   (hex)		PRIVATE
 00090F     (base 16)		 
@@ -14495,7 +14505,7 @@ company_id			Organization
 000917     (base 16)		WEM Technology Inc
 				8F-2, No 386, Sec 5 Nanjing East Road.
 				Taipei  105
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-18   (hex)		SAMSUNG TECHWIN CO.,LTD
 000918     (base 16)		SAMSUNG TECHWIN CO.,LTD
@@ -14533,13 +14543,13 @@ company_id			Organization
 00091D     (base 16)		Proteam Computer Corporation
 				7F, No. 157. Section 2 Ta-Tung Rd
 				Hsi-Chih Taipei Hsien 221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-1E   (hex)		Firstech Technology Corp.
 00091E     (base 16)		Firstech Technology Corp.
 				8fl.,No.267,section 4,Hsin-Yi Rd. ,Da-An
 				Taipei  106
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-1F   (hex)		A&amp;D Co., Ltd.
 00091F     (base 16)		A&amp;D Co., Ltd.
@@ -14585,7 +14595,7 @@ company_id			Organization
 				2F, No.3-1, Industry East Road IX,
 				Hsinchu Science Based Industrial Park,
 				Hsinchu  300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-27   (hex)		TOYOKEIKI CO.,LTD.
 000927     (base 16)		TOYOKEIKI CO.,LTD.
@@ -14623,14 +14633,14 @@ company_id			Organization
 00092C     (base 16)		Hitpoint Inc.
 				No.7, Fenliao, 2nd Industrial Park, Link
 				Taipei  244
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-2D   (hex)		High Tech Computer, Corp.
 00092D     (base 16)		High Tech Computer, Corp.
 				23, Hsin Hua Rd.,
 				Taoyuan,
 				330
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-2E   (hex)		B&Tech System Inc.
 00092E     (base 16)		B&Tech System Inc.
@@ -14642,7 +14652,7 @@ company_id			Organization
 00092F     (base 16)		Akom Technology Corporation
 				5F, No. 323, Yang-Guang St.
 				Taipei  114
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-30   (hex)		AeroConcierge Inc.
 000930     (base 16)		AeroConcierge Inc.
@@ -14693,7 +14703,7 @@ company_id			Organization
 				113, Wugung 1 RD., WuKu Industrial nPark
 				WuKu Shiang, Taipei Hsien 248, Taiwan ,
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-38   (hex)		Allot Communications
 000938     (base 16)		Allot Communications
@@ -14739,7 +14749,7 @@ company_id			Organization
 00093F     (base 16)		Double-Win Enterpirse CO., LTD
 				NO.300, Sec 1, Chung Feng Rd.
 				Ping Chen City Taoyuan Hsien 324
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-40   (hex)		AGFEO GmbH & Co. KG
 000940     (base 16)		AGFEO GmbH & Co. KG
@@ -14874,7 +14884,7 @@ company_id			Organization
 000955     (base 16)		Young Generation International Corp.
 				4F.,No. 188, Minchuan Rd., Shindian City
 				Shindian  231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-56   (hex)		Network Systems Group, Ltd. (NSG)
 000956     (base 16)		Network Systems Group, Ltd. (NSG)
@@ -14905,7 +14915,7 @@ company_id			Organization
 00095A     (base 16)		RACEWOOD TECHNOLOGY
 				5F-2,NO.6,CHUNG-HSING RD.,SEC.1,WU-GU
 				TAIPEI  248
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-5B   (hex)		Netgear, Inc.
 00095B     (base 16)		Netgear, Inc.
@@ -14920,7 +14930,7 @@ company_id			Organization
 00095D     (base 16)		Dialogue Technology Corp.
 				10F, No. 196, Sec. 2, Jungshing Rd.
 				Shindian City Taipei 231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-5E   (hex)		Masstech Group Inc.
 00095E     (base 16)		Masstech Group Inc.
@@ -15004,8 +15014,8 @@ company_id			Organization
 
 00-09-6C   (hex)		Imedia Semiconductor Corp.
 00096C     (base 16)		Imedia Semiconductor Corp.
-				5155 Old Ironsides Dr.
-				Santa Clara Ca 95054
+				4988 Great America Pkwy.
+				Santa Clara CA 95054
 				UNITED STATES
 
 00-09-6D   (hex)		Powernet Technologies Corp.
@@ -15050,7 +15060,7 @@ company_id			Organization
 000973     (base 16)		Lenten Technology Co., Ltd.
 				16F, No.51, Sec.2, Gungyi Road,
 				Taichung City  408
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-74   (hex)		Innopia Technologies, Inc.
 000974     (base 16)		Innopia Technologies, Inc.
@@ -15091,7 +15101,7 @@ company_id			Organization
 00097A     (base 16)		Louis Design Labs.
 				2F,NO 4, Lane 497, Chung-Cheng Rd.,Hsin-
 				Hsin-Tien Taipei Hsien 231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-7B   (hex)		Cisco Systems
 00097B     (base 16)		Cisco Systems
@@ -15147,7 +15157,7 @@ company_id			Organization
 000983     (base 16)		Gvision Incorporated
 				11F, No.166, Chien-I Road
 				Chung Ho City, Taipei Hsien  235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-84   (hex)		MyCasa Network Inc.
 000984     (base 16)		MyCasa Network Inc.
@@ -15159,7 +15169,7 @@ company_id			Organization
 000985     (base 16)		Auto Telecom Company
 				10F, No.3,Lane 16, Sec.2, Shih Chuan Rd.
 				Pan Chiao City, Taipei  220
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-86   (hex)		Metalink LTD.
 000986     (base 16)		Metalink LTD.
@@ -15242,7 +15252,7 @@ company_id			Organization
 000992     (base 16)		InterEpoch Technology,INC.
 				7F,No.3,Alley 6,Lane 235,Pao-Chiao Rd
 				Hsin-Tien Taipei Hsien 231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-93   (hex)		Visteon Corporation
 000993     (base 16)		Visteon Corporation
@@ -15345,7 +15355,7 @@ company_id			Organization
 				9Fl, No.260, Bade Rd.,
 				104, R.O.C.
 				Taipei  104
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-A4   (hex)		HARTEC Corporation
 0009A4     (base 16)		HARTEC Corporation
@@ -15457,7 +15467,7 @@ company_id			Organization
 0009B5     (base 16)		3J Tech. Co., Ltd.
 				342 Fushing N. Rd., 2F, Taipei, Taiwan
 				Taipei  104
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-B6   (hex)		Cisco Systems
 0009B6     (base 16)		Cisco Systems
@@ -15554,7 +15564,7 @@ company_id			Organization
 0009C5     (base 16)		KINGENE Technology Corporation
 				7F, No. 144, Minchuan E. Rd. Sec. 3
 				Taipei  105
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-C6   (hex)		Visionics Corporation
 0009C6     (base 16)		Visionics Corporation
@@ -15702,7 +15712,7 @@ company_id			Organization
 				Room 305, Bldg. 52 No. 195-28
 				Sec. 4 Chung-Hsing Rd.
 				Chutung, Hsinchu  310
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-DE   (hex)		Samjin Information & Communications Co., Ltd.
 0009DE     (base 16)		Samjin Information & Communications Co., Ltd.
@@ -15727,13 +15737,13 @@ company_id			Organization
 0009E1     (base 16)		Gemtek Technology Co., Ltd.
 				No.1 Jen Ai Road
 				Hukou Hsinchu 303
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-E2   (hex)		Sinbon Electronics Co., Ltd.
 0009E2     (base 16)		Sinbon Electronics Co., Ltd.
 				4F-13, No. 79, Sec 1, Hsin Tai Wu Rd.
 				Hsi-Chih, Taipei  221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-E3   (hex)		Angel Iglesias S.A.
 0009E3     (base 16)		Angel Iglesias S.A.
@@ -15824,7 +15834,7 @@ company_id			Organization
 0009F0     (base 16)		Shimizu Technology Inc.
 				15-6, No.107, Chung Shan Rd., Sec.1
 				Hsin Chuan, Taipei 242
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-F1   (hex)		Yamaki Electric Corporation
 0009F1     (base 16)		Yamaki Electric Corporation
@@ -15842,7 +15852,7 @@ company_id			Organization
 0009F3     (base 16)		WELL Communication Corp.
 				11F, No.778, Chung Cheng Rd., Chung Ho C
 				Chung Ho  235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-09-F4   (hex)		Alcon Laboratories, Inc.
 0009F4     (base 16)		Alcon Laboratories, Inc.
@@ -15921,7 +15931,7 @@ company_id			Organization
 000A00     (base 16)		Mediatek Corp.
 				8F, No 69-5, Sec.2, Chung Cheng East Rd.
 				Taipei  251
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-01   (hex)		SOHOware, Inc.
 000A01     (base 16)		SOHOware, Inc.
@@ -15933,7 +15943,7 @@ company_id			Organization
 000A02     (base 16)		ANNSO CO., LTD.
 				5F, No. 100, Min-Chuan Road, Shing-Tien
 				Shing-Tien City Taipei Hsien Taiwan 221
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-03   (hex)		ENDESA SERVICIOS, S.L.
 000A03     (base 16)		ENDESA SERVICIOS, S.L.
@@ -15980,7 +15990,7 @@ company_id			Organization
 000A0A     (base 16)		SUNIX Co., Ltd.
 				3Fl., No. 76, Baugau Rd.,
 				Shindian Taipei 231
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-0B   (hex)		Sealevel Systems, Inc.
 000A0B     (base 16)		Sealevel Systems, Inc.
@@ -16031,7 +16041,7 @@ company_id			Organization
 000A12     (base 16)		Azylex Technology, Inc
 				7-2Fl., No. 738 Chung Cheng Road,
 				Chung Ho City Taipei 235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-13   (hex)		Silent Witness
 000A13     (base 16)		Silent Witness
@@ -16061,7 +16071,7 @@ company_id			Organization
 000A17     (base 16)		NESTAR COMMUNICATIONS, INC
 				No.6,19 Lane Bade Road
 				HSINCHU  300
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-18   (hex)		Vichel Inc.
 000A18     (base 16)		Vichel Inc.
@@ -16093,7 +16103,7 @@ company_id			Organization
 				No.3, Lane 106, Wu-Kung 2 Rd.,
 				Wu-Ku Ind. Park,
 				Taipei  248
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-1D   (hex)		Optical Communications Products Inc.
 000A1D     (base 16)		Optical Communications Products Inc.
@@ -16110,7 +16120,8 @@ company_id			Organization
 
 00-0A-1F   (hex)		ART WARE Telecommunication Co., Ltd.
 000A1F     (base 16)		ART WARE Telecommunication Co., Ltd.
-				806 Ace Techno Tower #1, 197-17 Guro-don
+				806 Ace Techno Tower #1, 197-17
+				Guro-dong, Guro-Gu
 				Seoul  152-050
 				KOREA, REPUBLIC OF
 
@@ -16269,7 +16280,7 @@ company_id			Organization
 000A3A     (base 16)		J-THREE INTERNATIONAL Holding Co., Ltd.
 				No. 1, Yu-3 Rd., Youth Industrial Park
 				Yang-mei, Taoyuan Hsien  326
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-3B   (hex)		GCT Semiconductor, Inc
 000A3B     (base 16)		GCT Semiconductor, Inc
@@ -16321,9 +16332,10 @@ company_id			Organization
 
 00-0A-43   (hex)		Chunghwa Telecom Co., Ltd.
 000A43     (base 16)		Chunghwa Telecom Co., Ltd.
-				12, Lane 551, Min-Tsu Road Sec. 5 Yang-M
+				12, Lane 551, Min-Tsu Road
+				Sec. 5 Yang-Mei,
 				Taoyuan  326
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-44   (hex)		Avery Dennison Deutschland GmbH
 000A44     (base 16)		Avery Dennison Deutschland GmbH
@@ -16353,12 +16365,1976 @@ company_id			Organization
 000A48     (base 16)		Albatron Technology
 				6F, No 716, Chung Cheng,
 				Chung-Ho City Taipei Hsien 235
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-0A-49   (hex)		Acopia Networks
 000A49     (base 16)		Acopia Networks
 				285 Mill Road
 				Chelmsford Ma. 01824
+				UNITED STATES
+
+00-0A-4A   (hex)		Targa Systems Ltd.
+000A4A     (base 16)		Targa Systems Ltd.
+				1905 Grandtech Centre,
+				8 On Ping St.  Siu Lek Yuen
+				Shatin N.T. 
+				HONG KONG
+
+00-0A-4B   (hex)		DataPower Technology, Inc.
+000A4B     (base 16)		DataPower Technology, Inc.
+				One Alewife Center
+				Cambridge MA 02140
+				UNITED STATES
+
+00-0A-4C   (hex)		Molecular Devices Corporation
+000A4C     (base 16)		Molecular Devices Corporation
+				1311 Orleans Drive
+				Sunnyvale CA 94089
+				UNITED STATES
+
+00-0A-4D   (hex)		Noritz Corporation
+000A4D     (base 16)		Noritz Corporation
+				5 Minami-Futami,
+				Futami-cho,
+				Akashi-shi Hyogo 674-0093
+				JAPAN
+
+00-0A-4E   (hex)		UNITEK Electronics INC.
+000A4E     (base 16)		UNITEK Electronics INC.
+				1-18-4
+				Ohmori-kita
+				Ohta-ku Tokyo 143-0016
+				JAPAN
+
+00-0A-4F   (hex)		Brain Boxes Limited
+000A4F     (base 16)		Brain Boxes Limited
+				Unit 3c, Wavertree Boulevard South
+				Wavertree Technology Park
+				Liverpool Merseyside L7 9PF
+				UNITED KINGDOM
+
+00-0A-50   (hex)		REMOTEK CORPORATION
+000A50     (base 16)		REMOTEK CORPORATION
+				6F-6, No 77, Sec 1, Hsin Tai Wu Road, HS
+				HSI-CHIH TAIPEI HSIEN 221
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-51   (hex)		GyroSignal Technology Co., Ltd.
+000A51     (base 16)		GyroSignal Technology Co., Ltd.
+				Unit 5, 13F, No. 716
+				Chung Cheng Road
+				Chung Ho City Taipei Hsien 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-52   (hex)		Venitek Co. Ltd.
+000A52     (base 16)		Venitek Co. Ltd.
+				9F, 107, Sec. 3, An-Her Road
+				Shin Dian City Taipei 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-53   (hex)		Intronics, Incorporated
+000A53     (base 16)		Intronics, Incorporated
+				2020 Lafayette Blvd.
+				Fredericksburg Virginia 22401
+				UNITED STATES
+
+00-0A-54   (hex)		Laguna Hills, Inc.
+000A54     (base 16)		Laguna Hills, Inc.
+				1-1-3 Shoto
+				Shibuya-ku Tokyo 150-0046
+				JAPAN
+
+00-0A-55   (hex)		MARKEM Corporation
+000A55     (base 16)		MARKEM Corporation
+				150 Congress Street
+				Keene NH 03431
+				UNITED STATES
+
+00-0A-56   (hex)		HITACHI Maxell Ltd.
+000A56     (base 16)		HITACHI Maxell Ltd.
+				6-20-1 Kinunodai
+				Yawara-mura, Tsukuba-gun IBARAKI 300-2496
+				JAPAN
+
+00-0A-57   (hex)		Hewlett-Packard Company - Standards
+000A57     (base 16)		Hewlett-Packard Company - Standards
+				10955 Tantau Avenue
+				Mailstop 4138
+				Cupertino CA 95014
+				UNITED STATES
+
+00-0A-58   (hex)		Ingenieur-Buero Freyer & Siegel
+000A58     (base 16)		Ingenieur-Buero Freyer & Siegel
+				Neuendorfstr. 18 b
+				Hennigsdorf Brandenburg 16761
+				GERMANY
+
+00-0A-59   (hex)		HW server
+000A59     (base 16)		HW server
+				Italska 15
+				Prague 2 Czech Republic 120 00
+				CZECH REPUBLIC
+
+00-0A-5A   (hex)		GreenNET Technologies Co.,Ltd.
+000A5A     (base 16)		GreenNET Technologies Co.,Ltd.
+				No.10, Qiongyu Road,Sciences-based Indus
+				Nanshan District
+				Shenzhen Guangdong 518057
+				CHINA
+
+00-0A-5B   (hex)		Power-One as
+000A5B     (base 16)		Power-One as
+				P.O. Box 1543
+				Drammen  3007
+				NORWAY
+
+00-0A-5C   (hex)		Carel s.p.a.
+000A5C     (base 16)		Carel s.p.a.
+				Via dell' Industria, 11
+				Brugine Padova 35020
+				ITALY
+
+00-0A-5D   (hex)		PUC Founder (MSC) Berhad
+000A5D     (base 16)		PUC Founder (MSC) Berhad
+				Lot G-1 & G-2, Incubator 1
+				Technology Park Malaysia
+				Kuala Lumpur WP 57000
+				MALAYSIA
+
+00-0A-5E   (hex)		3COM Corporation
+000A5E     (base 16)		3COM Corporation
+				5400 Bayfront Plaza
+				M/S 5119
+				Santa Clara CA 95052-8145
+				UNITED STATES
+
+00-0A-5F   (hex)		almedio inc.
+000A5F     (base 16)		almedio inc.
+				32-13, sakae-cho 2 chome
+				higashimurayama-shi tokyo 189-0013
+				JAPAN
+
+00-0A-60   (hex)		Autostar Technology Pte Ltd
+000A60     (base 16)		Autostar Technology Pte Ltd
+				Unit 04-10 TECHplace II
+				Singapore Singapore 569876
+				SINGAPORE
+
+00-0A-61   (hex)		Cellinx Systems Inc.
+000A61     (base 16)		Cellinx Systems Inc.
+				408 Woosung Character199 officetel
+				467-24 dogok-dong kangnam-gu
+				Seoul  135-856
+				KOREA, REPUBLIC OF
+
+00-0A-62   (hex)		Crinis Networks, Inc.
+000A62     (base 16)		Crinis Networks, Inc.
+				2099 N. Collins Blvd, Suite 200
+				Richardson TX 75080
+				UNITED STATES
+
+00-0A-63   (hex)		DHD GmbH
+000A63     (base 16)		DHD GmbH
+				Haferkornstrasse 5
+				Leipzig Sachsen 04129
+				GERMANY
+
+00-0A-64   (hex)		Eracom Technologies
+000A64     (base 16)		Eracom Technologies
+				28 Greg Chappell Drive
+				Burleigh Heads Qld 4220
+				AUSTRALIA
+
+00-0A-65   (hex)		GentechMedia.co.,ltd.
+000A65     (base 16)		GentechMedia.co.,ltd.
+				solvit bldg 2f, 402-8, yangjae-don,
+				seocho-gu, seoul 137-899
+				KOREA, REPUBLIC OF
+
+00-0A-66   (hex)		MITSUBISHI ELECTRIC SYSTEM & SERVICE CO.,LTD.
+000A66     (base 16)		MITSUBISHI ELECTRIC SYSTEM & SERVICE CO.,LTD.
+				1-4-13 OOYODONAKA,KITA-KU
+				OSAKA  531-0076
+				JAPAN
+
+00-0A-67   (hex)		OngCorp
+000A67     (base 16)		OngCorp
+				481 Hackensack Ave.
+				Hackensack NJ 07601
+				UNITED STATES
+
+00-0A-68   (hex)		SolarFlare Communications, Inc.
+000A68     (base 16)		SolarFlare Communications, Inc.
+				9501 Jeronimo
+				Suite 100
+				Irvine CA 92618
+				UNITED STATES
+
+00-0A-69   (hex)		SUNNY bell Technology Co., Ltd.
+000A69     (base 16)		SUNNY bell Technology Co., Ltd.
+				#502 BUWON B/D 107-45 BANPO-DONG
+				SEOCHO-KU
+				SEOUL  137-806
+				KOREA, REPUBLIC OF
+
+00-0A-6A   (hex)		SVM Microwaves s.r.o.
+000A6A     (base 16)		SVM Microwaves s.r.o.
+				U Mrazovky 5
+				Praha 5  15000
+				CZECH REPUBLIC
+
+00-0A-6B   (hex)		Tadiran Telecom Business Systems LTD
+000A6B     (base 16)		Tadiran Telecom Business Systems LTD
+				18 Hasivim St.
+				P.O.Box 450
+				Petach Tikva  49105
+				ISRAEL
+
+00-0A-6C   (hex)		Walchem Corporation
+000A6C     (base 16)		Walchem Corporation
+				5 Boynton Road
+				Holliston MA 01746
+				UNITED STATES
+
+00-0A-6D   (hex)		EKS Elektronikservice GmbH
+000A6D     (base 16)		EKS Elektronikservice GmbH
+				Enzstr. 9
+				Kornwestheim Baden Würtemberg 70806
+				GERMANY
+
+00-0A-6E   (hex)		Broadcast Technology Limited
+000A6E     (base 16)		Broadcast Technology Limited
+				6 Sopwith Park, Royce Close
+				West Portway Industrial Estate
+				Andover Hampshire SP10 3TB
+				UNITED KINGDOM
+
+00-0A-6F   (hex)		ZyTera Technologies Inc.
+000A6F     (base 16)		ZyTera Technologies Inc.
+				5F, No. 324, Sec. 1, Junghua Rd.
+				HsinChu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-70   (hex)		MPLS Forum
+000A70     (base 16)		MPLS Forum
+				39355 California Street
+				Suite 307
+				Fremont CA 94538
+				UNITED STATES
+
+00-0A-71   (hex)		Avrio Technologies, Inc
+000A71     (base 16)		Avrio Technologies, Inc
+				2655 A Park Center Drive
+				Simi Valley CA 91356
+				UNITED STATES
+
+00-0A-72   (hex)		SimpleTech, Inc.
+000A72     (base 16)		SimpleTech, Inc.
+				3001 Daimler Street
+				Santa Ana CA 92705
+				UNITED STATES
+
+00-0A-73   (hex)		Scientific Atlanta
+000A73     (base 16)		Scientific Atlanta
+				5030 Sugarloaf Parkway
+				MS 5.2425
+				Lawrenceville Ga 30042
+				UNITED STATES
+
+00-0A-74   (hex)		Manticom Networks Inc.
+000A74     (base 16)		Manticom Networks Inc.
+				14016-C Sullyfield Circle
+				Chantilly VA 20151
+				UNITED STATES
+
+00-0A-75   (hex)		Cat Electronics
+000A75     (base 16)		Cat Electronics
+				PO Box 610
+				Mossville IL 61552-0610
+				UNITED STATES
+
+00-0A-76   (hex)		Beida Jade Bird Huaguang Technology Co.,Ltd
+000A76     (base 16)		Beida Jade Bird Huaguang Technology Co.,Ltd
+				No.207 Chengfu Road, Haidian District
+				Beijing  100871
+				CHINA
+
+00-0A-77   (hex)		Bluewire Technologies LLC
+000A77     (base 16)		Bluewire Technologies LLC
+				420 N. O St.
+				Tulare Ca 93274
+				UNITED STATES
+
+00-0A-78   (hex)		OLITEC
+000A78     (base 16)		OLITEC
+				B.P. 592
+				87, rue Mac Mahon
+				NANCY cedex  54009
+				FRANCE
+
+00-0A-79   (hex)		corega K.K.
+000A79     (base 16)		corega K.K.
+				1-19-20, Shinyokohama
+				Kouhoku-ku
+				Yokohama-city Kanagawa-ken 222-0033
+				JAPAN
+
+00-0A-7A   (hex)		Kyoritsu Electric Co., Ltd.
+000A7A     (base 16)		Kyoritsu Electric Co., Ltd.
+				2-3-17
+				Iwato-minami
+				Komae-shi Tokyo 201-0005
+				JAPAN
+
+00-0A-7B   (hex)		PRIVATE
+000A7B     (base 16)		 
+				 
+00-0A-7C   (hex)		Tecton Ltd
+000A7C     (base 16)		Tecton Ltd
+				Fishers Court
+				Fishers Pond
+				Eastleigh Hampshire SO50 7HG
+				UNITED KINGDOM
+
+00-0A-7D   (hex)		Valo, Inc.
+000A7D     (base 16)		Valo, Inc.
+				1351 Redwood Way
+				Petaluma CA 94954
+				UNITED STATES
+
+00-0A-7E   (hex)		The Advantage Group
+000A7E     (base 16)		The Advantage Group
+				1610 Des Peres Road
+				Suite 370
+				St. Louis MO 63131
+				UNITED STATES
+
+00-0A-7F   (hex)		Teradon Industries, Inc
+000A7F     (base 16)		Teradon Industries, Inc
+				7500 2nd ST NW
+				Albuquerque NM 87120
+				UNITED STATES
+
+00-0A-80   (hex)		Telkonet Inc.
+000A80     (base 16)		Telkonet Inc.
+				902A Commerce Rd
+				Annapolis MD 21401
+				UNITED STATES
+
+00-0A-81   (hex)		TEIMA Audiotex S.L.
+000A81     (base 16)		TEIMA Audiotex S.L.
+				C/ Tirvia, 6, local B
+				Madrid  28040
+				SPAIN
+
+00-0A-82   (hex)		TATSUTA SYSTEM ELECTRONICS CO.,LTD.
+000A82     (base 16)		TATSUTA SYSTEM ELECTRONICS CO.,LTD.
+				IWATATYOU2-3-1
+				HIGASHIOOSAKA-SHI OOSAKA-FU 578-8585
+				JAPAN
+
+00-0A-83   (hex)		SALTO SYSTEMS S.L.
+000A83     (base 16)		SALTO SYSTEMS S.L.
+				Txatxamendi, 24
+				LEZO Guipuzcoa 20100
+				SPAIN
+
+00-0A-84   (hex)		Rainsun Enterprise Co., Ltd.
+000A84     (base 16)		Rainsun Enterprise Co., Ltd.
+				No. 3 , Lane 31, Ho-Chen Road
+				Ba-De city Taoyuan Hsien 334
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-85   (hex)		PLAT'C2,Inc
+000A85     (base 16)		PLAT'C2,Inc
+				2-3-6 SOTOKANDA
+				CHIYODA-KU TOKYO 101-0021
+				JAPAN
+
+00-0A-86   (hex)		Lenze
+000A86     (base 16)		Lenze
+				PO box 101352
+				Hameln Lower Saxony 31763
+				GERMANY
+
+00-0A-87   (hex)		Integrated Micromachines Inc.
+000A87     (base 16)		Integrated Micromachines Inc.
+				1400 S. Shamrock Ave.
+				Monrovia CA 91016
+				UNITED STATES
+
+00-0A-88   (hex)		InCypher S.A.
+000A88     (base 16)		InCypher S.A.
+				18 rue de l'Eau
+				Luxembourg  1449
+				LUXEMBOURG
+
+00-0A-89   (hex)		Creval Systems, Inc.
+000A89     (base 16)		Creval Systems, Inc.
+				2F,24-4,Sanwolgok-Dong,Sungbuk-Ku,Seoul,
+				Seoul  136-120
+				KOREA, REPUBLIC OF
+
+00-0A-8A   (hex)		Cisco Systems
+000A8A     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				San Jose CA 95134
+				UNITED STATES
+
+00-0A-8B   (hex)		Cisco Systems
+000A8B     (base 16)		Cisco Systems
+				80 West Tasman DR.
+				San Jose CA 95134
+				UNITED STATES
+
+00-0A-8C   (hex)		Guardware Systems Ltd.
+000A8C     (base 16)		Guardware Systems Ltd.
+				Ulloi ut 102.
+				Budapest  H-1089
+				HUNGARY
+
+00-0A-8D   (hex)		EUROTHERM LIMITED
+000A8D     (base 16)		EUROTHERM LIMITED
+				FARADAY CLOSE
+				DURRINGTON
+				WORTHING WEST SUSSEX BN13 3PL
+				UNITED KINGDOM
+
+00-0A-8E   (hex)		Invacom Ltd
+000A8E     (base 16)		Invacom Ltd
+				Business and Technology Centre
+				Bessemer Drive
+				Stevenage Hertfordshire SG1 2DX
+				UNITED KINGDOM
+
+00-0A-8F   (hex)		Aska International Inc.
+000A8F     (base 16)		Aska International Inc.
+				306 Riverseven
+				4-18 Haregi-Honmachi
+				Kochi  780-8088
+				JAPAN
+
+00-0A-90   (hex)		Bayside Interactive, Inc.
+000A90     (base 16)		Bayside Interactive, Inc.
+				330 Biscayne Blvd.
+				Suite 801
+				Miami FL 33132
+				UNITED STATES
+
+00-0A-91   (hex)		HemoCue AB
+000A91     (base 16)		HemoCue AB
+				Box 1204
+				Ängelholm Skåne 26223
+				SWEDEN
+
+00-0A-92   (hex)		Presonus Corporation
+000A92     (base 16)		Presonus Corporation
+				7257 Florida Blvd.
+				Baton Rouge Louisiana 70806
+				UNITED STATES
+
+00-0A-93   (hex)		W2 Networks, Inc.
+000A93     (base 16)		W2 Networks, Inc.
+				5808 NW Lac Leman Drive
+				Issaquah Washington 98027
+				UNITED STATES
+
+00-0A-94   (hex)		ShangHai cellink CO., LTD
+000A94     (base 16)		ShangHai cellink CO., LTD
+				C3 MeiLong ZhongXin Industrial Park,No.1
+				ShangHai  200237
+				CHINA
+
+00-0A-95   (hex)		Apple Computer, Inc.
+000A95     (base 16)		Apple Computer, Inc.
+				1 Infinite Loop
+				M/S 26-C
+				Cupertino CA 95014
+				UNITED STATES
+
+00-0A-96   (hex)		MEWTEL TECHNOLOGY INC.
+000A96     (base 16)		MEWTEL TECHNOLOGY INC.
+				E15FL. IT VENTURE TOWER
+				78 KARAK-DONG, SONGPA-GU
+				SEOUL  138-803
+				KOREA, REPUBLIC OF
+
+00-0A-97   (hex)		SONICblue, Inc.
+000A97     (base 16)		SONICblue, Inc.
+				2841 Mission College Blvd.
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-0A-98   (hex)		M+F Gwinner GmbH & Co
+000A98     (base 16)		M+F Gwinner GmbH & Co
+				Weidenbaumsweg 91 a
+				Hamburg  21029
+				GERMANY
+
+00-0A-99   (hex)		Dataradio Inc.
+000A99     (base 16)		Dataradio Inc.
+				5500 Royalmount Ave. , Suite 200
+				Town of Mount-Royal, Montreal Quebec H4P 1H7
+				CANADA
+
+00-0A-9A   (hex)		Aiptek International Inc
+000A9A     (base 16)		Aiptek International Inc
+				No 5-1 Innovation Rd 1
+				Science-Based Industrial Park
+				Hsin-Chu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-9B   (hex)		Towa Meccs Corporation
+000A9B     (base 16)		Towa Meccs Corporation
+				35-1 Kamitoda
+				Toda Saitama 335-0022
+				JAPAN
+
+00-0A-9C   (hex)		Server Technology, Inc.
+000A9C     (base 16)		Server Technology, Inc.
+				1040 Sandhill Dr.
+				Reno Nevada 89511
+				UNITED STATES
+
+00-0A-9D   (hex)		King Young Technology Co. Ltd.
+000A9D     (base 16)		King Young Technology Co. Ltd.
+				1Fl., No. 9, Lane 26, Gangchi Rd., Neihu
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-9E   (hex)		BroadWeb Corportation
+000A9E     (base 16)		BroadWeb Corportation
+				3F, 24-1, Industry East Rd., IV,
+				Science Based, Industrial Park
+				Hsin-Chu 300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-9F   (hex)		PRIVATE
+000A9F     (base 16)		 
+				 
+00-0A-A0   (hex)		Cedar Point Communications
+000AA0     (base 16)		Cedar Point Communications
+				16 Route 111, Bldg 3
+				Derry NH 03038
+				UNITED STATES
+
+00-0A-A1   (hex)		V V S Limited
+000AA1     (base 16)		V V S Limited
+				HPIC, 1. Ainslie Road ,
+				Hillington
+				Glasgow Scotland G52 4RU
+				UNITED KINGDOM
+
+00-0A-A2   (hex)		SYSTEK INC.
+000AA2     (base 16)		SYSTEK INC.
+				JCOM BUILDING 402, OJEON-DONG 124-4,
+				UIWANG-SI GYUNGGI-DO 437-070
+				KOREA, DEMOCRATIC PEOPLE'S REPUBLI
+
+00-0A-A3   (hex)		SHIMAFUJI ELECTRIC CO.,LTD.
+000AA3     (base 16)		SHIMAFUJI ELECTRIC CO.,LTD.
+				Daihyaku-seimei Kamata Bldg.3F
+				8-11-11 Nishikamata,Ota-ku
+				Tokyo 144-0051
+				JAPAN
+
+00-0A-A4   (hex)		SHANGHAI SURVEILLANCE TECHNOLOGY CO,LTD
+000AA4     (base 16)		SHANGHAI SURVEILLANCE TECHNOLOGY CO,LTD
+				FL.25A,NO.8 CHANGYANG ROAD
+				SHANGHAI  200082
+				CHINA
+
+00-0A-A5   (hex)		MAXLINK INDUSTRIES LIMITED
+000AA5     (base 16)		MAXLINK INDUSTRIES LIMITED
+				29A SHENZHEN SPECIAL ZONE
+				PRESS TOWER
+				SHENZHEN GUANGDONG 518009
+				CHINA
+
+00-0A-A6   (hex)		Hochiki Corporation
+000AA6     (base 16)		Hochiki Corporation
+				246, TSURUMA
+				MACHIDA TOKYO 194-8577
+				JAPAN
+
+00-0A-A7   (hex)		FEI Company
+000AA7     (base 16)		FEI Company
+				Achtseweg Noord 5
+				AAE 34
+				Eindhoven nb 5600 KA
+				NETHERLANDS
+
+00-0A-A8   (hex)		ePipe Pty. Ltd.
+000AA8     (base 16)		ePipe Pty. Ltd.
+				P.O. Box 1428
+				Toowong
+				Brisbane Queensland 4066
+				AUSTRALIA
+
+00-0A-A9   (hex)		Brooks Automation GmbH
+000AA9     (base 16)		Brooks Automation GmbH
+				Goeschwitzer Strasse 25
+				Jena Thuringia 07745
+				GERMANY
+
+00-0A-AA   (hex)		AltiGen Communications Inc.
+000AAA     (base 16)		AltiGen Communications Inc.
+				47427 Fremont Blvd.
+				Fremont CA 94538
+				UNITED STATES
+
+00-0A-AB   (hex)		TOYOTA MACS, INC.
+000AAB     (base 16)		TOYOTA MACS, INC.
+				3-6, Shimoichba-cho
+				Toyota Aichi 471-0875
+				JAPAN
+
+00-0A-AC   (hex)		TerraTec Electronic GmbH
+000AAC     (base 16)		TerraTec Electronic GmbH
+				Herrenpfad 38
+				Nettetal NRW 41334
+				GERMANY
+
+00-0A-AD   (hex)		Stargames Corporation
+000AAD     (base 16)		Stargames Corporation
+				13 Sheridan Close
+				Milperra NSW 2031
+				AUSTRALIA
+
+00-0A-AE   (hex)		Rosemount Process Analytical
+000AAE     (base 16)		Rosemount Process Analytical
+				6573A Cochran Rd.
+				Solon Ohio 44139-3922
+				UNITED STATES
+
+00-0A-AF   (hex)		PRIVATE
+000AAF     (base 16)		 
+				 
+00-0A-B0   (hex)		LOYTEC electronics GmbH
+000AB0     (base 16)		LOYTEC electronics GmbH
+				Stolzenthalergasse 24/3
+				Vienna Wien 1080
+				AUSTRIA
+
+00-0A-B1   (hex)		GENETEC Corporation
+000AB1     (base 16)		GENETEC Corporation
+				Nishikura-LK Bld.
+				Tomihisa-chou 16-6
+				Shinjuku-ku Tokyo 162-0067
+				JAPAN
+
+00-0A-B2   (hex)		Fresnel Wireless Systems
+000AB2     (base 16)		Fresnel Wireless Systems
+				1333 Gateway Drive
+				Suite 1007
+				Melbourne FL 32901
+				UNITED STATES
+
+00-0A-B3   (hex)		Fa. GIRA
+000AB3     (base 16)		Fa. GIRA
+				Dahlienstraße
+				Radevormwald Nordrhein-Westfalen 42477
+				GERMANY
+
+00-0A-B4   (hex)		ETIC Telecommunications
+000AB4     (base 16)		ETIC Telecommunications
+				13, chemin du vieux-chene ZIRST
+				MEYLAN Isere 38240
+				FRANCE
+
+00-0A-B5   (hex)		Digital Electronic Network
+000AB5     (base 16)		Digital Electronic Network
+				8 rue du sacré coeur
+				Saint Laurent sur Sevre Vendee 85290
+				FRANCE
+
+00-0A-B6   (hex)		COMPUNETIX, INC
+000AB6     (base 16)		COMPUNETIX, INC
+				2420 MOSSIDE BLVD.
+				MONROEVILLE PA 15146
+				UNITED STATES
+
+00-0A-B7   (hex)		Cisco Systems
+000AB7     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0A-B8   (hex)		Cisco Systems
+000AB8     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose Ca 95134
+				UNITED STATES
+
+00-0A-B9   (hex)		Astera Technologies Corp.
+000AB9     (base 16)		Astera Technologies Corp.
+				48521 Warm Springs Blvd.
+				Suite 307B
+				Fremont CA 94539
+				UNITED STATES
+
+00-0A-BA   (hex)		Arcon Technology Limited
+000ABA     (base 16)		Arcon Technology Limited
+				Rm. 3711-12, 37/F., Cable TV Tower ,
+				 9 Hoi Shing Rd., Tsuen Wan , N.T
+				Hong Kong  
+				CHINA
+
+00-0A-BB   (hex)		Taiwan Secom Co,. Ltd
+000ABB     (base 16)		Taiwan Secom Co,. Ltd
+				13F, 108, Sec1, Shin-Tai 5th Road
+				Hsi-Chih Taipei County 221
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-BC   (hex)		Seabridge Ltd.
+000ABC     (base 16)		Seabridge Ltd.
+				3 Hanagar St.
+				Neve-Neeman B'
+				Hod-Hasharon Israel 45241
+				ISRAEL
+
+00-0A-BD   (hex)		PRIVATE
+000ABD     (base 16)		 
+				 
+00-0A-BE   (hex)		OPNET Technologies CO., LTD.
+000ABE     (base 16)		OPNET Technologies CO., LTD.
+				3F, NO.5, Industry E. Rd. IX, Science-Ba
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-BF   (hex)		HIROTA SS
+000ABF     (base 16)		HIROTA SS
+				Matukawa-Kougyoudanchi
+				Suzaka-shi Nagano 382-0005
+				JAPAN
+
+00-0A-C0   (hex)		Fuyoh Video Industry CO., LTD.
+000AC0     (base 16)		Fuyoh Video Industry CO., LTD.
+				7-25 Higashi Kibogaoka,
+				Asahi-ku
+				Yokohama-shi Kanagawa-ken 241-0826
+				JAPAN
+
+00-0A-C1   (hex)		Futuretel
+000AC1     (base 16)		Futuretel
+				21580 Stevens Creek Blvd, Suite 208
+				Cupertino CA 95014
+				UNITED STATES
+
+00-0A-C2   (hex)		FiberHome Telecommunication Technologies CO.,LTD
+000AC2     (base 16)		FiberHome Telecommunication Technologies CO.,LTD
+				No.88 YouKeyuan Road,Hongshan District,W
+				Wuhan Hubei 430074
+				CHINA
+
+00-0A-C3   (hex)		eM Technics Co., Ltd.
+000AC3     (base 16)		eM Technics Co., Ltd.
+				7F., IT Venture Tower., 78,
+				Garakbon-Dong, Songpa-Gu
+				Seoul  138-803
+				KOREA, REPUBLIC OF
+
+00-0A-C4   (hex)		Daewoo Teletech Co., Ltd
+000AC4     (base 16)		Daewoo Teletech Co., Ltd
+				265-3, Seohyeon, Bundang
+				Seongnam Gyeonggi 463-769
+				KOREA, REPUBLIC OF
+
+00-0A-C5   (hex)		Color Kinetics
+000AC5     (base 16)		Color Kinetics
+				10 Milk Street
+				Suite 1100
+				Boston Masachusetts 02108
+				UNITED STATES
+
+00-0A-C6   (hex)		PRIVATE
+000AC6     (base 16)		 
+				 
+00-0A-C7   (hex)		Unication Group
+000AC7     (base 16)		Unication Group
+				3F., No. 6, Wu-Kung 5Rd., Hsinchuang Cit
+				Taipei  242
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-C8   (hex)		ZPSYS CO.,LTD. (Planning&Management)
+000AC8     (base 16)		ZPSYS CO.,LTD. (Planning&Management)
+				106 Ace Techno Tower1
+				197-17 Kuro-Dong
+				Seoul  152-050
+				KOREA, REPUBLIC OF
+
+00-0A-C9   (hex)		Zambeel Inc
+000AC9     (base 16)		Zambeel Inc
+				45700 Northport Loop East
+				Fremont CA 94538
+				UNITED STATES
+
+00-0A-CA   (hex)		YOKOYAMA SHOKAI CO.,Ltd.
+000ACA     (base 16)		YOKOYAMA SHOKAI CO.,Ltd.
+				6-96 Matsumura
+				Kanazawa Ishikawa 920-0348
+				JAPAN
+
+00-0A-CB   (hex)		XPAK MSA Group
+000ACB     (base 16)		XPAK MSA Group
+				Care of: Molex Fiber Optics
+				5224 Katrine Avenue
+				Downers Grove IL 60515
+				UNITED STATES
+
+00-0A-CC   (hex)		Winnow Networks, Inc.
+000ACC     (base 16)		Winnow Networks, Inc.
+				701 Emerson Road
+				Suite 244
+				St. Louis MO 63141
+				UNITED STATES
+
+00-0A-CD   (hex)		Sunrich Technology Limited
+000ACD     (base 16)		Sunrich Technology Limited
+				Unit 1301, Eastern Centre, 1065 King's R
+				Quarry Bay  
+				HONG KONG
+
+00-0A-CE   (hex)		RADIANTECH, INC.
+000ACE     (base 16)		RADIANTECH, INC.
+				2-1, INDUSTRY EAST RD. 1, SCIENCE-BASED
+				INDUSTRIAL PARK
+				HSIN CHU  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-CF   (hex)		PROVIDEO Multimedia Co. Ltd.
+000ACF     (base 16)		PROVIDEO Multimedia Co. Ltd.
+				5F, NO.8, ALLEY 2, TZU-WEI LANE,
+				CHUNG CHENG RD.,
+				HSIN TIEN CITY TAIPEI HSIEN, 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-D0   (hex)		Niigata Develoment Center,  F.I.T. Co., Ltd.
+000AD0     (base 16)		Niigata Develoment Center,  F.I.T. Co., Ltd.
+				Akane-Niigata Building 2F
+				1-6-7 Atago
+				Niigata Niigata Prefecture 950-0944
+				JAPAN
+
+00-0A-D1   (hex)		MWS
+000AD1     (base 16)		MWS
+				12, quai Papacino
+				NICE  06300
+				FRANCE
+
+00-0A-D2   (hex)		JEPICO Corporation
+000AD2     (base 16)		JEPICO Corporation
+				Nishi-shinjyuku2-7-1
+				Dai-ichi Seimei BLDG.
+				Shinjyuku-ku Tokyo 163-0729
+				JAPAN
+
+00-0A-D3   (hex)		INITECH Co., Ltd
+000AD3     (base 16)		INITECH Co., Ltd
+				3F, INITECH Bldg, 559-5,
+				Geoyo-Dong, Songpa-Gu
+				Seoul Songpa 138-816
+				KOREA, REPUBLIC OF
+
+00-0A-D4   (hex)		CoreBell Systems Inc.
+000AD4     (base 16)		CoreBell Systems Inc.
+				ETRI TBI 204, Eoun-Dong 52
+				Yuseong-Gu
+				Daejeon  305-333
+				KOREA, REPUBLIC OF
+
+00-0A-D5   (hex)		Brainchild Electronic Co., Ltd.
+000AD5     (base 16)		Brainchild Electronic Co., Ltd.
+				No.209, Chung Yang Rd.,
+				Nan Kang District,
+				Taipei  115
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-D6   (hex)		BeamReach Networks
+000AD6     (base 16)		BeamReach Networks
+				755 North Mathilda Ave
+				Sunnyvale California 94086
+				UNITED STATES
+
+00-0A-D7   (hex)		PRIVATE
+000AD7     (base 16)		 
+				 
+00-0A-D8   (hex)		IPCserv Technology Corp.
+000AD8     (base 16)		IPCserv Technology Corp.
+				6f,No.107,Pan-Hsin Rd
+				Pan-Chiao Taipei 22046
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-D9   (hex)		Sony Ericsson Mobile Communications AB
+000AD9     (base 16)		Sony Ericsson Mobile Communications AB
+				Nya Vattentornet
+				Lund SE 221 88
+				SWEDEN
+
+00-0A-DA   (hex)		PRIVATE
+000ADA     (base 16)		 
+				 
+00-0A-DB   (hex)		SkyPilot Network, Inc
+000ADB     (base 16)		SkyPilot Network, Inc
+				1301 Shoreway Road
+				Belmont CA 94002
+				UNITED STATES
+
+00-0A-DC   (hex)		RuggedCom Inc.
+000ADC     (base 16)		RuggedCom Inc.
+				64 Jardin Drive
+				Unit 3G
+				Concord Ontario L4K-3P3
+				CANADA
+
+00-0A-DD   (hex)		InSciTek Microsystems, Inc.
+000ADD     (base 16)		InSciTek Microsystems, Inc.
+				635 Crosskeys Office Park
+				Fairport NY 14450
+				UNITED STATES
+
+00-0A-DE   (hex)		Happy Communication Co., Ltd.
+000ADE     (base 16)		Happy Communication Co., Ltd.
+				42-11 WonMi-Dong
+				WonMi-Gu
+				Bucheon-City KyungGi-Do 420-110
+				KOREA, REPUBLIC OF
+
+00-0A-DF   (hex)		Gennum Corporation
+000ADF     (base 16)		Gennum Corporation
+				P.O Box 489
+				Station A
+				Burlington Ontario L7R 3Y3
+				CANADA
+
+00-0A-E0   (hex)		Fujitsu Softek
+000AE0     (base 16)		Fujitsu Softek
+				1250 East Arques Ave
+				MS 729
+				Sunnyvale Ca 94085
+				UNITED STATES
+
+00-0A-E1   (hex)		EG Technology
+000AE1     (base 16)		EG Technology
+				250 15th Street
+				Suite 4007
+				Atlanta GA 30318
+				UNITED STATES
+
+00-0A-E2   (hex)		Binatone Electronics International, Ltd
+000AE2     (base 16)		Binatone Electronics International, Ltd
+				Floor 23A, 9 Des Voeux Road West
+				Hong Kong China 
+				HONG KONG
+
+00-0A-E3   (hex)		YANG MEI TECHNOLOGY CO., LTD
+000AE3     (base 16)		YANG MEI TECHNOLOGY CO., LTD
+				21, Alley 1, Lane 342
+				Fude 1st Road, Shijr City
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-E4   (hex)		Wistron Corp.
+000AE4     (base 16)		Wistron Corp.
+				21F, No. 88, Section 1, Hsin Tai  Wu Rd.
+				Hsichih
+				Taipei  221
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-E5   (hex)		ScottCare Corporation
+000AE5     (base 16)		ScottCare Corporation
+				4791 West 150th Street
+				Cleveland Ohio 44135
+				UNITED STATES
+
+00-0A-E6   (hex)		Elitegroup Computer System Co. (ECS)
+000AE6     (base 16)		Elitegroup Computer System Co. (ECS)
+				No.22, Alley 38, Lane 91, Sec. 1, Nei Hu
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-E7   (hex)		ELIOP S.A.
+000AE7     (base 16)		ELIOP S.A.
+				Avenida de Manoteras, 30
+				Madrid  E-28050
+				SPAIN
+
+00-0A-E8   (hex)		Cathay Roxus Information Technology Co. LTD
+000AE8     (base 16)		Cathay Roxus Information Technology Co. LTD
+				Fuhua mansion building A/B 4F
+				dongcheng district
+				Beijing  100027
+				CHINA
+
+00-0A-E9   (hex)		AirVast Technology Inc.
+000AE9     (base 16)		AirVast Technology Inc.
+				4F-1,No.1,Ln.21,Hsin Hua Rd.,Kueishan In
+				Taoyuan  
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0A-EA   (hex)		ADAM ELEKTRONIK LTD.STI.
+000AEA     (base 16)		ADAM ELEKTRONIK LTD.STI.
+				UZUNAYNA CAD. CELENK SOK. NO:1 ÇAKMAK /
+				ISTANBUL  81260
+				TURKEY
+
+00-0A-EB   (hex)		Shenzhen Tp-link Technology Co; Ltd.
+000AEB     (base 16)		Shenzhen Tp-link Technology Co; Ltd.
+				Hi-tech Park R1-B3
+				Shenzhen Guangdong 518057
+				CHINA
+
+00-0A-EC   (hex)		Koatsu Gas Kogyo Co., Ltd.
+000AEC     (base 16)		Koatsu Gas Kogyo Co., Ltd.
+				1-5, Doyama-cho, Kita-ku, Osaka
+				Osaka  530-8411
+				JAPAN
+
+00-0A-ED   (hex)		HARTING Vending G.m.b.H. & CO KG
+000AED     (base 16)		HARTING Vending G.m.b.H. & CO KG
+				Max Planck Str. 1
+				Espelkamp NRW/OWL 32339
+				GERMANY
+
+00-0A-EE   (hex)		GCD Hard- & Software GmbH
+000AEE     (base 16)		GCD Hard- & Software GmbH
+				Henkestr. 79
+				Erlangen Bayern 91052
+				GERMANY
+
+00-0A-EF   (hex)		OTRUM ASA
+000AEF     (base 16)		OTRUM ASA
+				Brattekleiv
+				Færvik  N-4818
+				NORWAY
+
+00-0A-F0   (hex)		SHIN-OH ELECTRONICS CO., LTD. R&D
+000AF0     (base 16)		SHIN-OH ELECTRONICS CO., LTD. R&D
+				#729-5, Bonoh-Dong, Ansan-City, Kyunggi-
+				SHIN-OH ELECTRONICS CO., LTD.
+				Ansan-City Kyunggi-Do 425-180
+				KOREA, DEMOCRATIC PEOPLE'S REPUBLI
+
+00-0A-F1   (hex)		Clarity Design, Inc.
+000AF1     (base 16)		Clarity Design, Inc.
+				13029 Danielson Street
+				Suite 108
+				Poway CA 92064-8811
+				UNITED STATES
+
+00-0A-F2   (hex)		NeoAxiom Corp.
+000AF2     (base 16)		NeoAxiom Corp.
+				1520 Montague Expressway
+				San Jose CA 95131
+				UNITED STATES
+
+00-0A-F3   (hex)		Cisco Systems
+000AF3     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0A-F4   (hex)		Cisco Systems
+000AF4     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0A-F5   (hex)		Airgo Networks, Inc.
+000AF5     (base 16)		Airgo Networks, Inc.
+				900 Arastradero Rd
+				Palo Alto CA 94304
+				UNITED STATES
+
+00-0A-F6   (hex)		Computer Process Controls
+000AF6     (base 16)		Computer Process Controls
+				1640 Airport Rd
+				Suite 104
+				Kennesaw GA 30144-7038
+				UNITED STATES
+
+00-0A-F7   (hex)		Broadcom Corp.
+000AF7     (base 16)		Broadcom Corp.
+				16215 Alton Parkway
+				Irvine CA 92618
+				UNITED STATES
+
+00-0A-F8   (hex)		American Telecare Inc.
+000AF8     (base 16)		American Telecare Inc.
+				7640 Golden Triangle Drive
+				Eden Prairie MN 55344
+				UNITED STATES
+
+00-0A-F9   (hex)		PRIVATE
+000AF9     (base 16)		 
+				 
+00-0A-FA   (hex)		Traverse Technologies Australia
+000AFA     (base 16)		Traverse Technologies Australia
+				652 Smith Street
+				Clifton Hilll Victoria 3068
+				AUSTRALIA
+
+00-0A-FB   (hex)		Ambri Limited
+000AFB     (base 16)		Ambri Limited
+				126 Greville Street
+				Chatswood NSW 2067
+				AUSTRALIA
+
+00-0A-FC   (hex)		Core Tec Communications, LLC
+000AFC     (base 16)		Core Tec Communications, LLC
+				49 Leavenworth Street
+				Suite 200
+				Waterbury CT 06702
+				UNITED STATES
+
+00-0A-FD   (hex)		Viking Electronic Services
+000AFD     (base 16)		Viking Electronic Services
+				234 Mall Blvd
+				Suite 110
+				King of Prussia PA 19406
+				UNITED STATES
+
+00-0A-FE   (hex)		NovaPal Ltd
+000AFE     (base 16)		NovaPal Ltd
+				Floor 6
+				58 Uxbridge Road
+				Ealing London W5 2ST
+				UNITED KINGDOM
+
+00-0A-FF   (hex)		Kilchherr Elektronik AG
+000AFF     (base 16)		Kilchherr Elektronik AG
+				Aeschistrasse 25
+				Muensingen BE 3110
+				SWITZERLAND
+
+00-0B-00   (hex)		FUJIAN START COMPUTER EQUIPMENT CO.,LTD
+000B00     (base 16)		FUJIAN START COMPUTER EQUIPMENT CO.,LTD
+				HONG SHAN YUAN ROAD NO.68 HONGSHAN,GULOU
+				FUZHOU FUJIAN 350002
+				CHINA
+
+00-0B-01   (hex)		DAIICHI ELECTRONICS CO., LTD.
+000B01     (base 16)		DAIICHI ELECTRONICS CO., LTD.
+				1-11-13
+				Hitotsuya Adachi-ku Tokyo 121-8639
+				JAPAN
+
+00-0B-02   (hex)		Dallmeier electronic
+000B02     (base 16)		Dallmeier electronic
+				Wuerzburgerstr.5
+				Regensburg Bavaria 93059
+				GERMANY
+
+00-0B-03   (hex)		Taekwang Industrial Co., Ltd
+000B03     (base 16)		Taekwang Industrial Co., Ltd
+				#191-1, Anyang-7Dong, Manan-Gu
+				Anyang-Si South Korea 430-017
+				KOREA, REPUBLIC OF
+
+00-0B-04   (hex)		Volktek Corporation
+000B04     (base 16)		Volktek Corporation
+				4F., No.192, Lian-Chang Road, Chang-Ho
+				Taipei  235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-05   (hex)		Pacific Broadband Networks
+000B05     (base 16)		Pacific Broadband Networks
+				8-10 Keith Campbell Court
+				SCORESBY VIC 3179
+				AUSTRALIA
+
+00-0B-06   (hex)		Motorola BCS
+000B06     (base 16)		Motorola BCS
+				6450 Sequence Drive
+				San Diego CA 92121
+				UNITED STATES
+
+00-0B-07   (hex)		Voxpath Networks
+000B07     (base 16)		Voxpath Networks
+				7600B Capital of Texas Highway  - North
+				Suite 220
+				Austin Texas 78731
+				UNITED STATES
+
+00-0B-08   (hex)		Pillar Data Systems
+000B08     (base 16)		Pillar Data Systems
+				1371 McCarthy Blvd.
+				Milpitas CA 95035
+				UNITED STATES
+
+00-0B-09   (hex)		Ifoundry Systems Singapore
+000B09     (base 16)		Ifoundry Systems Singapore
+				Block 1, Unit 101B, Innovation Centre, 1
+				637722
+				SINGAPORE
+
+00-0B-0A   (hex)		dBm Optics
+000B0A     (base 16)		dBm Optics
+				300 S. Public Road
+				Lafayette Colorado 80026
+				UNITED STATES
+
+00-0B-0B   (hex)		Corrent Corporation
+000B0B     (base 16)		Corrent Corporation
+				1711 W. Greentree Dr.
+				Suite 201
+				Tempe AZ 85284-2717
+				UNITED STATES
+
+00-0B-0C   (hex)		Agile Systems Inc.
+000B0C     (base 16)		Agile Systems Inc.
+				575 Kumpf Drive
+				Waterloo Ontario N2V 1K3
+				CANADA
+
+00-0B-0D   (hex)		Air2U, Inc.
+000B0D     (base 16)		Air2U, Inc.
+				No. 5-1 Innovation Rd 1, Science-based P
+				Hsin-Chu Taiwan 300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-0E   (hex)		Trapeze Networks
+000B0E     (base 16)		Trapeze Networks
+				5753 W. Las Positas Blvd
+				Pleasanton CA 94588
+				UNITED STATES
+
+00-0B-0F   (hex)		Nyquist Industrial Control BV
+000B0F     (base 16)		Nyquist Industrial Control BV
+				Luchthavenweg 20
+				Eindhoven Noord Brabant NL5657 EB
+				NETHERLANDS
+
+00-0B-10   (hex)		11wave Technonlogy Co.,Ltd
+000B10     (base 16)		11wave Technonlogy Co.,Ltd
+				10F,no.285 sec.2 ,Ti-Ding Ave,NaiHu.Taip
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-11   (hex)		HIMEJI ABC TRADING CO.,LTD.
+000B11     (base 16)		HIMEJI ABC TRADING CO.,LTD.
+				1-8-22
+				JYOUHOKUSHINMACHI
+				HJMEJI HYOGO 670-0883
+				JAPAN
+
+00-0B-12   (hex)		PRIVATE
+000B12     (base 16)		 
+				 
+00-0B-13   (hex)		ZETRON INC
+000B13     (base 16)		ZETRON INC
+				12034 134th CT NE
+				REDMOND WA 98052
+				UNITED STATES
+
+00-0B-14   (hex)		ViewSonic Corporation
+000B14     (base 16)		ViewSonic Corporation
+				381 Brea Canyon Road
+				Walnut California 91789
+				UNITED STATES
+
+00-0B-15   (hex)		Platypus Technology
+000B15     (base 16)		Platypus Technology
+				4/1 Atchison St
+				St Leonards NSW 2065
+				AUSTRALIA
+
+00-0B-16   (hex)		Communication Machinery Corporation
+000B16     (base 16)		Communication Machinery Corporation
+				402 E. Gutierrez St.
+				Santa Barbara CA 93101
+				UNITED STATES
+
+00-0B-17   (hex)		MKS Instruments
+000B17     (base 16)		MKS Instruments
+				651 Lowell Street
+				Methuen MA 01844
+				UNITED STATES
+
+00-0B-18   (hex)		PRIVATE
+000B18     (base 16)		 
+				 
+00-0B-19   (hex)		Vernier Networks, Inc.
+000B19     (base 16)		Vernier Networks, Inc.
+				465 National Ave
+				Mountain View CA 94043
+				UNITED STATES
+
+00-0B-1A   (hex)		Teltone Corporation
+000B1A     (base 16)		Teltone Corporation
+				22116 23rd Drive SE
+				Bothell WA 98021
+				UNITED STATES
+
+00-0B-1B   (hex)		Systronix, Inc.
+000B1B     (base 16)		Systronix, Inc.
+				555 S. 300 E. #21
+				Salt Lake City Utah 84111
+				UNITED STATES
+
+00-0B-1C   (hex)		PRIVATE
+000B1C     (base 16)		 
+				 
+00-0B-1D   (hex)		LayerZero Power Systems, Inc.
+000B1D     (base 16)		LayerZero Power Systems, Inc.
+				3559 Townley Road
+				Shaker Heights OH 44122-5156
+				UNITED STATES
+
+00-0B-1E   (hex)		KAPPA opto-electronics GmbH
+000B1E     (base 16)		KAPPA opto-electronics GmbH
+				Kleines Feld 6
+				Gleichen Niedersachsen 37130
+				GERMANY
+
+00-0B-1F   (hex)		I CON Computer Co.
+000B1F     (base 16)		I CON Computer Co.
+				3F, No. 142 , Hsin Ming Road
+				Neihu Taipei 114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-20   (hex)		Hirata corporation
+000B20     (base 16)		Hirata corporation
+				111 Hitotsugi, Ueki,
+				Kamoto Kumamoto 861-0198
+				JAPAN
+
+00-0B-21   (hex)		G-Star Communications Inc.
+000B21     (base 16)		G-Star Communications Inc.
+				5F, 69-10, Sec. 2, Chung Cheng East Road
+				Taipei Hsien  251
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-22   (hex)		Environmental Systems and Services
+000B22     (base 16)		Environmental Systems and Services
+				20 Council Street
+				Hawthorn East Victoria 3123
+				AUSTRALIA
+
+00-0B-23   (hex)		Efficient Networks, Inc.
+000B23     (base 16)		Efficient Networks, Inc.
+				4849 Alpha Road
+				Dallas Texas 74244
+				UNITED STATES
+
+00-0B-24   (hex)		AirLogic
+000B24     (base 16)		AirLogic
+				807-1, Bundangtechnopark D, 151,
+				Yatap-Dong, Bundang-Ku
+				Sungnam-Si Kyungki-Do 463-760
+				KOREA, REPUBLIC OF
+
+00-0B-25   (hex)		Aeluros
+000B25     (base 16)		Aeluros
+				201 San Antonio Circle #172
+				Mountain View CA 94040
+				UNITED STATES
+
+00-0B-26   (hex)		Wetek Corporation
+000B26     (base 16)		Wetek Corporation
+				4F, NO.17, Kuanfu N. Road
+				Hsin Chu Industrial Park Hsin Chu 303
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-27   (hex)		Scion Corporation
+000B27     (base 16)		Scion Corporation
+				82 Worman's Mill Court
+				Suite H
+				Frederick MD 21701
+				UNITED STATES
+
+00-0B-28   (hex)		Quatech Inc.
+000B28     (base 16)		Quatech Inc.
+				662 Wolf Ledges Pkwy.
+				Akron OH 44311
+				UNITED STATES
+
+00-0B-29   (hex)		LG Industrial Systems Co.,Ltd.
+000B29     (base 16)		LG Industrial Systems Co.,Ltd.
+				533 Hogye-dong
+				Anyang-shi Kyongki-do 431-080
+				KOREA, REPUBLIC OF
+
+00-0B-2A   (hex)		HOWTEL Co., Ltd.
+000B2A     (base 16)		HOWTEL Co., Ltd.
+				J-COM Bd. 4F, 124-4 OJEON-DONG
+				UIWANG-SHI KYOUNGGI-DO 437-070
+				KOREA, REPUBLIC OF
+
+00-0B-2B   (hex)		HOSTNET CORPORATION
+000B2B     (base 16)		HOSTNET CORPORATION
+				10F-12,No. 12 Lane 609, Sec.5,Chunghsin
+				Sanchung Taipei Hsien 241
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-2C   (hex)		Eiki Industrial Co. Ltd.
+000B2C     (base 16)		Eiki Industrial Co. Ltd.
+				4-12 Manzai-cho, Kita-ku
+				Osaka  530
+				JAPAN
+
+00-0B-2D   (hex)		Danfoss Inc.
+000B2D     (base 16)		Danfoss Inc.
+				7941 Corporate Dr
+				Baltimore MD 21236
+				UNITED STATES
+
+00-0B-2E   (hex)		Cal-Comp Electronics (Thailand) Public Company Limited Taipe
+000B2E     (base 16)		Cal-Comp Electronics (Thailand) Public Company Limited Taipe
+				9F, 99, Nan-King E Rd., Sec. 5.
+				Taipei  105
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-2F   (hex)		bplan GmbH
+000B2F     (base 16)		bplan GmbH
+				Georg-Wolff Strasse 8
+				Frankfurt am Main Hessen 60439
+				GERMANY
+
+00-0B-30   (hex)		Beijing Gongye Science & Technology Co.,Ltd
+000B30     (base 16)		Beijing Gongye Science & Technology Co.,Ltd
+				Unit D.17/E,Shenlanhuating mid Road No.6
+				Beijing  100029
+				CHINA
+
+00-0B-31   (hex)		Yantai ZhiYang Scientific and technology industry CO., LTD
+000B31     (base 16)		Yantai ZhiYang Scientific and technology industry CO., LTD
+				5F-4, NO. 64, Gong-Jian Rd.
+				Hsi-Chih City Taipei County 221
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-32   (hex)		VORMETRIC, INC.
+000B32     (base 16)		VORMETRIC, INC.
+				2060 CORPORATE CT
+				SAN JOSE CA 95131
+				UNITED STATES
+
+00-0B-33   (hex)		Vivato
+000B33     (base 16)		Vivato
+				12610 East Mirabeau Parkway
+				Spokane WA 99216
+				UNITED STATES
+
+00-0B-34   (hex)		ShangHai Broadband Technologies CO.LTD
+000B34     (base 16)		ShangHai Broadband Technologies CO.LTD
+				17F,No.122,HuangXing Road
+				ShangHai  200090
+				CHINA
+
+00-0B-35   (hex)		Quad Bit System co., Ltd.
+000B35     (base 16)		Quad Bit System co., Ltd.
+				402 Gayang Technotown
+				1487 Gayang 3 dong
+				Seoul Kangseogu 157-810
+				KOREA, REPUBLIC OF
+
+00-0B-36   (hex)		Productivity Systems, Inc.
+000B36     (base 16)		Productivity Systems, Inc.
+				1711 Analog Drive
+				Richardson TX 75081-1944
+				UNITED STATES
+
+00-0B-37   (hex)		MANUFACTURE DES MONTRES ROLEX SA
+000B37     (base 16)		MANUFACTURE DES MONTRES ROLEX SA
+				LA HAUTE-ROUTE 82
+				BIEL-BIENNE BE 2502
+				SWITZERLAND
+
+00-0B-38   (hex)		Knuerr AG
+000B38     (base 16)		Knuerr AG
+				Mariakirchener Strasse 38
+				Arnstorf Bavaria 94424
+				GERMANY
+
+00-0B-39   (hex)		Keisoku Giken Co.,Ltd.
+000B39     (base 16)		Keisoku Giken Co.,Ltd.
+				2-12-2 , Chigasaki-minami
+				Tsuzuki-ku
+				Yokohama Kanagawa 224-0037
+				JAPAN
+
+00-0B-3A   (hex)		Fortel DTV, Inc.
+000B3A     (base 16)		Fortel DTV, Inc.
+				3305 Breckinridge Blvd.
+				Suite 118
+				Duluth Georgia 30096
+				UNITED STATES
+
+00-0B-3B   (hex)		devolo AG
+000B3B     (base 16)		devolo AG
+				Sonnenweg 11
+				Aachen NRW 52070
+				GERMANY
+
+00-0B-3C   (hex)		Cygnal Integrated Products, Inc.
+000B3C     (base 16)		Cygnal Integrated Products, Inc.
+				4301 Westbank Drive
+				Suite B-100
+				Austin TX 78746
+				UNITED STATES
+
+00-0B-3D   (hex)		CONTAL OK Ltd.
+000B3D     (base 16)		CONTAL OK Ltd.
+				Frana Mraza 2/289
+				P.O.Box B-34
+				Zilina  01124
+				SLOVAKIA
+
+00-0B-3E   (hex)		BittWare, Inc
+000B3E     (base 16)		BittWare, Inc
+				31 B South Main St
+				Concord NH 03301
+				UNITED STATES
+
+00-0B-3F   (hex)		Anthology Solutions Inc.
+000B3F     (base 16)		Anthology Solutions Inc.
+				1722 Ringwood Ave.
+				Suite 250
+				San Jose CA 95131
+				UNITED STATES
+
+00-0B-40   (hex)		OpNext Inc.
+000B40     (base 16)		OpNext Inc.
+				1 Christopher Way
+				Eatontown New Jersey 07724
+				UNITED STATES
+
+00-0B-41   (hex)		Ing. Buero Dr. Beutlhauser
+000B41     (base 16)		Ing. Buero Dr. Beutlhauser
+				Hermann-Schaller-Str. 28
+				Munich Bavaria D-81825
+				GERMANY
+
+00-0B-42   (hex)		commax Co., Ltd.
+000B42     (base 16)		commax Co., Ltd.
+				513-11, Sangdaewon-Dong, Jungwon-Ku
+				Sungnam-City Kyunggi-Do 462-120
+				KOREA, REPUBLIC OF
+
+00-0B-43   (hex)		Microscan Systems, Inc.
+000B43     (base 16)		Microscan Systems, Inc.
+				1201 SW 7th Street
+				Renton WA 98055
+				UNITED STATES
+
+00-0B-44   (hex)		Concord IDea Corp.
+000B44     (base 16)		Concord IDea Corp.
+				4118 14th Ave., Unit 4
+				Markham Ontario L3R 0J3
+				CANADA
+
+00-0B-45   (hex)		Cisco
+000B45     (base 16)		Cisco
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0B-46   (hex)		Cisco
+000B46     (base 16)		Cisco
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0B-47   (hex)		Advanced Energy
+000B47     (base 16)		Advanced Energy
+				1625 Sharp Point Drive
+				Fort Collins Colorado 80525
+				UNITED STATES
+
+00-0B-48   (hex)		sofrel
+000B48     (base 16)		sofrel
+				2 rue du plessis
+				vern sur seiche ille et vilaine 35770
+				FRANCE
+
+00-0B-49   (hex)		RF-Link System Inc.
+000B49     (base 16)		RF-Link System Inc.
+				No.6, Nan-Ke 5th Rd., Hsin-Shi,
+				Tainan County  744
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-4A   (hex)		Visimetrics (UK) Ltd
+000B4A     (base 16)		Visimetrics (UK) Ltd
+				Skye House
+				Skye Road
+				Prestwick Ayrshire KA9 2TA
+				UNITED KINGDOM
+
+00-0B-4B   (hex)		VISIOWAVE SA
+000B4B     (base 16)		VISIOWAVE SA
+				Route de la Pierre 22
+				VICTORIA HOUSE
+				ECUBLENS VAUD CH-1024
+				SWITZERLAND
+
+00-0B-4C   (hex)		Clarion (M) Sdn Bhd
+000B4C     (base 16)		Clarion (M) Sdn Bhd
+				Phase 3
+				FIZ
+				Bayan Lepas Penang 11900
+				MALAYSIA
+
+00-0B-4D   (hex)		Emuzed
+000B4D     (base 16)		Emuzed
+				46750 Lakeview Boulevard
+				Fremont California 94538
+				UNITED STATES
+
+00-0B-4E   (hex)		VertexRSI Antenna Products Division
+000B4E     (base 16)		VertexRSI Antenna Products Division
+				1915 Harrison Road
+				Longview TX 75604
+				UNITED STATES
+
+00-0B-4F   (hex)		Verifone, INC.
+000B4F     (base 16)		Verifone, INC.
+				2455 Augustine Drive
+				Santa Clara California 95054
+				UNITED STATES
+
+00-0B-50   (hex)		Oxygnet
+000B50     (base 16)		Oxygnet
+				402 E. Carrillo St.
+				Suite C
+				Santa Barbara CA 93101
+				UNITED STATES
+
+00-0B-51   (hex)		Micetek International Inc.
+000B51     (base 16)		Micetek International Inc.
+				7F-1, #237, Sec. 1, wu Chuan W. Rd.
+				Taichung  403
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-52   (hex)		JOYMAX ELECTRONICS CORP.
+000B52     (base 16)		JOYMAX ELECTRONICS CORP.
+				No. 17, Lane 63, Hsin-Jung Road, Ping-Ch
+				Tao-Yuan  324
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-53   (hex)		INITIUM Co., Ltd.
+000B53     (base 16)		INITIUM Co., Ltd.
+				8F. Gongduck Bldg. 272-6 Seohyun Bundang
+				Sungnam Kyunggi 463-824
+				KOREA, REPUBLIC OF
+
+00-0B-54   (hex)		BiTMICRO Networks, Inc.
+000B54     (base 16)		BiTMICRO Networks, Inc.
+				45550 Northport Loop East
+				Fremont CA 94538
+				UNITED STATES
+
+00-0B-55   (hex)		ADInstruments
+000B55     (base 16)		ADInstruments
+				P. O. Box 587
+				Dunedin Otago 9001
+				NEW ZEALAND
+
+00-0B-56   (hex)		Cybernetics
+000B56     (base 16)		Cybernetics
+				111 Cybernetics Way
+				Yorktown VA 23693
+				UNITED STATES
+
+00-0B-57   (hex)		Silicon Laboratories
+000B57     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Bldg.1, Suite 200
+				Austin TX 78735
+				UNITED STATES
+
+00-0B-58   (hex)		Astronautics C.A  LTD
+000B58     (base 16)		Astronautics C.A  LTD
+				23 hayarkon street
+				Bnei Brak  51261
+				ISRAEL
+
+00-0B-59   (hex)		ScriptPro, LLC
+000B59     (base 16)		ScriptPro, LLC
+				5828 Reeds Rd.
+				Mission Kansas 66202
+				UNITED STATES
+
+00-0B-5A   (hex)		HyperEdge
+000B5A     (base 16)		HyperEdge
+				333 Pierce Road Suite #200
+				Itasca IL 60143
+				UNITED STATES
+
+00-0B-5B   (hex)		Rincon Research Corporation
+000B5B     (base 16)		Rincon Research Corporation
+				101 N. Wilmot Rd.
+				Suite 101
+				Tucson AZ 85711
+				UNITED STATES
+
+00-0B-5C   (hex)		Newtech Co.,Ltd
+000B5C     (base 16)		Newtech Co.,Ltd
+				K-Bldg 1-7-7 Shibadaimon Minato-ku
+				Tokyo  105-0012
+				JAPAN
+
+00-0B-5D   (hex)		FUJITSU LIMITED
+000B5D     (base 16)		FUJITSU LIMITED
+				Co-Mail No.H1555
+				1-1, Kamikodanaka 4-chome, Nakahara-ku
+				Kawasaki Kanagawa 211-8588
+				JAPAN
+
+00-0B-5E   (hex)		ATMAVA Ltd
+000B5E     (base 16)		ATMAVA Ltd
+				Floor 3, 10 Bedford Street
+				London  WC2E 9HE
+				UNITED KINGDOM
+
+00-0B-5F   (hex)		Cisco Systems
+000B5F     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0B-60   (hex)		Cisco Systems
+000B60     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-0B-61   (hex)		Friedrich Lütze GmbH &Co.
+000B61     (base 16)		Friedrich Lütze GmbH &Co.
+				Bruckwiesenstraße 17-19
+				Weinstadt-Großheppach BW 71384
+				GERMANY
+
+00-0B-62   (hex)		Ingenieurbüro Ingo Mohnen
+000B62     (base 16)		Ingenieurbüro Ingo Mohnen
+				Rottstraße 33
+				Aachen NRW 52068
+				GERMANY
+
+00-0B-63   (hex)		PRIVATE
+000B63     (base 16)		 
+				 
+00-0B-64   (hex)		Kieback & Peter GmbH & Co KG
+000B64     (base 16)		Kieback & Peter GmbH & Co KG
+				Tempelhofer Weg 50
+				Berlin  12347
+				GERMANY
+
+00-0B-65   (hex)		Sy.A.C. srl
+000B65     (base 16)		Sy.A.C. srl
+				via Caboto 19/1
+				Trieste  34147
+				ITALY
+
+00-0B-66   (hex)		Teralink Communications
+000B66     (base 16)		Teralink Communications
+				Capital Tower 15F,
+				931 Doonsan-dong, Seo-gu
+				Daejeon  302120
+				KOREA, REPUBLIC OF
+
+00-0B-67   (hex)		Topview Technology Corporation
+000B67     (base 16)		Topview Technology Corporation
+				No. 8,Wu-Chuan Road,Wu Ku Industrial Par
+				Wu Ku Hsiang,Taipei Hsien,  248
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-68   (hex)		Addvalue Communications Pte Ltd
+000B68     (base 16)		Addvalue Communications Pte Ltd
+				750D Chai Chee Road
+				#03-03 Technopark @Chai Chee
+				Singapore  469004
+				SINGAPORE
+
+00-0B-69   (hex)		Franke Finland Oy
+000B69     (base 16)		Franke Finland Oy
+				Vartiokuja 1
+				NAARAJARVI NAARAJARVI FIN-76850
+				FINLAND
+
+00-0B-6A   (hex)		Asiarock Incorporation
+000B6A     (base 16)		Asiarock Incorporation
+				P.O. Box957, Offshore Incorporations Cen
+				Road Town Tortola 
+				VIRGIN ISLANDS, BRITISH
+
+00-0B-6B   (hex)		Wistron Neweb Corp.
+000B6B     (base 16)		Wistron Neweb Corp.
+				No. 10-1, Li-Hsin Road I, Science-based
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-6C   (hex)		Sychip Inc.
+000B6C     (base 16)		Sychip Inc.
+				2805 N. Dallas Parkway Suite 400
+				Plano Texas 75093
+				UNITED STATES
+
+00-0B-6D   (hex)		SOLECTRON JAPAN NAKANIIDA
+000B6D     (base 16)		SOLECTRON JAPAN NAKANIIDA
+				325 GANBARA
+				NAKANIIDAMACHI
+				KAMIGUN MIYAGIKEN 981-4263
+				JAPAN
+
+00-0B-6E   (hex)		Neff Instrument Corp.
+000B6E     (base 16)		Neff Instrument Corp.
+				700 South Myrtle Ave.
+				Monrovia CA 91016
+				UNITED STATES
+
+00-0B-6F   (hex)		Media Streaming Networks Inc
+000B6F     (base 16)		Media Streaming Networks Inc
+				1905 Anam Tower, 702-10, Yeoksam dong, K
+				Seoul  135-080
+				KOREA, REPUBLIC OF
+
+00-0B-70   (hex)		Load Technology, Inc.
+000B70     (base 16)		Load Technology, Inc.
+				4225 Production Court
+				Las Vegas NV 89115
+				UNITED STATES
+
+00-0B-71   (hex)		Litchfield Communications Inc.
+000B71     (base 16)		Litchfield Communications Inc.
+				27 Princeton Road
+				Watertown CT 06795
+				UNITED STATES
+
+00-0B-72   (hex)		Lawo AG
+000B72     (base 16)		Lawo AG
+				Am Oberwald 8
+				Rasatt Baden-Württemberg 76437
+				GERMANY
+
+00-0B-73   (hex)		Kodeos Communications
+000B73     (base 16)		Kodeos Communications
+				111 Corporate Blvd
+				South Plainfield NJ 07080
+				UNITED STATES
+
+00-0B-74   (hex)		Kingwave Technology Co., Ltd.
+000B74     (base 16)		Kingwave Technology Co., Ltd.
+				18F-3, No. 186, Jian-Yi Rd.
+				Chung-Ho Taipei 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-75   (hex)		Iosoft Ltd.
+000B75     (base 16)		Iosoft Ltd.
+				5 Woodlark Road
+				Cambridge Cambs. CB3 0HT
+				UNITED KINGDOM
+
+00-0B-76   (hex)		ET&T Co. Ltd.
+000B76     (base 16)		ET&T Co. Ltd.
+				2F,No.2,Lane 57,Sec.1,Chien Kuo N. Rd.
+				Taipei  104
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-77   (hex)		Cogent Systems, Inc.
+000B77     (base 16)		Cogent Systems, Inc.
+				209 Fair Oaks Ave.
+				South Pasadena CA 91030
+				UNITED STATES
+
+00-0B-78   (hex)		TAIFATECH INC.
+000B78     (base 16)		TAIFATECH INC.
+				8F-1 No.289, Sec.2  Guangfu Rd.
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-79   (hex)		X-COM, Inc.
+000B79     (base 16)		X-COM, Inc.
+				8809 Sudley Road
+				Suite 202
+				Manassas VA 20110
+				UNITED STATES
+
+00-0B-7A   (hex)		PRIVATE
+000B7A     (base 16)		 
+				 
+00-0B-7B   (hex)		Test-Um Inc.
+000B7B     (base 16)		Test-Um Inc.
+				808 Calle Plano
+				Camarillo CA 93012
+				UNITED STATES
+
+00-0B-7C   (hex)		Telex Communications
+000B7C     (base 16)		Telex Communications
+				8601 E. Cornhusker Hwy
+				Lincoln NE 68505
+				UNITED STATES
+
+00-0B-7D   (hex)		SOLOMON EXTREME INTERNATIONAL LTD.
+000B7D     (base 16)		SOLOMON EXTREME INTERNATIONAL LTD.
+				3F, No.20, Lane 165, Duenhua N. Rd., Sun
+				Taipei  
+				TAIWAN, REPUBLIC OF CHINA
+
+00-0B-7E   (hex)		SAGINOMIYA Seisakusho Inc.
+000B7E     (base 16)		SAGINOMIYA Seisakusho Inc.
+				535 Sasai
+				Sayamashi Saitamaken 350-1395
+				JAPAN
+
+00-0B-7F   (hex)		OmniWerks
+000B7F     (base 16)		OmniWerks
+				900 E Hamilton Avenue
+				Suite 100
+				Campbell CA 95008
+				UNITED STATES
+
+00-0B-80   (hex)		PRIVATE
+000B80     (base 16)		 
+				 
+00-0B-81   (hex)		Kaparel Corporation
+000B81     (base 16)		Kaparel Corporation
+				97 Randall Drive
+				Waterloo Ontario N2V-1C5
+				CANADA
+
+00-0B-82   (hex)		Grandstream Networks, Inc.
+000B82     (base 16)		Grandstream Networks, Inc.
+				4 Davis Ave, Unit 1C
+				Brookline, MA 02445 MA 02445
+				UNITED STATES
+
+00-0B-83   (hex)		DATAWATT B.V.
+000B83     (base 16)		DATAWATT B.V.
+				HOUTSTRAAT 5
+				P.O. BOX 108
+				WOLVEGA FRIESLAND NL-8471-ZX
+				NETHERLANDS
+
+00-0B-84   (hex)		BODET
+000B84     (base 16)		BODET
+				Route de la Tourlandry
+				TREMENTINES FRANCE 49340
+				FRANCE
+
+00-0B-85   (hex)		Black Storm Networks
+000B85     (base 16)		Black Storm Networks
+				110 Nortech Parkway
+				San Jose CA 95134
+				UNITED STATES
+
+00-0B-86   (hex)		Aruba Networks
+000B86     (base 16)		Aruba Networks
+				180 Great Oaks Blvd. Suite B
+				San Jose CA 95119
+				UNITED STATES
+
+00-0B-87   (hex)		American Reliance Inc.
+000B87     (base 16)		American Reliance Inc.
+				11801 Goldring Rd
+				Arcadia CA 91006
 				UNITED STATES
 
 00-10-00   (hex)		CABLE TELEVISION LABORATIES, INC.
@@ -16544,7 +18520,7 @@ company_id			Organization
 				NO. 4, CREATION RD. III
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSIN CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-1E   (hex)		MATSUSHITA ELECTRONIC INSTRUMENTS CORP.
 00101E     (base 16)		MATSUSHITA ELECTRONIC INSTRUMENTS CORP.
@@ -16633,7 +18609,7 @@ company_id			Organization
 				NO. 1-1, R&D ROAD 2
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-2C   (hex)		Lasat Networks A/S
 00102C     (base 16)		Lasat Networks A/S
@@ -16695,7 +18671,7 @@ company_id			Organization
 				6F, NO. 88, SEC. 6
 				CHUNG SHAN N. RD.
 				Shih Lin TAIPEI 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-36   (hex)		INTER-TEL INTEGRATED SYSTEMS
 001036     (base 16)		INTER-TEL INTEGRATED SYSTEMS
@@ -16790,7 +18766,7 @@ company_id			Organization
 				2F-4, NO. 16, LANE 609, CHUNG-HSIN RD.
 				SEC. 5 SAN-CHUNG CITY
 				Taipei Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-45   (hex)		Nortel Networks
 001045     (base 16)		Nortel Networks
@@ -16849,7 +18825,7 @@ company_id			Organization
 				NO.11, ALLEY 16, LANE 337
 				TA-TUNG ROAD SEC.1, SHI-CHIH
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-4E   (hex)		CEOLOGIC
 00104E     (base 16)		CEOLOGIC
@@ -16967,14 +18943,14 @@ company_id			Organization
 				3F-1, NO. 8, LANE 99
 				PU-DING RD.
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-61   (hex)		HOSTLINK CORP.
 001061     (base 16)		HOSTLINK CORP.
 				10F-1, NO. 181
 				SEC.1, TA-TUNG RD.
 				HSI-CHIH, TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-62   (hex)		NX SERVER, ILNC.
 001062     (base 16)		NX SERVER, ILNC.
@@ -17090,7 +19066,7 @@ company_id			Organization
 001074     (base 16)		ATEN INTERNATIONAL CO., LTD.
 				12F, NO.101, SUNG CHIANG RD.
 				TAIPEI, 10428  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-75   (hex)		Maxtor Corporation
 001075     (base 16)		Maxtor Corporation
@@ -17276,7 +19252,7 @@ company_id			Organization
 				12F-2, 537, SEC.2
 				KUANG-FU ROAD,
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-93   (hex)		CMS COMPUTERS, LTD.
 001093     (base 16)		CMS COMPUTERS, LTD.
@@ -17410,7 +19386,7 @@ company_id			Organization
 0010A7     (base 16)		UNEX TECHNOLOGY CORPORATION
 				8F-5, #130, SZE WEI RD.,
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-A8   (hex)		RELIANCE COMPUTER CORP.
 0010A8     (base 16)		RELIANCE COMPUTER CORP.
@@ -17499,7 +19475,7 @@ company_id			Organization
 				NO.1, CREATION RD. III
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU 300  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-B6   (hex)		ENTRATA COMMUNICATIONS CORP.
 0010B6     (base 16)		ENTRATA COMMUNICATIONS CORP.
@@ -17609,7 +19585,7 @@ company_id			Organization
 				141, LANE 351, TAIPING RD.
 				SEC.1, TSAO TUEN,
 				NAN-TOU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-C7   (hex)		DATA TRANSMISSION NETWORK
 0010C7     (base 16)		DATA TRANSMISSION NETWORK
@@ -17716,7 +19692,7 @@ company_id			Organization
 0010D7     (base 16)		ARGOSY RESEARCH INC.
 				NO. 44, LANE 411, CHUNG HUA RD
 				SEC.4, HSINCHU
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-D8   (hex)		CALISTA
 0010D8     (base 16)		CALISTA
@@ -17746,7 +19722,7 @@ company_id			Organization
 0010DC     (base 16)		MICRO-STAR INTERNATIONAL CO., LTD.
 				NO. 69, LI-DE ST., JUNG-HE CITY
 				 TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-DD   (hex)		ENABLE SEMICONDUCTOR, INC.
 0010DD     (base 16)		ENABLE SEMICONDUCTOR, INC.
@@ -17766,7 +19742,7 @@ company_id			Organization
 				9F, NO. 306-3, TATUNG RD.
 				SEC. 1, HSI CHIH,
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-E0   (hex)		COBALT MICROSERVER, INC.
 0010E0     (base 16)		COBALT MICROSERVER, INC.
@@ -17865,7 +19841,7 @@ company_id			Organization
 0010EF     (base 16)		DBTEL INCORPORATED
 				NO.29 TZU-CHIANG ST.,
 				TU-CHENG TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-F1   (hex)		I-O CORPORATION
 0010F1     (base 16)		I-O CORPORATION
@@ -17885,7 +19861,7 @@ company_id			Organization
 				18F, No. 716, Chung-Cheng Road,
 				Chung Ho,
 				Taipei Hsien 235,  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-10-F4   (hex)		VERTICAL NETWORKS, INC.
 0010F4     (base 16)		VERTICAL NETWORKS, INC.
@@ -18113,7 +20089,7 @@ company_id			Organization
 				FL. 9-1, NO. 94, PAO CHUNG RD.
 				HSIN TIEN CITY
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-20-19   (hex)		OHLER GmbH
 002019     (base 16)		OHLER GmbH
@@ -18963,7 +20939,7 @@ company_id			Organization
 0020A9     (base 16)		WHITE HORSE INDUSTRIAL
 				4F. NO.16, ALLEY 56, LANE 181
 				SEC.4, CHUNG HSIAO EAST ROAD TAIPEI
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-20-AA   (hex)		DIGIMEDIA VISION LTD.
 0020AA     (base 16)		DIGIMEDIA VISION LTD.
@@ -19309,7 +21285,7 @@ company_id			Organization
 				NO. 2, LANE 128, SEC. 2
 				CHUNG SHAN N. RD.
 				TEIPEI,  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-20-E5   (hex)		APEX DATA, INC.
 0020E5     (base 16)		APEX DATA, INC.
@@ -19432,7 +21408,7 @@ company_id			Organization
 0020F9     (base 16)		PARALINK NETWORKS, INC.
 				4F, NO. 27, SEC.3, PATEH RD.
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-20-FA   (hex)		GDE SYSTEMS, INC.
 0020FA     (base 16)		GDE SYSTEMS, INC.
@@ -19463,7 +21439,7 @@ company_id			Organization
 				CORPORATION
 				B1, NO. 9, LANE 50 SECTION 3, NAN KANG R
 				TAIPEI  R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-20-FF   (hex)		SYMMETRICAL TECHNOLOGIES
 0020FF     (base 16)		SYMMETRICAL TECHNOLOGIES
@@ -19475,7 +21451,7 @@ company_id			Organization
 				4F, #15, LANE3, SEC.2
 				CHIEN KWO N. ROAD TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-01   (hex)		SMP
 003001     (base 16)		SMP
@@ -19502,7 +21478,7 @@ company_id			Organization
 				18F, No.166, Chien-Yi Road
 				Chung-Ho Taipei,
 				Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-05   (hex)		Fujitsu Siemens Computers
 003005     (base 16)		Fujitsu Siemens Computers
@@ -19515,7 +21491,7 @@ company_id			Organization
 				ELECTRONICS CO., LTD.
 				NO. 20 WU-GONG 6TH ROAD WU-KU INDUSTR'L
 				Taipei 248  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-07   (hex)		OPTI, INC.
 003007     (base 16)		OPTI, INC.
@@ -19578,7 +21554,7 @@ company_id			Organization
 				3F, NO. 3, PROSPERITY ROAD 1
 				SCIENCE-BASED INDUSTRIAL PARK HSINCHU
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-11   (hex)		HMS FIELDBUS SYSTEMS AB
 003011     (base 16)		HMS FIELDBUS SYSTEMS AB
@@ -19630,7 +21606,7 @@ company_id			Organization
 003018     (base 16)		Jetway Information Co., Ltd.
 				4F, No. 168, LI THE ST.
 				Chung Ho City 235 Taipei 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-19   (hex)		CISCO SYSTEMS, INC.
 003019     (base 16)		CISCO SYSTEMS, INC.
@@ -19650,7 +21626,7 @@ company_id			Organization
 				5F, No. 34, Lane 60
 				Wen-Hu St., Nei-Hu Dist.,
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-1C   (hex)		ALTVATER AIRDATA SYSTEMS
 00301C     (base 16)		ALTVATER AIRDATA SYSTEMS
@@ -19689,13 +21665,13 @@ company_id			Organization
 				2F, NO. 22, ALLLEY 38, LANE 91
 				SEC. 1, NEI HU ROAD
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-22   (hex)		Fong Kai Industrial Co., Ltd.
 003022     (base 16)		Fong Kai Industrial Co., Ltd.
 				4F-3, No. 13, Wu Chuan 1st Road
 				Hsin Chuang City, Taipei Hsien  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-23   (hex)		COGENT COMPUTER SYSTEMS, INC.
 003023     (base 16)		COGENT COMPUTER SYSTEMS, INC.
@@ -19748,7 +21724,7 @@ company_id			Organization
 				SYSTEM, INC.
 				NO.8, R&D RD. IV SCIENCE-BASED INDUSTRIA
 				HSINCHU TAIWAN, R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-2B   (hex)		INALP NETWORKS, INC.
 00302B     (base 16)		INALP NETWORKS, INC.
@@ -19848,14 +21824,14 @@ company_id			Organization
 				2F, No. 34, Industry E. Road IV
 				Hsinchu Science-based Industrial Park
 				Hsinchu 300  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-3C   (hex)		ONNTO CORP.
 00303C     (base 16)		ONNTO CORP.
 				12F-2,  NO. 161
 				SUNG TEH RD., TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-3D   (hex)		IVA CORPORATION
 00303D     (base 16)		IVA CORPORATION
@@ -19873,7 +21849,7 @@ company_id			Organization
 00303F     (base 16)		TurboComm Tech Inc.
 				4F-2, No 171, Sung-Tch Road
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-40   (hex)		CISCO SYSTEMS, INC.
 003040     (base 16)		CISCO SYSTEMS, INC.
@@ -19974,7 +21950,7 @@ company_id			Organization
 00304F     (base 16)		PLANET Technology Corporation
 				11F, No. 96, Min-Chuan Road
 				Hsin-Tien Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-50   (hex)		Versa Technology
 003050     (base 16)		Versa Technology
@@ -20006,7 +21982,7 @@ company_id			Organization
 				NO. 130 WU-KUNG RD.,
 				WU-KU HSIANG TAIPEI HSIEN
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-55   (hex)		Hitachi Semiconductor America,
 003055     (base 16)		Hitachi Semiconductor America,
@@ -20107,7 +22083,7 @@ company_id			Organization
 003064     (base 16)		ADLINK TECHNOLOGY, INC.
 				9F, NO. 166, JIEN-YI R.D.
 				CHUNG-HO CITY TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-65   (hex)		APPLE COMPUTER, INC.
 003065     (base 16)		APPLE COMPUTER, INC.
@@ -20125,7 +22101,7 @@ company_id			Organization
 003067     (base 16)		BIOSTAR MICROTECH INT'L CORP.
 				2FL. NO. 108-2 MIN CHUAN ROAD
 				HSIN TIEN CITY, TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-68   (hex)		CYBERNETICS TECH. CO., LTD.
 003068     (base 16)		CYBERNETICS TECH. CO., LTD.
@@ -20139,7 +22115,7 @@ company_id			Organization
 				2F, NO. 12, R&D RD. II
 				SCIENCE-BASED INDUSTRIAL PARK HSIN-CHU
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-6A   (hex)		PENTA MEDIA CO., LTD.
 00306A     (base 16)		PENTA MEDIA CO., LTD.
@@ -20393,7 +22369,7 @@ company_id			Organization
 				4F, NO. 36-1, HUANG HSI STREET
 				TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-92   (hex)		ModuNORM GmbH
 003092     (base 16)		ModuNORM GmbH
@@ -20418,7 +22394,7 @@ company_id			Organization
 				5F, 69-10, Sec. 2,
 				Chung Cheng E. Road
 				Tamshui, Taipei, Hsien  R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-96   (hex)		CISCO SYSTEMS, INC.
 003096     (base 16)		CISCO SYSTEMS, INC.
@@ -20552,14 +22528,14 @@ company_id			Organization
 				2F-4, NO.18/N. 609, SEC. 5
 				CHUN-HSIN ROAD, SAN CHUNG TAIPEI COUNTY
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-AB   (hex)		DELTA NETWORKS, INC.
 0030AB     (base 16)		DELTA NETWORKS, INC.
 				8, KON JAN WEST ROAD
 				LIUTU INDUSTRIAL ZONE KEELUNG
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-AC   (hex)		Systeme Lauer GmbH & Co., Ltd.
 0030AC     (base 16)		Systeme Lauer GmbH & Co., Ltd.
@@ -20737,7 +22713,7 @@ company_id			Organization
 				8F, UNIVERSAL CENTER,  NO.179
 				SEC. 1, TA-TUNG RD., HSI-CHIH TAIPEI HSI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-C8   (hex)		GAD LINE, LTD.
 0030C8     (base 16)		GAD LINE, LTD.
@@ -20801,7 +22777,7 @@ company_id			Organization
 				4F-6, No. 81, Sec. 1
 				Hsin Tai Wu Road, Hsi-Chi
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-D3   (hex)		Agilent Technologies
 0030D3     (base 16)		Agilent Technologies
@@ -20853,7 +22829,7 @@ company_id			Organization
 				3F-1 10 LANE 609 CHUNG
 				HSIN ROAD, SEC 5, SAN CHUNG CITY, TAIPEI
 				TAIWAN 241
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-DB   (hex)		Mindready Solutions, Inc.
 0030DB     (base 16)		Mindready Solutions, Inc.
@@ -20867,7 +22843,7 @@ company_id			Organization
 				4F, NO. 351, CHUNG-SHUN RD.
 				SEC. 2, CHUNG-HO CITY TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-DD   (hex)		INDIGITA CORPORATION
 0030DD     (base 16)		INDIGITA CORPORATION
@@ -20963,7 +22939,7 @@ company_id			Organization
 0030EB     (base 16)		TURBONET COMMUNICATIONS, INC.
 				19F-1, NO. 171, SUNG-TEH ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-EC   (hex)		BORGARDT
 0030EC     (base 16)		BORGARDT
@@ -20983,7 +22959,7 @@ company_id			Organization
 				6F-4 No. 270, Chwig Hsiao
 				East Road, Sec. 4
 				 Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-EF   (hex)		NEON TECHNOLOGY, INC.
 0030EF     (base 16)		NEON TECHNOLOGY, INC.
@@ -20995,14 +22971,14 @@ company_id			Organization
 0030F0     (base 16)		Uniform Industrial Corp.
 				18F, 171, Shung Teh Road
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-F1   (hex)		Accton Technology Corp.
 0030F1     (base 16)		Accton Technology Corp.
 				No. 1, Creation Rd. IV
 				S.G.Z.P
 				Hsinchu  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-30-F2   (hex)		CISCO SYSTEMS, INC.
 0030F2     (base 16)		CISCO SYSTEMS, INC.
@@ -21090,7 +23066,7 @@ company_id			Organization
 				ROOM #1910, 19F, NO. 333
 				KEELUNG ROAD SEC. 1, TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-40-00   (hex)		PCI COMPONENTES DA AMZONIA LTD
 004000     (base 16)		PCI COMPONENTES DA AMZONIA LTD
@@ -21728,10 +23704,11 @@ company_id			Organization
 				D7750 KONSTANZ
 				GERMANY
 
-00-40-72   (hex)		APPLIED INNOVATION, INC.
-004072     (base 16)		APPLIED INNOVATION, INC.
+00-40-72   (hex)		Applied Innovation Inc.
+004072     (base 16)		Applied Innovation Inc.
 				5800 Innovation Drive
 				Dublin OH 43016-3271
+				UNITED STATES
 
 00-40-73   (hex)		BASS ASSOCIATES
 004073     (base 16)		BASS ASSOCIATES
@@ -22524,7 +24501,7 @@ company_id			Organization
 005000     (base 16)		NEXO COMMUNICATIONS, INC.
 				2ND FL., 160, MINGCHU ROAD
 				HSINCHU CITY  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-01   (hex)		YAMASHITA SYSTEMS CORP.
 005001     (base 16)		YAMASHITA SYSTEMS CORP.
@@ -22560,7 +24537,7 @@ company_id			Organization
 005007     (base 16)		SIEMENS TELECOMMUNICATION SYSTEMS LIMITED
 				NO. 90, SEC. 1, CHIEN KUO NORTH ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-08   (hex)		TIVA MICROCOMPUTER CORP. (TMC)
 005008     (base 16)		TIVA MICROCOMPUTER CORP. (TMC)
@@ -22581,9 +24558,13 @@ company_id			Organization
 				GREENSBURG PA 15601
 				UNITED STATES
 
-00-50-0B   (hex)		PRIVATE
-00500B     (base 16)		 
-				 
+00-50-0B   (hex)		CISCO SYSTEMS, INC.
+00500B     (base 16)		CISCO SYSTEMS, INC.
+				170 W. TASMAN DRIVE
+				M/S SJA-2
+				SAN JOSE CA 95134-1706
+				UNITED STATES
+
 00-50-0C   (hex)		e-Tek Labs, Inc.
 00500C     (base 16)		e-Tek Labs, Inc.
 				1057 EAST HENRIETTA RD.
@@ -22658,7 +24639,7 @@ company_id			Organization
 				
 				14F-4, NO.12, CHUNG HUA ROAD
 				Yung Kang City, Tainan Hsien 710  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-19   (hex)		SPRING TIDE NETWORKS, INC.
 005019     (base 16)		SPRING TIDE NETWORKS, INC.
@@ -22717,7 +24698,7 @@ company_id			Organization
 				830 ROOM, BLDG. 53, 195, SEC.4
 				CHUNG HSIUNG RD, CHUTUNG
 				HSINCHA  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-23   (hex)		PG DESIGN ELECTRONICS, INC.
 005023     (base 16)		PG DESIGN ELECTRONICS, INC.
@@ -22774,14 +24755,14 @@ company_id			Organization
 				NO. 21 WU-KUNG 5 RD.
 				HSING CHUANG CITY TAIPEI HSIEN
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-2D   (hex)		ACCEL, INC.
 00502D     (base 16)		ACCEL, INC.
 				1F, NO. 7, R&D 1ST ROAD
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-2E   (hex)		CAMBEX CORPORATION
 00502E     (base 16)		CAMBEX CORPORATION
@@ -22912,14 +24893,14 @@ company_id			Organization
 				4F, NO.28, LANE 583
 				JUI-KWANG ROAD TAIPEI,  11457
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-46   (hex)		MENICX INTERNATIONAL CO., LTD.
 005046     (base 16)		MENICX INTERNATIONAL CO., LTD.
 				NO.9, MING TSUN ROAD
 				CHUTUNG, HSINCHU
 				TAIWAN 310 TAIWAN 310 R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-47   (hex)		PRIVATE
 005047     (base 16)		 
@@ -23081,7 +25062,7 @@ company_id			Organization
 005062     (base 16)		KOUWELL ELECTRONICS CORP.  **
 				7F, NO.99, NAN-KANG ROAD
 				SEC. 3, TAIPEI
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-63   (hex)		OY COMSEL SYSTEM AB
 005063     (base 16)		OY COMSEL SYSTEM AB
@@ -23169,7 +25150,7 @@ company_id			Organization
 				5TH F, ALLEY 2, LANE 222
 				LIEN-CHENG RD., CHUNG-HO TAIPEI-HSIEN
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-71   (hex)		AIWA CO., LTD.
 005071     (base 16)		AIWA CO., LTD.
@@ -23214,7 +25195,7 @@ company_id			Organization
 				6F 1, LANE 51, SEC 1
 				NAN-CHAN ROAD TAIPEI
 				TAIWAN 100 TAIWAN 100 R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-78   (hex)		MEGATON HOUSE, LTD.
 005078     (base 16)		MEGATON HOUSE, LTD.
@@ -23264,7 +25245,7 @@ company_id			Organization
 				1F, NO.29, ALLEY 6, LANE 485
 				SEC 1, KUANG FU ROAD
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-80   (hex)		CISCO SYSTEMS, INC.
 005080     (base 16)		CISCO SYSTEMS, INC.
@@ -23284,7 +25265,7 @@ company_id			Organization
 				3F, NO.9 SEC.1
 				CHANG AN EAST ROAD
 				TAIPEI 10404  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-83   (hex)		GILBARCO, INC.
 005083     (base 16)		GILBARCO, INC.
@@ -23341,7 +25322,7 @@ company_id			Organization
 				3F-7, NO. 79, SEC.1
 				HSIN TAI WU ROAD, HSI CHI
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-8E   (hex)		OPTIMATION, INC.
 00508E     (base 16)		OPTIMATION, INC.
@@ -23608,14 +25589,14 @@ company_id			Organization
 				5F, NO.8, ALLEY 6,
 				LANE 45 PAO-HSIN RD.-HSIN TIEN TAIPEI HS
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-B7   (hex)		BOSER TECHNOLOGY CO., LTD.
 0050B7     (base 16)		BOSER TECHNOLOGY CO., LTD.
 				15F-6, 77 HSIN TAI WU ROAD
 				SEC. 1, HSI-CHI
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-B8   (hex)		INOVA COMPUTERS GMBH & CO. KG
 0050B8     (base 16)		INOVA COMPUTERS GMBH & CO. KG
@@ -23634,7 +25615,7 @@ company_id			Organization
 				2F, NO. 233L-2, PAO-CHIAO RD.
 				Hsin-Tien 231
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-BB   (hex)		CMS TECHNOLOGIES
 0050BB     (base 16)		CMS TECHNOLOGIES
@@ -23665,7 +25646,7 @@ company_id			Organization
 				NO.9, PARK AVENUE II
 				SCIENCE-BASE INDUSTRIAL PARK
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-C0   (hex)		GATAN, INC.
 0050C0     (base 16)		GATAN, INC.
@@ -23702,7 +25683,7 @@ company_id			Organization
 				2F, NO. 22, PROSPERITY RD. 2
 				Science-Based Industrial Park
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-C8   (hex)		ADDONICS COMMUNICATIONS, INC.
 0050C8     (base 16)		ADDONICS COMMUNICATIONS, INC.
@@ -23761,9 +25742,13 @@ company_id			Organization
 				MOUNTAIN VIEW CA 84943
 				UNITED STATES
 
-00-50-D1   (hex)		PRIVATE
-0050D1     (base 16)		 
-				 
+00-50-D1   (hex)		CISCO SYSTEMS, INC.
+0050D1     (base 16)		CISCO SYSTEMS, INC.
+				170 W. TASMAN DRIVE
+				M/S SJA-2
+				SAN JOSE CA 95134-1706
+				UNITED STATES
+
 00-50-D2   (hex)		BAE Systems Canada, Inc.
 0050D2     (base 16)		BAE Systems Canada, Inc.
 				600 DR. FREDERIK-PHILIPS BLVD.
@@ -23806,7 +25791,7 @@ company_id			Organization
 0050D8     (base 16)		UNICORN COMPUTER CORP.
 				7 FL.,  NO. 96 KWANG FU NORTH ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-D9   (hex)		ENGETRON-ENGENHARIA ELETRONICA IND. e COM. LTDA
 0050D9     (base 16)		ENGETRON-ENGENHARIA ELETRONICA IND. e COM. LTDA
@@ -23910,7 +25895,7 @@ company_id			Organization
 				19F., NO. 2, LANE 150
 				SEC. 5, HSIN-YI ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-EC   (hex)		OLICOM A/S
 0050EC     (base 16)		OLICOM A/S
@@ -23936,9 +25921,13 @@ company_id			Organization
 				63150 HEUSENSTAMM  
 				GERMANY
 
-00-50-F0   (hex)		PRIVATE
-0050F0     (base 16)		 
-				 
+00-50-F0   (hex)		CISCO SYSTEMS, INC.
+0050F0     (base 16)		CISCO SYSTEMS, INC.
+				170 W. TASMAN DRIVE
+				M/S SJA-2
+				SAN JOSE CA 95134-1706
+				UNITED STATES
+
 00-50-F1   (hex)		LIBIT SIGNAL PROCESSING, LTD.
 0050F1     (base 16)		LIBIT SIGNAL PROCESSING, LTD.
 				P.O. BOX 12670
@@ -23970,7 +25959,7 @@ company_id			Organization
 0050F6     (base 16)		PAN-INTERNATIONAL INDUSTRIAL CORP.
 				GF, NO. 176, CHANG CHUN RD.
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-F7   (hex)		VENTURE MANUFACTURING (SINGAPORE) LTD.
 0050F7     (base 16)		VENTURE MANUFACTURING (SINGAPORE) LTD.
@@ -24008,7 +25997,7 @@ company_id			Organization
 				3F,50, WU-CHUN 7 ROAD
 				 WU-KU
 				TAIPEI COUNTY  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-50-FD   (hex)		VISIONCOMM CO., LTD.
 0050FD     (base 16)		VISIONCOMM CO., LTD.
@@ -24186,11 +26175,10 @@ company_id			Organization
 				BELLEVUE WA 98004
 				UNITED STATES
 
-00-60-19   (hex)		BOEHRINGER MANNHEIM CORP.
-006019     (base 16)		BOEHRINGER MANNHEIM CORP.
-				9115 HAGUE ROAD
-				PO BOX 50457
-				INDIANAPOLIS IN 46250-0457
+00-60-19   (hex)		Roche Diagnostics
+006019     (base 16)		Roche Diagnostics
+				9115 Hague Road
+				Indianapolis IN 46250-0457
 				UNITED STATES
 
 00-60-1A   (hex)		KEITHLEY INSTRUMENTS
@@ -24548,7 +26536,7 @@ company_id			Organization
 				3F, NO.10, ALLEY 6, LANE 45
 				PAO SHIN ROAD, HSIN TIEN CITY
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-53   (hex)		TOYODA MACHINE WORKS, LTD.
 006053     (base 16)		TOYODA MACHINE WORKS, LTD.
@@ -24677,7 +26665,7 @@ company_id			Organization
 006067     (base 16)		ACER NETXUS INC.
 				5F-3, 5 HSIN ANN ROAD  SBIP
 				HSINCHU 300  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-68   (hex)		EICON TECHNOLOGY CORPORATION
 006068     (base 16)		EICON TECHNOLOGY CORPORATION
@@ -24697,12 +26685,12 @@ company_id			Organization
 				BRASELTON GA 30517
 				UNITED STATES
 
-00-60-6B   (hex)		AICHI ELECTRONICS CO., LTD.
-00606B     (base 16)		AICHI ELECTRONICS CO., LTD.
-				1-15 HIMEGAOKA
-				SHIMOGIRI, KANI-CITY
-				GIFU 509-02  
-				JORDAN
+00-60-6B   (hex)		Synclayer Inc.
+00606B     (base 16)		Synclayer Inc.
+				1-20 Himegaoka
+				Kani-City
+				GIFU 509-0249  
+				JAPAN
 
 00-60-6C   (hex)		ARESCOM
 00606C     (base 16)		ARESCOM
@@ -24787,10 +26775,10 @@ company_id			Organization
 				SAANICHTON, B.C. V8M 2A5  
 				CANADA
 
-00-60-79   (hex)		WAVEPHORE NETWORKS, INC.
-006079     (base 16)		WAVEPHORE NETWORKS, INC.
-				375 CHIPETA WAY, Suite 200
-				SALT LAKE CITY UT 84108
+00-60-79   (hex)		Mainstream Data, Inc.
+006079     (base 16)		Mainstream Data, Inc.
+				375 Chipeta Way, Suite B
+				Salt Lake City UT 84108
 				UNITED STATES
 
 00-60-7A   (hex)		DVS GmbH
@@ -24926,7 +26914,7 @@ company_id			Organization
 				B1, NO. 17, LANE 159, SEC. 6
 				ROOSEVELT RD,
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-90   (hex)		ABLE COMMUNICATIONS, INC.
 006090     (base 16)		ABLE COMMUNICATIONS, INC.
@@ -25146,7 +27134,7 @@ company_id			Organization
 				7F-2, NO.9, PROSPERITY 1ST RD.
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-B4   (hex)		GLENAYRE R&D INC.
 0060B4     (base 16)		GLENAYRE R&D INC.
@@ -25337,7 +27325,7 @@ company_id			Organization
 				#2, INNOVATION ROAD II
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSIN CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-D3   (hex)		AT&T
 0060D3     (base 16)		AT&T
@@ -25425,7 +27413,7 @@ company_id			Organization
 				3F, 14, LANE 235
 				PAO CHIAO ROAD, HSIN TIEN
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-E1   (hex)		ORCKIT COMMUNICATIONS LTD.
 0060E1     (base 16)		ORCKIT COMMUNICATIONS LTD.
@@ -25481,7 +27469,7 @@ company_id			Organization
 				SUITE 305, NO. 47, PARK AVENUE II,
 				 SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU 30047  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-EA   (hex)		StreamLogic
 0060EA     (base 16)		StreamLogic
@@ -25519,7 +27507,7 @@ company_id			Organization
 				2FL. NO. 8, LANE 50, SEC.3
 				NAN KANG ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-60-F0   (hex)		JOHNSON & JOHNSON MEDICAL, INC
 0060F0     (base 16)		JOHNSON & JOHNSON MEDICAL, INC
@@ -27088,7 +29076,7 @@ company_id			Organization
 				5F, NO. 34, LANE 80, SEC. 3
 				NANKANG ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-06   (hex)		HAMAMATSU PHOTONICS K.K.
 009006     (base 16)		HAMAMATSU PHOTONICS K.K.
@@ -27101,7 +29089,7 @@ company_id			Organization
 				NO. 2, TECHNOLOGY RD. 1
 				SCIENCE-BASED INDUSTRIAL PARK
 				 HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-08   (hex)		HanA Systems Inc.
 009008     (base 16)		HanA Systems Inc.
@@ -27122,14 +29110,14 @@ company_id			Organization
 				
 				4F, 45, SECTION 1, SAN-MIN RD
 				Panchiao, Taipei County  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-0B   (hex)		LANNER ELECTRONICS, INC.
 00900B     (base 16)		LANNER ELECTRONICS, INC.
 				8F-4, NO. 77, SEC. 1
 				HSIN TAI WU RD., HSICHIH
 				TAIPEI HSIEN 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-0C   (hex)		CISCO SYSTEMS, INC.
 00900C     (base 16)		CISCO SYSTEMS, INC.
@@ -27148,7 +29136,7 @@ company_id			Organization
 				5F, 24-2, Industry E. Road IV,
 				Science-Based Industrial Park,
 				Hsinchu 30077  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-0F   (hex)		KAWASAKI HEAVY INDUSTRIES, LTD
 00900F     (base 16)		KAWASAKI HEAVY INDUSTRIES, LTD
@@ -27394,7 +29382,7 @@ company_id			Organization
 				2F, NO.2, LI HSIN ROAD
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-36   (hex)		ens, inc.
 009036     (base 16)		ens, inc.
@@ -27507,7 +29495,7 @@ company_id			Organization
 				14F, NO.112, SEC. 1
 				HSIN-TAI WU RD.
 				Hsi-Chih Taipei Hsien 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-48   (hex)		ZEAL CORPORATION
 009048     (base 16)		ZEAL CORPORATION
@@ -27533,7 +29521,7 @@ company_id			Organization
 				11 FL, NO.181, TATUNG RD, SEC 1
 				HSICHIH
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-4C   (hex)		EPIGRAM, INC.
 00904C     (base 16)		EPIGRAM, INC.
@@ -27764,10 +29752,10 @@ company_id			Organization
 				MINNETONKA MN 55343
 				UNITED STATES
 
-00-90-71   (hex)		BADGER TECHNOLOGY, INC.
-009071     (base 16)		BADGER TECHNOLOGY, INC.
-				1423 SOUTH MILPITAS BLVD.
-				MILPITAS CA 95035-6828
+00-90-71   (hex)		Applied Innovation Inc.
+009071     (base 16)		Applied Innovation Inc.
+				5800 Innovation Drive
+				Dublin OH 43016-3271
 				UNITED STATES
 
 00-90-72   (hex)		SIMRAD AS
@@ -27834,7 +29822,7 @@ company_id			Organization
 				30, R&D ROAD 2
 				SCIENCE PARK
 				HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-7C   (hex)		DIGITALCAST, INC.
 00907C     (base 16)		DIGITALCAST, INC.
@@ -27885,7 +29873,7 @@ company_id			Organization
 009083     (base 16)		TURBO COMMUNICATION, INC.
 				4F-2, NO. 171, SUNG-TEH ROAD
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-84   (hex)		ATECH SYSTEM
 009084     (base 16)		ATECH SYSTEM
@@ -27943,7 +29931,7 @@ company_id			Organization
 00908C     (base 16)		ETREND ELECTRONICS, INC.
 				2F, 22 INDUSTRY E. 9TH ROAD
 				HSINCHU SCIENCE PARK
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-8D   (hex)		VICKERS ELECTRONICS SYSTEMS
 00908D     (base 16)		VICKERS ELECTRONICS SYSTEMS
@@ -28005,7 +29993,7 @@ company_id			Organization
 				2F, NO. 2, LANE 497
 				CHUNG-CHENG RD., HSIN-TIEN
 				TAIPEI  23136  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-97   (hex)		SYCAMORE NETWORKS
 009097     (base 16)		SYCAMORE NETWORKS
@@ -28050,10 +30038,10 @@ company_id			Organization
 				BALTIMORE MD 21244
 				UNITED STATES
 
-00-90-9E   (hex)		DELPHI ENGINEERING GROUP
-00909E     (base 16)		DELPHI ENGINEERING GROUP
-				485 EAST 17TH ST.,  STE #400
-				COSTA MESA CA 92627
+00-90-9E   (hex)		Broadband Storage, Inc.
+00909E     (base 16)		Broadband Storage, Inc.
+				5141 California, #200
+				Irvine CA 92612
 				UNITED STATES
 
 00-90-9F   (hex)		DIGI-DATA CORPORATION
@@ -28079,7 +30067,7 @@ company_id			Organization
 				BLDG.53, 195-56 SEC. 4,
 				CHUNG HSING ROAD,
 				CHUTUNG HSINCHU 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-A3   (hex)		Corecess Inc.
 0090A3     (base 16)		Corecess Inc.
@@ -28235,7 +30223,7 @@ company_id			Organization
 				3 FL, NO. 6, ALLEY 23, LANE 91 SEC. 1
 				Nei-Hu Road
 				Taipei  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-BC   (hex)		TELEMANN CO., LTD.
 0090BC     (base 16)		TELEMANN CO., LTD.
@@ -28284,7 +30272,7 @@ company_id			Organization
 0090C3     (base 16)		TOPIC SEMICONDUCTOR CORP.
 				11F-1, NO. 2, WU-LIN RD.
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-C4   (hex)		JAVELIN SYSTEMS, INC.
 0090C4     (base 16)		JAVELIN SYSTEMS, INC.
@@ -28370,7 +30358,7 @@ company_id			Organization
 				8F, NO. 203, PA-TEH ROAD, SEC.2
 				TAIPEI CITY
 				TAIWAN 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-D2   (hex)		ARTEL VIDEO SYSTEMS
 0090D2     (base 16)		ARTEL VIDEO SYSTEMS
@@ -28500,7 +30488,7 @@ company_id			Organization
 0090E6     (base 16)		ACER LABORATORIES, INC.
 				11F, 45 TUNG HSING ROAD
 				TAIPEI 110  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-E7   (hex)		HORSCH ELEKTRONIK AG
 0090E7     (base 16)		HORSCH ELEKTRONIK AG
@@ -28514,7 +30502,7 @@ company_id			Organization
 				7F, NO. 2, ALY6, LN 235
 				PAO-CHIAO RD,
 				SHIENG-TIEN CITY TAIPEI 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-E9   (hex)		JANZ COMPUTER AG
 0090E9     (base 16)		JANZ COMPUTER AG
@@ -28594,7 +30582,7 @@ company_id			Organization
 				35, WU-GON 6TH ROAD
 				WU-KU INDUSTRIAL PARK
 				TAIPEI HSIEN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-F6   (hex)		ESCALATE NETWORKS, INC.
 0090F6     (base 16)		ESCALATE NETWORKS, INC.
@@ -28633,7 +30621,7 @@ company_id			Organization
 				7F-4, NO. 160, SEC. 6
 				MING-CHUANG E. RD.
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-90-FC   (hex)		NETWORK COMPUTING DEVICES
 0090FC     (base 16)		NETWORK COMPUTING DEVICES
@@ -28658,6 +30646,12 @@ company_id			Organization
 0090FF     (base 16)		TELLUS TECHNOLOGY INC.
 				40990 ENCYCLOPEDIA CIR.
 				FREMONT CA 94538-2470
+				UNITED STATES
+
+00-91-D6   (hex)		Crystal Group, Inc.
+0091D6     (base 16)		Crystal Group, Inc.
+				850 Kacena Rd.
+				Hiawatha IA 52233
 				UNITED STATES
 
 00-9D-8E   (hex)		CARDIAC RECORDERS, INC.
@@ -28743,7 +30737,7 @@ company_id			Organization
 00A00C     (base 16)		KINGMAX TECHNOLOGY, INC.
 				2FL., NO. 4, LANE 902, SEC.2
 				KUANG FU RD., HSIN-CHU CITY
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-A0-0D   (hex)		THE PANDA PROJECT
 00A00D     (base 16)		THE PANDA PROJECT
@@ -28764,8 +30758,8 @@ company_id			Organization
 
 00-A0-10   (hex)		SYSLOGIC DATENTECHNIK AG
 00A010     (base 16)		SYSLOGIC DATENTECHNIK AG
-				HEIMSTRASSE 46
-				CH-8953 DIETIKON  
+				Bruggerstrasse 69
+				CH-5400 Baden  
 				SWITZERLAND
 
 00-A0-11   (hex)		MUTOH INDUSTRIES LTD.
@@ -29182,10 +31176,11 @@ company_id			Organization
 				59000 LILLE  
 				FRANCE
 
-00-A0-57   (hex)		ELSA AG
-00A057     (base 16)		ELSA AG
-				SONNENWEG 11
+00-A0-57   (hex)		LANCOM Systems GmbH
+00A057     (base 16)		LANCOM Systems GmbH
+				Adenauer Str.20 /B2
 				D-52070 AACHEN
+				Würselen  52146
 				GERMANY
 
 00-A0-58   (hex)		GLORY, LTD.
@@ -29241,7 +31236,7 @@ company_id			Organization
 00A060     (base 16)		ACER PERIPHERALS, INC.
 				9F, 135 CHIAN KUO N. RD. SEC 2
 				TAIPEI,  10479
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-A0-61   (hex)		PURITAN BENNETT
 00A061     (base 16)		PURITAN BENNETT
@@ -29283,9 +31278,12 @@ company_id			Organization
 				WOODBRIDGE VA 22192
 				UNITED STATES
 
-00-A0-68   (hex)		PRIVATE
-00A068     (base 16)		 
-				 
+00-A0-68   (hex)		BHP LIMITED
+00A068     (base 16)		BHP LIMITED
+				GPO BOX 86A
+				MELBOURNE 3001 VICTORIA
+				AUSTRALIA
+
 00-A0-69   (hex)		TrueTime
 00A069     (base 16)		TrueTime
 				3750 Westwind Blvd.
@@ -29303,9 +31301,12 @@ company_id			Organization
 				D-24972 STEINBERQKIRCHE
 				GERMANY
 
-00-A0-6C   (hex)		PRIVATE
-00A06C     (base 16)		 
-				 
+00-A0-6C   (hex)		SHINDENGEN ELECTRIC MFG. CO., LTD.
+00A06C     (base 16)		SHINDENGEN ELECTRIC MFG. CO., LTD.
+				10-13, MINAMI-CHO, HANNOU-CITY
+				SAITAMA 357  
+				JORDAN
+
 00-A0-6D   (hex)		MANNESMANN TALLY CORPORATION
 00A06D     (base 16)		MANNESMANN TALLY CORPORATION
 				P.O. BOX 97018
@@ -29355,8 +31356,9 @@ company_id			Organization
 
 00-A0-75   (hex)		MICRON TECHNOLOGY, INC.
 00A075     (base 16)		MICRON TECHNOLOGY, INC.
-				2359 WALNUT STREET
-				ROSEVILLE MN 55113
+				8000 S. Federal Way
+				P.O. Box 6
+				Boise ID 83707-0006
 				UNITED STATES
 
 00-A0-76   (hex)		CARDWARE LAB, INC.
@@ -29834,7 +31836,7 @@ company_id			Organization
 				2ND FLR.,  58 PARK AVENUE II
 				SCIENCE BASED INDUSTRIAL PARK
 				HSINCHU 30077  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-A0-C6   (hex)		QUALCOMM INCORPORATED
 00A0C6     (base 16)		QUALCOMM INCORPORATED
@@ -31887,7 +33889,7 @@ company_id			Organization
 				2F, NO. 501-18, CHUNGCHEN ROAD
 				HSINTIEN, TAIPEI
 				TAIWAN TAIWAN ROC
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-04   (hex)		PENTACOM LTD.
 00D004     (base 16)		PENTACOM LTD.
@@ -31927,7 +33929,7 @@ company_id			Organization
 				NO.2, LANE 128, SEC. 2
 				CHUNG SHAN N. RD. TAIPEI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-0A   (hex)		LANACCESS TELECOM S.A.
 00D00A     (base 16)		LANACCESS TELECOM S.A.
@@ -32006,7 +34008,7 @@ company_id			Organization
 				2, TZE-CHIANG 3RD ROAD
 				CHUNG-LI INDUSTRIAL PARK, CHUNG-LI
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-16   (hex)		SCM MICROSYSTEMS, INC.
 00D016     (base 16)		SCM MICROSYSTEMS, INC.
@@ -32019,7 +34021,7 @@ company_id			Organization
 				8F, 210, TA-TUNG RD., SEC. 3
 				HSI-CHIH, TAIPEI HSIEN
 				TAIWAN TAIWAN ROC
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-18   (hex)		QWES. COM, INC.
 00D018     (base 16)		QWES. COM, INC.
@@ -32099,7 +34101,7 @@ company_id			Organization
 				10F, NO. 33 SAN-MIN RD.
 				SEC. 2 PANCHIAO CITY TAIPEI HSIEN
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-24   (hex)		Cognex Corporation
 00D024     (base 16)		Cognex Corporation
@@ -32214,7 +34216,7 @@ company_id			Organization
 				2F, 51, TUNG HSING ROAD
 				TAIPEI
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-36   (hex)		TECHNOLOGY ATLANTA CORP.
 00D036     (base 16)		TECHNOLOGY ATLANTA CORP.
@@ -32292,7 +34294,7 @@ company_id			Organization
 				4F-1B, NO.12, LANE 609, SEC.5,
 				CHUNG HSIN ROAD, SAN CHUNG TAIPEI HSIEN
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-42   (hex)		MAHLO GMBH & CO. UG
 00D042     (base 16)		MAHLO GMBH & CO. UG
@@ -32449,7 +34451,7 @@ company_id			Organization
 				5F-1, 5 HSIN-AN ROAD
 				SCIENCE-BASED INDUSTRIAL PARK HSINCHU
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-5A   (hex)		SYMBIONICS, LTD.
 00D05A     (base 16)		SYMBIONICS, LTD.
@@ -32502,7 +34504,7 @@ company_id			Organization
 				15F, NO. 116, SEC. 1
 				HSIN-TAI 5TH ROAD HSICHIH, TAIPEI COUNTY
 				TAIWAN TAIWAN ROC
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-62   (hex)		DIGIGRAM
 00D062     (base 16)		DIGIGRAM
@@ -32548,7 +34550,7 @@ company_id			Organization
 				NO.10, WU-CHUAN 3 RD,
 				HSIN-CHUAN CITY TAIPEI
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-69   (hex)		TECHNOLOGIC SYSTEMS
 00D069     (base 16)		TECHNOLOGIC SYSTEMS
@@ -32600,7 +34602,7 @@ company_id			Organization
 				4F, NO. 59-1, TSAO DI WEI
 				SHENGKENG HSIANG, TAIPEI HSIEN
 				TAIWAN 222 TAIWAN 222 R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-71   (hex)		ECHELON CORP.
 00D071     (base 16)		ECHELON CORP.
@@ -32665,7 +34667,7 @@ company_id			Organization
 				8/F, 79 HSIN-TAI
 				5TH ROAD, SEC. 1 HS1-CHIH, TAIPEI
 				TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-7B   (hex)		COMCAM INTERNATIONAL LTD.
 00D07B     (base 16)		COMCAM INTERNATIONAL LTD.
@@ -32761,7 +34763,7 @@ company_id			Organization
 				18F-1, NO. 97, SECTION 4
 				CHUNG HSIN RD, SAN-CHUNG CITY TAIPEI HSI
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-8A   (hex)		PHOTRON USA
 00D08A     (base 16)		PHOTRON USA
@@ -32826,9 +34828,12 @@ company_id			Organization
 				GERMANY
 				GERMANY
 
-00-D0-94   (hex)		PRIVATE
-00D094     (base 16)		 
-				 
+00-D0-94   (hex)		TIMELINE VISTA, INC.
+00D094     (base 16)		TIMELINE VISTA, INC.
+				1755-B LA COSTA MEADOWS DRIVE
+				SAN MARCOS CA 92069
+				UNITED STATES
+
 00-D0-95   (hex)		XYLAN CORPORATION
 00D095     (base 16)		XYLAN CORPORATION
 				26801 W. AGOUTA ROAD
@@ -33070,7 +35075,7 @@ company_id			Organization
 				NO. 6 INDUSTRY EAST ROAD 3
 				SCIENCE-BASED INDUSTRIAL PARK HSINCHU
 				TAIWAN 30077 TAIWAN 30077 R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-BA   (hex)		CISCO SYSTEMS, INC.
 00D0BA     (base 16)		CISCO SYSTEMS, INC.
@@ -33172,7 +35177,7 @@ company_id			Organization
 				FL. 4, NO.  108-3
 				MING-CHUAN ROAD SHING-TIEN CITY
 				TAIPEI TAIPEI TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-CA   (hex)		INTRINSYC SOFTWARE INC.
 00D0CA     (base 16)		INTRINSYC SOFTWARE INC.
@@ -33200,7 +35205,7 @@ company_id			Organization
 				#5, ALLEY 18, LANE 81,
 				CHIEN KANG, 2ND ROAD HINCHU
 				TAIWAN TAIWAN R.O.C.
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-CE   (hex)		ASYST ELECTRONIC
 00D0CE     (base 16)		ASYST ELECTRONIC
@@ -33288,7 +35293,7 @@ company_id			Organization
 				45, WU-KUNG 5 ROAD
 				WU-KU IND. PAVK TAIPEI-HSIEN
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-DB   (hex)		MCQUAY INTERNATIONAL
 00D0DB     (base 16)		MCQUAY INTERNATIONAL
@@ -33388,7 +35393,7 @@ company_id			Organization
 				TELECOMMUNICATION CORP. (ACT)
 				8F-806, NO. 129, MIN SENG E. ROAD, SEC.
 				TAIPEI TAIPEI TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-EA   (hex)		NEXTONE COMMUNICATIONS, INC.
 00D0EA     (base 16)		NEXTONE COMMUNICATIONS, INC.
@@ -33493,7 +35498,7 @@ company_id			Organization
 				NO. 1, CREATION ROAD III
 				SCIENCE BASED INDUSTRIAL PARK HSINCHU 30
 				TAIWAN
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-D0-FA   (hex)		RACAL GUARDATA
 00D0FA     (base 16)		RACAL GUARDATA
@@ -33660,7 +35665,7 @@ company_id			Organization
 				16, CREATION RD. I
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSIN CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-07   (hex)		NETWORK ALCHEMY LTD.
 00E007     (base 16)		NETWORK ALCHEMY LTD.
@@ -33741,7 +35746,7 @@ company_id			Organization
 				NO. 4, SHIN-LONG ROAD,
 				KWEI-SHAN INDUSTRIAL AREA
 				TAO-YUAN  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-14   (hex)		CISCO SYSTEMS, INC.
 00E014     (base 16)		CISCO SYSTEMS, INC.
@@ -34090,7 +36095,7 @@ company_id			Organization
 				1F, NO. 11, INDUSTRY E. RD. IX
 				SCIENCE-BASED INDUSTRIAL PARK
 				HSINCHU 300  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-4D   (hex)		INTERNET INITIATIVE JAPAN, INC
 00E04D     (base 16)		INTERNET INITIATIVE JAPAN, INC
@@ -34474,8 +36479,8 @@ company_id			Organization
 
 00-E0-8B   (hex)		QLogic Corp.
 00E08B     (base 16)		QLogic Corp.
-				3545 HARBOR BLVD.
-				COSTA MESA CA 92626
+				26600 Laguna Hills Dr.
+				Aliso Viejo CA 92656
 				UNITED STATES
 
 00-E0-8C   (hex)		NEOPARADIGM LABS, INC.
@@ -34536,7 +36541,7 @@ company_id			Organization
 00E095     (base 16)		ADVANCED-VISION TECHNOLGIES CORP.
 				8F-1, 87 SECTION 3, CHUNG YANG RD,
 				Tu Cheng Taipei 
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-96   (hex)		SHIMADZU CORPORATION
 00E096     (base 16)		SHIMADZU CORPORATION
@@ -34555,7 +36560,7 @@ company_id			Organization
 				12F-3, NO. 333, SEC. 1
 				GUAN-FU ROAD
 				HSIN-CHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-99   (hex)		SAMSON AG
 00E099     (base 16)		SAMSON AG
@@ -34832,7 +36837,7 @@ company_id			Organization
 00E0C5     (base 16)		BCOM ELECTRONICS INC.
 				8 FL, NO. 64, AN HO ROAD, SEC. 2
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-C6   (hex)		LINK2IT, L.L.C.
 00E0C6     (base 16)		LINK2IT, L.L.C.
@@ -34937,7 +36942,7 @@ company_id			Organization
 				
 				195 SEC.4, CHUNG HSING RD
 				CHUTUNG, HSINCHU  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-D7   (hex)		SUNSHINE ELECTRONICS, INC.
 00E0D7     (base 16)		SUNSHINE ELECTRONICS, INC.
@@ -34949,7 +36954,7 @@ company_id			Organization
 00E0D8     (base 16)		LANBit Computer, Inc.
 				12F, 552 CHUNG HSIAO E., RD.
 				SEC. 5, TAIPEI 110
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-D9   (hex)		TAZMO CO., LTD.
 00E0D9     (base 16)		TAZMO CO., LTD.
@@ -35098,7 +37103,7 @@ company_id			Organization
 				4F, NO. 54  SEC. 4
 				MIN-SHENG E. RD.
 				TAIPEI  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-F1   (hex)		THAT CORPORATION
 00E0F1     (base 16)		THAT CORPORATION
@@ -35110,7 +37115,7 @@ company_id			Organization
 00E0F2     (base 16)		ARLOTTO COMNET, INC.
 				7F-4,55,TUNG-KUANG ROAD
 				HSIN-CHU, 300  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-F3   (hex)		WebSprint Communications, Inc.
 00E0F3     (base 16)		WebSprint Communications, Inc.
@@ -35178,7 +37183,7 @@ company_id			Organization
 				10F, NO. 75, HSIN TAI WU RD.,
 				SEC. 1, HSI CHIH,
 				TAIPEI HSIEN 221  
-				TAIWAN, PROVINCE OF CHINA
+				TAIWAN, REPUBLIC OF CHINA
 
 00-E0-FE   (hex)		CISCO SYSTEMS, INC.
 00E0FE     (base 16)		CISCO SYSTEMS, INC.
@@ -36069,9 +38074,13 @@ company_id			Organization
 				4640 ADMIRALTY WAY,  STE. #600
 				MARINA DEL REY CA 90292-6695
 
-08-14-43   (hex)		PRIVATE
-081443     (base 16)		 
-				 
+08-14-43   (hex)		UNIBRAIN S.A.
+081443     (base 16)		UNIBRAIN S.A.
+				84, ETHNIKIS ANTISTASEOS
+				15231 ATHENS
+				GREECE
+				GREECE
+
 08-BB-CC   (hex)		AK-NORD EDV VERTRIEBSGES. mbH
 08BBCC     (base 16)		AK-NORD EDV VERTRIEBSGES. mbH
 				FRIEDRICHSTRASSE 10
