@@ -19428,9 +19428,12 @@ company_id			Organization
 				Beijing  100044
 				CHINA
 
-00-0C-24   (hex)		PRIVATE
-000C24     (base 16)		 
-				 
+00-0C-24   (hex)		ANATOR
+000C24     (base 16)		ANATOR
+				44, rue d'Estienne d'Orves
+				sartrouville yvelines 78500
+				FRANCE
+
 00-0C-25   (hex)		Allied Telesyn Networks
 000C25     (base 16)		Allied Telesyn Networks
 				Suite 450
@@ -31979,6 +31982,38 @@ company_id			Organization
 				Lehi UT 84043
 				UNITED STATES
 
+00-14-04   (hex)		Motorola CHS
+001404     (base 16)		Motorola CHS
+				6450 Sequence Drive
+				San Diego CA 92121
+				UNITED STATES
+
+00-14-05   (hex)		OpenIB, Inc.
+001405     (base 16)		OpenIB, Inc.
+				M/S JF5-357
+				2111 NE 25th Avenue
+				Hillsboro OR 97124
+				UNITED STATES
+
+00-14-06   (hex)		Go Networks
+001406     (base 16)		Go Networks
+				126 Yigal Alon st.
+				Tel Aviv  67443
+				ISRAEL
+
+00-14-07   (hex)		Biosystems
+001407     (base 16)		Biosystems
+				651 South Main Street
+				Middletown CT 06457
+				UNITED STATES
+
+00-14-08   (hex)		Eka Systems Inc.
+001408     (base 16)		Eka Systems Inc.
+				20251 Century Blvd
+				Suite 120
+				Germantown MD 20874
+				UNITED STATES
+
 00-14-09   (hex)		MAGNETI MARELLI   S.E. S.p.A.
 001409     (base 16)		MAGNETI MARELLI   S.E. S.p.A.
 				VIALE ALDO BORLETTI, 61/63
@@ -32005,6 +32040,144 @@ company_id			Organization
 				Shen Ling South Rd.,
 				Ta Ya Hsiang, TAICHUNG 428
 				TAIWAN, REPUBLIC OF CHINA
+
+00-14-0D   (hex)		Nortel
+00140D     (base 16)		Nortel
+				8200 Dixie Road, Suite 100
+				Brampton Ontario L6T 5P6
+				CANADA
+
+00-14-0E   (hex)		Nortel
+00140E     (base 16)		Nortel
+				8200 Dixie Road, Suite 100
+				Brampton Ontario L6T 5P6
+				CANADA
+
+00-14-0F   (hex)		Federal State Unitary Enterprise Leningrad R&D Institute of
+00140F     (base 16)		Federal State Unitary Enterprise Leningrad R&D Institute of
+				11 Warshawskaya St.
+				St. Petersburg 196128
+				RUSSIAN FEDERATION
+
+00-14-10   (hex)		Suzhou Keda Technology CO.,Ltd
+001410     (base 16)		Suzhou Keda Technology CO.,Ltd
+				131,Jinshan Road
+				Suzhou JiangSu 215011
+				CHINA
+
+00-14-11   (hex)		Deutschmann Automation GmbH & Co. KG
+001411     (base 16)		Deutschmann Automation GmbH & Co. KG
+				Max-Planck-Str. 21
+				Bad Camberg  D - 65520
+				GERMANY
+
+00-14-12   (hex)		S-TEC electronics AG
+001412     (base 16)		S-TEC electronics AG
+				Industriestrasse 49
+				Zug 6300
+				SWITZERLAND
+
+00-14-13   (hex)		Trebing & Himstedt Prozessautomation GmbH & Co. KG
+001413     (base 16)		Trebing & Himstedt Prozessautomation GmbH & Co. KG
+				Wilhelm-Hennemann-Str. 13
+				Schwerin Mecklenburg-Vorpommern 19061
+				GERMANY
+
+00-14-14   (hex)		Jumpnode Systems LLC.
+001414     (base 16)		Jumpnode Systems LLC.
+				800 Washington Ave N.
+				Suite 309
+				Minneapolis MN 55041
+				UNITED STATES
+
+00-14-15   (hex)		Intec Automation Inc.
+001415     (base 16)		Intec Automation Inc.
+				2751 Arbutus Rd.
+				Victoria British Columbia V8N 5X7
+				CANADA
+
+00-14-16   (hex)		Scosche Industries, Inc.
+001416     (base 16)		Scosche Industries, Inc.
+				PO Box 2901
+				Oxnard CA 93034
+				UNITED STATES
+
+00-14-17   (hex)		RSE Informations Technologie GmbH
+001417     (base 16)		RSE Informations Technologie GmbH
+				Silberbergstrasse 9
+				Wolfsberg Kärnten 9400
+				AUSTRIA
+
+00-14-18   (hex)		C4Line
+001418     (base 16)		C4Line
+				1001 Hyundai Parisian,
+				907-10 Mok5-Dong
+				Yangchun-Gu Seoul 158-050
+				KOREA, REPUBLIC OF
+
+00-14-19   (hex)		SIDSA
+001419     (base 16)		SIDSA
+				PTM - TORRES QUEVEDO 1
+				TRES CANTOS MADRID 28760
+				SPAIN
+
+00-14-1A   (hex)		DEICY CORPORATION
+00141A     (base 16)		DEICY CORPORATION
+				3-3-6,Sakae-cho,Hamura-shi,
+				Tokyo 205-0002
+				JAPAN
+
+00-14-1B   (hex)		Cisco Systems
+00141B     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-14-1C   (hex)		Cisco Systems
+00141C     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-14-1D   (hex)		Lust Antriebstechnik GmbH
+00141D     (base 16)		Lust Antriebstechnik GmbH
+				Gewerbestrasse 5-9
+				Lahnau Hessen 35633
+				GERMANY
+
+00-14-1E   (hex)		P.A. Semi, Inc.
+00141E     (base 16)		P.A. Semi, Inc.
+				3965 Freedom Circle, Fl 8
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-14-1F   (hex)		SunKwang Electronics Co., Ltd
+00141F     (base 16)		SunKwang Electronics Co., Ltd
+				#365(Techno-park, 301 dong, 901 ho,) Samjung-dong, Ohjung-ku,
+				Bucheon-shi Kyunggi-do 421-809
+				KOREA, REPUBLIC OF
+
+00-14-20   (hex)		G-Links networking company
+001420     (base 16)		G-Links networking company
+				1FL. NO.15-49, MING DER SECOND ROAD,
+				CHI DU DISTRICT,
+				Keelung  206
+				TAIWAN, REPUBLIC OF CHINA
+
+00-14-21   (hex)		Total Wireless Technologies Pte. Ltd.
+001421     (base 16)		Total Wireless Technologies Pte. Ltd.
+				Blk 1003, Bukit Merah Central, #04-18
+				Technopreneur Centre
+				159836
+				SINGAPORE
+
+00-14-22   (hex)		Dell Inc.
+001422     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock Texas 78682
+				UNITED STATES
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
