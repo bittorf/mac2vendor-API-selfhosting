@@ -3388,7 +3388,7 @@ company_id			Organization
 00022B     (base 16)		Tamura Electric Works, Ltd.
 				2-3 Shimomeguro
 				2-Chrome, Meguro-ku Tokyo,
-				JAPAN
+				Tokyo 
 				JAPAN
 
 00-02-2C   (hex)		ABB Bomem, Inc.
@@ -32179,6 +32179,39 @@ company_id			Organization
 				Round Rock Texas 78682
 				UNITED STATES
 
+00-14-23   (hex)		J-S Co. NEUROCOM
+001423     (base 16)		J-S Co. NEUROCOM
+				Energeticheskii proezd, 6
+				Moscow  111250
+				RUSSIAN FEDERATION
+
+00-14-24   (hex)		Merry Electrics CO., LTD.
+001424     (base 16)		Merry Electrics CO., LTD.
+				NO.22,23rd ROAD
+				PARK TAICHUNG,
+				TAICHUNG CITY  40850
+				TAIWAN, REPUBLIC OF CHINA
+
+00-14-25   (hex)		Galactic Computing Corp.
+001425     (base 16)		Galactic Computing Corp.
+				1/F
+				12 Lee Chung Street
+				Chai Wan District  
+				HONG KONG
+
+00-14-26   (hex)		NL Technology
+001426     (base 16)		NL Technology
+				800 Turnpike Street
+				STE 100
+				North Andover MA 01845
+				UNITED STATES
+
+00-14-27   (hex)		JazzMutant
+001427     (base 16)		JazzMutant
+				2 allee du Doyen Georges Brus
+				Pessac  33600
+				FRANCE
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -33321,8 +33354,9 @@ company_id			Organization
 
 00-20-C1   (hex)		TAIKO ELECTRIC WORKS, LTD.
 0020C1     (base 16)		TAIKO ELECTRIC WORKS, LTD.
-				10-13, 6-CHOME NAKANOBU
-				SHINAGAWA-KU TOKYO
+				2-3 Shimomeguro 2-Chome
+				Meguro-Ku,
+				Tokyo 
 				JAPAN
 
 00-20-C2   (hex)		TEXAS MEMORY SYSTEMS, INC.
@@ -46150,7 +46184,7 @@ company_id			Organization
 00-CB-BD   (hex)		Cambridge Broadband Ltd.
 00CBBD     (base 16)		Cambridge Broadband Ltd.
 				Selwyn House, Cambridge Business Park
-				Cowley Road,
+				Cowley Road
 				Cambridge,  CB4 0WZ
 				UNITED KINGDOM
 
