@@ -9764,8 +9764,8 @@ company_id			Organization
 				99-2 Sohyun, Bundang, Sungnam, Kyunggi,
 				KOREA, REPUBLIC OF
 
-00-06-00   (hex)		Tokyo Electronic Industry Co., Ltd.
-000600     (base 16)		Tokyo Electronic Industry Co., Ltd.
+00-06-00   (hex)		Toshiba Teli Corporation
+000600     (base 16)		Toshiba Teli Corporation
 				4-7-1 Asahigoaka, Hino-Shi,
 				Tokyo 191-0065
 				JAPAN
@@ -20443,10 +20443,10 @@ company_id			Organization
 				Chatsworth CA 91301
 				UNITED STATES
 
-00-0C-C8   (hex)		Integrated Digital Systems, Inc.
-000CC8     (base 16)		Integrated Digital Systems, Inc.
-				245 North Main
-				Millville Utah 84326-0291
+00-0C-C8   (hex)		Xytronix Research & Design, Inc.
+000CC8     (base 16)		Xytronix Research & Design, Inc.
+				1488 East 2300 North
+				North Logan UT 84341-1627
 				UNITED STATES
 
 00-0C-C9   (hex)		ILWOO DATA & TECHNOLOGY CO.,LTD
@@ -30106,6 +30106,64 @@ company_id			Organization
 				SJ-M/1
 				San Jose CA 95134
 				UNITED STATES
+
+00-12-DB   (hex)		PRIVATE
+0012DB     (base 16)		 
+				 
+00-12-DC   (hex)		SunCorp Industrial Limited
+0012DC     (base 16)		SunCorp Industrial Limited
+				No.68 Guowei Road,
+				Liantang Industrial District, Shenzhen, 
+				CHINA
+
+00-12-DD   (hex)		Shengqu Information Technology (Shanghai) Co., Ltd.
+0012DD     (base 16)		Shengqu Information Technology (Shanghai) Co., Ltd.
+				No.1 Building,No. 690 Bibo Road,Pudong New Area
+				Shanghai  201203
+				CHINA
+
+00-12-DE   (hex)		Radio Components Sweden AB
+0012DE     (base 16)		Radio Components Sweden AB
+				Viderogatan 3B
+				Kista Stockholm 16422
+				SWEDEN
+
+00-12-DF   (hex)		Novomatic AG
+0012DF     (base 16)		Novomatic AG
+				Wiener Strasse 158
+				Gumpoldskirchen Niederösterreich A-2352
+				AUSTRIA
+
+00-12-E0   (hex)		Codan Limited
+0012E0     (base 16)		Codan Limited
+				105 Factory Road
+				Oxley
+				Brisbane Queensland 4075
+				AUSTRALIA
+
+00-12-E1   (hex)		Alliant Networks, Inc
+0012E1     (base 16)		Alliant Networks, Inc
+				1259 Birchwood Dr.
+				Sunnyvale CA 94089
+				UNITED STATES
+
+00-12-E2   (hex)		ALAXALA Networks Corporation
+0012E2     (base 16)		ALAXALA Networks Corporation
+				890 Kashimada, Saiwai-ku
+				Kawasaki-shi Kanagawa-ken 212-0058
+				JAPAN
+
+00-12-E3   (hex)		Agat-RT, Ltd.
+0012E3     (base 16)		Agat-RT, Ltd.
+				101 pr. Mira #1220,
+				Moscow  129085
+				RUSSIAN FEDERATION
+
+00-12-E4   (hex)		ZIEHL industrie-electronik GmbH + Co KG
+0012E4     (base 16)		ZIEHL industrie-electronik GmbH + Co KG
+				Daimlerstr. 13
+				Schwaebisch Hall  74523
+				GERMANY
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -41055,11 +41113,11 @@ company_id			Organization
 				SANTA MONICA CA 90405
 				UNITED STATES
 
-00-A0-21   (hex)		GENERAL DYNAMICS-
-00A021     (base 16)		GENERAL DYNAMICS-
-				COMMUNICATION SYSTEMS
-				77
-				NEEDHAM HEIGHTS MA 02494-2892
+00-A0-21   (hex)		General Dynamics
+00A021     (base 16)		General Dynamics
+				Communication Systems
+				77A Street
+				Needham Heights MA 02494-2892
 				UNITED STATES
 
 00-A0-22   (hex)		CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING
