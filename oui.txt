@@ -805,6 +805,7 @@ company_id			Organization
 				1001 BOSTON POST RD.
 				MAIL STOP 1-1-1475
 				MARLBOROUGH MA 01752
+				UNITED STATES
 
 00-00-90   (hex)		MICROCOM
 000090     (base 16)		MICROCOM
@@ -1120,10 +1121,11 @@ company_id			Organization
 				3535 HARBOR BOULEVARD
 				COSTA MESA CA 92626
 
-00-00-CA   (hex)		APPLITEK
-0000CA     (base 16)		APPLITEK
-				107 AUDOBON ROAD
-				WAKEFIELD MA 01880
+00-00-CA   (hex)		ARRIS International
+0000CA     (base 16)		ARRIS International
+				3871 Lakefield Drive, Suite 300
+				Suwanee GA 30024
+				UNITED STATES
 
 00-00-CB   (hex)		COMPU-SHACK ELECTRONIC GMBH
 0000CB     (base 16)		COMPU-SHACK ELECTRONIC GMBH
@@ -6284,9 +6286,8 @@ company_id			Organization
 
 00-03-E6   (hex)		Entone Technologies, Inc.
 0003E6     (base 16)		Entone Technologies, Inc.
-				2033 Gateway Place
-				Suite 500
-				San Jose CA 95110
+				1840 Gateway Drive Suite 200
+				San Mateo CA  94404
 				UNITED STATES
 
 00-03-E7   (hex)		Logostek Co. Ltd.
@@ -19776,8 +19777,9 @@ company_id			Organization
 
 00-0C-5C   (hex)		GTN Systems B.V.
 000C5C     (base 16)		GTN Systems B.V.
-				Flevolaan 15
-				Weesp NoordHolland 1382JX
+				Postbus 12236
+				1100 AE
+				Amsterdam  
 				NETHERLANDS
 
 00-0C-5D   (hex)		CHIC TECHNOLOGY (CHINA) CORP.
@@ -29408,6 +29410,273 @@ company_id			Organization
 				No.9 Hoi Shing Road, Tsuen Wan
 				HONG KONG
 
+00-12-6C   (hex)		Visonic Ltd.
+00126C     (base 16)		Visonic Ltd.
+				24 Habarzel St.
+				Tel Aviv  69710
+				ISRAEL
+
+00-12-6D   (hex)		University of California, Berkeley
+00126D     (base 16)		University of California, Berkeley
+				EECS Department
+				Berkeley CA 94720-1776
+				UNITED STATES
+
+00-12-6E   (hex)		Seidel Elektronik GmbH Nfg.KG
+00126E     (base 16)		Seidel Elektronik GmbH Nfg.KG
+				Frauentalerstrasse 100
+				Deutschlandsberg Steiermark 8530
+				AUSTRIA
+
+00-12-6F   (hex)		Rayson Technology Co., Ltd.
+00126F     (base 16)		Rayson Technology Co., Ltd.
+				1F No.9 R&D Rd.II, Science-Based Industrial Park
+				Hsin-Chu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-70   (hex)		NGES Denro Systems
+001270     (base 16)		NGES Denro Systems
+				9318 Gaither Road
+				Gaithersburg MD 20877
+				UNITED STATES
+
+00-12-71   (hex)		Measurement Computing Corp
+001271     (base 16)		Measurement Computing Corp
+				16 Commerce Blvd
+				Middleboro MA 02346
+				UNITED STATES
+
+00-12-72   (hex)		Redux Communications Ltd.
+001272     (base 16)		Redux Communications Ltd.
+				POB 101
+				Modiin  71700
+				ISRAEL
+
+00-12-73   (hex)		Stoke Inc
+001273     (base 16)		Stoke Inc
+				2189 Leghorn Street
+				Mountain View CA 94043
+				UNITED STATES
+
+00-12-74   (hex)		NIT lab
+001274     (base 16)		NIT lab
+				Skoriny str., 65-3
+				Minsk Minskaya obl. 220013
+				BELARUS
+
+00-12-75   (hex)		Moteiv Corporation
+001275     (base 16)		Moteiv Corporation
+				7224 View Ave
+				El Cerrito CA 94530
+				UNITED STATES
+
+00-12-76   (hex)		Microsol Holdings Ltd.
+001276     (base 16)		Microsol Holdings Ltd.
+				Unit 28, Trinity Enterprise Complex,
+				Pearse St.,
+				Dublin  D2
+				IRELAND
+
+00-12-77   (hex)		Korenix Technologies Co., Ltd.
+001277     (base 16)		Korenix Technologies Co., Ltd.
+				11F-1, No. 108, MinQuan Rd.
+				Xindian City Taipei 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-78   (hex)		International Bar Code
+001278     (base 16)		International Bar Code
+				160 Oak Street
+				Glastonbury CT 06033
+				UNITED STATES
+
+00-12-79   (hex)		Hewlett Packard
+001279     (base 16)		Hewlett Packard
+				20555 State Highway 249 South
+				MS070405
+				Houston TX 77070
+				UNITED STATES
+
+00-12-7A   (hex)		Sanyu Industry Co.,Ltd.
+00127A     (base 16)		Sanyu Industry Co.,Ltd.
+				Midori-ku Hakusan1-11-11
+				Yokohama-shi Kanagawa-ken 226-0006
+				JAPAN
+
+00-12-7B   (hex)		VIA Networking Technologies, Inc.
+00127B     (base 16)		VIA Networking Technologies, Inc.
+				8F,533, Chung-Cheng Road, Hsin-Tien
+				Taipei  231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-12-7C   (hex)		PM-LUFT AB
+00127C     (base 16)		PM-LUFT AB
+				Box 300
+				KVÄNUM VÄSTRA GÖTALAND 535 23
+				SWEDEN
+
+00-12-7D   (hex)		MobileAria
+00127D     (base 16)		MobileAria
+				800 W El Camino Real #240
+				Mountain View CA 94040
+				UNITED STATES
+
+00-12-7E   (hex)		Digital Lifestyles Group, Inc.
+00127E     (base 16)		Digital Lifestyles Group, Inc.
+				801 South Sentous Ave.
+				City of Industry CA 91748
+				UNITED STATES
+
+00-12-7F   (hex)		Cisco
+00127F     (base 16)		Cisco
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-12-80   (hex)		Cisco
+001280     (base 16)		Cisco
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-12-81   (hex)		CIEFFE srl
+001281     (base 16)		CIEFFE srl
+				Via Ugo Foscolo, 13
+				Carate Brianza Milano 20048
+				ITALY
+
+00-12-82   (hex)		Qovia
+001282     (base 16)		Qovia
+				7470 New Technology Way
+				Suite E
+				Frederick MD 21703
+				UNITED STATES
+
+00-12-83   (hex)		Nortel Networks
+001283     (base 16)		Nortel Networks
+				8200 Dixie Road, Suite 100
+				Brampton Ontario L6T 5P6
+				CANADA
+
+00-12-84   (hex)		Lab33 Srl
+001284     (base 16)		Lab33 Srl
+				C.so F. Perrone 24
+				Genoa GE 16152
+				ITALY
+
+00-12-85   (hex)		Gizmondo Europe Ltd
+001285     (base 16)		Gizmondo Europe Ltd
+				1 Meadow Gate Avenue
+				Farnborough Business Park
+				Farnborough Hampshire GU14 6FG
+				UNITED KINGDOM
+
+00-12-86   (hex)		ENDEVCO CORP
+001286     (base 16)		ENDEVCO CORP
+				30700 RANCHO VIEJO ROAD
+				SAN JUAN CAPISTRANO CA 92675
+				UNITED STATES
+
+00-12-87   (hex)		Digital Everywhere Unterhaltungselektronik GmbH
+001287     (base 16)		Digital Everywhere Unterhaltungselektronik GmbH
+				Maria Gailer Strasse 16
+				Villach Kärnten 9500
+				AUSTRIA
+
+00-12-88   (hex)		2Wire, Inc
+001288     (base 16)		2Wire, Inc
+				1704 Automation Parkway
+				San Jose CA 94538
+				UNITED STATES
+
+00-12-89   (hex)		Advance Sterilization Products
+001289     (base 16)		Advance Sterilization Products
+				33 Technology Drive
+				Irvine California 92618
+				UNITED STATES
+
+00-12-8A   (hex)		Motorola PCS
+00128A     (base 16)		Motorola PCS
+				645 N. US Hwy 45
+				Room no. MW-113
+				Libertyville IL 60048
+				UNITED STATES
+
+00-12-8B   (hex)		Sensory Networks Inc
+00128B     (base 16)		Sensory Networks Inc
+				Level 6, 140 William St
+				East Sydney NSW 2011
+				AUSTRALIA
+
+00-12-8C   (hex)		Woodward Governor
+00128C     (base 16)		Woodward Governor
+				1000 E. Drake Road
+				Ft. Collins CO 80526
+				UNITED STATES
+
+00-12-8D   (hex)		STB Datenservice GmbH
+00128D     (base 16)		STB Datenservice GmbH
+				Weinsbergstrasse 190
+				Köln NRW 50825
+				GERMANY
+
+00-12-8E   (hex)		Q-Free ASA
+00128E     (base 16)		Q-Free ASA
+				Th. Owesensgt. 35c
+				Trondheim ST 7443
+				NORWAY
+
+00-12-8F   (hex)		Montilio
+00128F     (base 16)		Montilio
+				1 maskit st.
+				Hertzelia  46763
+				ISRAEL
+
+00-12-90   (hex)		KYOWA Electric & Machinery Corp.
+001290     (base 16)		KYOWA Electric & Machinery Corp.
+				4-8-16,Masuizumi
+				Kanazawa Ishikawa 921-8025
+				JAPAN
+
+00-12-91   (hex)		KWS Computersysteme GmbH
+001291     (base 16)		KWS Computersysteme GmbH
+				Carl Zeiss Str. 1
+				Ettlingen BW 76275
+				GERMANY
+
+00-12-92   (hex)		Griffin Technology
+001292     (base 16)		Griffin Technology
+				1619C Elm Hill Pike
+				Nashville TN 37210
+				UNITED STATES
+
+00-12-93   (hex)		GE Energy
+001293     (base 16)		GE Energy
+				1501 Roanoke Blvd.
+				Room 283
+				Salem VA 24153
+				UNITED STATES
+
+00-12-94   (hex)		Eudyna Devices Inc.
+001294     (base 16)		Eudyna Devices Inc.
+				1000 Kamisukiawara,Showa-cho
+				Nakakoma-gun Yamanashi 409-3883
+				JAPAN
+
+00-12-95   (hex)		Aiware Inc.
+001295     (base 16)		Aiware Inc.
+				J-Tower 2F
+				1-1 Nikkocho
+				Fuchu-shi Tokyo 183-0044
+				JAPAN
+
+00-12-96   (hex)		Addlogix
+001296     (base 16)		Addlogix
+				43 Tesla Way
+				Irvine CA 92618
+				UNITED STATES
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -31173,11 +31442,10 @@ company_id			Organization
 				UNITED KINGDOM
 				UNITED KINGDOM
 
-00-30-26   (hex)		HEITEL
-003026     (base 16)		HEITEL
-				KOMMUNIKATIONSELEKTRONIK GMBH
-				SCHAUENBURGERSTR. 116 24118 KIEL
-				GERMANY
+00-30-26   (hex)		HeiTel Digital Video GmbH
+003026     (base 16)		HeiTel Digital Video GmbH
+				Kaistrasse 101
+				24114 Kiel
 				GERMANY
 
 00-30-27   (hex)		KERBANGO, INC.
@@ -33248,6 +33516,7 @@ company_id			Organization
 				Information Technology
 				4311 Communications Drive Mail Code:  30
 				Norcross GA 30091-6850
+				UNITED STATES
 
 00-40-7C   (hex)		QUME CORPORATION
 00407C     (base 16)		QUME CORPORATION
