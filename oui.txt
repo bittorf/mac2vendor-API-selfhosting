@@ -29377,6 +29377,37 @@ company_id			Organization
 00-12-66   (hex)		PRIVATE
 001266     (base 16)		 
 				 
+00-12-67   (hex)		Matsushita Electronic Components Co., Ltd.
+001267     (base 16)		Matsushita Electronic Components Co., Ltd.
+				1006 Kadoma
+				Kadoma-City Osaka 571-8506
+				JAPAN
+
+00-12-68   (hex)		IPS d.o.o.
+001268     (base 16)		IPS d.o.o.
+				C. Ljubljanske brigade 17
+				Ljubljana  SI-1000
+				SLOVENIA
+
+00-12-69   (hex)		Value Electronics
+001269     (base 16)		Value Electronics
+				Dong-kwan B/D, 5F, 1566-2
+				Seocho-dong, Seocho-gu
+				seoul  137-874
+				KOREA, REPUBLIC OF
+
+00-12-6A   (hex)		OPTOELECTRONICS Co., Ltd.
+00126A     (base 16)		OPTOELECTRONICS Co., Ltd.
+				3-1Kamiaokinishi 1-chome
+				Kawaguchi Saitama Pref. 333-0845
+				JAPAN
+
+00-12-6B   (hex)		Ascalade Communications Limited
+00126B     (base 16)		Ascalade Communications Limited
+				Unit 10-11, 35/F, Cable TV Tower,
+				No.9 Hoi Shing Road, Tsuen Wan
+				HONG KONG
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -33084,6 +33115,7 @@ company_id			Organization
 004063     (base 16)		VIA TECHNOLOGIES, INC.
 				5020 BRANDIN COURT
 				FREMONT CA 94538
+				UNITED STATES
 
 00-40-64   (hex)		KLA INSTRUMENTS CORPORATION
 004064     (base 16)		KLA INSTRUMENTS CORPORATION
@@ -33588,6 +33620,7 @@ company_id			Organization
 				P.O. BOX 3999
 				MAIL STOP 88-12
 				SEATTLE WA 98124-2499
+				UNITED STATES
 
 00-40-BF   (hex)		CHANNEL SYSTEMS INTERN'L INC.
 0040BF     (base 16)		CHANNEL SYSTEMS INTERN'L INC.
@@ -35205,10 +35238,10 @@ company_id			Organization
 				SAN JOSE CA 95134-1706
 				UNITED STATES
 
-00-50-D2   (hex)		BAE Systems Canada, Inc.
-0050D2     (base 16)		BAE Systems Canada, Inc.
-				600 DR. FREDERIK-PHILIPS BLVD.
-				ST-LAURENT, QUEBEC H4M 2S9  
+00-50-D2   (hex)		CMC Electronics Inc
+0050D2     (base 16)		CMC Electronics Inc
+				600 Dr.Frederik-Philips Blvd
+				Montreal  QC H4M 2S9
 				CANADA
 
 00-50-D3   (hex)		DIGITAL AUDIO PROCESSING PTY. LTD.
