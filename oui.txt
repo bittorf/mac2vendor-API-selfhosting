@@ -12069,10 +12069,11 @@ company_id			Organization
 				Kfar Saba 44643
 				ISRAEL
 
-00-07-6E   (hex)		Sinetica Corporation Ltd.
-00076E     (base 16)		Sinetica Corporation Ltd.
-				Singleton Court, Wonastow, Monmouth
-				Monmouthsuius NP25 SJA
+00-07-6E   (hex)		Sinetica Corporation Limited
+00076E     (base 16)		Sinetica Corporation Limited
+				Willow House
+				Llancayo Court
+				Monmouthshire Usk NP15 1HY
 				UNITED KINGDOM
 
 00-07-6F   (hex)		Synoptics Limited
@@ -24434,9 +24435,12 @@ company_id			Organization
 				Liverpool Merseyside L33 7RX
 				UNITED KINGDOM
 
-00-0F-51   (hex)		PRIVATE
-000F51     (base 16)		 
-				 
+00-0F-51   (hex)		Azul Systems, Inc.
+000F51     (base 16)		Azul Systems, Inc.
+				1600 Plymouth Street
+				Mountain View California 94043
+				UNITED STATES
+
 00-0F-52   (hex)		YORK Refrigeration, Marine & Controls
 000F52     (base 16)		YORK Refrigeration, Marine & Controls
 				Jens Juulsvej 28
@@ -31631,7 +31635,7 @@ company_id			Organization
 0013CE     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-tech 2/3
 				Kulim Hi-Tech Park
-				Kulim Kedah 09000
+				Kedah 09000
 				MALAYSIA
 
 00-13-CF   (hex)		4Access Communications
@@ -31663,7 +31667,6 @@ company_id			Organization
 00-13-D3   (hex)		MICRO-STAR INTERNATIONAL CO., LTD.
 0013D3     (base 16)		MICRO-STAR INTERNATIONAL CO., LTD.
 				NO. 69, LI-DE ST.
-				TAIPEI HSIEN
 				JUNG-HE CITY TAIPEI HSIEN 235
 				TAIWAN, REPUBLIC OF CHINA
 
@@ -31758,7 +31761,7 @@ company_id			Organization
 0013E2     (base 16)		GeoVision Inc.
 				12F.,No.316,Sec.1,
 				Neihu Rd,Neihu District
-				Taipei Taiwan 114
+				Taipei  114
 				TAIWAN, REPUBLIC OF CHINA
 
 00-13-E3   (hex)		CoVi Technologies, Inc.
@@ -31771,7 +31774,7 @@ company_id			Organization
 00-13-E4   (hex)		YANGJAE SYSTEMS CORP.
 0013E4     (base 16)		YANGJAE SYSTEMS CORP.
 				1202. HANSHIN IT TOWER Guro-3Dong,
-				 Guro-Gu
+				Guro-Gu
 				Seoul 152-848
 				KOREA, REPUBLIC OF
 
@@ -31791,7 +31794,7 @@ company_id			Organization
 00-13-E7   (hex)		Minelab Electronics Pty Limited
 0013E7     (base 16)		Minelab Electronics Pty Limited
 				118 Hayward Ave Torrensville
-				Adelaide South Australia 5031
+				Adelaide  5031
 				AUSTRALIA
 
 00-13-E8   (hex)		Intel Corporate
@@ -31854,7 +31857,7 @@ company_id			Organization
 
 00-13-F1   (hex)		AMOD Technology Co., Ltd.
 0013F1     (base 16)		AMOD Technology Co., Ltd.
-				2F., No. 16, Prosperity Road
+				2F., No. 16, Prosperity Road II
 				Science-Based Industrial Park,
 				Hsinchu,  30078
 				TAIWAN, REPUBLIC OF CHINA
@@ -31862,13 +31865,13 @@ company_id			Organization
 00-13-F2   (hex)		Klas Ltd
 0013F2     (base 16)		Klas Ltd
 				Bracetown Business Park
-				Clonee Co Meath 0000
+				Clonee Co Meath 
 				IRELAND
 
 00-13-F3   (hex)		Giga-byte Communications Inc.
 0013F3     (base 16)		Giga-byte Communications Inc.
 				8F, No.43, Fu-Hsin Road. Hsin-Tien
-				Taipei Hsien Taiwan 231
+				Taipei Hsien  231
 				TAIWAN, REPUBLIC OF CHINA
 
 00-13-F4   (hex)		Psitek (Pty) Ltd
@@ -31922,6 +31925,86 @@ company_id			Organization
 				16-6, Kugahara 5-chome,
 				Ohta-ku Tokyo 146-8515
 				JAPAN
+
+00-13-FC   (hex)		SiCortex, Inc
+0013FC     (base 16)		SiCortex, Inc
+				One Clocktower Place
+				Suite 100
+				Maynard MA 01754
+				UNITED STATES
+
+00-13-FD   (hex)		Nokia Danmark A/S
+0013FD     (base 16)		Nokia Danmark A/S
+				Frederikskaj
+				Copenhagen V  DK-1790
+				DENMARK
+
+00-13-FE   (hex)		GRANDTEC ELECTRONIC CORP.
+0013FE     (base 16)		GRANDTEC ELECTRONIC CORP.
+				8F,NO.268,Lian Cheng Rd.,Chung Ho City,
+				Hsien 235
+				Taipei  235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-13-FF   (hex)		Dage-MTI of MC, Inc.
+0013FF     (base 16)		Dage-MTI of MC, Inc.
+				701 N. Roeske Ave.
+				Michigan City IN 46360
+				UNITED STATES
+
+00-14-00   (hex)		MINERVA KOREA CO., LTD
+001400     (base 16)		MINERVA KOREA CO., LTD
+				#203, SH Sienne, Seohyeon-Dong
+				Bundang-Gu
+				Seongnam-Si Gyeonggi-Do 463-821
+				KOREA, REPUBLIC OF
+
+00-14-01   (hex)		Rivertree Networks Corp.
+001401     (base 16)		Rivertree Networks Corp.
+				R#304, K-Center, 1591-9
+				Burim-dong, Dongahn-gu
+				Anyang-si Kyunggi-do 431-815
+				KOREA, REPUBLIC OF
+
+00-14-02   (hex)		kk-electronic a/s
+001402     (base 16)		kk-electronic a/s
+				Cypresvej 6
+				Herning  7400
+				DENMARK
+
+00-14-03   (hex)		Renasis, LLC
+001403     (base 16)		Renasis, LLC
+				1530 N. State St.
+				Suite E
+				Lehi UT 84043
+				UNITED STATES
+
+00-14-09   (hex)		MAGNETI MARELLI   S.E. S.p.A.
+001409     (base 16)		MAGNETI MARELLI   S.E. S.p.A.
+				VIALE ALDO BORLETTI, 61/63
+				CORBETTA MILANO 20011
+				ITALY
+
+00-14-0A   (hex)		WEPIO Co., Ltd.
+00140A     (base 16)		WEPIO Co., Ltd.
+				#1125, Opus1, Gurodongcomplex building
+				611-26,Guro-dong,Guro-gu,
+				Seoul  152-050
+				KOREA, REPUBLIC OF
+
+00-14-0B   (hex)		FIRST INTERNATIONAL COMPUTER, INC.
+00140B     (base 16)		FIRST INTERNATIONAL COMPUTER, INC.
+				FIC BUILDING, NO.300, YANG GUANG ST.,
+				NEIHU
+				TAIPEI COUNTY 114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-14-0C   (hex)		GKB CCTV CO., LTD.
+00140C     (base 16)		GKB CCTV CO., LTD.
+				7F, No. 1, Lane 641,
+				Shen Ling South Rd.,
+				Ta Ya Hsiang, TAICHUNG 428
+				TAIWAN, REPUBLIC OF CHINA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -36505,6 +36588,12 @@ company_id			Organization
 				The Woodlands Tx 77380
 				UNITED STATES
 
+00-45-01   (hex)		Versus Technology, Inc.
+004501     (base 16)		Versus Technology, Inc.
+				2600 Miller Creek Road
+				Traverse City MI 49684
+				UNITED STATES
+
 00-50-00   (hex)		NEXO COMMUNICATIONS, INC.
 005000     (base 16)		NEXO COMMUNICATIONS, INC.
 				2ND FL., 160, MINGCHU ROAD
@@ -38493,8 +38582,8 @@ company_id			Organization
 				COLUMBIA MD 21046
 				UNITED STATES
 
-00-60-4B   (hex)		BIODATA GmbH
-00604B     (base 16)		BIODATA GmbH
+00-60-4B   (hex)		Safe-com GmbH & Co. KG
+00604B     (base 16)		Safe-com GmbH & Co. KG
 				Burg Lichtenfels
 				35104 Lichtenfels  
 				GERMANY
@@ -45887,9 +45976,9 @@ company_id			Organization
 
 00-CB-BD   (hex)		Cambridge Broadband Ltd.
 00CBBD     (base 16)		Cambridge Broadband Ltd.
-				Edinburgh House,
-				Cowley Road, Cambridge,
-				CB4 0DS
+				Selwyn House, Cambridge Business Park
+				Cowley Road,
+				Cambridge,  CB4 0WZ
 				UNITED KINGDOM
 
 00-CF-1C   (hex)		COMMUNICATION MACHINERY CORP.
