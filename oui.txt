@@ -29860,7 +29860,7 @@ company_id			Organization
 00-12-B4   (hex)		Work GmbH
 0012B4     (base 16)		Work GmbH
 				Raiffeisenstrasse 12
-				Holzkirchen Bavaria 83607
+				Holzkirchen  83607
 				GERMANY
 
 00-12-B5   (hex)		Vialta, Inc.
@@ -30271,6 +30271,12 @@ company_id			Organization
 				PO Box 76204
 				Manukau City  1702
 				NEW ZEALAND
+
+00-12-F6   (hex)		MDK CO.,LTD.
+0012F6     (base 16)		MDK CO.,LTD.
+				2-6-27 Ibarame
+				Kashiwazaki City Niigata 9451341
+				JAPAN
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
