@@ -13237,10 +13237,10 @@ company_id			Organization
 				Boulder CO 80301
 				UNITED STATES
 
-00-08-27   (hex)		Pirelli Cables & Systems
-000827     (base 16)		Pirelli Cables & Systems
-				V.le Sarca, 22
-				20126 Milano
+00-08-27   (hex)		Pirelli Broadband Solutions
+000827     (base 16)		Pirelli Broadband Solutions
+				Viale Sarca 222
+				Milano 20126
 				ITALY
 
 00-08-28   (hex)		Koei Engineering Ltd.
@@ -26900,12 +26900,9 @@ company_id			Organization
 				SANTA BARBARA CA 93117
 				UNITED STATES
 
-00-10-DB   (hex)		NetScreen Technologies, Inc.
-0010DB     (base 16)		NetScreen Technologies, Inc.
-				4699 OLD IRONSIDES DRIVE-#300
-				SANTA CLARA CA 95054
-				UNITED STATES
-
+00-10-DB   (hex)		PRIVATE
+0010DB     (base 16)		 
+				 
 00-10-DC   (hex)		MICRO-STAR INTERNATIONAL CO., LTD.
 0010DC     (base 16)		MICRO-STAR INTERNATIONAL CO., LTD.
 				NO. 69, LI-DE ST., JUNG-HE CITY
@@ -28834,9 +28831,10 @@ company_id			Organization
 
 00-12-10   (hex)		WideRay Corp
 001210     (base 16)		WideRay Corp
-				12519 24A Ave
-				Richmond British Columbia V6X-2W8
-				CANADA
+				25 Kearny Street
+				6th Floor
+				San Francisco CA 94108
+				UNITED STATES
 
 00-12-11   (hex)		Protechna Herbst GmbH & Co. KG
 001211     (base 16)		Protechna Herbst GmbH & Co. KG
@@ -31725,6 +31723,25 @@ company_id			Organization
 				Taipei Taiwan 100
 				TAIWAN, REPUBLIC OF CHINA
 
+00-13-DD   (hex)		Abbott Diagnostics
+0013DD     (base 16)		Abbott Diagnostics
+				5440 Patrick Henry Drive
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-13-DE   (hex)		Adapt4
+0013DE     (base 16)		Adapt4
+				609 N John Rodes Blvd.
+				Melbourne FL 32934
+				UNITED STATES
+
+00-13-DF   (hex)		Ryvor Corp.
+0013DF     (base 16)		Ryvor Corp.
+				15145 Red Hill Ave.
+				Suite B
+				Tustin CA 92780
+				UNITED STATES
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -34486,11 +34503,11 @@ company_id			Organization
 				SWITZERLAND
 				SWITZERLAND
 
-00-30-C4   (hex)		Niigata Canotec Co., Inc.
-0030C4     (base 16)		Niigata Canotec Co., Inc.
+00-30-C4   (hex)		Canon Imaging System Technologies, Inc.
+0030C4     (base 16)		Canon Imaging System Technologies, Inc.
 				Niigata Ekinan Center Bldg.
-				1-24 Yoneyama, Niigata City
-				Niigata Prefecture 950-0916  
+				1-24 Yoneyama, Niigata-shi
+				Niigata  950-0916
 				JAPAN
 
 00-30-C5   (hex)		CADENCE DESIGN SYSTEMS
@@ -44947,7 +44964,7 @@ company_id			Organization
 00C07A     (base 16)		PRIVA B.V.
 				P.O. BOX 18
 				2678  ZG DE LIER (Z-H)
-				THE NETHERLANDS
+				NETHERLANDS
 
 00-C0-7B   (hex)		ASCEND COMMUNICATIONS, INC.
 00C07B     (base 16)		ASCEND COMMUNICATIONS, INC.
