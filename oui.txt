@@ -4181,7 +4181,6 @@ company_id			Organization
 				Bahnhofstrasse
 				CH-5300 Turgi
 				SWITZERLAND
-				SWITZERLAND
 
 00-02-A4   (hex)		AddPac Technology Co., Ltd.
 0002A4     (base 16)		AddPac Technology Co., Ltd.
@@ -29801,6 +29800,62 @@ company_id			Organization
 				Van Nuys, CA 91405
 				UNITED STATES
 
+00-12-AB   (hex)		WiLife, Inc.
+0012AB     (base 16)		WiLife, Inc.
+				132 E. 13065 S., Suite 150
+				Draper UT 84020
+				UNITED STATES
+
+00-12-AC   (hex)		ONTIMETEK INC.
+0012AC     (base 16)		ONTIMETEK INC.
+				9Fl.,Owner's Tower
+				16-5, Sunae-Dong, Bundang-Gu
+				Sungnam-Si Kyunggi-Do 463-825
+				KOREA, REPUBLIC OF
+
+00-12-AD   (hex)		IDS GmbH
+0012AD     (base 16)		IDS GmbH
+				Nobelstr, 18
+				Ettlingen Baden-Württemberg 76275
+				GERMANY
+
+00-12-AE   (hex)		HLS HARD-LINE Solutions Inc.
+0012AE     (base 16)		HLS HARD-LINE Solutions Inc.
+				53 Main Street
+				Dowling Ontario P0M 1R0
+				CANADA
+
+00-12-AF   (hex)		ELPRO Technologies
+0012AF     (base 16)		ELPRO Technologies
+				9 / 12 Billabong St.
+				Stafford Queensland 4053
+				AUSTRALIA
+
+00-12-B0   (hex)		Efore Oyj   (Plc)
+0012B0     (base 16)		Efore Oyj   (Plc)
+				P.O.Box 260
+				(Linnoitustie 4 A)
+				ESPOO  FI - 02601 E
+				FINLAND
+
+00-12-B1   (hex)		Dai Nippon Printing Co., Ltd
+0012B1     (base 16)		Dai Nippon Printing Co., Ltd
+				2-8-21,Akabane-minami
+				Kita-ku Tokyo 115-0044
+				JAPAN
+
+00-12-B2   (hex)		AVOLITES LTD.
+0012B2     (base 16)		AVOLITES LTD.
+				184 PARK AVENUE
+				LONDON  NW10 7XL
+				UNITED KINGDOM
+
+00-12-B3   (hex)		Advance Wireless Technology Corp.
+0012B3     (base 16)		Advance Wireless Technology Corp.
+				12F No. 27-6, Sec. 2, Chung Cheng East Road
+				Tamshui  251
+				TAIWAN, REPUBLIC OF CHINA
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -31788,11 +31843,10 @@ company_id			Organization
 				SOUTH AFRICA
 				SOUTH AFRICA
 
-00-30-4A   (hex)		FRAUNHOFER INSTITUTE IMS
-00304A     (base 16)		FRAUNHOFER INSTITUTE IMS
-				GRENZSTRASSE 28
-				01109 DRESDEN
-				GERMANY
+00-30-4A   (hex)		Fraunhofer IPMS
+00304A     (base 16)		Fraunhofer IPMS
+				Grenzstrasse 28
+				01109 Dresden
 				GERMANY
 
 00-30-4B   (hex)		ORBACOM SYSTEMS, INC.
@@ -40752,8 +40806,9 @@ company_id			Organization
 00-A0-21   (hex)		GENERAL DYNAMICS-
 00A021     (base 16)		GENERAL DYNAMICS-
 				COMMUNICATION SYSTEMS
-				77 "A" STREET- BLDG. #8
+				77
 				NEEDHAM HEIGHTS MA 02494-2892
+				UNITED STATES
 
 00-A0-22   (hex)		CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING
 00A022     (base 16)		CENTRE FOR DEVELOPMENT OF ADVANCED COMPUTING
