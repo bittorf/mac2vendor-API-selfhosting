@@ -2743,11 +2743,10 @@ company_id			Organization
 				Menlo Park CA 94025
 				UNITED STATES
 
-00-01-CB   (hex)		NetGame, Ltd.
-0001CB     (base 16)		NetGame, Ltd.
-				16 Hamelacha Street
-				Rosh-Haain ISRAEL
-				48091
+00-01-CB   (hex)		EVR
+0001CB     (base 16)		EVR
+				12 Raul Wallenberg St.
+				Tel Aviv  69719
 				ISRAEL
 
 00-01-CC   (hex)		Japan Total Design Communication Co., Ltd.
@@ -20230,9 +20229,13 @@ company_id			Organization
 				Graz AUSTRIA A-8043
 				AUSTRIA
 
-00-0C-A5   (hex)		PRIVATE
-000CA5     (base 16)		 
-				 
+00-0C-A5   (hex)		Naman NZ LTd
+000CA5     (base 16)		Naman NZ LTd
+				13/17 Kawana St
+				Northcote
+				Auckland  
+				NEW ZEALAND
+
 00-0C-A6   (hex)		Mintera Corporation
 000CA6     (base 16)		Mintera Corporation
 				847 Rogers Street
@@ -22123,9 +22126,13 @@ company_id			Organization
 				TAIPEI COUNTY  241
 				TAIWAN, REPUBLIC OF CHINA
 
-00-0D-D6   (hex)		PRIVATE
-000DD6     (base 16)		 
-				 
+00-0D-D6   (hex)		ITI    LTD
+000DD6     (base 16)		ITI    LTD
+				DOORAVANINAGAR, R&D
+				COMPLEX
+				BANGALORE KARNATAKA 80-560016
+				INDIA
+
 00-0D-D7   (hex)		Bright
 000DD7     (base 16)		Bright
 				1-12-44 Aobadai
@@ -28245,7 +28252,7 @@ company_id			Organization
 00-11-B4   (hex)		Westermo Teleindustri AB
 0011B4     (base 16)		Westermo Teleindustri AB
 				Stora Sundby
-				SE-640 40 St
+				SE-640 40
 				SWEDEN
 
 00-11-B5   (hex)		Shenzhen Powercom Co.,Ltd
@@ -28329,6 +28336,345 @@ company_id			Organization
 				VIALE REGIONE VENETO 26
 				PADOVA PD 35127
 				ITALY
+
+00-11-C2   (hex)		United Fiber Optic Communication
+0011C2     (base 16)		United Fiber Optic Communication
+				13-1,NO.700,Jungjeng RD,Junghe City
+				Junghe City Taipei 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-C3   (hex)		Transceiving System Technology Corporation
+0011C3     (base 16)		Transceiving System Technology Corporation
+				NO.85,Sec.2,Gongdaowu Rd.,
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-C4   (hex)		Terminales de Telecomunicacion Terrestre, S.L.
+0011C4     (base 16)		Terminales de Telecomunicacion Terrestre, S.L.
+				Poligono Europolis, Calle C 26
+				Las Rozas Madrid 28230
+				SPAIN
+
+00-11-C5   (hex)		TEN Technology
+0011C5     (base 16)		TEN Technology
+				860 Via de la Paz
+				Suite E-Loft A
+				Pacific Palisades CA 90272
+				UNITED STATES
+
+00-11-C6   (hex)		Seagate Technology LLC
+0011C6     (base 16)		Seagate Technology LLC
+				1280 Disc Drive
+				Shakopee MN 55379
+				UNITED STATES
+
+00-11-C7   (hex)		RAYMARINE Group Ltd.
+0011C7     (base 16)		RAYMARINE Group Ltd.
+				Robinson Way
+				PORTSMOUTH Hampshire PO3 5TD
+				UNITED KINGDOM
+
+00-11-C8   (hex)		Powercom Co., Ltd.
+0011C8     (base 16)		Powercom Co., Ltd.
+				8F, No. 246, Lien Chen Rd.
+				Chung Ho Taipei 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-C9   (hex)		MTT Corporation
+0011C9     (base 16)		MTT Corporation
+				2-7-12
+				Murotani
+				Nishi-ku Kobe 651-2241
+				JAPAN
+
+00-11-CA   (hex)		Long Range Systems, Inc.
+0011CA     (base 16)		Long Range Systems, Inc.
+				9855 Chartwell Dr.
+				Dallas Texas 75243
+				UNITED STATES
+
+00-11-CB   (hex)		Jacobsons RKH AB
+0011CB     (base 16)		Jacobsons RKH AB
+				Nedralid s 32
+				Motala SWEDEN 591 97
+				SWEDEN
+
+00-11-CC   (hex)		Guangzhou Jinpeng Group Co.,Ltd.
+0011CC     (base 16)		Guangzhou Jinpeng Group Co.,Ltd.
+				No.9 Shenzhou Road,Guangzhou Science City
+				Guangzhou Guangdong 510663
+				CHINA
+
+00-11-CD   (hex)		Axsun Technologies
+0011CD     (base 16)		Axsun Technologies
+				1 Fortune Drive
+				Billerica MA 02460
+				UNITED STATES
+
+00-11-CE   (hex)		Ubisense Limited
+0011CE     (base 16)		Ubisense Limited
+				1, Quayside
+				Bridge Street
+				Cambridge Cambridgeshire CB5 8AB
+				UNITED KINGDOM
+
+00-11-CF   (hex)		Thrane & Thrane A/S
+0011CF     (base 16)		Thrane & Thrane A/S
+				Lundtoftegaardsvej 93D
+				Lyngby København 2800
+				DENMARK
+
+00-11-D0   (hex)		Tandberg Data ASA
+0011D0     (base 16)		Tandberg Data ASA
+				Kjelsåsveien 161
+				Oslo  0411
+				NORWAY
+
+00-11-D1   (hex)		Soft Imaging System GmbH
+0011D1     (base 16)		Soft Imaging System GmbH
+				Johann-Krane-Weg 39
+				Muenster  48149
+				GERMANY
+
+00-11-D2   (hex)		Perception Digital Ltd
+0011D2     (base 16)		Perception Digital Ltd
+				Rm 1520 Annex HKUST
+				Clear Water Bay NT HK
+				HONG KONG
+
+00-11-D3   (hex)		NextGenTel Holding ASA
+0011D3     (base 16)		NextGenTel Holding ASA
+				Sandslimarka 31
+				Sandsli
+				Bergen Hordaland 5861
+				NORWAY
+
+00-11-D4   (hex)		NetEnrich, Inc
+0011D4     (base 16)		NetEnrich, Inc
+				890 Hillview Ct.
+				Suite 150
+				Milpitas CA 95035
+				UNITED STATES
+
+00-11-D5   (hex)		Hangzhou Sunyard System Engineering Co.,Ltd.
+0011D5     (base 16)		Hangzhou Sunyard System Engineering Co.,Ltd.
+				Sunyard Science & Technology Building Hi-Tech Software Park(Second Land Consolidation)
+				Hangzhou Hi-Tech Industrial Development Zone(Binjiang District)
+				Hangzhou Zhejiang 310053
+				CHINA
+
+00-11-D6   (hex)		HandEra, Inc.
+0011D6     (base 16)		HandEra, Inc.
+				2859 104th St.
+				Des Moines IA 50322
+				UNITED STATES
+
+00-11-D7   (hex)		eWerks Inc
+0011D7     (base 16)		eWerks Inc
+				411-2025 Guelph Line
+				Burlington Ontario L7P 4X4
+				CANADA
+
+00-11-D8   (hex)		ASUSTek Computer Inc.
+0011D8     (base 16)		ASUSTek Computer Inc.
+				No. 15, Li-Te Rd., Peitou
+				Taipei  112
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-D9   (hex)		TiVo
+0011D9     (base 16)		TiVo
+				2160 Gold Ave
+				Alviso CA 95002-2160
+				UNITED STATES
+
+00-11-DA   (hex)		Vivaas Technology Inc.
+0011DA     (base 16)		Vivaas Technology Inc.
+				15F, No. 10, Sec 1, Pei-Hsin Rd.,
+				Hsin-Tien city Taipei Hsien, 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-DB   (hex)		Land-Cellular Corporation
+0011DB     (base 16)		Land-Cellular Corporation
+				12054 Miramar Parkway
+				Miramar FL 33025
+				UNITED STATES
+
+00-11-DC   (hex)		Glunz & Jensen
+0011DC     (base 16)		Glunz & Jensen
+				Haslevvej 13
+				Ringsted  4100
+				DENMARK
+
+00-11-DD   (hex)		FROMUS TEC. Co., Ltd.
+0011DD     (base 16)		FROMUS TEC. Co., Ltd.
+				2F 896-8 Hogye2-dong Dongan-Gu
+				Anyang-City, Gyeonggi-do,
+				431-836
+				KOREA, REPUBLIC OF
+
+00-11-DE   (hex)		EURILOGIC
+0011DE     (base 16)		EURILOGIC
+				Centrale Parc Bât 7
+				Avenue sully prud'homme
+				Chatenay Malabry  92298
+				FRANCE
+
+00-11-DF   (hex)		Arecont Systems
+0011DF     (base 16)		Arecont Systems
+				177 N Church Ave suite 1010
+				Tucson Arizona 85701
+				UNITED STATES
+
+00-11-E0   (hex)		U-MEDIA Communications, Inc.
+0011E0     (base 16)		U-MEDIA Communications, Inc.
+				9F, No.1, Jin-Shan 7th St.
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-E1   (hex)		BEKO Electronics Co.
+0011E1     (base 16)		BEKO Electronics Co.
+				Beylikduzu Mevkii Buyukcekmece
+				Istanbul  34901
+				TURKEY
+
+00-11-E2   (hex)		Hua Jung Components Co., Ltd.
+0011E2     (base 16)		Hua Jung Components Co., Ltd.
+				5F, No.13, Lane 120, Sec.1, Nei Hu Road
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-E3   (hex)		Broadband Access Products
+0011E3     (base 16)		Broadband Access Products
+				Mail Stop INH 500
+				101 West 103rd Street
+				Indianapolis IN 46290
+				UNITED STATES
+
+00-11-E4   (hex)		Danelec Electronics A/S
+0011E4     (base 16)		Danelec Electronics A/S
+				Blokken 44
+				Birkeroed Copenhagen 3460
+				DENMARK
+
+00-11-E5   (hex)		KCodes Corporation
+0011E5     (base 16)		KCodes Corporation
+				B2-A, No.207-1, Sec.3 Bei-Hsin Road
+				Hsin-Tein Taipei 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-E6   (hex)		Scientific Atlanta
+0011E6     (base 16)		Scientific Atlanta
+				5030 Sugarloaf Parkway
+				Mail Stop 5.2.428
+				Lawrenceville Ga 30042
+				UNITED STATES
+
+00-11-E7   (hex)		WORLDSAT - Texas de France
+0011E7     (base 16)		WORLDSAT - Texas de France
+				220, rue Gustave Eiffel
+				cedex 3
+				Aix en Provence Bouches du Rhone 13854
+				FRANCE
+
+00-11-E8   (hex)		Tixi.Com
+0011E8     (base 16)		Tixi.Com
+				Karmeliterweg 114
+				Berlin  13465
+				GERMANY
+
+00-11-E9   (hex)		STARNEX CO., LTD.
+0011E9     (base 16)		STARNEX CO., LTD.
+				#1205, KICOX Venture Center, Guro-dong
+				Guro-gu, Seoul 152-050
+				KOREA, REPUBLIC OF
+
+00-11-EA   (hex)		IWICS Inc.
+0011EA     (base 16)		IWICS Inc.
+				19125 North Creek Parkway
+				Suite 201
+				Bothell WA 98011
+				UNITED STATES
+
+00-11-EB   (hex)		Innovative Integration
+0011EB     (base 16)		Innovative Integration
+				2655 Park Center Drive
+				Simi Valley CA 93065
+				UNITED STATES
+
+00-11-EC   (hex)		AVIX INC.
+0011EC     (base 16)		AVIX INC.
+				1-1, Fukuura, Kanazawa-ku
+				Yokohama-shi Kanagawa 236-0004
+				JAPAN
+
+00-11-ED   (hex)		802 Global
+0011ED     (base 16)		802 Global
+				Studio 11,Intec 2,Wade Road
+				Basingstoke,
+				Hampshire  RG24 BNE
+				UNITED KINGDOM
+
+00-11-EE   (hex)		Estari, Inc.
+0011EE     (base 16)		Estari, Inc.
+				1800 Paxton St
+				Harrisburg PA 17104
+				UNITED STATES
+
+00-11-EF   (hex)		Conitec Datensysteme GmbH
+0011EF     (base 16)		Conitec Datensysteme GmbH
+				Dieselstr. 11c
+				Dieburg Hessen 64807
+				GERMANY
+
+00-11-F0   (hex)		Wideful Limited
+0011F0     (base 16)		Wideful Limited
+				3B, Speedy Ind. Bldg., 114 How Ming Street
+				Kwun Tong
+				Hong Kong 852
+				HONG KONG
+
+00-11-F1   (hex)		QinetiQ Ltd
+0011F1     (base 16)		QinetiQ Ltd
+				Room E601
+				St. Andrew's Road
+				Malvern Worcestershire WR14 3PS
+				UNITED KINGDOM
+
+00-11-F2   (hex)		Institute of Network Technologies
+0011F2     (base 16)		Institute of Network Technologies
+				17-th Line Vasilevsky Ostrov, 54-1
+				St.Petersburg  199178
+				RUSSIAN FEDERATION
+
+00-11-F3   (hex)		Gavitec AG- mobile digit
+0011F3     (base 16)		Gavitec AG- mobile digit
+				Jens-Otto-Krag-Str. 11
+				Würselen Nordrhein-Westfalen 52146
+				GERMANY
+
+00-11-F4   (hex)		woori-net
+0011F4     (base 16)		woori-net
+				#508, Hankook Moolyu, 853-1 Dongchun-Dong
+				Yongin-Si Kyungki-Do 449-843
+				KOREA, REPUBLIC OF
+
+00-11-F5   (hex)		ASKEY COMPUTER CORP.
+0011F5     (base 16)		ASKEY COMPUTER CORP.
+				10F, NO.119, CHIENKANG  RD.,
+				CHUNG-HO, TAIPEI  235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-F6   (hex)		Asia Pacific Microsystems , Inc.
+0011F6     (base 16)		Asia Pacific Microsystems , Inc.
+				No.2,R&D Road 6 ,Science-Based Industrial Park,
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-11-F7   (hex)		Shenzhen Forward Industry Co., Ltd
+0011F7     (base 16)		Shenzhen Forward Industry Co., Ltd
+				4b1 F5.8, Tian An Cyber Park, Chengongmiao,
+				Shenzhen Guangdong 518040
+				CHINA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -39084,10 +39430,10 @@ company_id			Organization
 				MOUNTAIN VIEW CA 94043
 				UNITED STATES
 
-00-A0-01   (hex)		WATKINS-JOHNSON COMPANY
-00A001     (base 16)		WATKINS-JOHNSON COMPANY
-				700 QUINCE ORCHARD RD.
-				GAITHERSBURG MD 20878-1794
+00-A0-01   (hex)		DRS Signal Solutions
+00A001     (base 16)		DRS Signal Solutions
+				700 Quince Orchard Road
+				Gaithersburg MD 20878-1794
 				UNITED STATES
 
 00-A0-02   (hex)		LEEDS & NORTHRUP AUSTRALIA PTY LTD
@@ -39464,10 +39810,10 @@ company_id			Organization
 				20650 VALLEY GREEN DRIVE
 				CUPERTINO CA 95014
 
-00-A0-41   (hex)		LEYBOLD-INFICON
-00A041     (base 16)		LEYBOLD-INFICON
-				2 TECHNOLOGY PLACE
-				EAST SYRACUSE NY 13057
+00-A0-41   (hex)		INFICON
+00A041     (base 16)		INFICON
+				2 Technology Place
+				E. Syracuse NY 13057
 				UNITED STATES
 
 00-A0-42   (hex)		SPUR PRODUCTS CORP.
