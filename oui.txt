@@ -4231,9 +4231,8 @@ company_id			Organization
 
 00-02-AB   (hex)		CTC Union Technologies Co., Ltd.
 0002AB     (base 16)		CTC Union Technologies Co., Ltd.
-				6F-3, Lane 360
-				Neihu Road, Section 1 Neihu, Taipei,
-				Taiwan
+				8F No. 60 Zhouzi St.
+				Neihu Taipei 
 				TAIWAN, REPUBLIC OF CHINA
 
 00-02-AC   (hex)		3PAR data
@@ -14527,9 +14526,12 @@ company_id			Organization
 				San Jose CA 95134
 				UNITED STATES
 
-00-09-13   (hex)		PRIVATE
-000913     (base 16)		 
-				 
+00-09-13   (hex)		SystemK Corporation
+000913     (base 16)		SystemK Corporation
+				238-9 Higashi 1, Kita 15, Higashi-ku
+				Sapporo Hokkaido 065-0015
+				JAPAN
+
 00-09-14   (hex)		COMPUTROLS INC.
 000914     (base 16)		COMPUTROLS INC.
 				826 LAFAYETTE ST.
@@ -19797,9 +19799,12 @@ company_id			Organization
 				Shenzhen Guangdong 518109
 				CHINA
 
-00-0C-5E   (hex)		PRIVATE
-000C5E     (base 16)		 
-				 
+00-0C-5E   (hex)		Calypso Medical
+000C5E     (base 16)		Calypso Medical
+				2101 Fourth Avenue, Suite 1550
+				Seattle WA 98121
+				UNITED STATES
+
 00-0C-5F   (hex)		Avtec, Inc.
 000C5F     (base 16)		Avtec, Inc.
 				4335 Augusta Hwy
@@ -32527,6 +32532,93 @@ company_id			Organization
 				Oslo NO-0661
 				NORWAY
 
+00-14-58   (hex)		HS Automatic ApS
+001458     (base 16)		HS Automatic ApS
+				Bjerringbrovej 70
+				Rodovre  2610
+				DENMARK
+
+00-14-59   (hex)		Moram Co., Ltd.
+001459     (base 16)		Moram Co., Ltd.
+				3F, Manwol Bldg., 1022-4
+				Youngtong-dong, Youngtong-gu
+				Suwon-shi Gyounggi-do 443-813
+				KOREA, REPUBLIC OF
+
+00-14-5A   (hex)		Elektrobit AG
+00145A     (base 16)		Elektrobit AG
+				Rosswiesstrasse 29
+				Bubikon ZH CH-8608
+				SWITZERLAND
+
+00-14-5B   (hex)		SeekerNet Inc.
+00145B     (base 16)		SeekerNet Inc.
+				300 Satellite Blvd.
+				Suwanee Georgia 30024
+				UNITED STATES
+
+00-14-5C   (hex)		Intronics B.V.
+00145C     (base 16)		Intronics B.V.
+				Hermesweg 22
+				Barneveld Gelderland 3771 ND
+				NETHERLANDS
+
+00-14-5D   (hex)		WJ Communications, Inc.
+00145D     (base 16)		WJ Communications, Inc.
+				401 River Oaks Parkway
+				San Jose CA 95134
+				UNITED STATES
+
+00-14-5E   (hex)		IBM
+00145E     (base 16)		IBM
+				3039 Cornwallis Rd
+				BLD 660-2F202
+				Raleigh NC 27709
+				UNITED STATES
+
+00-14-5F   (hex)		ADITEC CO. LTD
+00145F     (base 16)		ADITEC CO. LTD
+				4F Hyowon B/D, 99-5,
+				Karak-dong,Songpa-gu
+				Seoul 138-805
+				KOREA, REPUBLIC OF
+
+00-14-60   (hex)		Kyocera Wireless Corp.
+001460     (base 16)		Kyocera Wireless Corp.
+				10300 Campus Point Drive
+				San Diego CA 92121
+				UNITED STATES
+
+00-14-61   (hex)		CORONA CORPORATION
+001461     (base 16)		CORONA CORPORATION
+				7-7, HIGASHI-SHINBO
+				SANJO-SHI NIIGATA 955-8510
+				JAPAN
+
+00-14-62   (hex)		Digiwell Technology, inc
+001462     (base 16)		Digiwell Technology, inc
+				4F, No.1, Prosperity 1st Road
+				Hsinchu Science Park 300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-14-63   (hex)		IDCS N.V.
+001463     (base 16)		IDCS N.V.
+				Hellebeemden 9
+				Hasselt Limburg 3500
+				BELGIUM
+
+00-14-64   (hex)		Cryptosoft
+001464     (base 16)		Cryptosoft
+				Lermontova str, 3
+				Penza region 440026
+				RUSSIAN FEDERATION
+
+00-14-65   (hex)		Novo Nordisk A/S
+001465     (base 16)		Novo Nordisk A/S
+				Novo Alle
+				Bagsvaerd  2880
+				DENMARK
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -41995,10 +42087,10 @@ company_id			Organization
 				ESSEX C012 4LP 
 				UNITED KINGDOM
 
-00-90-33   (hex)		INNOVAPHONE GmbH
-009033     (base 16)		INNOVAPHONE GmbH
-				CARL-ORFF STR. 14
-				D-71069 SINDELFINGEN  
+00-90-33   (hex)		INNOVAPHONE AG
+009033     (base 16)		INNOVAPHONE AG
+				Boeblinger Str. 76
+				SINDELFINGEN  D71065
 				GERMANY
 
 00-90-34   (hex)		IMAGIC, INC.
