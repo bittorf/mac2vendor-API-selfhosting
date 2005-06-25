@@ -570,10 +570,11 @@ company_id			Organization
 				NO. 25 KOWA BLDG 8-7 SANBANCHO CHIYODA-K
 				JAPAN
 
-00-00-65   (hex)		NETWORK ASSOCIATES, INC.
-000065     (base 16)		NETWORK ASSOCIATES, INC.
-				3965 FREEDOM CIRCLE
-				SANTA CLARA CA 95054
+00-00-65   (hex)		Network General Corporation
+000065     (base 16)		Network General Corporation
+				178 E Tsaman Dr
+				San Jose CA 95134
+				UNITED STATES
 
 00-00-66   (hex)		TALARIS SYSTEMS, INC.
 000066     (base 16)		TALARIS SYSTEMS, INC.
@@ -6549,7 +6550,6 @@ company_id			Organization
 00040E     (base 16)		AVM GmbH
 				Alt-Moabit 95
 				10559 Berlin
-				GERMANY
 				GERMANY
 
 00-04-0F   (hex)		Asus Network Technologies, Inc.
@@ -33579,6 +33579,132 @@ company_id			Organization
 				1-7157 Honeyman Street
 				Delta BC V4G 1E2
 				CANADA
+
+00-14-FC   (hex)		Extandon, Inc.
+0014FC     (base 16)		Extandon, Inc.
+				39350 Civic Center Drive Ste. 160
+				Fremont CA 94538
+				UNITED STATES
+
+00-14-FD   (hex)		Thecus Technology Corp.
+0014FD     (base 16)		Thecus Technology Corp.
+				15F.,No. 79,Sec. 1,Sintai 5th RD.,
+				Sijhih City Taipei County 221
+				TAIWAN, REPUBLIC OF CHINA
+
+00-14-FE   (hex)		Artech Electronics
+0014FE     (base 16)		Artech Electronics
+				#301, Yangjae Bldg., 276-2
+				Yangjae-Dong, Seocho-Ku
+				Seoul  137-895
+				KOREA, REPUBLIC OF
+
+00-14-FF   (hex)		Precise Automation, LLC
+0014FF     (base 16)		Precise Automation, LLC
+				1402 Alexandra Blvd
+				Crystal Lake IL 60014
+				UNITED STATES
+
+00-15-00   (hex)		Intel Corporate
+001500     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim Hi-Tech Park
+				Kulim Kedah 09000
+				MALAYSIA
+
+00-15-01   (hex)		LexBox
+001501     (base 16)		LexBox
+				3, avenue Didier Daurat
+				TOULOUSE  31400
+				FRANCE
+
+00-15-02   (hex)		BETA tech
+001502     (base 16)		BETA tech
+				15 rue d'apollo
+				L'UNION  31240
+				FRANCE
+
+00-15-03   (hex)		PROFIcomms s.r.o.
+001503     (base 16)		PROFIcomms s.r.o.
+				Turgenevova 5
+				Brno EU/Europe 618 00
+				CZECH REPUBLIC
+
+00-15-04   (hex)		GAME PLUS CO., LTD.
+001504     (base 16)		GAME PLUS CO., LTD.
+				164-57, Yeonghwa-dong, Jangan-gu
+				Suwon Gyeonggi-do 440-818
+				KOREA, REPUBLIC OF
+
+00-15-05   (hex)		Actiontec Electronics, Inc
+001505     (base 16)		Actiontec Electronics, Inc
+				760 North Mary Ave
+				Sunnyvale CA 94086
+				UNITED STATES
+
+00-15-06   (hex)		BeamExpress, Inc
+001506     (base 16)		BeamExpress, Inc
+				910 E. California St.
+				Sunnyvale CA 94085
+				UNITED STATES
+
+00-15-07   (hex)		Renaissance Learning Inc
+001507     (base 16)		Renaissance Learning Inc
+				2911 Peach Street
+				PO Box 8036
+				Wisconsin Rapids Wisconsin 54494
+				UNITED STATES
+
+00-15-08   (hex)		Global Target Enterprise Inc
+001508     (base 16)		Global Target Enterprise Inc
+				5F, No. 186, Sec. 2, Chung-Hsing Rd.,
+				Hsin Tien, Taipei county 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-15-09   (hex)		Plus Technology Co., Ltd
+001509     (base 16)		Plus Technology Co., Ltd
+				Office #205,  Gayang Techno-town,
+				Gayang 3- dong, Gangseo-ku
+				Seoul 157-810
+				KOREA, REPUBLIC OF
+
+00-15-0A   (hex)		Sonoa Systems, Inc
+00150A     (base 16)		Sonoa Systems, Inc
+				3900 Freedom Circle
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-15-0B   (hex)		SAGE INFOTECH LED.
+00150B     (base 16)		SAGE INFOTECH LED.
+				3F, No30, INDUSTRY E. 9TH RD.,SCIENCE-BASED
+				INDUSTRIAL PARK
+				HSIN-CHU TAIWAN 300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-15-0C   (hex)		AVM GmbH
+00150C     (base 16)		AVM GmbH
+				Alt-Moabit 95
+				Berlin  10559
+				GERMANY
+
+00-15-0D   (hex)		Hoana Medical, Inc.
+00150D     (base 16)		Hoana Medical, Inc.
+				1001 Bishop Street
+				ASB Tower 2828
+				Honolulu HI 96813
+				UNITED STATES
+
+00-15-0E   (hex)		OPENBRAIN TECHNOLOGIES CO., LTD.
+00150E     (base 16)		OPENBRAIN TECHNOLOGIES CO., LTD.
+				#804,ANYANG K-CENTER,1591-9 , BURIM-DONG,DONGAN-GU,
+				ANYANG KYUNGGI-DO 431-815
+				KOREA, REPUBLIC OF
+
+00-15-0F   (hex)		mingjong
+00150F     (base 16)		mingjong
+				8F,NO.1,LANE 16,SZE CHUAN ROAD,SEC.2,PANCHIAO CITY.
+				TAIPEI  220
+				TAIWAN, REPUBLIC OF CHINA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
