@@ -15042,12 +15042,9 @@ company_id			Organization
 				Madison WI 53713
 				UNITED STATES
 
-00-09-65   (hex)		HyunJu Computer Co., Ltd.
-000965     (base 16)		HyunJu Computer Co., Ltd.
-				222-22, Hyunju B/D, Guro 3 Dong, Gurogu
-				Seoul  152-848
-				KOREA, REPUBLIC OF
-
+00-09-65   (hex)		PRIVATE
+000965     (base 16)		 
+				 
 00-09-66   (hex)		Thales Navigation
 000966     (base 16)		Thales Navigation
 				471 El Camino Real
@@ -28076,10 +28073,11 @@ company_id			Organization
 				Taipei  100
 				TAIWAN, REPUBLIC OF CHINA
 
-00-11-95   (hex)		Alpha Networks Inc.
-001195     (base 16)		Alpha Networks Inc.
-				No.8 Li-shing 7th Rd., Science-based Industrial Park
-				Hsinchu  300
+00-11-95   (hex)		D-Link Corporation
+001195     (base 16)		D-Link Corporation
+				2F No. 233-2, Pao-Chiao Road
+				Hsin-Tien
+				Taipei Taiwan 
 				TAIWAN, REPUBLIC OF CHINA
 
 00-11-96   (hex)		Actuality Systems, Inc.
@@ -33674,8 +33672,8 @@ company_id			Organization
 				Santa Clara CA 95054
 				UNITED STATES
 
-00-15-0B   (hex)		SAGE INFOTECH LED.
-00150B     (base 16)		SAGE INFOTECH LED.
+00-15-0B   (hex)		SAGE INFOTECH LTD.
+00150B     (base 16)		SAGE INFOTECH LTD.
 				3F, No30, INDUSTRY E. 9TH RD.,SCIENCE-BASED
 				INDUSTRIAL PARK
 				HSIN-CHU TAIWAN 300
@@ -33705,6 +33703,30 @@ company_id			Organization
 				8F,NO.1,LANE 16,SZE CHUAN ROAD,SEC.2,PANCHIAO CITY.
 				TAIPEI  220
 				TAIWAN, REPUBLIC OF CHINA
+
+00-15-10   (hex)		Techsphere Co., Ltd
+001510     (base 16)		Techsphere Co., Ltd
+				4F, Wonil Bldg., 980-54, Bangbae-dong, SeoCho-gu
+				Seoul 137-060
+				KOREA, REPUBLIC OF
+
+00-15-11   (hex)		Data Center Systems
+001511     (base 16)		Data Center Systems
+				14802 Venture Drive
+				Dallas TX 75234
+				UNITED STATES
+
+00-15-12   (hex)		Zurich University of Applied Sciences
+001512     (base 16)		Zurich University of Applied Sciences
+				Technikumstrasse 9
+				Winterthur ZH CH-8401
+				SWITZERLAND
+
+00-15-13   (hex)		EFS sas
+001513     (base 16)		EFS sas
+				BP 34
+				MILLERY  F-69390
+				FRANCE
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
