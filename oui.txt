@@ -7537,11 +7537,10 @@ company_id			Organization
 				Clovis CA 93612
 				UNITED STATES
 
-00-04-7E   (hex)		NKF Electronics
-00047E     (base 16)		NKF Electronics
-				PO Box 2600
-				2600 MC Delft
-				HOLLAND
+00-04-7E   (hex)		Optelecom=NKF
+00047E     (base 16)		Optelecom=NKF
+				Zuidelijk Halfrond 11
+				2801 DD Gouda
 				NETHERLANDS
 
 00-04-7F   (hex)		Chr. Mayr GmbH & Co. KG
@@ -10749,10 +10748,10 @@ company_id			Organization
 				Framingham MA 01701
 				UNITED STATES
 
-00-06-73   (hex)		Optelecom, Inc.
-000673     (base 16)		Optelecom, Inc.
-				9300 Gaither Road
-				Gaithersburg MD 20877
+00-06-73   (hex)		Optelecom-nkf
+000673     (base 16)		Optelecom-nkf
+				12920 Cloverleaf Center Drive
+				Germantown MD 20874
 				UNITED STATES
 
 00-06-74   (hex)		Spectrum Control, Inc.
@@ -14135,10 +14134,10 @@ company_id			Organization
 				Tokyo  102-0093
 				JAPAN
 
-00-08-AE   (hex)		Packetfront
-0008AE     (base 16)		Packetfront
-				Hammarbyfabrinsvag 23
-				1233 Stockholm
+00-08-AE   (hex)		PacketFront Sweden AB
+0008AE     (base 16)		PacketFront Sweden AB
+				Isafjordsgatan 35
+				16440 Kista
 				SWEDEN
 
 00-08-AF   (hex)		Novatec Corporation
@@ -36048,6 +36047,50 @@ company_id			Organization
 				KAMITOBA, MINAMI-KU
 				KYOTO  601-8501
 				JAPAN
+
+00-16-57   (hex)		Aegate Ltd
+001657     (base 16)		Aegate Ltd
+				Technology Centre
+				Melbourn Hertfordshire SG8 6DP
+				UNITED KINGDOM
+
+00-16-58   (hex)		Fusiontech Technologies Inc.
+001658     (base 16)		Fusiontech Technologies Inc.
+				6F, No.78, Cheng Kung Rd., Sec. 1,
+				Nan Kang
+				Taipei  115
+				TAIWAN, REPUBLIC OF CHINA
+
+00-16-59   (hex)		Z.M.P. RADWAG
+001659     (base 16)		Z.M.P. RADWAG
+				Bracka 28 street
+				RADOM Mazowieckie 26-600
+				POLAND
+
+00-16-5A   (hex)		Harman Specialty Group
+00165A     (base 16)		Harman Specialty Group
+				3 Oak Park Drive
+				Bedford MA 01730
+				UNITED STATES
+
+00-16-5B   (hex)		Grip Audio
+00165B     (base 16)		Grip Audio
+				6345 W. Louise Drive
+				Glendale Arizona 85310-4243
+				UNITED STATES
+
+00-16-5C   (hex)		Trackflow Ltd
+00165C     (base 16)		Trackflow Ltd
+				167-169 Kensington High Street
+				London England W86SH
+				UNITED KINGDOM
+
+00-16-5D   (hex)		AirDefense, Inc.
+00165D     (base 16)		AirDefense, Inc.
+				4800 North Point Pkwy
+				Ste 100
+				Alpharetta GA 30022
+				UNITED STATES
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
