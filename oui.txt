@@ -1042,11 +1042,10 @@ company_id			Organization
 				MEDFORD NY 11763
 				UNITED STATES
 
-00-00-A0   (hex)		TOKYO SANYO ELECTRIC CO. LTD.
-0000A0     (base 16)		TOKYO SANYO ELECTRIC CO. LTD.
-				180 SAKATA OIZUMI-MACHI
-				ORA-GUN
-				GUNMA JAPAN 370-05
+00-00-A0   (hex)		SANYO Electric Co., Ltd.
+0000A0     (base 16)		SANYO Electric Co., Ltd.
+				5-5, Keihan-hondori 2-chome,
+				Moriguchi City Osaka 570-8677
 				JAPAN
 
 00-00-A1   (hex)		MARQUETTE ELECTRIC CO.
@@ -3577,10 +3576,10 @@ company_id			Organization
 				Seoul Korea 135-010
 				KOREA, REPUBLIC OF
 
-00-02-24   (hex)		Lantern Communications, Inc.
-000224     (base 16)		Lantern Communications, Inc.
-				1248 Reamwood Ave.
-				Sunnyvale CA 94089
+00-02-24   (hex)		C-COR
+000224     (base 16)		C-COR
+				15 Sterling Drive
+				Wallingford CT 06492
 				UNITED STATES
 
 00-02-25   (hex)		Certus Technology, Inc.
@@ -23415,9 +23414,12 @@ company_id			Organization
 				Fremont CA 94538
 				UNITED STATES
 
-00-0E-7A   (hex)		PRIVATE
-000E7A     (base 16)		 
-				 
+00-0E-7A   (hex)		GemWon Communications Co., Ltd.
+000E7A     (base 16)		GemWon Communications Co., Ltd.
+				3FL.,NO.32,Lane 135,Shianjeng 9th Rd.,Jubei City
+				Hsinchu  302
+				TAIWAN, REPUBLIC OF CHINA
+
 00-0E-7B   (hex)		Toshiba
 000E7B     (base 16)		Toshiba
 				2-9, Suehiro-Cho
@@ -36541,7 +36543,7 @@ company_id			Organization
 00-16-A3   (hex)		TEAM ARTECHE, S.A.
 0016A3     (base 16)		TEAM ARTECHE, S.A.
 				Derio Bidea, 28
-				Mungia Bizkaia 48980
+				Mungia Bizkaia 48100
 				SPAIN
 
 00-16-A4   (hex)		Ezurio Ltd
@@ -36734,6 +36736,105 @@ company_id			Organization
 0016C2     (base 16)		Avtec Systems Inc
 				14432 Albemarle Point Place
 				Chantilly Virginia 20151
+				UNITED STATES
+
+00-16-C3   (hex)		BA Systems Inc
+0016C3     (base 16)		BA Systems Inc
+				6895 Via Del Oro
+				San Jose CA 95119
+				UNITED STATES
+
+00-16-C4   (hex)		SiRF Technology, Inc.
+0016C4     (base 16)		SiRF Technology, Inc.
+				148 East Brokaw Rd.
+				San Jose CA 95112
+				UNITED STATES
+
+00-16-C5   (hex)		Shenzhen Xing Feng Industry Co.,Ltd
+0016C5     (base 16)		Shenzhen Xing Feng Industry Co.,Ltd
+				Floor 1 - 4, Block 25, Hongtian Jinyuan Industrial,
+				Hongtian Road Huangpu, Shajin, Baoan,
+				Shenzhen GuangDong 86
+				CHINA
+
+00-16-C6   (hex)		North Atlantic Industries
+0016C6     (base 16)		North Atlantic Industries
+				170 Wilbur Place
+				Bohemia NY 11716
+				UNITED STATES
+
+00-16-C7   (hex)		Cisco Systems
+0016C7     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				San Jose CA 95134
+				UNITED STATES
+
+00-16-C8   (hex)		Cisco Systems
+0016C8     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-16-C9   (hex)		NAT Seattle, Inc.
+0016C9     (base 16)		NAT Seattle, Inc.
+				22125 17th Ave SE
+				Bothell WA 98021
+				UNITED STATES
+
+00-16-CA   (hex)		Nortel
+0016CA     (base 16)		Nortel
+				8200 Dixie Road, Suite 100
+				Brampton Ontario L6T 5P6
+				CANADA
+
+00-16-CB   (hex)		Apple Computer
+0016CB     (base 16)		Apple Computer
+				1 Infinite Loop MS:35GPO
+				Cupertino CA 95014
+				UNITED STATES
+
+00-16-CC   (hex)		Xcute Mobile Corp.
+0016CC     (base 16)		Xcute Mobile Corp.
+				3F. No.25, Ally15, Lane 120, Sec.1, Neihu Rd.
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-16-CD   (hex)		HIJI HIGH-TECH CO., LTD.
+0016CD     (base 16)		HIJI HIGH-TECH CO., LTD.
+				Ohga 8133
+				Hiji
+				Hayami Oita 879-1504
+				JAPAN
+
+00-16-CE   (hex)		Hon Hai Precision Ind. Co., Ltd.
+0016CE     (base 16)		Hon Hai Precision Ind. Co., Ltd.
+				66, Chung Shan Rd. Tu-Cheng
+				Taipei Hsien  236
+				TAIWAN, REPUBLIC OF CHINA
+
+00-16-CF   (hex)		Hon Hai Precision Ind. Co., Ltd.
+0016CF     (base 16)		Hon Hai Precision Ind. Co., Ltd.
+				66, Chung Shan Rd. Tu-Cheng
+				Taipei Hsien  236
+				TAIWAN, REPUBLIC OF CHINA
+
+00-16-D0   (hex)		ATech elektronika d.o.o.
+0016D0     (base 16)		ATech elektronika d.o.o.
+				Bac pri Materiji 30
+				Materija SI 6242
+				SLOVENIA
+
+00-16-D1   (hex)		ZAT a.s.
+0016D1     (base 16)		ZAT a.s.
+				K Podlesi 541
+				Pribram VI  26180
+				CZECH REPUBLIC
+
+00-16-D2   (hex)		Caspian
+0016D2     (base 16)		Caspian
+				170 Baytech Drive
+				San Jose CA 95134
 				UNITED STATES
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
