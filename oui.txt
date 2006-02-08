@@ -37568,12 +37568,9 @@ company_id			Organization
 				Kawasaki Kanagawa 211-8588
 				JAPAN
 
-00-17-43   (hex)		Deck Srl
-001743     (base 16)		Deck Srl
-				Via Fabio Filzi 2
-				Milan  20124
-				ITALY
-
+00-17-43   (hex)		PRIVATE
+001743     (base 16)		 
+				 
 00-17-44   (hex)		Araneo Ltd.
 001744     (base 16)		Araneo Ltd.
 				103 Medinat Hayehudim
@@ -37641,6 +37638,13 @@ company_id			Organization
 				2-19-8, Sharyo, Higashi-ku
 				Fukuoka  812-0068
 				JAPAN
+
+00-17-4F   (hex)		iCatch Inc.
+00174F     (base 16)		iCatch Inc.
+				10F-2, No. 109, Sec. 6, Mincyuan E. Rd.,
+				Neihu District
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
