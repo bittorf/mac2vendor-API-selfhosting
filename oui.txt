@@ -2528,11 +2528,10 @@ company_id			Organization
 				198-8577 JAPAN
 				JAPAN
 
-00-01-86   (hex)		DISCH GmbH
-000186     (base 16)		DISCH GmbH
-				Friedensplatz 3
-				91207 Lauf
-				GERMANY
+00-01-86   (hex)		Uwe Disch
+000186     (base 16)		Uwe Disch
+				Eichenhainstrasse 14
+				91207 Lauf a.d. Pegnitz
 				GERMANY
 
 00-01-87   (hex)		i2SE GmbH
@@ -11914,10 +11913,11 @@ company_id			Organization
 				1130 Stockholm
 				SWEDEN
 
-00-07-2F   (hex)		Instransa, Inc.
-00072F     (base 16)		Instransa, Inc.
-				1393 Geneva Dr.
-				Sunnyvale CA 94089-1121
+00-07-2F   (hex)		Intransa, Inc.
+00072F     (base 16)		Intransa, Inc.
+				2870 Zanker Rd.
+				Suite 200
+				San Jose CA 95134
 				UNITED STATES
 
 00-07-30   (hex)		Hutchison OPTEL Telecom Technology Co., Ltd.
@@ -15566,9 +15566,9 @@ company_id			Organization
 
 00-09-90   (hex)		ACKSYS Communications & systems
 000990     (base 16)		ACKSYS Communications & systems
-				3/5, rue du stade
-				BP 4580
-				POISSY  78330
+				ZA du Val Joyeux
+				10 rue des Entrepreneurs
+				VILLEPREUX  F-78450
 				FRANCE
 
 00-09-91   (hex)		GE Fanuc Automation Manufacturing, Inc.
@@ -15844,10 +15844,11 @@ company_id			Organization
 				Minneapolis MN 55343
 				UNITED STATES
 
-00-09-BC   (hex)		Digital Safety Technologies Inc.
-0009BC     (base 16)		Digital Safety Technologies Inc.
-				6981 Eastgate Blvd.
-				Lebanon TN 37090
+00-09-BC   (hex)		Integrian, Inc.
+0009BC     (base 16)		Integrian, Inc.
+				511 Davis Dr.
+				Suite 300
+				Morrisville NC 27560
 				UNITED STATES
 
 00-09-BD   (hex)		Epygi Technologies, Ltd.
@@ -25287,8 +25288,8 @@ company_id			Organization
 				San Diego CA 92121
 				UNITED STATES
 
-00-0F-A0   (hex)		Lotte Canon Co., Ltd.
-000FA0     (base 16)		Lotte Canon Co., Ltd.
+00-0F-A0   (hex)		CANON KOREA BUSINESS SOLUTIONS INC.
+000FA0     (base 16)		CANON KOREA BUSINESS SOLUTIONS INC.
 				736 Wonsi-Dong
 				Ansan-si Kyunggi-do 425-090
 				KOREA, REPUBLIC OF
@@ -26823,8 +26824,8 @@ company_id			Organization
 				Calabasas Hills CA 91301
 				UNITED STATES
 
-00-10-95   (hex)		Thompson Inc.
-001095     (base 16)		Thompson Inc.
+00-10-95   (hex)		Thomson Inc.
+001095     (base 16)		Thomson Inc.
 				101 West 103rd Street
 				Indianapolis IN 46290-1102
 				UNITED STATES
@@ -28917,8 +28918,8 @@ company_id			Organization
 				Taipei  114
 				TAIWAN, REPUBLIC OF CHINA
 
-00-11-E3   (hex)		Broadband Access Products
-0011E3     (base 16)		Broadband Access Products
+00-11-E3   (hex)		Thomson, Inc.
+0011E3     (base 16)		Thomson, Inc.
 				Mail Stop INH 500
 				101 West 103rd Street
 				Indianapolis IN 46290
@@ -36537,9 +36538,10 @@ company_id			Organization
 
 00-16-98   (hex)		T&A Mobile Phones SAS
 001698     (base 16)		T&A Mobile Phones SAS
-				165, boulevard de Valmy
-				Colombes  92707
-				FRANCE
+				4/F, No.2966, Junke Rd.
+				Zhangjiang High-Teck Park
+				Pudong Shanghai 201203
+				CHINA
 
 00-16-99   (hex)		PRIVATE
 001699     (base 16)		 
@@ -38168,9 +38170,10 @@ company_id			Organization
 				Lisburn Co. Antrim BT28 2RB
 				UNITED KINGDOM
 
-00-17-9E   (hex)		Samsys Technologies Inc
-00179E     (base 16)		Samsys Technologies Inc
+00-17-9E   (hex)		Sirit Inc
+00179E     (base 16)		Sirit Inc
 				2525 Meridian Parkway
+				Suite 60
 				Durham NC 27713
 				UNITED STATES
 
@@ -38265,8 +38268,8 @@ company_id			Organization
 
 00-17-AD   (hex)		AceNet Corporation
 0017AD     (base 16)		AceNet Corporation
-				No.84-16, Sianjheng 13th Rd
-				Jhubei City, Hsinchu County  30268
+				7F-4, No.146, Wen-Shin Road
+				Gueishan TAOYUAN 
 				TAIWAN, REPUBLIC OF CHINA
 
 00-17-AE   (hex)		GAI-Tronics
@@ -38712,8 +38715,8 @@ company_id			Organization
 				Lowell MA 01854
 				UNITED STATES
 
-00-17-F4   (hex)		ZERON ALIIANCE
-0017F4     (base 16)		ZERON ALIIANCE
+00-17-F4   (hex)		ZERON ALLIANCE
+0017F4     (base 16)		ZERON ALLIANCE
 				 3F DOORI BUILD. 244-14 bunji, Poi-dong, Gangnam-gu
 				SEOUL  135-965
 				KOREA, REPUBLIC OF
@@ -38915,6 +38918,961 @@ company_id			Organization
 				Nya Vattentornet
 				Lund Skåne 22188
 				SWEDEN
+
+00-18-14   (hex)		Mitutoyo Corporation
+001814     (base 16)		Mitutoyo Corporation
+				20-1, Sakado 1-chome, Takatsu-ku,
+				Kawasaki-shi  213-8533
+				JAPAN
+
+00-18-15   (hex)		GZ Technologies, Inc.
+001815     (base 16)		GZ Technologies, Inc.
+				Room 1, 5F., No.94, Baojhong Rd.
+				Sindian City
+				Taipei  231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-16   (hex)		Ubixon Co., Ltd.
+001816     (base 16)		Ubixon Co., Ltd.
+				Cheongdong Building 2F
+				1344-29 Seocho dong Seocho ku
+				Seoul  137-070
+				KOREA, REPUBLIC OF
+
+00-18-17   (hex)		D. E. Shaw Research, LLC
+001817     (base 16)		D. E. Shaw Research, LLC
+				120 W. 45th St., 33rd Floor
+				New York NY 10036
+				UNITED STATES
+
+00-18-18   (hex)		Cisco Systems
+001818     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-18-19   (hex)		Cisco Systems
+001819     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-18-1A   (hex)		AVerMedia Technologies Inc.
+00181A     (base 16)		AVerMedia Technologies Inc.
+				7F, No. 137, Jian Yi Rd.,
+				Chung Ho City Taipei Hsien 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-1B   (hex)		TaiJin Metal Co., Ltd.
+00181B     (base 16)		TaiJin Metal Co., Ltd.
+				#95-9, Hangdong7-Ga, Joong-Gu
+				In Cheon  400-037
+				KOREA, REPUBLIC OF
+
+00-18-1C   (hex)		Exterity Limited
+00181C     (base 16)		Exterity Limited
+				Ridge Way, Hillend Industrial Estate
+				Dalgety Bay
+				Dunfermline Fife KY11 9JD
+				UNITED KINGDOM
+
+00-18-1D   (hex)		ASIA ELECTRONICS CO.,LTD
+00181D     (base 16)		ASIA ELECTRONICS CO.,LTD
+				620-3 DOCHEON-DONG
+				GWANGSAN-GU
+				GWANGJU  506-301
+				KOREA, REPUBLIC OF
+
+00-18-1E   (hex)		GDX Technologies Ltd.
+00181E     (base 16)		GDX Technologies Ltd.
+				61-63 Back Sneddon Street
+				Paisley Renfrewshire PA3 2DD
+				UNITED KINGDOM
+
+00-18-1F   (hex)		Palmmicro Communications
+00181F     (base 16)		Palmmicro Communications
+				Room 0611, Bldg.B Tsinghua Tongfang Technology Plaza
+				1 Wangzhuang Road
+				Beijing  100083
+				CHINA
+
+00-18-20   (hex)		w5networks
+001820     (base 16)		w5networks
+				48389 Fremont Blvd
+				Suite 106
+				Fremont CA 94538
+				UNITED STATES
+
+00-18-21   (hex)		SINDORICOH
+001821     (base 16)		SINDORICOH
+				277-22, 2ga, Sungsu-dong, Sungdong-gu,
+				Seoul  133-120
+				KOREA, REPUBLIC OF
+
+00-18-22   (hex)		CEC TELECOM CO.,LTD.
+001822     (base 16)		CEC TELECOM CO.,LTD.
+				10thFL.CEC Building,6 Zhongguancun South Street
+				Beijing  100086
+				CHINA
+
+00-18-23   (hex)		Delta Electronics, Inc.
+001823     (base 16)		Delta Electronics, Inc.
+				186 Ruey Kuang Road, Neihu,
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-24   (hex)		Kimaldi Electronics, S.L.
+001824     (base 16)		Kimaldi Electronics, S.L.
+				Ctra. de Rubí, 292 B
+				Pol. Ind. Can Guitard
+				Terrassa Barcelona 08228
+				SPAIN
+
+00-18-25   (hex)		Wavion LTD
+001825     (base 16)		Wavion LTD
+				6 Ha’yetsira Street
+				PO Box 580
+				Yoqne’am-Illit  20692
+				ISRAEL
+
+00-18-26   (hex)		Cale Access AB
+001826     (base 16)		Cale Access AB
+				Box 1307
+				Solna  SE-171 25
+				SWEDEN
+
+00-18-27   (hex)		NEC PHILIPS UNIFIED SOLUTIONS NEDERLAND BV
+001827     (base 16)		NEC PHILIPS UNIFIED SOLUTIONS NEDERLAND BV
+				ANTON PHILIPSWEG 1
+				HILVERSUM NH 1223KZ
+				NETHERLANDS
+
+00-18-28   (hex)		e2v technologies (UK) ltd.
+001828     (base 16)		e2v technologies (UK) ltd.
+				106 Waterhouse Lane
+				Chelmsford Essex CM1 2QU
+				UNITED KINGDOM
+
+00-18-29   (hex)		Gatsometer
+001829     (base 16)		Gatsometer
+				Claes Tillyweg 2
+				Haarlem Noord-Holland 2031 CW
+				NETHERLANDS
+
+00-18-2A   (hex)		Taiwan Video & Monitor
+00182A     (base 16)		Taiwan Video & Monitor
+				3F, 141 Jen Ai Rd Sec. 3
+				Taipei City  106
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-2B   (hex)		Softier
+00182B     (base 16)		Softier
+				Tidhar 3
+				Millenium bldg floor 11
+				Ra'anana none 43665
+				ISRAEL
+
+00-18-2C   (hex)		Ascend Networks, Inc.
+00182C     (base 16)		Ascend Networks, Inc.
+				No. 4 - 4, Lane 413, ChungChan Road,
+				BenQuao City Taipei 220
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-2D   (hex)		Artec Group OÜ
+00182D     (base 16)		Artec Group OÜ
+				Türi 10C
+				Tallinn Harjumaa 11313
+				ESTONIA
+
+00-18-2E   (hex)		Wireless Ventures USA
+00182E     (base 16)		Wireless Ventures USA
+				7900B Westpark Drive
+				Suite 200T
+				McLean VA 22102
+				UNITED STATES
+
+00-18-2F   (hex)		Texas Instruments
+00182F     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-30   (hex)		Texas Instruments
+001830     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-31   (hex)		Texas Instruments
+001831     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-32   (hex)		Texas Instruments
+001832     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-33   (hex)		Texas Instruments
+001833     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-34   (hex)		Texas Instruments
+001834     (base 16)		Texas Instruments
+				12500 TI Boulevard, MS 8723
+				Dallas TX 75243
+				UNITED STATES
+
+00-18-35   (hex)		ITC
+001835     (base 16)		ITC
+				2656 Patton Road
+				Roseville MN 55113
+				UNITED STATES
+
+00-18-36   (hex)		Reliance Electric Limited
+001836     (base 16)		Reliance Electric Limited
+				2-3-2 Fukuura, Kanazawa-ku
+				Yokohama Kanagawa 236-8641
+				JAPAN
+
+00-18-37   (hex)		Universal ABIT Co., Ltd.
+001837     (base 16)		Universal ABIT Co., Ltd.
+				No. 323 Yangguang St., Neihu
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-38   (hex)		PanAccess Communications,Inc.
+001838     (base 16)		PanAccess Communications,Inc.
+				Floor 8,Tower B,Global Trade Center,36 Beisanhuandonglu,Dongcheng District
+				Beijing 100013
+				CHINA
+
+00-18-39   (hex)		Cisco-Linksys LLC
+001839     (base 16)		Cisco-Linksys LLC
+				121 Theory
+				Irvine CA 92612
+				UNITED STATES
+
+00-18-3A   (hex)		Westell Technologies
+00183A     (base 16)		Westell Technologies
+				750 N. Commons Dr.
+				Aurora IL 60504
+				UNITED STATES
+
+00-18-3B   (hex)		CENITS Co., Ltd.
+00183B     (base 16)		CENITS Co., Ltd.
+				3F, Yangjae Bldg., 264-3
+				Yangjae-Dong, Seocho-Gu
+				Seoul  137-130
+				KOREA, REPUBLIC OF
+
+00-18-3C   (hex)		Encore Software Limited
+00183C     (base 16)		Encore Software Limited
+				6F Leo Complex
+				44 Residency Cross Road
+				Bangalore Karnataka 560025
+				INDIA
+
+00-18-3D   (hex)		Vertex Link Corporation
+00183D     (base 16)		Vertex Link Corporation
+				Meitetsu Fudosan Takebashi Bldg 6F
+				3-15 Kanda Nishikicho
+				Chiyoda-ku Tokyo 101-0054
+				JAPAN
+
+00-18-3E   (hex)		Digilent, Inc
+00183E     (base 16)		Digilent, Inc
+				215 E. Main St.
+				Suite D
+				Pullman WA 99163
+				UNITED STATES
+
+00-18-3F   (hex)		2Wire, Inc
+00183F     (base 16)		2Wire, Inc
+				1704 Automation Parkway
+				San Jose CA 95131
+				UNITED STATES
+
+00-18-40   (hex)		3 Phoenix, Inc.
+001840     (base 16)		3 Phoenix, Inc.
+				13135 Lee Jackson Hwy
+				Suite 330
+				Fairfax Virginia 22033
+				UNITED STATES
+
+00-18-41   (hex)		High Tech Computer Corp
+001841     (base 16)		High Tech Computer Corp
+				23 Hsin Hua Rd.
+				Taoyuan  330
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-42   (hex)		Nokia Danmark A/S
+001842     (base 16)		Nokia Danmark A/S
+				Frederikskaj
+				Copenhagen V  DK-1790 V
+				DENMARK
+
+00-18-43   (hex)		Dawevision Ltd
+001843     (base 16)		Dawevision Ltd
+				197 High Street
+				Cottenham Cambridge CB4 8RX
+				UNITED KINGDOM
+
+00-18-44   (hex)		Heads Up Technologies, Inc.
+001844     (base 16)		Heads Up Technologies, Inc.
+				2033 Chennault Drive, Suite 100
+				Carrollton Texas 75006-5119
+				UNITED STATES
+
+00-18-45   (hex)		NPL Pulsar Ltd.
+001845     (base 16)		NPL Pulsar Ltd.
+				Zaharova, 18a
+				Penza  440044
+				RUSSIAN FEDERATION
+
+00-18-46   (hex)		Crypto S.A.
+001846     (base 16)		Crypto S.A.
+				V. Ipirou 45
+				Marousi Athens 15125
+				GREECE
+
+00-18-47   (hex)		AceNet Technology Inc.
+001847     (base 16)		AceNet Technology Inc.
+				133 Vienna Dr.
+				Milpitas CA 95035
+				UNITED STATES
+
+00-18-48   (hex)		Vcom Inc.
+001848     (base 16)		Vcom Inc.
+				150 Cardinal Place
+				Saskatoon Sk S7L 6H7
+				CANADA
+
+00-18-49   (hex)		Pigeon Point Systems
+001849     (base 16)		Pigeon Point Systems
+				PO Box 66989
+				Scotts Valley CA 95067
+				UNITED STATES
+
+00-18-4A   (hex)		Catcher, Inc.
+00184A     (base 16)		Catcher, Inc.
+				5864 Owens Ave.
+				Suite 101
+				Carlsbad CA 92008
+				UNITED STATES
+
+00-18-4B   (hex)		Las Vegas Gaming, Inc.
+00184B     (base 16)		Las Vegas Gaming, Inc.
+				4000 West Ali Baba Lane, Suite D
+				Las Vegas Nevada 89118
+				UNITED STATES
+
+00-18-4C   (hex)		Bogen Communications
+00184C     (base 16)		Bogen Communications
+				50 Spring St.
+				Ramsey NJ 07446
+				UNITED STATES
+
+00-18-4D   (hex)		Netgear Inc.
+00184D     (base 16)		Netgear Inc.
+				4500 Great America Parkway
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-18-4E   (hex)		Lianhe Technologies, Inc.
+00184E     (base 16)		Lianhe Technologies, Inc.
+				3F, No. 219, Shinhu 2nd Road, Neihu
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-4F   (hex)		8 Ways Technology Corp.
+00184F     (base 16)		8 Ways Technology Corp.
+				No. 205 C, Sec. 3, Beishin Rd.,
+				Shindian Taipei 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-50   (hex)		Secfone Kft
+001850     (base 16)		Secfone Kft
+				51 Bercsenyi str
+				Jaszbereny  5100
+				HUNGARY
+
+00-18-51   (hex)		SWsoft
+001851     (base 16)		SWsoft
+				13755 Sunrise Valley Drive, Suite 600
+				Herndon VA 20171
+				UNITED STATES
+
+00-18-52   (hex)		StorLink Semiconductors, Inc.
+001852     (base 16)		StorLink Semiconductors, Inc.
+				1804 N. Shoreline Boulevard
+				Suite 240
+				Mountain View CA 94043
+				UNITED STATES
+
+00-18-53   (hex)		Atera Networks LTD.
+001853     (base 16)		Atera Networks LTD.
+				31, Habarzel St.
+				Ramat Hachayal
+				Tel-Aviv  69710
+				ISRAEL
+
+00-18-54   (hex)		Airtube ,co.ltd
+001854     (base 16)		Airtube ,co.ltd
+				2571 Lardprao Rd.
+				wangthonglang Bangkok 10310
+				THAILAND
+
+00-18-55   (hex)		Aeromaritime Systembau GmbH
+001855     (base 16)		Aeromaritime Systembau GmbH
+				Ludwig-Erhard-Str. 16
+				München Bavaria D-85375
+				GERMANY
+
+00-18-56   (hex)		EyeFi, Inc
+001856     (base 16)		EyeFi, Inc
+				149 Commonwealth Drive
+				Menlo Park CA 94025
+				UNITED STATES
+
+00-18-57   (hex)		Unilever R&D
+001857     (base 16)		Unilever R&D
+				Bldg. 50
+				Sharbrook
+				Bedford Bedfordshire MK44 1LQ
+				UNITED KINGDOM
+
+00-18-58   (hex)		TagMaster AB
+001858     (base 16)		TagMaster AB
+				Kronborgsgränd 1
+				Kista Stockholm S-16487
+				SWEDEN
+
+00-18-59   (hex)		Strawberry Linux Co.,Ltd.
+001859     (base 16)		Strawberry Linux Co.,Ltd.
+				1-28-8-204 Higashiayase
+				Adachiku Tokyo 120-0004
+				JAPAN
+
+00-18-5A   (hex)		uControl, Inc.
+00185A     (base 16)		uControl, Inc.
+				5914 W. Courtyard Drive
+				Suite 210
+				Austin TX 78730
+				UNITED STATES
+
+00-18-5B   (hex)		Network Chemistry, Inc
+00185B     (base 16)		Network Chemistry, Inc
+				1700 Seaport Blvd
+				Redwood City CA 94063
+				UNITED STATES
+
+00-18-5C   (hex)		EDS Lab Pte Ltd
+00185C     (base 16)		EDS Lab Pte Ltd
+				20 Ayer Rajah Crescent
+				#08-26
+				139964
+				SINGAPORE
+
+00-18-5D   (hex)		TAIGUEN TECHNOLOGY (SHEN-ZHEN) CO., LTD.
+00185D     (base 16)		TAIGUEN TECHNOLOGY (SHEN-ZHEN) CO., LTD.
+				No. 23, The Third Industrial Park of Xia Village,
+				Gongming, Baoan District,
+				Shenzhen City, Guangdong, 815106
+				CHINA
+
+00-18-5E   (hex)		Nexterm Inc.
+00185E     (base 16)		Nexterm Inc.
+				1-12-3, Shibaura, Minato-ku,
+				Tokyo  105-0023
+				JAPAN
+
+00-18-5F   (hex)		TAC Inc.
+00185F     (base 16)		TAC Inc.
+				66 Nishiishigatsubocho Nishinanajyo Shimogyoku
+				Kyoto  600-8896
+				JAPAN
+
+00-18-60   (hex)		SIM Technology Group Shanghai Simcom Ltd.,
+001860     (base 16)		SIM Technology Group Shanghai Simcom Ltd.,
+				SIM Technology building,
+				700 Yishan Rd, Shanghai 200233
+				Shanghai  200233
+				CHINA
+
+00-18-61   (hex)		Ooma, Inc.
+001861     (base 16)		Ooma, Inc.
+				555 University Avenue
+				Palo Alto CA 94301
+				UNITED STATES
+
+00-18-62   (hex)		Seagate Technology
+001862     (base 16)		Seagate Technology
+				1280 Disc Drive
+				Shakopee MN 55379
+				UNITED STATES
+
+00-18-63   (hex)		Veritech Electronics Limited
+001863     (base 16)		Veritech Electronics Limited
+				8F, 67, Sec. 1, Zhongshan Road, Xinzhuang,
+				Taipei  242
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-64   (hex)		Cybectec Inc.
+001864     (base 16)		Cybectec Inc.
+				730, rue Commerciale
+				Suite 200
+				St-Jean-Chrysostome QC G6Z 2C5
+				CANADA
+
+00-18-65   (hex)		Bayer Diagnostics Sudbury Ltd
+001865     (base 16)		Bayer Diagnostics Sudbury Ltd
+				Northern Road
+				Chilton Industrial Estate
+				Sudbury Suffolk C010 2XQ
+				UNITED KINGDOM
+
+00-18-66   (hex)		Leutron Vision
+001866     (base 16)		Leutron Vision
+				Industriestrasse 57
+				Glattbrugg ZH 8152
+				SWITZERLAND
+
+00-18-67   (hex)		Evolution Robotics Retail
+001867     (base 16)		Evolution Robotics Retail
+				130 W. Union St.
+				Pasadena CA 91103
+				UNITED STATES
+
+00-18-68   (hex)		Scientific Atlanta, A Cisco Company
+001868     (base 16)		Scientific Atlanta, A Cisco Company
+				5030 Sugarloaf Parkway
+				Lawrenceville GA 30044
+				UNITED STATES
+
+00-18-69   (hex)		KINGJIM
+001869     (base 16)		KINGJIM
+				No.10-18,2-Chome
+				Higashi-Kanda
+				Chiyoda-ku Tokyo 101-0031
+				JAPAN
+
+00-18-6A   (hex)		Global Link Digital Technology Co,.LTD
+00186A     (base 16)		Global Link Digital Technology Co,.LTD
+				Qibaoyiding Ind.Area
+				Liuchongwei Wanjiang town
+				Dongguan Guangdong 523051
+				CHINA
+
+00-18-6B   (hex)		Sambu Communics CO., LTD.
+00186B     (base 16)		Sambu Communics CO., LTD.
+				38B-1L Namdong Industrial Complex
+				626 Namchon-dong, Namdong-gu
+				Incheon  405-100
+				KOREA, REPUBLIC OF
+
+00-18-6C   (hex)		Neonode AB
+00186C     (base 16)		Neonode AB
+				Biblioteksgatan 11, 1st floor
+				Stockholm  S-111 46
+				SWEDEN
+
+00-18-6D   (hex)		Zhenjiang Sapphire Electronic Industry CO.
+00186D     (base 16)		Zhenjiang Sapphire Electronic Industry CO.
+				Wei San Road,Dingmao Develop Area
+				zhenjiang jiangsu 212009
+				CHINA
+
+00-18-6E   (hex)		3COM Europe Ltd
+00186E     (base 16)		3COM Europe Ltd
+				3Com Center
+				Boundary Way
+				Hemel Hempstead Herts. HP7 2YU
+				UNITED KINGDOM
+
+00-18-6F   (hex)		Setha Industria Eletronica LTDA
+00186F     (base 16)		Setha Industria Eletronica LTDA
+				Rua Alvaro de Macedo 134
+				Parada de Lucas
+				Rio de Janeiro RJ 21.250-620
+				BRAZIL
+
+00-18-70   (hex)		E28 Shanghai Limited
+001870     (base 16)		E28 Shanghai Limited
+				2/F Eastern Tower
+				689 Beijing Road (East)
+				Shanghai  200001
+				CHINA
+
+00-18-71   (hex)		Global Data Services
+001871     (base 16)		Global Data Services
+				20555 State Highway 249
+				MS060308
+				Houston TX 77070
+				UNITED STATES
+
+00-18-72   (hex)		Expertise Engineering
+001872     (base 16)		Expertise Engineering
+				4186 Sorrento Valley Blvd Suite -J
+				San Diego CA 92121
+				UNITED STATES
+
+00-18-73   (hex)		Cisco Systems
+001873     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-18-74   (hex)		Cisco Systems
+001874     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-18-75   (hex)		AnaCise Testnology Pte Ltd
+001875     (base 16)		AnaCise Testnology Pte Ltd
+				3 Bishan Place #02-06
+				CPF Bishan Building
+				579838
+				SINGAPORE
+
+00-18-76   (hex)		WowWee Ltd.
+001876     (base 16)		WowWee Ltd.
+				92 Granville Rd. Suite 301A-C
+				Energy Plaza
+				T.S.T. East Kowloon 
+				HONG KONG
+
+00-18-77   (hex)		Amplex A/S
+001877     (base 16)		Amplex A/S
+				Silkeborgvej 2
+				Aarhus C  8000
+				DENMARK
+
+00-18-78   (hex)		Mackware GmbH
+001878     (base 16)		Mackware GmbH
+				Schänzle 13
+				Waiblingen Baden-Württemberg 71332
+				GERMANY
+
+00-18-79   (hex)		dSys
+001879     (base 16)		dSys
+				Soeflinger Str. 100
+				Ulm BW 89077
+				GERMANY
+
+00-18-7A   (hex)		Wiremold
+00187A     (base 16)		Wiremold
+				60 Woodlawn St.
+				West Hartford CT 06110
+				UNITED STATES
+
+00-18-7B   (hex)		4NSYS Co. Ltd.
+00187B     (base 16)		4NSYS Co. Ltd.
+				3F, Hana Bldg
+				118-2, Oryu-Dong
+				Guro-Gu Seoul 152-100
+				KOREA, REPUBLIC OF
+
+00-18-7C   (hex)		INTERCROSS, LLC
+00187C     (base 16)		INTERCROSS, LLC
+				Novoselov str., 58/7
+				Ryazan  390049
+				RUSSIAN FEDERATION
+
+00-18-7D   (hex)		Armorlink shanghai Co. Ltd
+00187D     (base 16)		Armorlink shanghai Co. Ltd
+				NO 515, Shengfu road
+				Shanghai  201108
+				CHINA
+
+00-18-7E   (hex)		RGB Spectrum
+00187E     (base 16)		RGB Spectrum
+				950 Marina Village Pkwy
+				Alameda CA 94501
+				UNITED STATES
+
+00-18-7F   (hex)		ZODIANET
+00187F     (base 16)		ZODIANET
+				23, rue des Fraisettes
+				PALAISEAU ESSONNE 91120
+				FRANCE
+
+00-18-80   (hex)		Mobilygen
+001880     (base 16)		Mobilygen
+				2900 Lakeside Drive
+				Suite 100
+				Santa Clara CA 95054
+				UNITED STATES
+
+00-18-81   (hex)		Buyang Electronics Industrial Co., Ltd
+001881     (base 16)		Buyang Electronics Industrial Co., Ltd
+				434-140, Oryu-Dong
+				Seo-Ku
+				Incheon  404-300
+				KOREA, REPUBLIC OF
+
+00-18-82   (hex)		Huawei Technologies Co., Ltd.
+001882     (base 16)		Huawei Technologies Co., Ltd.
+				F1-20,Section F,Huawei Base,Bantian, Longgang District
+				ShenZhen GuangDong 518129
+				CHINA
+
+00-18-83   (hex)		FORMOSA21 INC.
+001883     (base 16)		FORMOSA21 INC.
+				8F-6, NO.351, CHUNG SHAN RD., SEC.2
+				CHUNG HO CITY
+				TAIPEI  235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-84   (hex)		FON
+001884     (base 16)		FON
+				Avda. Bruselas, n. 7, Planta 3, Alcobendas
+				Madrid 28100
+				SPAIN
+
+00-18-85   (hex)		Avigilon Corporation
+001885     (base 16)		Avigilon Corporation
+				Box 378, 101 - 1001 West Broadway
+				Vancouver BC V6H 4E4
+				CANADA
+
+00-18-86   (hex)		EL-TECH, INC.
+001886     (base 16)		EL-TECH, INC.
+				A-711, WOOLIM LION'S VALLEY, 371-28
+				GASAN-DONG, GEUMCHEON-GU,
+				SEOUL  150-834
+				KOREA, REPUBLIC OF
+
+00-18-87   (hex)		Metasystem SpA
+001887     (base 16)		Metasystem SpA
+				Via Oberdan 16
+				Reggio Emilia RE 42100
+				ITALY
+
+00-18-88   (hex)		GOTIVE a.s.
+001888     (base 16)		GOTIVE a.s.
+				Zámocká 34
+				Bratislava  81101
+				SLOVAKIA
+
+00-18-89   (hex)		WinNet Solutions Limited
+001889     (base 16)		WinNet Solutions Limited
+				Rm804, Kornhill Metro Tower, Quarry Bay
+				HK 852
+				HONG KONG
+
+00-18-8A   (hex)		Infinova LLC
+00188A     (base 16)		Infinova LLC
+				51 Stouts Lane, Unit 1 & 2
+				Monmouth Junction New Jersey 08852
+				UNITED STATES
+
+00-18-8B   (hex)		Dell
+00188B     (base 16)		Dell
+				One Dell Way
+				Round Rock Texas 78682
+				UNITED STATES
+
+00-18-8C   (hex)		Mobile Action Technology Inc.
+00188C     (base 16)		Mobile Action Technology Inc.
+				5F, No. 205-3, Sec. 3, Beishin Rd.
+				Shindian City, Taipei  231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-8D   (hex)		Nokia Danmark A/S
+00188D     (base 16)		Nokia Danmark A/S
+				Frederikskaj
+				Copenhagen V  1790
+				DENMARK
+
+00-18-8E   (hex)		Ekahau, Inc.
+00188E     (base 16)		Ekahau, Inc.
+				Tallberginkatu 2
+				HELSINKI UUSIMAA 00180
+				FINLAND
+
+00-18-8F   (hex)		Montgomery Technology, Inc.
+00188F     (base 16)		Montgomery Technology, Inc.
+				800 East Commerce Street
+				Greenville AL 36037
+				UNITED STATES
+
+00-18-90   (hex)		RadioCOM, s.r.o.
+001890     (base 16)		RadioCOM, s.r.o.
+				Misikova 22
+				Bratislava  811 06
+				SLOVAKIA
+
+00-18-91   (hex)		Zhongshan General K-mate Electronics Co., Ltd
+001891     (base 16)		Zhongshan General K-mate Electronics Co., Ltd
+				3/F B1 Building, Fuwan Ind. Zone Sun Wen East Road
+				Zhongshan Guangdong 528403
+				CHINA
+
+00-18-92   (hex)		ads-tec GmbH
+001892     (base 16)		ads-tec GmbH
+				Raiffeisenstrasse 14
+				Leinfelden-Echterdingen Baden-Württemberg 70771
+				GERMANY
+
+00-18-93   (hex)		SHENZHEN PHOTON BROADBAND TECHNOLOGY CO.,LTD
+001893     (base 16)		SHENZHEN PHOTON BROADBAND TECHNOLOGY CO.,LTD
+				2/F Hivac BLD,2th Langshan Rd,North Hi-Tech Industrial
+				Shenzhen Guangdong 518057
+				CHINA
+
+00-18-94   (hex)		zimocom
+001894     (base 16)		zimocom
+				3~5F, BongUi Bldg, 76-1, Munjeong-dong
+				Songpa-gu
+				Seoul  138-200
+				KOREA, DEMOCRATIC PEOPLE'S REPUBLI
+
+00-18-95   (hex)		Hansun Technologies Inc.
+001895     (base 16)		Hansun Technologies Inc.
+				Room 301, Building 103, Wangjingkejiyuan, Chaoyang District
+				Beijing  100102
+				CHINA
+
+00-18-96   (hex)		Great Well Electronic LTD
+001896     (base 16)		Great Well Electronic LTD
+				The Third Industrial  Area
+				Guanlan Town
+				Shenzhen Guangdong 518110
+				CHINA
+
+00-18-97   (hex)		JESS-LINK PRODUCTS Co., LTD
+001897     (base 16)		JESS-LINK PRODUCTS Co., LTD
+				9F, No. 176, Jian-Yi Rd., Chung Ho City
+				Taipei County  235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-98   (hex)		KINGSTATE ELECTRONICS CORPORATION
+001898     (base 16)		KINGSTATE ELECTRONICS CORPORATION
+				10F, No.69-11, Sec.2, Chung Cheng E. Rd.,
+				Tamshui Town
+				Taipei County  251
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-99   (hex)		ShenZhen jieshun Science&Technology Industry CO,LTD.
+001899     (base 16)		ShenZhen jieshun Science&Technology Industry CO,LTD.
+				China GuangDong state Shenzhen City Futian section NO17. Meilin Road
+				Shenzhen GuangDong 518049
+				CHINA
+
+00-18-9A   (hex)		HANA Micron Inc.
+00189A     (base 16)		HANA Micron Inc.
+				#95-1 Wonnam-Li, Umbong-Myeon
+				Chung-Nam, South Korea.
+				Asan-City Chung-Nam 336-864
+				KOREA, REPUBLIC OF
+
+00-18-9B   (hex)		Thomson Inc.
+00189B     (base 16)		Thomson Inc.
+				101 West 103rd Street
+				Indianapolis IN 46290-1102
+				UNITED STATES
+
+00-18-9C   (hex)		Weldex Corporation
+00189C     (base 16)		Weldex Corporation
+				6751 Katella Avenue
+				Cypress CA 90630
+				UNITED STATES
+
+00-18-9D   (hex)		Navcast Inc.
+00189D     (base 16)		Navcast Inc.
+				Suite 612, 6711 Mississauga Road
+				Mississauga ON m2r 1a3
+				CANADA
+
+00-18-9E   (hex)		OMNIKEY GmbH.
+00189E     (base 16)		OMNIKEY GmbH.
+				Ferihumerstrasse 13
+				Linz Upperaustria 4040
+				AUSTRIA
+
+00-18-9F   (hex)		Lenntek Corporation
+00189F     (base 16)		Lenntek Corporation
+				4F, 125 GuangMing 3rd. Road
+				Jhu Bei Hsin Chu 302
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-A0   (hex)		Cierma Ascenseurs
+0018A0     (base 16)		Cierma Ascenseurs
+				17 avenue guiglionda de saint agathe
+				Nice PACA 06300
+				FRANCE
+
+00-18-A1   (hex)		Tiqit Computers, Inc.
+0018A1     (base 16)		Tiqit Computers, Inc.
+				2215 Old Page Mill Rd
+				Palo Alto CA 94304
+				UNITED STATES
+
+00-18-A2   (hex)		XIP Technology AB
+0018A2     (base 16)		XIP Technology AB
+				PO Box 437
+				Jönköping Sweden SE- 551 16
+				SWEDEN
+
+00-18-A3   (hex)		ZIPPY TECHNOLOGY CORP.
+0018A3     (base 16)		ZIPPY TECHNOLOGY CORP.
+				10F, No. 50, Mincyuan Rd., Sindian City
+				Taipei  231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-A4   (hex)		Motorola Mobile Devices
+0018A4     (base 16)		Motorola Mobile Devices
+				600 N. Hwy 45
+				Libertyville IL 60048
+				UNITED STATES
+
+00-18-A5   (hex)		ADigit Technologies Corp.
+0018A5     (base 16)		ADigit Technologies Corp.
+				Rm D302E,No.185 3F-2,Kur-Wong Road,
+				Lung-Tang,
+				Tao-yuan,  325
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-A6   (hex)		Persistent Systems, LLC
+0018A6     (base 16)		Persistent Systems, LLC
+				118 N. Howard St. #72
+				Baltimore MD 21201
+				UNITED STATES
+
+00-18-A7   (hex)		Yoggie Security Systems LTD.
+0018A7     (base 16)		Yoggie Security Systems LTD.
+				P.P.Box 156
+				Beth Halevy  42870
+				ISRAEL
+
+00-18-A8   (hex)		AnNeal Technology Inc.
+0018A8     (base 16)		AnNeal Technology Inc.
+				No.30-11, Wunhua Rd., Minsyong
+				Chiayi  621
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-A9   (hex)		Ethernet Direct Corporation
+0018A9     (base 16)		Ethernet Direct Corporation
+				19F,No.345 Chung Ho Road, Yung Ho City
+				Taipei  234
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-AA   (hex)		Protec Fire Detection plc
+0018AA     (base 16)		Protec Fire Detection plc
+				Protec House
+				Churchill Way
+				Nelson Lancashire BB9 6RT
+				UNITED KINGDOM
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -41698,10 +42656,10 @@ company_id			Organization
 				Dreieich  D-63303
 				GERMANY
 
-00-30-B2   (hex)		WESCAM - HEALDSBURG
-0030B2     (base 16)		WESCAM - HEALDSBURG
-				103 W. NORTH STREET
-				HEALDSBURG CA 95448
+00-30-B2   (hex)		L-3 Sonoma EO
+0030B2     (base 16)		L-3 Sonoma EO
+				428 Aviation Blvd
+				Santa Rosa CA 95403
 				UNITED STATES
 
 00-30-B3   (hex)		San Valley Systems, Inc.
@@ -44317,8 +45275,8 @@ company_id			Organization
 
 00-50-4C   (hex)		GALIL MOTION CONTROL, INC.
 00504C     (base 16)		GALIL MOTION CONTROL, INC.
-				203 RAVENDALE DRIVE
-				MOUNTAIN VIEW CA 94043-5216
+				3750 Atherton Road
+				Rocklin CA 95765
 				UNITED STATES
 
 00-50-4D   (hex)		TOKYO ELECTRON DEVICE LTD.
@@ -51779,10 +52737,10 @@ company_id			Organization
 				LEICESTERSHIRE LE65 2UG  
 				UNITED KINGDOM
 
-00-A0-ED   (hex)		PRI AUTOMATION
-00A0ED     (base 16)		PRI AUTOMATION
-				805 MIDDLESEX TURNPIKE
-				BILLERICA MA 01821-3986
+00-A0-ED   (hex)		Brooks Automation, Inc.
+00A0ED     (base 16)		Brooks Automation, Inc.
+				15 Elizabeth Drive
+				Chelmsford MA 01824
 				UNITED STATES
 
 00-A0-EE   (hex)		NASHOBA NETWORKS
