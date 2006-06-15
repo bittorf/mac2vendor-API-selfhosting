@@ -1823,10 +1823,10 @@ company_id			Organization
 				Seoul  
 				KOREA, REPUBLIC OF
 
-00-01-19   (hex)		Action Controls Pty. Ltd.
-000119     (base 16)		Action Controls Pty. Ltd.
-				16/104 Ferntree Gully Road
-				Oakleigh 3166  
+00-01-19   (hex)		RTUnet (Australia)
+000119     (base 16)		RTUnet (Australia)
+				8/3-5 Gilda Court
+				Mulgrave Vic 3170
 				AUSTRALIA
 
 00-01-1A   (hex)		EEH DataLink GmbH
@@ -7751,10 +7751,11 @@ company_id			Organization
 				KOREA
 				KOREA, REPUBLIC OF
 
-00-04-9F   (hex)		Metrowerks
-00049F     (base 16)		Metrowerks
-				9801 Metric Blvd.
-				Austin TX 78758
+00-04-9F   (hex)		Freescale Semiconductor
+00049F     (base 16)		Freescale Semiconductor
+				7700 West Parmer Lane
+				MD PL59
+				Austin TX 78729
 				UNITED STATES
 
 00-04-A0   (hex)		Verity Instruments, Inc.
@@ -18177,8 +18178,8 @@ company_id			Organization
 
 00-0B-2F   (hex)		bplan GmbH
 000B2F     (base 16)		bplan GmbH
-				Adenauerallee 10
-				Oberursel 61440
+				Industriestraﬂe 23
+				Steinbach 61449
 				GERMANY
 
 00-0B-30   (hex)		Beijing Gongye Science & Technology Co.,Ltd
@@ -26191,10 +26192,11 @@ company_id			Organization
 				SAN JOSE CA 95134-1706
 				UNITED STATES
 
-00-10-30   (hex)		Wi-LAN, Inc.
-001030     (base 16)		Wi-LAN, Inc.
-				300-801 MANNING ROAD N.E.
-				CALGARY, ALBERTA T2E 8J5  
+00-10-30   (hex)		EION Inc.
+001030     (base 16)		EION Inc.
+				Deerfoot 17
+				#200, 2710 - 17th AVE SE
+				Calgary Alberta T2A 0P6
 				CANADA
 
 00-10-31   (hex)		OBJECTIVE COMMUNICATIONS, INC.
@@ -39733,9 +39735,9 @@ company_id			Organization
 00-18-94   (hex)		zimocom
 001894     (base 16)		zimocom
 				3~5F, BongUi Bldg, 76-1, Munjeong-dong
-				Songpa-gu
+				Songpagu
 				Seoul  138-200
-				KOREA, DEMOCRATIC PEOPLE'S REPUBLI
+				KOREA, REPUBLIC OF
 
 00-18-95   (hex)		Hansun Technologies Inc.
 001895     (base 16)		Hansun Technologies Inc.
@@ -39873,6 +39875,44 @@ company_id			Organization
 				Churchill Way
 				Nelson Lancashire BB9 6RT
 				UNITED KINGDOM
+
+00-18-AB   (hex)		BEIJING LHWT MICROELECTRONICS INC.
+0018AB     (base 16)		BEIJING LHWT MICROELECTRONICS INC.
+				18/F,QUANTUM PLAZA,NO.27 ZHI CHUN RD.
+				HAI DIAN DISTRICT
+				BEIJING  100083
+				CHINA
+
+00-18-AC   (hex)		Shanghai Jiao Da HISYS Technology Co. Ltd.
+0018AC     (base 16)		Shanghai Jiao Da HISYS Technology Co. Ltd.
+				7F Haoran HiTech Bldg., No.1954 Huashan Road
+				shanghai xuhui 200030
+				CHINA
+
+00-18-AD   (hex)		NIDEC SANKYO CORPORATION
+0018AD     (base 16)		NIDEC SANKYO CORPORATION
+				6100,Uenohara
+				Ina-shi Nagano 396-8511
+				JAPAN
+
+00-18-AE   (hex)		Tongwei Video Technology CO.,LTD
+0018AE     (base 16)		Tongwei Video Technology CO.,LTD
+				4/F,HuaFeng Building,6006 Shennan Road
+				shenzhen guangdong 518026
+				CHINA
+
+00-18-AF   (hex)		Samsung Electronics Co., Ltd.
+0018AF     (base 16)		Samsung Electronics Co., Ltd.
+				#94-1, Imsoo-Dong
+				Gumi-City Gyeong-Buk 730-350
+				KOREA, REPUBLIC OF
+
+00-18-B0   (hex)		Nortel
+0018B0     (base 16)		Nortel
+				8200 Dixie Road
+				Suite 100
+				Brampton Ontario L6T 5P6
+				CANADA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
