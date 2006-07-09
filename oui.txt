@@ -35084,9 +35084,12 @@ company_id			Organization
 				paju-city gyeong gi 413-813
 				KOREA, REPUBLIC OF
 
-00-15-AF   (hex)		PRIVATE
-0015AF     (base 16)		 
-				 
+00-15-AF   (hex)		AzureWave Technologies, Inc.
+0015AF     (base 16)		AzureWave Technologies, Inc.
+				8F., No.94, Baozhong Rd., Xindian
+				Taipei  231
+				TAIWAN, REPUBLIC OF CHINA
+
 00-15-B0   (hex)		AUTOTELENET CO.,LTD
 0015B0     (base 16)		AUTOTELENET CO.,LTD
 				2F, 898-24, Hogye2-dong, Dongan-gu
@@ -37786,9 +37789,7 @@ company_id			Organization
 
 00-17-61   (hex)		ZKSoftware Inc.
 001761     (base 16)		ZKSoftware Inc.
-				TONGYE PLAZA 4F
-				FUTIAN District
-				ShenZhen  518000
+				Xinweizai, Bantian, Longgang district,Shenzhen China 518129
 				CHINA
 
 00-17-62   (hex)		Solar Technology, Inc.
@@ -39325,8 +39326,8 @@ company_id			Organization
 				Tel-Aviv  69710
 				ISRAEL
 
-00-18-54   (hex)		Airtube ,co.ltd
-001854     (base 16)		Airtube ,co.ltd
+00-18-54   (hex)		Argard Co., Ltd
+001854     (base 16)		Argard Co., Ltd
 				2571 Lardprao Rd.
 				wangthonglang Bangkok 10310
 				THAILAND
@@ -39874,9 +39875,7 @@ company_id			Organization
 				 
 00-18-AB   (hex)		BEIJING LHWT MICROELECTRONICS INC.
 0018AB     (base 16)		BEIJING LHWT MICROELECTRONICS INC.
-				18/F,QUANTUM PLAZA,NO.27 ZHI CHUN RD.
-				HAI DIAN DISTRICT
-				BEIJING  100083
+				18/F,QUANTUM PLAZA,NO.27 ZHI CHUN RD.,HAI DIAN DISTRICT,BEIJING
 				CHINA
 
 00-18-AC   (hex)		Shanghai Jiao Da HISYS Technology Co. Ltd.
@@ -40246,6 +40245,85 @@ company_id			Organization
 				Dzelzavas 120i
 				Riga  LV-1021
 				LATVIA
+
+00-18-E7   (hex)		Cameo Communications, INC.
+0018E7     (base 16)		Cameo Communications, INC.
+				NO.42, Sec. 6, Mincyuan E. Rd.
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-E8   (hex)		Hacetron Corporation
+0018E8     (base 16)		Hacetron Corporation
+				No. 542,
+				Sec.1, Yang-HU Rd,
+				Yang-Mei, Tao-Yuan, 326
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-E9   (hex)		Numata Corporation
+0018E9     (base 16)		Numata Corporation
+				8-2-39 nanko-higashi
+				Suminoe-ku
+				Osaka-shi Osaka-fu 559-0031
+				JAPAN
+
+00-18-EA   (hex)		Alltec GmbH
+0018EA     (base 16)		Alltec GmbH
+				An der Trave 27-31
+				Selmsdorf Mecklenburg-Vorpommern 23923
+				GERMANY
+
+00-18-EB   (hex)		BroVis Wireless Networks
+0018EB     (base 16)		BroVis Wireless Networks
+				19925 Stevens Creek Blvd
+				Cupertino CA 95014
+				UNITED STATES
+
+00-18-EC   (hex)		Welding Technology Corporation
+0018EC     (base 16)		Welding Technology Corporation
+				24775 Crestview Court
+				Farmington Hills MI 48335
+				UNITED STATES
+
+00-18-ED   (hex)		ACCUTECH INTERNATIONAL CO., LTD.
+0018ED     (base 16)		ACCUTECH INTERNATIONAL CO., LTD.
+				11F-4, No. 150,
+				CHIEN-YI ROAD,
+				CHUNG-HO CITY, TAIPEI HSIEN, 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-18-EE   (hex)		Videology Imaging Solutions, Inc.
+0018EE     (base 16)		Videology Imaging Solutions, Inc.
+				37 M Lark Industrial Parkway
+				Greenville RI 02828-3001
+				UNITED STATES
+
+00-18-EF   (hex)		Escape Communications, Inc.
+0018EF     (base 16)		Escape Communications, Inc.
+				2615 Pacific Coast Hwy
+				Ste 329
+				Hermosa Beach CA 90254
+				UNITED STATES
+
+00-18-F0   (hex)		JOYTOTO Co., Ltd.
+0018F0     (base 16)		JOYTOTO Co., Ltd.
+				3F Sungwoo Bldg. 717-3, Sooseo-Dong
+				Kangnam-Gu
+				Seoul  135-220
+				KOREA, REPUBLIC OF
+
+00-18-F1   (hex)		Chunichi Denshi Co.,LTD.
+0018F1     (base 16)		Chunichi Denshi Co.,LTD.
+				1 Denjiyama
+				Narumi cho Midori ku
+				Nagoya Aichi 458-8525
+				JAPAN
+
+00-18-F2   (hex)		Beijing Tianyu Communication Equipment Co., Ltd
+0018F2     (base 16)		Beijing Tianyu Communication Equipment Co., Ltd
+				27th Floor, Tengda Plaza
+				Xizhimengwai Street, Haidian District
+				Beijing  100044
+				CHINA
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -57985,7 +58063,7 @@ company_id			Organization
 00E0A9     (base 16)		FUNAI ELECTRIC CO., LTD.
 				7-1, NAKAGAITO 7-CHOME, DAITO
 				OSAKA  574  
-				JORDAN
+				JAPAN
 
 00-E0-AA   (hex)		ELECTROSONIC LTD.
 00E0AA     (base 16)		ELECTROSONIC LTD.
