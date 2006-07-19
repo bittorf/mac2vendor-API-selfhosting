@@ -2757,7 +2757,7 @@ company_id			Organization
 
 00-01-A9   (hex)		BMW AG
 0001A9     (base 16)		BMW AG
-				EE-223
+				Dipl.-Ing. Hajo Wetzel, EG-70
 				Knorrstr.147 80788 Munnich,
 				GERMANY
 				GERMANY
@@ -40494,6 +40494,100 @@ company_id			Organization
 				City of Industry CA 91748
 				UNITED STATES
 
+00-19-0D   (hex)		IEEE 1394c
+00190D     (base 16)		IEEE 1394c
+				c/o Apple Computer
+				1 Infinite Loop, MS 305-2GM
+				Cupertino CA 95014
+				UNITED STATES
+
+00-19-0E   (hex)		Atech Technology Co., Ltd.
+00190E     (base 16)		Atech Technology Co., Ltd.
+				4 Fl., No. 103, Sec 2, Jiuzong Rd.
+				Taipei  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-19-0F   (hex)		Advansus Corp.
+00190F     (base 16)		Advansus Corp.
+				No.5 Shing Yeh Street, Kwei Hsiang
+				Taoyuan  333
+				TAIWAN, REPUBLIC OF CHINA
+
+00-19-10   (hex)		Knick Elektronische Messgeraete GmbH & Co. KG
+001910     (base 16)		Knick Elektronische Messgeraete GmbH & Co. KG
+				Beuckestr. 22
+				Berlin  14163
+				GERMANY
+
+00-19-11   (hex)		Just In Mobile Information Technologies (Shanghai) Co., Ltd.
+001911     (base 16)		Just In Mobile Information Technologies (Shanghai) Co., Ltd.
+				5th Floor, 2nd Area, Haiwangxing Building, 62 Xingguang Ave., N.High-Tech Park
+				Chongqing  401121
+				CHINA
+
+00-19-12   (hex)		Welcat Inc
+001912     (base 16)		Welcat Inc
+				East Tower 6F, Shinagawa Seaside, 4-12-8, Higashi Shinagawa, Shinagawa Section
+				Tokyo  140-0002
+				JAPAN
+
+00-19-13   (hex)		Chuang-Yi Network Equipment Co.Ltd.
+001913     (base 16)		Chuang-Yi Network Equipment Co.Ltd.
+				238 TianMuShan Rd., West Lake district
+				HangZhou ZheJiang 310000
+				CHINA
+
+00-19-14   (hex)		Winix Co., Ltd
+001914     (base 16)		Winix Co., Ltd
+				363 Angade Bldg., Yangjae-dong
+				Seocho-gu
+				Seoul  137-898
+				KOREA, REPUBLIC OF
+
+00-19-15   (hex)		TECOM Co., Ltd.
+001915     (base 16)		TECOM Co., Ltd.
+				23 R&D Road 2 Science Based Industrial Park
+				Hsin-Chu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-19-16   (hex)		PayTec AG
+001916     (base 16)		PayTec AG
+				Rosengartenstrasse 3
+				Zollikerberg ZH 8125
+				SWITZERLAND
+
+00-19-17   (hex)		Posiflex Inc.
+001917     (base 16)		Posiflex Inc.
+				6, Wu-Chuan Road
+				Wu Ku
+				Taipei Hsien  248
+				TAIWAN, REPUBLIC OF CHINA
+
+00-19-18   (hex)		Interactive Wear AG
+001918     (base 16)		Interactive Wear AG
+				Petersbrunner Str. 3
+				Starnberg Bavaria 82319
+				GERMANY
+
+00-19-19   (hex)		ASTEL Inc.
+001919     (base 16)		ASTEL Inc.
+				59-7 Jang-dong Yusung-Gu
+				Daejeon Chungnam 305-343
+				KOREA, REPUBLIC OF
+
+00-19-1A   (hex)		IRLINK
+00191A     (base 16)		IRLINK
+				HanYoung B/D 6F, 4-6
+				Munjeong-dong, Sonpa-ku
+				SEOUL  138-824
+				KOREA, REPUBLIC OF
+
+00-19-1B   (hex)		Sputnik Engineering AG
+00191B     (base 16)		Sputnik Engineering AG
+				Höheweg 85
+				Biel-Bienne Bern 2502
+				SWITZERLAND
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -50085,10 +50179,10 @@ company_id			Organization
 				SEATTLE WA 98115
 				UNITED STATES
 
-00-80-E5   (hex)		MYLEX CORPORATION
-0080E5     (base 16)		MYLEX CORPORATION
-				34551 ARDENWOOD BLVD.
-				FREMONT CA 94555-3607
+00-80-E5   (hex)		LSI Logic Corporation
+0080E5     (base 16)		LSI Logic Corporation
+				3718 N. Rock Road
+				Wichita KS 67226-1397
 				UNITED STATES
 
 00-80-E6   (hex)		PEER NETWORKS, INC.
