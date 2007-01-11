@@ -8081,8 +8081,9 @@ company_id			Organization
 
 00-04-D1   (hex)		Drew Technologies, Inc.
 0004D1     (base 16)		Drew Technologies, Inc.
-				41 Enterprise Drive
-				Ann Arbor MI 48103
+				3915 Research Park Dr
+				Suite A10
+				Ann Arbor MI 48108
 				UNITED STATES
 
 00-04-D2   (hex)		Adcon Telemetry GmbH
@@ -11692,9 +11693,8 @@ company_id			Organization
 
 00-07-0B   (hex)		Octal, SA
 00070B     (base 16)		Octal, SA
-				Av. Infante D. Henrique
-				342-2o
-				1800 Lisboa  
+				Av. do Forte, 6-Piso 1
+				2790-072 CARNAXIDE
 				PORTUGAL
 
 00-07-0C   (hex)		SVA-Intrusion.com Co. Ltd.
@@ -43687,6 +43687,89 @@ company_id			Organization
 				Shenzhen Guangdong 518102
 				CHINA
 
+00-1B-04   (hex)		Affinity International S.p.a
+001B04     (base 16)		Affinity International S.p.a
+				C.so Savona 51
+				Villastellone Torino I10029
+				ITALY
+
+00-1B-05   (hex)		Young Media Concepts GmbH
+001B05     (base 16)		Young Media Concepts GmbH
+				Sonnenstrasse 4
+				Kreuzlingen Thurgau 8280
+				SWITZERLAND
+
+00-1B-06   (hex)		Ateliers R. LAUMONIER
+001B06     (base 16)		Ateliers R. LAUMONIER
+				11, rue du Chenival
+				BP 1
+				Nesles la Vallée Val d'Oise 95690
+				FRANCE
+
+00-1B-07   (hex)		Mendocino Software
+001B07     (base 16)		Mendocino Software
+				47001 Benecia St.
+				Fremont CA 94538
+				UNITED STATES
+
+00-1B-08   (hex)		Danfoss Drives A/S
+001B08     (base 16)		Danfoss Drives A/S
+				Ulsnaes 1
+				Graasten 6300 
+				DENMARK
+
+00-1B-09   (hex)		Matrix Telecom Pvt. Ltd.
+001B09     (base 16)		Matrix Telecom Pvt. Ltd.
+				394, GIDC, Makarpura,
+				Vadodara Gujarat 390010
+				INDIA
+
+00-1B-0A   (hex)		Intelligent Distributed Controls Ltd
+001B0A     (base 16)		Intelligent Distributed Controls Ltd
+				Keynes House, Chester Park
+				Alfreton Road
+				Derby Derbyshire DE21 4AS
+				UNITED KINGDOM
+
+00-1B-0B   (hex)		Phidgets Inc.
+001B0B     (base 16)		Phidgets Inc.
+				2715A 16A Street N.W.
+				Calgary Alberta T2M 3R7
+				CANADA
+
+00-1B-0C   (hex)		Cisco Systems
+001B0C     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-1B-0D   (hex)		Cisco Systems
+001B0D     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJ-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-1B-0E   (hex)		InoTec GmbH Organisationssysteme
+001B0E     (base 16)		InoTec GmbH Organisationssysteme
+				Biedrichstrasse 11
+				Woelfersheim Hessen D-61200
+				GERMANY
+
+00-1B-0F   (hex)		Petratec
+001B0F     (base 16)		Petratec
+				12 Derech HaSharon
+				Kfar Saba Sharon 44271
+				ISRAEL
+
+00-1B-10   (hex)		ShenZhen Kang Hui Technology Co.,ltd
+001B10     (base 16)		ShenZhen Kang Hui Technology Co.,ltd
+				China  GuangDong
+				Two s,floor BaoAn District LongHua
+				ShenZhen GuangDong 518109
+				CHINA
+
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
 				2600 LIBERETY AVENUE
@@ -56850,8 +56933,9 @@ company_id			Organization
 
 00-B0-C7   (hex)		Tellabs Operations, Inc.
 00B0C7     (base 16)		Tellabs Operations, Inc.
-				1000 Rem ington Blvd.
-				Bolingbrook Il 60440
+				One Tellabs Center
+				1415 West Diehl Road
+				Naperville IL 60563
 				UNITED STATES
 
 00-B0-CE   (hex)		TECHNOLOGY RESCUE
