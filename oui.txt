@@ -2065,7 +2065,6 @@ company_id			Organization
 				Box 8783
 				40276 Goteborg
 				SWEDEN
-				SWEDEN
 
 00-01-3F   (hex)		Neighbor World Co., Ltd.
 00013F     (base 16)		Neighbor World Co., Ltd.
@@ -8857,8 +8856,8 @@ company_id			Organization
 
 00-05-4B   (hex)		Micro Innovation AG
 00054B     (base 16)		Micro Innovation AG
-				Breitfeldstrasse 10
-				CH 9015 St. Gallen
+				Spinnereistrasse 8
+				9008 St.Gallen
 				SWITZERLAND
 
 00-05-4C   (hex)		RF Innovations Pty Ltd
@@ -9793,9 +9792,8 @@ company_id			Organization
 
 00-05-DF   (hex)		Electronic Innovation, Inc.
 0005DF     (base 16)		Electronic Innovation, Inc.
-				1130 Webbwood Drive, Unit A
-				Sudbury, Ontario
-				P3C 3B7
+				12731 Cannington Way SW
+				Calgary, AB T2W 1Z7
 				CANADA
 
 00-05-E0   (hex)		Empirix Corp.
@@ -11315,8 +11313,8 @@ company_id			Organization
 				Seoul  140-080
 				KOREA, REPUBLIC OF
 
-00-06-CD   (hex)		Creo IL. Ltd.
-0006CD     (base 16)		Creo IL. Ltd.
+00-06-CD   (hex)		Kodak IL Ltd.
+0006CD     (base 16)		Kodak IL Ltd.
 				3rd Hamada St.,
 				Herzlia B 46103,
 				ISRAEL
@@ -14650,8 +14648,8 @@ company_id			Organization
 				SEOUL  135-080
 				KOREA, REPUBLIC OF
 
-00-08-FF   (hex)		Trilogy Broadcast (Holdings) Ltd
-0008FF     (base 16)		Trilogy Broadcast (Holdings) Ltd
+00-08-FF   (hex)		Trilogy Communications Ltd
+0008FF     (base 16)		Trilogy Communications Ltd
 				26 Focus Way
 				Walworth Estate
 				Andover Hampshire SP10 5NY
@@ -15539,11 +15537,11 @@ company_id			Organization
 				Sundbyberg SE-172 24
 				SWEDEN
 
-00-09-8D   (hex)		DCT Ltd (Digital Communication Technologies Ltd)
-00098D     (base 16)		DCT Ltd (Digital Communication Technologies Ltd)
-				Unit 5 WIndmill Business Village
-				Brooklands Close
-				Sunbury Middlesex TW16 7DY
+00-09-8D   (hex)		Velocity Semiconductor
+00098D     (base 16)		Velocity Semiconductor
+				Suite 32 Wey House
+				15 Church Street
+				Weybridge Surrey KT13 8NA
 				UNITED KINGDOM
 
 00-09-8E   (hex)		ipcas GmbH
@@ -28024,8 +28022,8 @@ company_id			Organization
 
 00-11-55   (hex)		Sevis Systems
 001155     (base 16)		Sevis Systems
-				2925 LBJ Freeway, Suite 251
-				Dallas Texas 75234
+				2805 N Dallas Parkway, STE 530
+				Plano Texas 75093
 				UNITED STATES
 
 00-11-56   (hex)		Pharos Systems NZ
@@ -34368,9 +34366,9 @@ company_id			Organization
 				Molndal  431 53
 				SWEDEN
 
-00-15-3F   (hex)		Alenia Spazio S.p.A.
-00153F     (base 16)		Alenia Spazio S.p.A.
-				Via Padana Superiore 290
+00-15-3F   (hex)		Alcatel Alenia Space Italia
+00153F     (base 16)		Alcatel Alenia Space Italia
+				Strada Padana Superiore 290
 				Vimodrone MI 20090
 				ITALY
 
@@ -44375,9 +44373,9 @@ company_id			Organization
 
 00-1B-70   (hex)		IRI Ubiteq, INC.
 001B70     (base 16)		IRI Ubiteq, INC.
-				Shijuku-Nomura Bldg. 47F,
+				Shinjuku-Nomura Bldg. 47F,
 				1-26-2 Nishi-shinjuku,
-				Shinjuku-ku, Tokyo 163-0547
+				Shinjuku-ku Tokyo 163-0547
 				JAPAN
 
 00-1B-71   (hex)		Telular Corp.
@@ -44406,6 +44404,116 @@ company_id			Organization
 				Ste. 1000
 				Portland OR 97204
 				UNITED STATES
+
+00-1B-75   (hex)		Hypermedia Systems
+001B75     (base 16)		Hypermedia Systems
+				2B Bergman St.
+				Rabbin Industrial Park
+				Rehovot  76705
+				ISRAEL
+
+00-1B-76   (hex)		Ripcode, Inc.
+001B76     (base 16)		Ripcode, Inc.
+				1130 E. Arapaho Road
+				Suite 435
+				Richardson TX 75081
+				UNITED STATES
+
+00-1B-77   (hex)		Intel Corporate
+001B77     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim Hi-Tech Park
+				Kulim Kedah 09000
+				MALAYSIA
+
+00-1B-78   (hex)		Hewlett Packard
+001B78     (base 16)		Hewlett Packard
+				20555 State Highway 249
+				ms040801
+				Houston TX 77070
+				UNITED STATES
+
+00-1B-79   (hex)		FAIVELEY TRANSPORT
+001B79     (base 16)		FAIVELEY TRANSPORT
+				ZI du bois de plante
+				rue amelia earhart
+				LA VILLE AUX DAMES  37700
+				FRANCE
+
+00-1B-7A   (hex)		Nintendo Co., Ltd.
+001B7A     (base 16)		Nintendo Co., Ltd.
+				11-1 HOKOTATE-CHO
+				KAMITOBA, MINAMI-KU
+				KYOTO  601-8501
+				JAPAN
+
+00-1B-7B   (hex)		The Tintometer Ltd
+001B7B     (base 16)		The Tintometer Ltd
+				Solar Way
+				Solstice Park
+				Amesbury Wiltshire SP4 7SZ
+				UNITED KINGDOM
+
+00-1B-7C   (hex)		A & R Cambridge
+001B7C     (base 16)		A & R Cambridge
+				Pembroke Avenue
+				Waterbeach
+				Cambridge CAMBS CB25 9QR
+				UNITED KINGDOM
+
+00-1B-7D   (hex)		CXR Anderson Jacobson
+001B7D     (base 16)		CXR Anderson Jacobson
+				Rue de l'ornette
+				Abondant  28410
+				FRANCE
+
+00-1B-7E   (hex)		Beckmann GmbH
+001B7E     (base 16)		Beckmann GmbH
+				Brandtstr. 1
+				Hoevelhof NRW 33161
+				GERMANY
+
+00-1B-7F   (hex)		TMN Technologies Telecomunicacoes Ltda
+001B7F     (base 16)		TMN Technologies Telecomunicacoes Ltda
+				Rua Nilza, 422
+				Sao Paulo SP 03651-120
+				BRAZIL
+
+00-1B-80   (hex)		LORD Corporation
+001B80     (base 16)		LORD Corporation
+				2000 West Grandview Blvd
+				Erie Pa 16509
+				UNITED STATES
+
+00-1B-81   (hex)		DATAQ Instruments, Inc.
+001B81     (base 16)		DATAQ Instruments, Inc.
+				241 Springside Drive
+				Akron Ohio 44333
+				UNITED STATES
+
+00-1B-82   (hex)		Taiwan Semiconductor Co., Ltd.
+001B82     (base 16)		Taiwan Semiconductor Co., Ltd.
+				11F, No. 205, Sec. 3, Beishin Rd,
+				Shindian Taipei 231
+				TAIWAN, REPUBLIC OF CHINA
+
+00-1B-83   (hex)		Finsoft Ltd
+001B83     (base 16)		Finsoft Ltd
+				16-18 Hatton Garden
+				London London EC1N 8AT
+				UNITED KINGDOM
+
+00-1B-84   (hex)		Scan Engineering Telecom
+001B84     (base 16)		Scan Engineering Telecom
+				Svobody str. 75
+				Voronezh  394030
+				RUSSIAN FEDERATION
+
+00-1B-85   (hex)		MAN Diesel A/S
+001B85     (base 16)		MAN Diesel A/S
+				Teglholmsgade 41
+				Copenhagen  2450
+				DENMARK
 
 00-1C-7C   (hex)		PERQ SYSTEMS CORPORATION
 001C7C     (base 16)		PERQ SYSTEMS CORPORATION
@@ -52812,7 +52920,7 @@ company_id			Organization
 00-80-2F   (hex)		NATIONAL INSTRUMENTS CORP.
 00802F     (base 16)		NATIONAL INSTRUMENTS CORP.
 				11500 North Mopac Expressway
-				AUSTIN TX 78759
+				AUSTIN TX 78759-3504
 				UNITED STATES
 
 00-80-30   (hex)		NEXUS ELECTRONICS
@@ -60985,9 +61093,8 @@ company_id			Organization
 
 00-D0-FD   (hex)		OPTIMA TELE.COM, INC.
 00D0FD     (base 16)		OPTIMA TELE.COM, INC.
-				112 TEA ROSE STREET
-				MARKHAM  ONTARIO L6C 1X3
-				CANADA
+				200-90 Allstate Parkway
+				Markham ON L3R 6H3
 				CANADA
 
 00-D0-FE   (hex)		ASTRAL POINT
