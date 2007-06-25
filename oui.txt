@@ -42389,10 +42389,11 @@ company_id			Organization
 				Gotteszell Bavaria 94239
 				GERMANY
 
-00-1A-36   (hex)		Actimon GmbH & Co. KG
-001A36     (base 16)		Actimon GmbH & Co. KG
+00-1A-36   (hex)		Aipermon GmbH & Co. KG
+001A36     (base 16)		Aipermon GmbH & Co. KG
 				Zamdorfer Str. 100
-				Munich Bavaria 81677
+				Munchen
+				Munich Bavaria D-81677
 				GERMANY
 
 00-1A-37   (hex)		Lear Corporation
@@ -46975,6 +46976,147 @@ company_id			Organization
 				TANGQIAO
 				ZHANGJIAGANG JIANGSU 215611
 				CHINA
+
+00-1D-09   (hex)		Dell Inc
+001D09     (base 16)		Dell Inc
+				One Dell Way, MS RR5-45
+				Round Rock Texas 78682
+				UNITED STATES
+
+00-1D-0A   (hex)		Davis Instruments, Inc.
+001D0A     (base 16)		Davis Instruments, Inc.
+				3465 Diablo Ave.
+				Hayward CA 94545
+				UNITED STATES
+
+00-1D-0B   (hex)		Power Standards Lab
+001D0B     (base 16)		Power Standards Lab
+				1201 Marina Village Parkway #101
+				Alameda CA 94501
+				UNITED STATES
+
+00-1D-0C   (hex)		MobileCompia
+001D0C     (base 16)		MobileCompia
+				Dongwon Bldg, 725-30, Yeoksam-dong, Gangnam-gu,
+				Seoul  135-080
+				KOREA, REPUBLIC OF
+
+00-1D-0D   (hex)		Sony Computer Entertainment inc.
+001D0D     (base 16)		Sony Computer Entertainment inc.
+				6-21,2Chome
+				Minami-Aoyama
+				Minato-Ku Tokyo 107-0062
+				JAPAN
+
+00-1D-0E   (hex)		Agapha Technology co., Ltd.
+001D0E     (base 16)		Agapha Technology co., Ltd.
+				9F No.121, Shingde Rd.,
+				Sanchung City Taipei County 241
+				TAIWAN, REPUBLIC OF CHINA
+
+00-1D-0F   (hex)		TP-LINK Technologies Co., Ltd.
+001D0F     (base 16)		TP-LINK Technologies Co., Ltd.
+				3/F, Bldg. R1-B,
+				Hi-tech Industrial Park, Shennan Rd.,
+				Shenzhen Guangdong 518057
+				CHINA
+
+00-1D-10   (hex)		LightHaus Logic, Inc.
+001D10     (base 16)		LightHaus Logic, Inc.
+				126-1020 Mainland Street
+				Vancouver BC V6B 2T4
+				CANADA
+
+00-1D-11   (hex)		Analogue & Micro Ltd
+001D11     (base 16)		Analogue & Micro Ltd
+				Lakeside House
+				Lakeside
+				Llantarnam Industrial Park Cwmbran NP44 3XS
+				UNITED KINGDOM
+
+00-1D-12   (hex)		ROHM CO., LTD.
+001D12     (base 16)		ROHM CO., LTD.
+				21 Saiin-Mizosaki-cho,
+				Ukyo-ku,
+				Kyoto-shi, KYOTO 615-8585
+				JAPAN
+
+00-1D-13   (hex)		NextGTV
+001D13     (base 16)		NextGTV
+				13F Byucksan/Kyungin Digital Valley ll
+				Gasan-dong, Geumcheon-gu
+				Seoul  153-803
+				KOREA, REPUBLIC OF
+
+00-1D-14   (hex)		SPERADTONE INFORMATION TECHNOLOGY LIMITED
+001D14     (base 16)		SPERADTONE INFORMATION TECHNOLOGY LIMITED
+				Room 1001 NO.418 Gui Ping Road,
+				Shanghai  200233
+				CHINA
+
+00-1D-15   (hex)		Shenzhen Dolphin Electronic Co., Ltd
+001D15     (base 16)		Shenzhen Dolphin Electronic Co., Ltd
+				Building21,Baoyuan, No.1 Industrial Zone,
+				Xixiang, Baoan District,
+				Shenzhen Guangdong 518103
+				CHINA
+
+00-1D-16   (hex)		Efixo
+001D16     (base 16)		Efixo
+				5 avenue de Saint Menet
+				Immeuble Axiome, Bât B
+				MARSEILLE PACA 13011
+				FRANCE
+
+00-1D-17   (hex)		Digital Sky Corporation
+001D17     (base 16)		Digital Sky Corporation
+				5-5-15 Sotokanda,
+				Chiyoda-ku Tokyo 101-0021
+				JAPAN
+
+00-1D-18   (hex)		Power Innovation GmbH
+001D18     (base 16)		Power Innovation GmbH
+				Rehland 2
+				Achim Niedersachsen 28832
+				GERMANY
+
+00-1D-19   (hex)		Arcadyan Technology Corporation
+001D19     (base 16)		Arcadyan Technology Corporation
+				4F., No. 9 , Park Avenue II,
+				Science-based Industrial Park,
+				Hsinchu  300
+				TAIWAN, REPUBLIC OF CHINA
+
+00-1D-1A   (hex)		OvisLink S.A.
+001D1A     (base 16)		OvisLink S.A.
+				C/Andres Obispo, 37. Pl. 4.
+				Madrid  28043
+				SPAIN
+
+00-1D-1B   (hex)		Sangean Electronics Inc.
+001D1B     (base 16)		Sangean Electronics Inc.
+				No. 18, Lane 7, Li-De street
+				Chung Ho City Taipei Hsien 235
+				TAIWAN, REPUBLIC OF CHINA
+
+00-1D-1C   (hex)		Gennet s.a.
+001D1C     (base 16)		Gennet s.a.
+				2 Mesogeion ave.
+				Pirgos Athinon
+				Athens Attiki 11527
+				GREECE
+
+00-1D-1D   (hex)		Inter-M Corporation
+001D1D     (base 16)		Inter-M Corporation
+				653-5 Banghak-Dong, Dobong-Ku
+				Seoul  132-846
+				KOREA, REPUBLIC OF
+
+00-1D-1E   (hex)		KYUSHU TEN CO.,LTD
+001D1E     (base 16)		KYUSHU TEN CO.,LTD
+				2360 YUNOKIMOTOMACHI
+				SASEBO-City NAGASAKI Prefecture 857-0115
+				JAPAN
 
 00-20-00   (hex)		LEXMARK INTERNATIONAL, INC.
 002000     (base 16)		LEXMARK INTERNATIONAL, INC.
@@ -65376,8 +65518,9 @@ company_id			Organization
 
 08-00-06   (hex)		SIEMENS AG
 080006     (base 16)		SIEMENS AG
-				C/O SBS ORS GOP QS POB 2353
-				Furth  90713
+				Siemens IT Solutions and Services, SIS GO GIO QS,
+				POB 2353
+				Fuerth  90713
 				GERMANY
 
 08-00-07   (hex)		APPLE COMPUTER INC.
