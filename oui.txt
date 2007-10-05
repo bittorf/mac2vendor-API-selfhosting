@@ -12835,10 +12835,10 @@ company_id			Organization
 				Seoul  135-080
 				KOREA, REPUBLIC OF
 
-00-07-C3   (hex)		Cirpack
-0007C3     (base 16)		Cirpack
-				13, rue Salomon de Rothschild
-				Surenes
+00-07-C3   (hex)		Thomson
+0007C3     (base 16)		Thomson
+				5-7, rue Salomon de Rothschild
+				Suresnes
 				92150
 				FRANCE
 
@@ -17598,9 +17598,9 @@ company_id			Organization
 
 00-0A-D4   (hex)		CoreBell Systems Inc.
 000AD4     (base 16)		CoreBell Systems Inc.
-				ETRI TBI 204, Eoun-Dong 52
-				Yuseong-Gu
-				Daejeon  305-333
+				HTVC 2317 KAIST
+				373-1 Guseong-dong
+				Yuseong-Gu Daejeon 305-701
 				KOREA, REPUBLIC OF
 
 00-0A-D5   (hex)		Brainchild Electronic Co., Ltd.
@@ -38859,10 +38859,10 @@ company_id			Organization
 				UNIT1520,15/F.,TOWER 2,GRAND CENTURY PLACE,193 PRINCE EDWARD ROAD WEST,KOWLOON,
 				HONG KONG
 
-00-18-05   (hex)		Beijing InHand Networking
-001805     (base 16)		Beijing InHand Networking
-				3rd Floor, Building A, Jian Hua Mansion
-				9# Shang Di San Street, Shang Di
+00-18-05   (hex)		Beijing InHand Networking Technology Co.,Ltd.
+001805     (base 16)		Beijing InHand Networking Technology Co.,Ltd.
+				3/F,Building A,GEM Techchenter
+				No,9 3rd Street of Shangdi
 				Beijing  100085
 				CHINA
 
@@ -49166,6 +49166,24 @@ company_id			Organization
 				Miami FL 33186
 				UNITED STATES
 
+00-1E-61   (hex)		ITEC GmbH
+001E61     (base 16)		ITEC GmbH
+				Lassnitzthal 300
+				A-8200  Gleisdorf
+				AUSTRIA
+
+00-1E-62   (hex)		Siemon
+001E62     (base 16)		Siemon
+				27 Siemon Company Drive
+				Watertown CT 06795
+				UNITED STATES
+
+00-1E-63   (hex)		Vibro-Meter SA
+001E63     (base 16)		Vibro-Meter SA
+				Route de Moncor 4
+				Fribourg  CH-1701
+				SWITZERLAND
+
 00-20-00   (hex)		LEXMARK INTERNATIONAL, INC.
 002000     (base 16)		LEXMARK INTERNATIONAL, INC.
 				740 NEW CIRCLE ROAD
@@ -54628,11 +54646,11 @@ company_id			Organization
 				MARLBOROUGH MA 01752
 				UNITED STATES
 
-00-50-58   (hex)		VegaStream Limted
-005058     (base 16)		VegaStream Limted
-				Berkshire Court
+00-50-58   (hex)		VegaStream Group Limted
+005058     (base 16)		VegaStream Group Limted
+				5 The Western Centre
 				Western Road
-				Bracknell Berks  RG12 1RE
+				Bracknell Berkshire RG12 1RW
 				UNITED KINGDOM
 
 00-50-59   (hex)		iBAHN
@@ -59896,10 +59914,10 @@ company_id			Organization
 				SUNNYVALE CA 94086
 				UNITED STATES
 
-00-90-9B   (hex)		MARKPOINT AB
-00909B     (base 16)		MARKPOINT AB
-				SATERIGATAN 20
-				417 64 GOTEBORG  
+00-90-9B   (hex)		IMAJE
+00909B     (base 16)		IMAJE
+				Götaverksgatan 6A
+				Gothenburg  417 55
 				SWEDEN
 
 00-90-9C   (hex)		Terayon Communications Systems
