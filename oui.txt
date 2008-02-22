@@ -1695,10 +1695,10 @@ company_id			Organization
 				Sungnam-si Kyungki-do 463-050  
 				KOREA, REPUBLIC OF
 
-00-01-05   (hex)		BECKHOFF GmbH
-000105     (base 16)		BECKHOFF GmbH
+00-01-05   (hex)		Beckhoff Automation GmbH
+000105     (base 16)		Beckhoff Automation GmbH
 				Eiserstr. 5
-				D-33415 Verel  
+				33415 Verl 
 				GERMANY
 
 00-01-06   (hex)		Tews Datentechnik GmbH
@@ -2753,9 +2753,9 @@ company_id			Organization
 
 00-01-A9   (hex)		BMW AG
 0001A9     (base 16)		BMW AG
-				Dipl.-Ing. Hajo Wetzel, EG-70
-				Knorrstr.147 80788 Munnich,
-				GERMANY
+				Dipl.-Ing. Hajo Wetzel, EI-21
+				Knorrstr.147
+				D-80788 Munich 
 				GERMANY
 
 00-01-AA   (hex)		Airspan Communications, Ltd.
@@ -8580,9 +8580,8 @@ company_id			Organization
 
 00-05-21   (hex)		Control Microsystems
 000521     (base 16)		Control Microsystems
-				28 Steacie Drive
-				Ottawa, Ontario
-				K2K 2A9
+				48 Steacie Drive
+				Ontario  K2K 2A9
 				CANADA
 
 00-05-22   (hex)		LEA*D Corporation, Inc.
@@ -20352,8 +20351,9 @@ company_id			Organization
 
 00-0C-8A   (hex)		Bose Corporation
 000C8A     (base 16)		Bose Corporation
-				The Mountain
-				Framingham MA 01701
+				Automotive Systems Division (ASD)
+				688 Great Road (Mailstop: 1W2)
+				Stow MA 01775-9102
 				UNITED STATES
 
 00-0C-8B   (hex)		Connect Tech Inc
@@ -23669,10 +23669,10 @@ company_id			Organization
 				Rochester MN 55901
 				UNITED STATES
 
-00-0E-9D   (hex)		Video Networks Ltd
-000E9D     (base 16)		Video Networks Ltd
-				205 Holland Park Ave
-				London  W11 4XB
+00-0E-9D   (hex)		Tiscali UK Ltd
+000E9D     (base 16)		Tiscali UK Ltd
+				20 Broadwick Street
+				London  W1F 8HT
 				UNITED KINGDOM
 
 00-0E-9E   (hex)		Topfield Co., Ltd
@@ -41475,10 +41475,10 @@ company_id			Organization
 				Keumcheon-gu Seoul 153-803
 				KOREA, REPUBLIC OF
 
-00-19-9D   (hex)		V, Inc.
-00199D     (base 16)		V, Inc.
-				320A Kalmus Dr.
-				Costa Mesa CA 92626
+00-19-9D   (hex)		VIZIO, Inc.
+00199D     (base 16)		VIZIO, Inc.
+				39 Tesla
+				Irvine CA 92618
 				UNITED STATES
 
 00-19-9E   (hex)		SHOWADENSHI ELECTRONICS,INC.
@@ -51770,6 +51770,69 @@ company_id			Organization
 				Billingstad  1396
 				NORWAY
 
+00-1F-F6   (hex)		PS Audio International
+001FF6     (base 16)		PS Audio International
+				4826 Sterling Drive
+				Boulder CO 80301
+				UNITED STATES
+
+00-1F-F7   (hex)		Nakajima All Precision Co., Ltd.
+001FF7     (base 16)		Nakajima All Precision Co., Ltd.
+				Kami-Gomyo1480
+				Sakaki-Machi
+				Hanishina-Gun Nagano-Ken 389-0606
+				JAPAN
+
+00-1F-F8   (hex)		Siemens AG, Sector Industry, Drive Technologies, Motion Control Systems
+001FF8     (base 16)		Siemens AG, Sector Industry, Drive Technologies, Motion Control Systems
+				Frauenauracherstrasse 80
+				Erlangen Bavaria 91056
+				GERMANY
+
+00-1F-F9   (hex)		Advanced Knowledge Associates
+001FF9     (base 16)		Advanced Knowledge Associates
+				3350 Scott Blvd, Suite 40
+				Santa Clara CA 95054-3119
+				UNITED STATES
+
+00-1F-FA   (hex)		Coretree, Co, Ltd
+001FFA     (base 16)		Coretree, Co, Ltd
+				#502 IT Venture Town, 694
+				Taprib-dong, Yusung-Gu
+				Daejeon  305-510
+				KOREA, REPUBLIC OF
+
+00-1F-FB   (hex)		Green Packet Bhd
+001FFB     (base 16)		Green Packet Bhd
+				Lot 1-5, Incubator 2, Technology Park Malaysia
+				Lebuhraya Puchong - Sg Besi, Bukit Jalil
+				Kuala Lumpur Wilayah Persekutuan 57000
+				MALAYSIA
+
+00-1F-FC   (hex)		Riccius+Sohn GmbH
+001FFC     (base 16)		Riccius+Sohn GmbH
+				Haynauer Str. 49
+				Berlin  12249
+				GERMANY
+
+00-1F-FD   (hex)		Indigo Mobile Technologies Corp.
+001FFD     (base 16)		Indigo Mobile Technologies Corp.
+				11F, No22, Lan407,TiDing Blvd Section2, Neihu Technology Park,Taipei City, Taiwan 114 R.O.C.
+				Taipei City  114
+				TAIWAN, REPUBLIC OF CHINA
+
+00-1F-FE   (hex)		ProCurve Networking by HP
+001FFE     (base 16)		ProCurve Networking by HP
+				8000 Foothills Blvd
+				Roseville CA 95747
+				UNITED STATES
+
+00-1F-FF   (hex)		Respironics, Inc.
+001FFF     (base 16)		Respironics, Inc.
+				1740 Golden Mile Highway
+				Monroeville PA 15146
+				UNITED STATES
+
 00-20-00   (hex)		LEXMARK INTERNATIONAL, INC.
 002000     (base 16)		LEXMARK INTERNATIONAL, INC.
 				740 NEW CIRCLE ROAD
@@ -53398,6 +53461,39 @@ company_id			Organization
 				500 HUNTMAR PARK DRIVE
 				HERNDON VA 22070
 				UNITED STATES
+
+00-21-00   (hex)		GemTek Technology Co., Ltd.
+002100     (base 16)		GemTek Technology Co., Ltd.
+				No.1 Jen Ai Road, Hsinchu Industrial Park,
+				Hukou, Hsinchu 303
+				TAIWAN, REPUBLIC OF CHINA
+
+00-21-01   (hex)		Aplicaciones Electronicas Quasar (AEQ)
+002101     (base 16)		Aplicaciones Electronicas Quasar (AEQ)
+				C/Rey Pastor 40
+				Poligono Industrial Butarque
+				Leganes Madrid 28914
+				SPAIN
+
+00-21-02   (hex)		UpdateLogic Inc.
+002102     (base 16)		UpdateLogic Inc.
+				2 Willow Street, Suite 101
+				Southborough MA 01745
+				UNITED STATES
+
+00-21-03   (hex)		GHI Electronics, LLC
+002103     (base 16)		GHI Electronics, LLC
+				35555 Garfield Rd.
+				Suite 4B
+				Clinton Township MI 48035
+				UNITED STATES
+
+00-21-04   (hex)		Siemens Home and Office Communication Devices GmbH&Co. KG
+002104     (base 16)		Siemens Home and Office Communication Devices GmbH&Co. KG
+				Frankenstrasse 2
+				SHC SCM PE 3
+				Bocholt NRW 46395
+				GERMANY
 
 00-26-54   (hex)		3Com Corporation
 002654     (base 16)		3Com Corporation
