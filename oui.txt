@@ -6642,11 +6642,10 @@ company_id			Organization
 				Mountain View CA 94043
 				UNITED STATES
 
-00-03-FB   (hex)		Toko Seiki Company, Ltd.
-0003FB     (base 16)		Toko Seiki Company, Ltd.
-				3-14-40 Senrioka, Settsu-city
-				Osaka 566-8686
-				JAPAN
+00-03-FB   (hex)		ENEGATE Co.,Ltd.
+0003FB     (base 16)		ENEGATE Co.,Ltd.
+				3-14-40 Senrioka,
+				Settsu-city Osaka 566-8686
 				JAPAN
 
 00-03-FC   (hex)		Intertex Data AB
@@ -21518,8 +21517,8 @@ company_id			Organization
 				Taipei  112
 				TAIWAN, REPUBLIC OF CHINA
 
-00-0D-3F   (hex)		VXI Technology
-000D3F     (base 16)		VXI Technology
+00-0D-3F   (hex)		VTI Instruments Corporation
+000D3F     (base 16)		VTI Instruments Corporation
 				5425 Warner Road, Suite 13
 				Valley View OH 44125
 				UNITED STATES
@@ -36696,10 +36695,11 @@ company_id			Organization
 				Mobile AL 36695
 				UNITED STATES
 
-00-16-A3   (hex)		TEAM ARTECHE, S.A.
-0016A3     (base 16)		TEAM ARTECHE, S.A.
-				Derio Bidea, 28
-				Mungia Bizkaia 48100
+00-16-A3   (hex)		Ingeteam Transmission&Distribution, S.A.
+0016A3     (base 16)		Ingeteam Transmission&Distribution, S.A.
+				C/ Usausuaga, 7
+				Pol. Artunduaga
+				Basauri Bizkaia 48970
 				SPAIN
 
 00-16-A4   (hex)		Ezurio Ltd
@@ -60018,10 +60018,10 @@ company_id			Organization
 				Hirrlingen  72145
 				GERMANY
 
-00-25-09   (hex)		SHARETRONIC PRECISION INDUSTRY(CHINA)CO.LTD
-002509     (base 16)		SHARETRONIC PRECISION INDUSTRY(CHINA)CO.LTD
-				ShaJing,Bao'an,ShenZhen,guangdongsheng,China
-				ShenZhen Guangdongsheng 518104
+00-25-09   (hex)		SHARETRONIC Group LTD
+002509     (base 16)		SHARETRONIC Group LTD
+				ShaJing,Bao'an Zone,
+				ShenZhen Guangdong 518104
 				CHINA
 
 00-25-0A   (hex)		Security Expert Co. Ltd
@@ -60165,6 +60165,231 @@ company_id			Organization
 				Miramstr. 87
 				Kassel Hesse 34123
 				GERMANY
+
+00-25-21   (hex)		Logitek Electronic Systems, Inc.
+002521     (base 16)		Logitek Electronic Systems, Inc.
+				5622 Edgemoor Drive
+				Houston Texas 77081
+				UNITED STATES
+
+00-25-22   (hex)		ASRock Incorporation
+002522     (base 16)		ASRock Incorporation
+				2F., No. 37, Sec. 2, Jhongyang S. Rd., Beitou District,
+				Taipei Taiwan 112
+				TAIWAN, REPUBLIC OF CHINA
+
+00-25-23   (hex)		OCP Inc.
+002523     (base 16)		OCP Inc.
+				18495 S Dixie Hwy    PMB 107
+				Miami Florida 33157
+				UNITED STATES
+
+00-25-24   (hex)		Lightcomm Technology Co., Ltd
+002524     (base 16)		Lightcomm Technology Co., Ltd
+				9/F.,Hi-Tech Venture Park Tower A,
+				Tian an Cyber Park,Futian
+				ShenZhen GuangDong 518040
+				CHINA
+
+00-25-25   (hex)		CTERA Networks Ltd.
+002525     (base 16)		CTERA Networks Ltd.
+				24 Imber St.
+				Petach-Tikva  495111
+				ISRAEL
+
+00-25-26   (hex)		Genuine Technologies Co., Ltd.
+002526     (base 16)		Genuine Technologies Co., Ltd.
+				Klingelnberg Bldg.
+				1-13-12 Shin-Yokohama Kouhoku-ku
+				Yokohama Kanagawa 222-0033
+				JAPAN
+
+00-25-27   (hex)		Bitrode Corp.
+002527     (base 16)		Bitrode Corp.
+				1642 Manufacturers Dr.
+				Fenton MO 63026
+				UNITED STATES
+
+00-25-28   (hex)		Daido Signal Co., Ltd.
+002528     (base 16)		Daido Signal Co., Ltd.
+				2-20-2
+				Nakaikegami
+				Ohta-ku TOKYO 146-8678
+				JAPAN
+
+00-25-29   (hex)		COMELIT GROUP S.P.A
+002529     (base 16)		COMELIT GROUP S.P.A
+				DON ARRIGONI N. 5
+				SAN LORENZO, ROVETTA BERGAMO 24020
+				ITALY
+
+00-25-2A   (hex)		Chengdu GeeYa Technology Co.,LTD
+00252A     (base 16)		Chengdu GeeYa Technology Co.,LTD
+				50 Shuxi Road,
+				Chengdu SiChuan 610091
+				CHINA
+
+00-25-2B   (hex)		Stirling Energy Systems
+00252B     (base 16)		Stirling Energy Systems
+				Sandia National Labs - NSTTF
+				PO Box 5800 MS 1127
+				Albuquerque NM 87185-1127
+				UNITED STATES
+
+00-25-2C   (hex)		Entourage Systems, Inc.
+00252C     (base 16)		Entourage Systems, Inc.
+				7901 Jones Branch Drive
+				Suite 700
+				McLean Virginia 22102
+				UNITED STATES
+
+00-25-2D   (hex)		Kiryung Electronics
+00252D     (base 16)		Kiryung Electronics
+				Kiryung Bldg. 686-70, Sindaebang-dong
+				Dongjak-gu,
+				Seoul  156-010
+				KOREA, REPUBLIC OF
+
+00-25-2E   (hex)		Cisco SPVTG
+00252E     (base 16)		Cisco SPVTG
+				5030 Sugarloaf Pkwy
+				Lawrenceville GA 30044
+				UNITED STATES
+
+00-25-2F   (hex)		Energy, Inc.
+00252F     (base 16)		Energy, Inc.
+				3297 Pacific Street
+				Charleston SC 29418
+				UNITED STATES
+
+00-25-30   (hex)		Aetas Systems Inc.
+002530     (base 16)		Aetas Systems Inc.
+				3A3, No. 1, LiHsin Road I
+				HsinChu Taiwan 30078
+				TAIWAN, REPUBLIC OF CHINA
+
+00-25-31   (hex)		Cloud Engines, Inc.
+002531     (base 16)		Cloud Engines, Inc.
+				857 Montgomery Street
+				San Francisco CA 94133
+				UNITED STATES
+
+00-25-32   (hex)		Digital Recorders
+002532     (base 16)		Digital Recorders
+				4018 Patriot Drive
+				Suite 100
+				Durham NC 27709
+				UNITED STATES
+
+00-25-33   (hex)		WITTENSTEIN AG
+002533     (base 16)		WITTENSTEIN AG
+				Walter-Wittenstein-Str. 1
+				Igersheim  97999
+				GERMANY
+
+00-25-34   (hex)		PRIVATE
+002534     (base 16)		 
+				 
+00-25-35   (hex)		Minimax GmbH & Co KG
+002535     (base 16)		Minimax GmbH & Co KG
+				Industriestrasse 10/12
+				Bad Oldesloe SH 23840
+				GERMANY
+
+00-25-36   (hex)		Oki Electric Industry Co., Ltd.
+002536     (base 16)		Oki Electric Industry Co., Ltd.
+				1-16-8 Chuou
+				Warabi-shi Saitama 335-8510
+				JAPAN
+
+00-25-37   (hex)		Runcom Technologies Ltd.
+002537     (base 16)		Runcom Technologies Ltd.
+				11 Moshe Levi Str. 11th Flr.
+				UMI Building
+				Rishon Le Zion  75658
+				ISRAEL
+
+00-25-38   (hex)		Samsung Electronics Co., Ltd., Memory Division
+002538     (base 16)		Samsung Electronics Co., Ltd., Memory Division
+				San #16 Banwol-Dong, Taean-Gu
+				Hwasung City Gyeonggi Do 445-701
+				KOREA, REPUBLIC OF
+
+00-25-39   (hex)		IfTA GmbH
+002539     (base 16)		IfTA GmbH
+				Industriestrasse 33
+				Groebenzell Bavaria 82194
+				GERMANY
+
+00-25-3A   (hex)		CEVA, Ltd.
+00253A     (base 16)		CEVA, Ltd.
+				2 Maskit Street.
+				P.O. Box 2068
+				Herzelia  46120
+				ISRAEL
+
+00-25-3B   (hex)		din Dietmar Nocker Facilitymanagement GmbH
+00253B     (base 16)		din Dietmar Nocker Facilitymanagement GmbH
+				Kotzinastrasse 5
+				Linz Upper Austria 4030
+				AUSTRIA
+
+00-25-3C   (hex)		2Wire
+00253C     (base 16)		2Wire
+				1764 Automation Parkway
+				San Jose CA 95131
+				UNITED STATES
+
+00-25-3D   (hex)		DRS Consolidated Controls
+00253D     (base 16)		DRS Consolidated Controls
+				21 South Street
+				Danbury CT 06810-8147
+				UNITED STATES
+
+00-25-3E   (hex)		Telemetric Corporation
+00253E     (base 16)		Telemetric Corporation
+				9941 W. Emerald Street
+				Boise Idaho 83704
+				UNITED STATES
+
+00-25-3F   (hex)		X-Pert Paint Mixing Systems, Inc.
+00253F     (base 16)		X-Pert Paint Mixing Systems, Inc.
+				2715 Lincoln Dr.
+				Roseville MN 55113
+				UNITED STATES
+
+00-25-40   (hex)		Quasar Technologies, Inc.
+002540     (base 16)		Quasar Technologies, Inc.
+				1701 Barrett Lakes Boulevard
+				Suite 200
+				Kennesaw GA 30144
+				UNITED STATES
+
+00-25-41   (hex)		Maquet Critical Care AB
+002541     (base 16)		Maquet Critical Care AB
+				Röntgenvägen 2
+				Solna  SE-171 95
+				SWEDEN
+
+00-25-42   (hex)		Pittasoft
+002542     (base 16)		Pittasoft
+				#913 Daeryung Techno Town 8th 481-11ga
+				Gasan-dong
+				Geumcheon-gu Seoul 153-775
+				KOREA, REPUBLIC OF
+
+00-25-43   (hex)		MONEYTECH
+002543     (base 16)		MONEYTECH
+				Rua Guiratinga 931 un. 103
+				Chacara Inglesa
+				Sao Paulo SP 04141-001
+				BRAZIL
+
+00-25-44   (hex)		LoJack Corporation
+002544     (base 16)		LoJack Corporation
+				780 Dedham Street
+				MA 02021
+				UNITED STATES
 
 00-26-54   (hex)		3Com Corporation
 002654     (base 16)		3Com Corporation
