@@ -935,9 +935,9 @@ company_id			Organization
 
 00-00-8F   (hex)		Raytheon
 00008F     (base 16)		Raytheon
-				Integrated Defense Systems
-				50 Apple Hill Drive
-				Tewksbury MA 01876
+				M/S 1-1-1119
+				1001 Boston Post Rd
+				Marlboro MA 01752
 				UNITED STATES
 
 00-00-90   (hex)		MICROCOM
@@ -33320,7 +33320,7 @@ company_id			Organization
 
 00-14-8F   (hex)		Protronic (Far East) Ltd.
 00148F     (base 16)		Protronic (Far East) Ltd.
-				Rm. 1303 Nanyang Plaza,
+				Rm. 2504, Nanyang Plaza,
 				57 Hung To Road
 				Kwun Tong Kowloon 852
 				HONG KONG
@@ -44061,9 +44061,12 @@ company_id			Organization
 				Markt Schwaben  85570
 				GERMANY
 
-00-1B-2D   (hex)		PRIVATE
-001B2D     (base 16)		 
-				 
+00-1B-2D   (hex)		Med-Eng Systems Inc.
+001B2D     (base 16)		Med-Eng Systems Inc.
+				2400 St. Laurent Blvd.
+				Ottawa Ontario K1G 6C4
+				CANADA
+
 00-1B-2E   (hex)		Sinkyo Electron Inc
 001B2E     (base 16)		Sinkyo Electron Inc
 				3-3-21 asahigaoka
@@ -47238,8 +47241,8 @@ company_id			Organization
 				TAIPEI  241
 				TAIWAN, REPUBLIC OF CHINA
 
-00-1D-21   (hex)		Alcad S.A.
-001D21     (base 16)		Alcad S.A.
+00-1D-21   (hex)		Alcad SL
+001D21     (base 16)		Alcad SL
 				Pol. Ind. Arreche-Ugalde, 1
 				Irún Guipúzcoa E-20305
 				SPAIN
@@ -60352,12 +60355,9 @@ company_id			Organization
 				Boise Idaho 83704
 				UNITED STATES
 
-00-25-3F   (hex)		X-Pert Paint Mixing Systems, Inc.
-00253F     (base 16)		X-Pert Paint Mixing Systems, Inc.
-				2715 Lincoln Dr.
-				Roseville MN 55113
-				UNITED STATES
-
+00-25-3F   (hex)		PRIVATE
+00253F     (base 16)		 
+				 
 00-25-40   (hex)		Quasar Technologies, Inc.
 002540     (base 16)		Quasar Technologies, Inc.
 				1701 Barrett Lakes Boulevard
@@ -60389,6 +60389,163 @@ company_id			Organization
 002544     (base 16)		LoJack Corporation
 				780 Dedham Street
 				MA 02021
+				UNITED STATES
+
+00-25-45   (hex)		Cisco Systems
+002545     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJC-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-25-46   (hex)		Cisco Systems
+002546     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJC-M/1
+				San Jose CA 95134
+				UNITED STATES
+
+00-25-47   (hex)		Nokia Danmark A/S
+002547     (base 16)		Nokia Danmark A/S
+				Frederikskaj
+				Copenhagen V  DK-1790
+				DENMARK
+
+00-25-48   (hex)		Nokia Danmark A/S
+002548     (base 16)		Nokia Danmark A/S
+				Frederikskaj
+				Copenhagen V  DK-1790
+				DENMARK
+
+00-25-49   (hex)		Jeorich Tech. Co.,Ltd.
+002549     (base 16)		Jeorich Tech. Co.,Ltd.
+				4F., No.6, Ln. 70, Sec. 2, Academia Rd., Nangang District, Taipei City 115, Taiwan (R.O.C.)
+				Taipei Taiwan 110
+				TAIWAN, REPUBLIC OF CHINA
+
+00-25-4A   (hex)		RingCube Technologies, Inc.
+00254A     (base 16)		RingCube Technologies, Inc.
+				100 West Evelyn Ave, Suite 210
+				Mountain View CA 94041
+				UNITED STATES
+
+00-25-4B   (hex)		Apple, Inc
+00254B     (base 16)		Apple, Inc
+				1 Infinite Loop
+				cupertino CA 95014
+				UNITED STATES
+
+00-25-4C   (hex)		Videon Central, Inc.
+00254C     (base 16)		Videon Central, Inc.
+				2171 Sandy Drive
+				State College PA 16803
+				UNITED STATES
+
+00-25-4D   (hex)		Singapore Technologies Electronics Limited
+00254D     (base 16)		Singapore Technologies Electronics Limited
+				24 Ang Mo Kio
+				Street 65
+				569061
+				SINGAPORE
+
+00-25-4E   (hex)		Vertex Wireless Co., Ltd.
+00254E     (base 16)		Vertex Wireless Co., Ltd.
+				5F, Seohyeon Plaza, 254-5, Seohyeon-dong, Bundang-gu
+				Seongnam-si Gyeonggi-do 463-824
+				KOREA, REPUBLIC OF
+
+00-25-4F   (hex)		ELETTROLAB Srl
+00254F     (base 16)		ELETTROLAB Srl
+				Via Dell'Industria 25
+				San Vendemiano Treviso 31020
+				ITALY
+
+00-25-50   (hex)		Mazu Networks
+002550     (base 16)		Mazu Networks
+				125 Cambridge Park Drive
+				Cambridge MA 02140
+				UNITED STATES
+
+00-25-51   (hex)		SE-Elektronic GmbH
+002551     (base 16)		SE-Elektronic GmbH
+				Eythstr. 16
+				Goeppingen  73037
+				GERMANY
+
+00-25-52   (hex)		VXI CORPORATION
+002552     (base 16)		VXI CORPORATION
+				One Front Sreet
+				Rollinsford NH 03869
+				UNITED STATES
+
+00-25-53   (hex)		PIRELLI BROADBAND SOLUTIONS
+002553     (base 16)		PIRELLI BROADBAND SOLUTIONS
+				VIALE SARCA 222
+				MILANO ITALY 20126
+				ITALY
+
+00-25-54   (hex)		Pixel8 Networks
+002554     (base 16)		Pixel8 Networks
+				22 Great Oaks Blvd, Suite 150
+				San Jose CA 95119
+				UNITED STATES
+
+00-25-55   (hex)		Visonic Technologies 1993 Ltd
+002555     (base 16)		Visonic Technologies 1993 Ltd
+				23 Habarzel st'
+				Tel - Aviv  69710
+				ISRAEL
+
+00-25-56   (hex)		Hon Hai Precision Ind. Co., Ltd.
+002556     (base 16)		Hon Hai Precision Ind. Co., Ltd.
+				No.1925, Nanle Road
+				Songjiang Export Processing Zone
+				ShangHai  201613
+				CHINA
+
+00-25-57   (hex)		Research In Motion
+002557     (base 16)		Research In Motion
+				440 Phillip Street
+				Waterloo Ontario N2L 5W9
+				CANADA
+
+00-25-58   (hex)		MPEDIA
+002558     (base 16)		MPEDIA
+				Shinyoung Tower 12F 246-2
+				Seohyeon-ding Bundang-gu
+				Seongnam Gyeonggi-do 463-824
+				KOREA, REPUBLIC OF
+
+00-25-59   (hex)		Syphan Technologies Ltd
+002559     (base 16)		Syphan Technologies Ltd
+				The Watermill
+				Broughton Hall
+				Skipton North Yorkshire BD23 3AG
+				UNITED KINGDOM
+
+00-25-5A   (hex)		Tantalus Systems Corp.
+00255A     (base 16)		Tantalus Systems Corp.
+				301-3480 Gilmore Way
+				Burnaby BC V5G 4Y1
+				CANADA
+
+00-25-5B   (hex)		CoachComm, LLC
+00255B     (base 16)		CoachComm, LLC
+				205 Technology Parkway
+				Auburn AL 36830
+				UNITED STATES
+
+00-25-5C   (hex)		NEC Corporation
+00255C     (base 16)		NEC Corporation
+				1753, Shimonumabe, Nakahara-Ku, Kawasaki
+				Kanagawa  211-8666
+				JAPAN
+
+00-25-5D   (hex)		Morningstar Corporation
+00255D     (base 16)		Morningstar Corporation
+				9055 Guilford Rd.
+				Suite G
+				Columbia MD 21046
 				UNITED STATES
 
 00-26-54   (hex)		3Com Corporation
