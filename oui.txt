@@ -10056,10 +10056,10 @@ company_id			Organization
 				SE-11748 Stockholm
 				SWEDEN
 
-00-06-0B   (hex)		Paceline Systems Corporation
-00060B     (base 16)		Paceline Systems Corporation
-				50 Nagog Park
-				Acton MA 01720
+00-06-0B   (hex)		Emerson Network Power
+00060B     (base 16)		Emerson Network Power
+				2900 S. Diablo Way Suite 190
+				Tempe AZ 85282
 				UNITED STATES
 
 00-06-0C   (hex)		Melco Industries, Inc.
@@ -14602,10 +14602,10 @@ company_id			Organization
 				Edinburgh Scotland EH28 8PL
 				UNITED KINGDOM
 
-00-08-F9   (hex)		Padcom, Inc.
-0008F9     (base 16)		Padcom, Inc.
-				2005 City Line Road
-				Bethlehem PA 18017
+00-08-F9   (hex)		Emerson Network Power
+0008F9     (base 16)		Emerson Network Power
+				2900 S. Diablo Way Suite 190
+				Tempe AZ 85282
 				UNITED STATES
 
 00-08-FA   (hex)		Karl E.Brinkmann GmbH
@@ -16346,10 +16346,10 @@ company_id			Organization
 				Atlanta GA 30339
 				UNITED STATES
 
-00-0A-0D   (hex)		MergeOptics GmbH
-000A0D     (base 16)		MergeOptics GmbH
-				Am Borsigturm 17
-				Berlin  13507
+00-0A-0D   (hex)		FCI Deutschland GmbH
+000A0D     (base 16)		FCI Deutschland GmbH
+				Wernerwerkdamm 16,
+				Berlin  13629 
 				GERMANY
 
 00-0A-0E   (hex)		Invivo Research Inc.
@@ -28907,8 +28907,8 @@ company_id			Organization
 
 00-11-D7   (hex)		eWerks Inc
 0011D7     (base 16)		eWerks Inc
-				411-2025 Guelph Line
-				Burlington Ontario L7P 4X4
+				3510 Mainway
+				Burlington Ontario L7M1A8
 				CANADA
 
 00-11-D8   (hex)		ASUSTek Computer Inc.
@@ -30087,7 +30087,7 @@ company_id			Organization
 
 00-12-92   (hex)		Griffin Technology
 001292     (base 16)		Griffin Technology
-				1619C Elm Hill Pike
+				1930 Air Lane Drive
 				Nashville TN 37210
 				UNITED STATES
 
@@ -33517,9 +33517,9 @@ company_id			Organization
 				Woods Cross Utah 84087
 				UNITED STATES
 
-00-14-AD   (hex)		Gassner Wiege- u. Meßtechnik GmbH
-0014AD     (base 16)		Gassner Wiege- u. Meßtechnik GmbH
-				Robinigstr. 26a
+00-14-AD   (hex)		Gassner Wiege- u. MeÃŸtechnik GmbH
+0014AD     (base 16)		Gassner Wiege- u. MeÃŸtechnik GmbH
+				Mï¿½nchner Bundesstraï¿½e 123   
 				Salzburg  A-5020
 				AUSTRIA
 
@@ -49557,7 +49557,7 @@ company_id			Organization
 00-1E-8E   (hex)		Hunkeler AG
 001E8E     (base 16)		Hunkeler AG
 				Bahnhofstrasse 31
-				Wikon Lucerne 4806
+				Wikon CH 4806
 				SWITZERLAND
 
 00-1E-8F   (hex)		CANON INC.
@@ -68922,8 +68922,8 @@ company_id			Organization
 				5142 EGGELSBERG  
 				AUSTRIA
 
-00-60-66   (hex)		LACROIX TECHNOLGIE
-006066     (base 16)		LACROIX TECHNOLGIE
+00-60-66   (hex)		LACROIX Trafic
+006066     (base 16)		LACROIX Trafic
 				1 ere Avenue, 11 eme rue
 				06516 CARROS  
 				FRANCE
@@ -76698,10 +76698,10 @@ company_id			Organization
 				BELMONT MA 02178
 				UNITED STATES
 
-00-C0-F9   (hex)		Motorola Embedded Computing Group
-00C0F9     (base 16)		Motorola Embedded Computing Group
-				120 Turnpike Road
-				Southborough MA 01772
+00-C0-F9   (hex)		Emerson Network Power
+00C0F9     (base 16)		Emerson Network Power
+				2900 S. Diablo Way Suite 190
+				Tempe AZ 85282
 				UNITED STATES
 
 00-C0-FA   (hex)		CANARY COMMUNICATIONS, INC.
@@ -80120,6 +80120,12 @@ company_id			Organization
 				SANTA CLARA CA 95054
 				UNITED STATES
 
+00-F8-60   (hex)		PT. Panggung Electric Citrabuana
+00F860     (base 16)		PT. Panggung Electric Citrabuana
+				Jl. Raya Waru no. 1
+				Sidoarjo Jawa Timur 61256
+				INDONESIA
+
 02-07-01   (hex)		RACAL-DATACOM
 020701     (base 16)		RACAL-DATACOM
 				LAN INTERNETWORKING DIVISION
@@ -81498,6 +81504,18 @@ company_id			Organization
 				Hachioji-Shi Tokyo 193-0941
 				JAPAN
 
+10-0C-24   (hex)		pomdevices, LLC
+100C24     (base 16)		pomdevices, LLC
+				178 Colvard Park Dr
+				Durham NC 27713
+				UNITED STATES
+
+10-0D-32   (hex)		Embedian, Inc.
+100D32     (base 16)		Embedian, Inc.
+				10F., 95, Nanjing E. Rd. Sec. 4, 
+				Taipei  10580
+				TAIWAN, PROVINCE OF CHINA
+
 10-10-B6   (hex)		McCain Inc
 1010B6     (base 16)		McCain Inc
 				2365 Oak Ridge Way
@@ -81515,6 +81533,12 @@ company_id			Organization
 				1196 Borregas Ave.
 				Suite 200
 				Sunnyvale CA 94089
+				UNITED STATES
+
+10-2E-AF   (hex)		Texas Instruments
+102EAF     (base 16)		Texas Instruments
+				12500 TI Boulevard MS 8723
+				Dallas TX 75243
 				UNITED STATES
 
 10-43-69   (hex)		Soundmax Electronic Limited 
@@ -81834,6 +81858,13 @@ company_id			Organization
 				Kunshan Jiangsu 215300
 				CHINA
 
+20-6A-FF   (hex)		Atlas Elektronik UK Limited
+206AFF     (base 16)		Atlas Elektronik UK Limited
+				A22 Buliding, Dorset Green Tech. Park
+				Winfrith Newburgh
+				Dorchester Dorset DT2 8ZB
+				UNITED KINGDOM
+
 20-6F-EC   (hex)		Braemac CA LLC
 206FEC     (base 16)		Braemac CA LLC
 				43134 Osgood Road
@@ -81845,6 +81876,13 @@ company_id			Organization
 				No.5 Lane 91,Dongmei Rd.
 				Hsinchu  300
 				TAIWAN, REPUBLIC OF CHINA
+
+20-A2-E7   (hex)		Lee-Dickens Ltd
+20A2E7     (base 16)		Lee-Dickens Ltd
+				Rushton Rd
+				Desborough
+				Kettering Northamptonshire NN14 2QW
+				UNITED KINGDOM
 
 20-B0-F7   (hex)		Enclustra GmbH
 20B0F7     (base 16)		Enclustra GmbH
@@ -81882,6 +81920,13 @@ company_id			Organization
 				Maylands Avenue
 				Hemel Hempstead Hertfordshire HP2 4NW
 				UNITED KINGDOM
+
+20-FE-DB   (hex)		M2M Solution S.A.S.
+20FEDB     (base 16)		M2M Solution S.A.S.
+				Centre d'Affaires Regus Bat.D
+				45 Allee des Ormes
+				Mougins   06254 
+				FRANCE
 
 24-0B-2A   (hex)		Viettel Group
 240B2A     (base 16)		Viettel Group
@@ -82291,6 +82336,12 @@ company_id			Organization
 				  MILANO  ITALY 20126
 				ITALY
 
+38-52-1A   (hex)		Alcatel-Lucent 7705
+38521A     (base 16)		Alcatel-Lucent 7705
+				600 March Rd.
+				Ottawa Onatrio K0A 1T0
+				CANADA
+
 38-58-0C   (hex)		Panaccess Systems GmbH
 38580C     (base 16)		Panaccess Systems GmbH
 				Gutenbergstraï¿½e 8
@@ -82323,6 +82374,13 @@ company_id			Organization
 				Atealaan 34
 				Herentals  2200
 				BELGIUM
+
+38-A9-5F   (hex)		Actifio Inc
+38A95F     (base 16)		Actifio Inc
+				225 Wyman Street
+				Suite 30
+				Waltham MA 02451
+				INDIA
 
 38-BB-23   (hex)		OzVision America LLC
 38BB23     (base 16)		OzVision America LLC
@@ -82513,6 +82571,12 @@ company_id			Organization
 				St Neots Cambridgeshire  PE19 8YP
 				UNITED KINGDOM
 
+40-5F-BE   (hex)		RIM
+405FBE     (base 16)		RIM
+				295 Phillip Street
+				Waterloo Ontario N2L 3W8
+				CANADA
+
 40-61-86   (hex)		MICRO-STAR INT'L CO.,LTD
 406186     (base 16)		MICRO-STAR INT'L CO.,LTD
 				No.69,Li-De St
@@ -82653,6 +82717,12 @@ company_id			Organization
 				Lawrenceville Georgia 30044
 				UNITED STATES
 
+44-61-32   (hex)		ecobee inc
+446132     (base 16)		ecobee inc
+				333 Adelaide St W 6th Floor
+				Toronto Ontario M5V1R5
+				CANADA
+
 44-6C-24   (hex)		Reallin Electronic Co.,Ltd
 446C24     (base 16)		Reallin Electronic Co.,Ltd
 				2/F, Building 3, No.202 Zhengzhong Rd, XiHu industry Park
@@ -82726,6 +82796,13 @@ company_id			Organization
 				27 SARICH CRT
 				OSBORNE PARK WA 6017
 				AUSTRALIA
+
+44-ED-57   (hex)		Longicorn, inc.
+44ED57     (base 16)		Longicorn, inc.
+				Rm1001-2, 10F, Byuksan Digital Valley1
+				212-16, Guro-3Dong, Guro-Gu
+				Seoul  152-775
+				KOREA, REPUBLIC OF
 
 44-F4-59   (hex)		Samsung Electronics
 44F459     (base 16)		Samsung Electronics
@@ -83147,6 +83224,13 @@ company_id			Organization
 				Xia Men Fu Jian 361009
 				CHINA
 
+58-F6-BF   (hex)		Kyoto University
+58F6BF     (base 16)		Kyoto University
+				Yoshida-Hommachi
+				Sakyo-ku
+				Kyoto  6068501
+				JAPAN
+
 58-FD-20   (hex)		Bravida Sakerhet AB
 58FD20     (base 16)		Bravida Sakerhet AB
 				Mikrofonvagen 28
@@ -83188,6 +83272,12 @@ company_id			Organization
 				Elektroniikkatie 10
 				Oulu  90570
 				FINLAND
+
+5C-59-48   (hex)		Apple
+5C5948     (base 16)		Apple
+				1 Infinite Loop
+				Cupertino CA 95014
+				UNITED STATES
 
 5C-86-4A   (hex)		Secret Labs LLC
 5C864A     (base 16)		Secret Labs LLC
@@ -83338,6 +83428,12 @@ company_id			Organization
 				Building 2, Zone B,Huawei Industrial Park,Bantian, Longgang District
 				Shenzhen Guangdong 518129
 				CHINA
+
+64-1E-81   (hex)		Dowslake Microsystems
+641E81     (base 16)		Dowslake Microsystems
+				21 High Street, Suite 306
+				North Andover MA 01845
+				UNITED STATES
 
 64-4B-C3   (hex)		Shanghai WOASiS Telecommunications Ltd., Co.
 644BC3     (base 16)		Shanghai WOASiS Telecommunications Ltd., Co.
@@ -83600,6 +83696,12 @@ company_id			Organization
 				Newington New South Wales 2127
 				AUSTRALIA
 
+6C-23-B9   (hex)		Sony Ericsson Mobile Communications AB
+6C23B9     (base 16)		Sony Ericsson Mobile Communications AB
+				Nya Vattentornet
+				Lund SE 221 88
+				SWEDEN
+
 6C-32-DE   (hex)		Indieon Technologies Pvt. Ltd.
 6C32DE     (base 16)		Indieon Technologies Pvt. Ltd.
 				601, Alpha 2, Gigaspace IT Park
@@ -83661,6 +83763,12 @@ company_id			Organization
 				No 224 Shanda Road
 				Jinan Shandong 250013
 				CHINA
+
+6C-9B-02   (hex)		Nokia Corporation
+6C9B02     (base 16)		Nokia Corporation
+				Elektroniikkatie 10
+				Oulu Ou 90590
+				FINLAND
 
 6C-AC-60   (hex)		Venetex Corp
 6CAC60     (base 16)		Venetex Corp
@@ -83787,6 +83895,12 @@ company_id			Organization
 				Irvine CA 92618
 				UNITED STATES
 
+70-B0-8C   (hex)		Shenou Communication Equipment Co.,Ltd
+70B08C     (base 16)		Shenou Communication Equipment Co.,Ltd
+				No.118 Middle Juguang Road, High &amp; New Industrial Zone
+				Wenzhou Zhejiang 325029
+				CHINA
+
 70-D5-7E   (hex)		Scalar Corporation
 70D57E     (base 16)		Scalar Corporation
 				1F San-Ei Bldg
@@ -83819,6 +83933,12 @@ company_id			Organization
 				SEC.1, TSAO TUEN
 				NAN-TOU 542
 				TAIWAN, REPUBLIC OF CHINA
+
+74-15-E2   (hex)		Tri-Sen Systems Corporation
+7415E2     (base 16)		Tri-Sen Systems Corporation
+				17625 El Camino Real Suite 200
+				Houston TX 77058
+				UNITED STATES
 
 74-32-56   (hex)		NT-ware Systemprg GmbH
 743256     (base 16)		NT-ware Systemprg GmbH
@@ -84160,6 +84280,12 @@ company_id			Organization
 				Seoul  153-793
 				KOREA, REPUBLIC OF
 
+7C-C5-37   (hex)		Apple
+7CC537     (base 16)		Apple
+				1 Infinite Loop
+				Cupertino CA 95014
+				UNITED STATES
+
 7C-CB-0D   (hex)		Aaxeon Technologies Inc.
 7CCB0D     (base 16)		Aaxeon Technologies Inc.
 				445 Capricorn St.
@@ -84176,6 +84302,12 @@ company_id			Organization
 7CE044     (base 16)		NEON Inc
 				5340 Airport Boulevard
 				Boulder CO 80301
+				UNITED STATES
+
+7C-ED-8D   (hex)		MICROSOFT
+7CED8D     (base 16)		MICROSOFT
+				One Microsoft Way
+				Redmond WA 98052-6399
 				UNITED STATES
 
 7C-EF-18   (hex)		Creative Product Design Pty. Ltd.
@@ -84325,6 +84457,12 @@ company_id			Organization
 				Munich Bavaria 80799
 				GERMANY
 
+84-97-B8   (hex)		Memjet Inc.
+8497B8     (base 16)		Memjet Inc.
+				15920 Bernardo Center Drive
+				San Diego CA 92127
+				UNITED STATES
+
 84-A9-91   (hex)		Cyber Trans Japan Co.,Ltd.
 84A991     (base 16)		Cyber Trans Japan Co.,Ltd.
 				6F Bluebell Bldg
@@ -84349,6 +84487,12 @@ company_id			Organization
 				Waanderweg 12
 				Emmen Drenthe 7812 HZ
 				NETHERLANDS
+
+88-18-AE   (hex)		Tamron Co., Ltd
+8818AE     (base 16)		Tamron Co., Ltd
+				1385,Hasunuma, Minuma-ku
+				Saitama-shi Saitama 337-8556
+				JAPAN
 
 88-25-2C   (hex)		Arcadyan Technology Corporation
 88252C     (base 16)		Arcadyan Technology Corporation
@@ -84428,6 +84572,12 @@ company_id			Organization
 				SUITE 404
 				DORAL FLORIDA 33178
 				UNITED STATES
+
+88-AC-C1   (hex)		Generiton Co., Ltd. 
+88ACC1     (base 16)		Generiton Co., Ltd. 
+				8F-1, No. 81, Shuili Rd., 
+				Hsinchu City,   30059 
+				TAIWAN, PROVINCE OF CHINA
 
 88-AE-1D   (hex)		COMPAL INFORMATION(KUNSHAN)CO.,LTD
 88AE1D     (base 16)		COMPAL INFORMATION(KUNSHAN)CO.,LTD
@@ -84532,6 +84682,12 @@ company_id			Organization
 				Francisco Grandmontagne 4
 				San Sebastian Guipuzcoa 20008
 				SPAIN
+
+8C-DD-8D   (hex)		Wifly-City System Inc.
+8CDD8D     (base 16)		Wifly-City System Inc.
+				4F.,-1,NO 106,RUEIGUANG Rd.Neihu District,
+				Taipei City   114
+				TAIWAN, PROVINCE OF CHINA
 
 90-18-AE   (hex)		Shanghai Meridian Technologies, Co. Ltd.
 9018AE     (base 16)		Shanghai Meridian Technologies, Co. Ltd.
@@ -84685,6 +84841,13 @@ company_id			Organization
 949C55     (base 16)		Alta Data Technologies
 				4901 Rockaway Blvd, Building A
 				Rio Rancho NM 87124
+				UNITED STATES
+
+94-A7-BC   (hex)		BodyMedia, Inc.
+94A7BC     (base 16)		BodyMedia, Inc.
+				420 Fort Duquesne Blvd
+				Gateway 1, Suite 1900
+				Pittsburgh PA 15222
 				UNITED STATES
 
 94-BA-31   (hex)		Visiontec da Amazônia Ltda.
@@ -85018,6 +85181,13 @@ A0BFA5     (base 16)		CORESYS
 				Seoul  135-833
 				KOREA, REPUBLIC OF
 
+A0-DD-E5   (hex)		SHARP CORPORATION
+A0DDE5     (base 16)		SHARP CORPORATION
+				22-22,Nagaike-cho,
+				Abeno-KU,
+				Osaka,  545-8522,
+				JAPAN
+
 A4-0C-C3   (hex)		Cisco Systems
 A40CC3     (base 16)		Cisco Systems
 				80 West Tasman Dr.
@@ -85132,6 +85302,12 @@ A4ED4E     (base 16)		Motorola Mobile Devices
 				600 N. US 45
 				Libertyville IL 60048
 				UNITED STATES
+
+A8-55-6A   (hex)		Pocketnet Technology Inc.
+A8556A     (base 16)		Pocketnet Technology Inc.
+				Suite B, 7F., No. 550, Ruie Kwang Rd., Neihu District,
+				Taipei  11429
+				TAIWAN, PROVINCE OF CHINA
 
 A8-5B-B0   (hex)		Shenzhen Dehoo Technology Co.,Ltd
 A85BB0     (base 16)		Shenzhen Dehoo Technology Co.,Ltd
@@ -85378,6 +85554,13 @@ B05B1F     (base 16)		THERMO FISHER SCIENTIFIC S.P.A.
 				RODANO MILAN 20090
 				ITALY
 
+B0-81-D8   (hex)		I-sys Corp
+B081D8     (base 16)		I-sys Corp
+				2457 Aviation Ave
+				Suite 900
+				N. Charleston  South Carolina 29406
+				UNITED STATES
+
 B0-90-74   (hex)		Fulan Electronics Limited
 B09074     (base 16)		Fulan Electronics Limited
 				Flat B&C,3/F,A1 Block, Gaoxin Cyber-Tech Zone,Nanshan
@@ -85434,6 +85617,12 @@ B0E97E     (base 16)		Advanced Micro Peripherals
 				Sedgeway Buisness Park
 				Witchford Cambridgeshire CB6 2HY
 				UNITED KINGDOM
+
+B4-07-F9   (hex)		SAMSUNG ELECTRO-MECHANICS
+B407F9     (base 16)		SAMSUNG ELECTRO-MECHANICS
+				Suwon-Si, Gyeonggi_Do, Korea
+				Suwon Gyeonggi_Do 443-743
+				KOREA, REPUBLIC OF
 
 B4-08-32   (hex)		TC Communications
 B40832     (base 16)		TC Communications
@@ -85656,6 +85845,12 @@ C038F9     (base 16)		Nokia Danmark A/S
 				Copenhagen V  DK-1790
 				DENMARK
 
+C0-3B-8F   (hex)		Minicom Digital Signage
+C03B8F     (base 16)		Minicom Digital Signage
+				16 Hartom St.
+				Jerusalem  91450
+				ISRAEL
+
 C0-3F-0E   (hex)		NETGEAR
 C03F0E     (base 16)		NETGEAR
 				350 EAST PLUMERIA DRIVE
@@ -85755,6 +85950,12 @@ C45976     (base 16)		Fugoo
 				1024 14th Ave SE
 				Le Mars IA 51031
 				UNITED STATES
+
+C4-63-54   (hex)		U-Raku, Inc.
+C46354     (base 16)		U-Raku, Inc.
+				401-1 Deba
+				Ritto-shi Shiga 520-3041
+				JAPAN
 
 C4-7D-4F   (hex)		Cisco Systems
 C47D4F     (base 16)		Cisco Systems
@@ -85870,6 +86071,13 @@ C8979F     (base 16)		Nokia Corporation
 				Oulu  90570
 				FINLAND
 
+C8-A1-B6   (hex)		Shenzhen Longway Technologies Co., Ltd
+C8A1B6     (base 16)		Shenzhen Longway Technologies Co., Ltd
+				Suite 707,Incubation Building, China Academy of Science&Tech Development, South area 
+				Hi-Tech Industrial Park
+				Shenzhen Guangdong 518057
+				CHINA
+
 C8-AA-CC   (hex)		PRIVATE
 C8AACC     (base 16)		 
 				 
@@ -85980,6 +86188,13 @@ D0-37-61   (hex)		Texas Instruments
 D03761     (base 16)		Texas Instruments
 				12500 TI Boulevard
 				Dallas TX 75243
+				UNITED STATES
+
+D0-57-4C   (hex)		Cisco Systems
+D0574C     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJCM/2
+				San Jose CA 95134
 				UNITED STATES
 
 D0-58-75   (hex)		Active Control Technology Inc.
@@ -86095,6 +86310,13 @@ D48890     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi Gyeongbuk 730-350
 				KOREA, REPUBLIC OF
 
+D4-8F-AA   (hex)		Sogecam Industrial, S.A.
+D48FAA     (base 16)		Sogecam Industrial, S.A.
+				Rosalind Franklin, 22-24
+				PTA Campanillas
+				Malaga  29590
+				SPAIN
+
 D4-96-DF   (hex)		SUNGJIN C&T CO.,LTD
 D496DF     (base 16)		SUNGJIN C&T CO.,LTD
 				Daeya
@@ -86152,6 +86374,12 @@ D828C9     (base 16)		General Electric Consumer and Industrial
 				Appliance Park
 				Louisville KY 40225
 				UNITED STATES
+
+D8-29-86   (hex)		Best Wish Technology LTD
+D82986     (base 16)		Best Wish Technology LTD
+				7E,Hai Yi Business Building,No.310,Tianshan RD.,
+				Shanghai  200336
+				CHINA
 
 D8-30-62   (hex)		Apple, Inc
 D83062     (base 16)		Apple, Inc
@@ -86290,6 +86518,12 @@ DCA971     (base 16)		Intel Corporate
 				Kulim Hi-Tech Park
 				Kulim Kedah 09000
 				MALAYSIA
+
+DC-D0-F7   (hex)		Bentek Systems Ltd.
+DCD0F7     (base 16)		Bentek Systems Ltd.
+				315 - 3750 46th Ave. SE
+				Calgary AB T2B 0L1
+				CANADA
 
 DC-E2-AC   (hex)		Lumens Digital Optics Inc.
 DCE2AC     (base 16)		Lumens Digital Optics Inc.
@@ -86430,6 +86664,12 @@ E43593     (base 16)		Hangzhou GoTo technology Co.Ltd
 				Hangzhou Zhejiang 310053
 				CHINA
 
+E4-46-BD   (hex)		C&C TECHNIC TAIWAN CO., LTD.
+E446BD     (base 16)		C&C TECHNIC TAIWAN CO., LTD.
+				ROOM6 13F, NO.2,Jian 8th ROAD
+				Taipei Chungho City,  23511
+				TAIWAN, PROVINCE OF CHINA
+
 E4-75-1E   (hex)		Getinge Sterilization AB
 E4751E     (base 16)		Getinge Sterilization AB
 				Box 69
@@ -86474,6 +86714,13 @@ E4FFDD     (base 16)		ELECTRON INDIA
 				THIRUVANMIYUR
 				CHENNAI TAMIL NADU 600 041
 				INDIA
+
+E8-04-62   (hex)		Cisco Systems
+E80462     (base 16)		Cisco Systems
+				80 West Tasman Dr.
+				SJCM/2
+				San Jose CA 95134
+				UNITED STATES
 
 E8-05-6D   (hex)		Nortel Networks
 E8056D     (base 16)		Nortel Networks
@@ -86616,6 +86863,12 @@ EC4476     (base 16)		Cisco Systems
 				San Jose CA 95134
 				UNITED STATES
 
+EC-54-2E   (hex)		Shanghai XiMei Electronic Technology Co. Ltd
+EC542E     (base 16)		Shanghai XiMei Electronic Technology Co. Ltd
+				Room 503, No.2623, GongHeXin Road
+				Shanghai  200072
+				CHINA
+
 EC-5C-69   (hex)		MITSUBISHI HEAVY INDUSTRIES MECHATRONICS SYSTEMS,LTD.
 EC5C69     (base 16)		MITSUBISHI HEAVY INDUSTRIES MECHATRONICS SYSTEMS,LTD.
 				1-16,5-CHOME,KOMATSU-DORI,
@@ -86648,6 +86901,12 @@ EC8EAD     (base 16)		DLX
 				Seoul  137-863
 				KOREA, REPUBLIC OF
 
+EC-98-C1   (hex)		Beijing Risbo Network Technology Co.,Ltd
+EC98C1     (base 16)		Beijing Risbo Network Technology Co.,Ltd
+				1/F Yinyan Building 2A,No.23 Anningzhuangdonglu Haidian District 
+				Beijing  100085
+				CHINA
+
 EC-9B-5B   (hex)		Nokia Corporation
 EC9B5B     (base 16)		Nokia Corporation
 				Elektroniikkatie 10
@@ -86659,6 +86918,12 @@ ECB106     (base 16)		Acuro Networks, Inc
 				42808 Christy St., Suite 100
 				Fremont CA 94538
 				UNITED STATES
+
+EC-C3-8A   (hex)		Accuenergy (CANADA) Inc
+ECC38A     (base 16)		Accuenergy (CANADA) Inc
+				2 Lansing Square, Suite 503
+				Toronto Ontario M2J 4P8
+				CANADA
 
 EC-C8-82   (hex)		Cisco Systems
 ECC882     (base 16)		Cisco Systems
@@ -86732,6 +86997,12 @@ F0-4B-F2   (hex)		JTECH Communications, Inc.
 F04BF2     (base 16)		JTECH Communications, Inc.
 				6413 Congress Ave.
 				Boca Raton FL 33487
+				UNITED STATES
+
+F0-4D-A2   (hex)		Dell Inc.
+F04DA2     (base 16)		Dell Inc.
+				One Dell way, MS RR5-45
+				Round rock  Texas 78682
 				UNITED STATES
 
 F0-62-81   (hex)		ProCurve Networking by HP
@@ -86821,6 +87092,12 @@ F0DEF1     (base 16)		Wistron InfoComm (Kunshan)Co
 				168KunShan, 
 				JiangSu  215300
 				CHINA
+
+F0-E5-C3   (hex)		Draegerwerk AG &amp;amp; Co. KG aA
+F0E5C3     (base 16)		Draegerwerk AG &amp;amp; Co. KG aA
+				Moislinger Allee 53-55
+				Luebeck Germany 23452
+				GERMANY
 
 F0-EC-39   (hex)		Essec
 F0EC39     (base 16)		Essec
@@ -86931,6 +87208,12 @@ F4DC4D     (base 16)		Beijing CCD Digital Technology Co., Ltd
 				Beijing  100007
 				CHINA
 
+F4-DC-DA   (hex)		Zhuhai Jiahe Communication Technology Co., limited
+F4DCDA     (base 16)		Zhuhai Jiahe Communication Technology Co., limited
+				4/F,East Of B5,Sourth Software Park,Tangjia,
+				Zhuhai Guangdong 519085
+				CHINA
+
 F4-FC-32   (hex)		Texas Instruments
 F4FC32     (base 16)		Texas Instruments
 				12500 TI Boulevard
@@ -87033,6 +87316,12 @@ F8D756     (base 16)		Simm Tronic Limited
 				Hoddesdon Hertfordshire EN11 0QR
 				UNITED KINGDOM
 
+F8-DA-E2   (hex)		Beta LaserMike
+F8DAE2     (base 16)		Beta LaserMike
+				8001 Technology Blvd
+				Dayton OH 45424
+				UNITED STATES
+
 F8-DC-7A   (hex)		Variscite LTD
 F8DC7A     (base 16)		Variscite LTD
 				60 Medinat Hayehudim st.
@@ -87116,6 +87405,12 @@ FCE23F     (base 16)		CLAY PAKY SPA
 				Via Pastrengo 3/b
 				Seriate Bergamo 24068
 				ITALY
+
+FC-ED-B9   (hex)		Arrayent
+FCEDB9     (base 16)		Arrayent
+				570 El Camino Real #150-419
+				Redwood City CA 94063
+				UNITED STATES
 
 FC-FA-F7   (hex)		Shanghai Baud Data Communication Co.,Ltd.
 FCFAF7     (base 16)		Shanghai Baud Data Communication Co.,Ltd.
