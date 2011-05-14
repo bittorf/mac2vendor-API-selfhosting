@@ -2854,9 +2854,8 @@ company_id			Organization
 
 00-01-B8   (hex)		Netsensity, Inc.
 0001B8     (base 16)		Netsensity, Inc.
-				15301 Dallas Parkway
-				Suite 760
-				Addison TX 75001
+				PO Box 1060
+				Lake Forest CA 92630
 				UNITED STATES
 
 00-01-B9   (hex)		SKF Condition Monitoring
@@ -7005,8 +7004,8 @@ company_id			Organization
 
 00-04-32   (hex)		Voyetra Turtle Beach, Inc.
 000432     (base 16)		Voyetra Turtle Beach, Inc.
-				5 Odell Plaza
-				Yonkers NY 10701
+				150 Clearbrook Road, Suite 162
+				Elmsford NY 10523
 				UNITED STATES
 
 00-04-33   (hex)		Cyberboard A/S
@@ -64542,10 +64541,10 @@ company_id			Organization
 				San Jose CA 95131
 				UNITED STATES
 
-00-30-B1   (hex)		aXess-pro networks GmbH
-0030B1     (base 16)		aXess-pro networks GmbH
-				Vor der Pforte 19
-				Dreieich  D-63303
+00-30-B1   (hex)		TrunkNet
+0030B1     (base 16)		TrunkNet
+				Aubergenviller Allee 51
+				Dieburg  D-64807
 				GERMANY
 
 00-30-B2   (hex)		L-3 Sonoma EO
@@ -80377,6 +80376,9 @@ company_id			Organization
 				Gumi Gyeongbuk 730-350
 				KOREA, REPUBLIC OF
 
+04-18-B6   (hex)		PRIVATE
+0418B6     (base 16)		 
+				 
 04-1D-10   (hex)		Dream Ware Inc.
 041D10     (base 16)		Dream Ware Inc.
 				5-23-7 Masugata, Tama-ku,
@@ -82308,6 +82310,12 @@ company_id			Organization
 				Tainan  70955
 				TAIWAN, REPUBLIC OF CHINA
 
+14-DA-E9   (hex)		ASUSTek COMPUTER INC.
+14DAE9     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd.,Peitou,
+				Taipei  112
+				TAIWAN, REPUBLIC OF CHINA
+
 14-EB-33   (hex)		BSMediasoft Co., Ltd.
 14EB33     (base 16)		BSMediasoft Co., Ltd.
 				#603, Garden Bldg., 14-13, Yoido-Dong, Youngdeungpo-Gu
@@ -82983,6 +82991,12 @@ company_id			Organization
 				GUNNEBO  59093
 				SWEDEN
 
+24-49-7B   (hex)		Innovative Converged Devices Inc
+24497B     (base 16)		Innovative Converged Devices Inc
+				424 8th Avenue North
+				Seattle WA 98109
+				UNITED STATES
+
 24-77-03   (hex)		Intel Corporate
 247703     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3
@@ -83311,6 +83325,12 @@ company_id			Organization
 				Union City CA 94587
 				UNITED STATES
 
+2C-1E-EA   (hex)		AERODEV
+2C1EEA     (base 16)		AERODEV
+				No.59,1985 Lane,Chunshen Road,
+				Shanghai  200237
+				CHINA
+
 2C-21-72   (hex)		Juniper Networks
 2C2172     (base 16)		Juniper Networks
 				1194 N Mathilda Avenue
@@ -83348,6 +83368,13 @@ company_id			Organization
 				Rotkreuzstrasse 39
 				Lustenau  6890
 				AUSTRIA
+
+2C-41-38   (hex)		Hewlett Packard
+2C4138     (base 16)		Hewlett Packard
+				11445 Compaq Center Drive
+				Mailcode 6.3.049
+				Houston Texas 77070
+				UNITED STATES
 
 2C-6B-F5   (hex)		Juniper networks
 2C6BF5     (base 16)		Juniper networks
@@ -85408,6 +85435,12 @@ company_id			Organization
 				San Jose CA 95134
 				UNITED STATES
 
+54-84-7B   (hex)		Digital Devices GmbH
+54847B     (base 16)		Digital Devices GmbH
+				Moewestr 45 A
+				Muenchen  81827
+				GERMANY
+
 54-89-22   (hex)		Zelfy Inc
 548922     (base 16)		Zelfy Inc
 				4655 Old Ironsides Dr, Suite#200
@@ -85463,6 +85496,13 @@ company_id			Organization
 				Taoyuan Street, Nanshan District, 
 				Shenzhen Guangdong 518000
 				CHINA
+
+54-F5-B6   (hex)		ORIENTAL PACIFIC INTERNATIONAL LIMITED
+54F5B6     (base 16)		ORIENTAL PACIFIC INTERNATIONAL LIMITED
+				5 ARGUS PLACE
+				HILLCREST
+				NORTH SHORE CITY AUCKLAND 0627
+				NEW ZEALAND
 
 54-FD-BF   (hex)		Scheidt & Bachmann GmbH
 54FDBF     (base 16)		Scheidt & Bachmann GmbH
@@ -86931,6 +86971,12 @@ company_id			Organization
 				KUNSHAN SUZHOU 215300 
 				CHINA
 
+70-5C-AD   (hex)		Konami Gaming Inc
+705CAD     (base 16)		Konami Gaming Inc
+				585 Trade Center Drive
+				Las Vegas Nevada 89119
+				UNITED STATES
+
 70-5E-AA   (hex)		Action Target, Inc.
 705EAA     (base 16)		Action Target, Inc.
 				PO Box 636
@@ -87109,6 +87155,12 @@ company_id			Organization
 				17625 El Camino Real Suite 200
 				Houston TX 77058
 				UNITED STATES
+
+74-2F-68   (hex)		Azurewave Technologies, Inc.
+742F68     (base 16)		Azurewave Technologies, Inc.
+				8F., Baozhong Rd.
+				Xindian City Taipei County 231
+				TAIWAN, REPUBLIC OF CHINA
 
 74-32-56   (hex)		NT-ware Systemprg GmbH
 743256     (base 16)		NT-ware Systemprg GmbH
@@ -87839,6 +87891,12 @@ company_id			Organization
 				Hangzhou Zhejiang 310012
 				CHINA
 
+7C-DD-20   (hex)		IOXOS Technologies S.A.
+7CDD20     (base 16)		IOXOS Technologies S.A.
+				4 Chemin de Fontenailles
+				GLAND VAUD CH-1196
+				SWITZERLAND
+
 7C-DD-90   (hex)		Shenzhen Ogemray Technology Co., Ltd.
 7CDD90     (base 16)		Shenzhen Ogemray Technology Co., Ltd.
 				3 Floor, 9 Building, Minxing Industrial Zone,
@@ -88558,6 +88616,12 @@ company_id			Organization
 				San Jose CA 95134
 				UNITED STATES
 
+8C-7E-B3   (hex)		Lytro, Inc.
+8C7EB3     (base 16)		Lytro, Inc.
+				200 W. Evelyn Ave., Suite 120
+				Mountain View California 94041
+				UNITED STATES
+
 8C-82-A8   (hex)		Insigma Technology Co.,Ltd
 8C82A8     (base 16)		Insigma Technology Co.,Ltd
 				No.226 Tianmushan Road, 
@@ -88648,6 +88712,12 @@ company_id			Organization
 				Shanghai  201613
 				CHINA
 
+90-01-3B   (hex)		SAGEMCOM
+90013B     (base 16)		SAGEMCOM
+				250 route de l'Empereur
+				RUEIL MALMAISON  92848
+				FRANCE
+
 90-09-17   (hex)		Far-sighted mobile
 900917     (base 16)		Far-sighted mobile
 				Technology Park Desay Building 6th-Floor
@@ -88691,6 +88761,12 @@ company_id			Organization
 902E87     (base 16)		LabJack
 				3232 S Vance St STE 100
 				Lakewood CO 80227
+				UNITED STATES
+
+90-34-2B   (hex)		Gatekeeper Systems, Inc.
+90342B     (base 16)		Gatekeeper Systems, Inc.
+				8 Studebaker
+				Irvine CA 92618
 				UNITED STATES
 
 90-3D-5A   (hex)		Shenzhen Wision Technology Holding Limited
@@ -88855,6 +88931,12 @@ company_id			Organization
 				Oulu  90230
 				FINLAND
 
+90-D1-1B   (hex)		Palomar Medical Technologies
+90D11B     (base 16)		Palomar Medical Technologies
+				15 Network Drive
+				Burlington MA 01803
+				UNITED STATES
+
 90-D7-EB   (hex)		Texas Instruments
 90D7EB     (base 16)		Texas Instruments
 				12500 TI Boulevard
@@ -88966,6 +89048,12 @@ company_id			Organization
 				501 W. Walnut St.
 				Compton CA 90220
 				UNITED STATES
+
+94-46-96   (hex)		BaudTec Corporation
+944696     (base 16)		BaudTec Corporation
+				12F, No.181, Sec.1.Tatung Rd.
+				Hsi-chih Taipei 221
+				TAIWAN, REPUBLIC OF CHINA
 
 94-59-2D   (hex)		EKE Building Technology Systems Ltd
 94592D     (base 16)		EKE Building Technology Systems Ltd
@@ -89291,6 +89379,12 @@ company_id			Organization
 				3222 Phoenixville Pike
 				Malvern PA 19355
 				UNITED STATES
+
+98-E7-9A   (hex)		Foxconn(NanJing) Communication Co.,Ltd.
+98E79A     (base 16)		Foxconn(NanJing) Communication Co.,Ltd.
+				A-2FMinfang Building No.189 Guangzhou Rd 
+				Nanjing Jiang su 210029
+				CHINA
 
 98-EC-65   (hex)		Cosesy ApS
 98EC65     (base 16)		Cosesy ApS
@@ -90285,6 +90379,12 @@ AC4723     (base 16)		Genelec
 				Iisalmi  74100
 				FINLAND
 
+AC-4A-FE   (hex)		Hisense Broadband Multimedia Technology Co.,Ltd.
+AC4AFE     (base 16)		Hisense Broadband Multimedia Technology Co.,Ltd.
+				No.11 Jiangxi Road,Shinan District
+				Qingdao City Shandong Province 266071
+				CHINA
+
 AC-4F-FC   (hex)		SVS-VISTEK GmbH
 AC4FFC     (base 16)		SVS-VISTEK GmbH
 				Muehlbachstr. 20
@@ -90895,6 +90995,13 @@ B80B9D     (base 16)		ROPEX Industrie-Elektronik GmbH
 				Gansaecker 21
 				Bietigheim-Bissingen Baden Wuerttemberg 74321
 				GERMANY
+
+B8-28-8B   (hex)		Parker Hannifin
+B8288B     (base 16)		Parker Hannifin
+				Condition Monitoring Centre
+				Brunel Way
+				Thetford Norfolk IP24 1HP
+				UNITED KINGDOM
 
 B8-2A-DC   (hex)		EFR Europ�ische Funk-Rundsteuerung GmbH
 B82ADC     (base 16)		EFR Europ�ische Funk-Rundsteuerung GmbH
@@ -92047,6 +92154,12 @@ CC5D4E     (base 16)		ZyXEL Communications Corporation
 				Hsin Chu  300
 				TAIWAN, REPUBLIC OF CHINA
 
+CC-60-BB   (hex)		Empower RF Systems
+CC60BB     (base 16)		Empower RF Systems
+				316 W. Florence Ave
+				Inglewood CA 90301
+				UNITED STATES
+
 CC-69-B0   (hex)		Global Traffic Technologies, LLC
 CC69B0     (base 16)		Global Traffic Technologies, LLC
 				7800 Third Street North
@@ -92368,6 +92481,12 @@ D0D3FC     (base 16)		Mios, Ltd.
 				12 Harcout Road
 				Central  .
 				HONG KONG
+
+D0-DF-9A   (hex)		Liteon Technology Corporation
+D0DF9A     (base 16)		Liteon Technology Corporation
+				4F,90,Chien 1 Road, ChungHo. 
+				Taipei  23585
+				TAIWAN, REPUBLIC OF CHINA
 
 D0-E3-47   (hex)		Yoga
 D0E347     (base 16)		Yoga
@@ -93476,6 +93595,13 @@ E497F0     (base 16)		Shanghai VLC Technologies Ltd. Co.
 				Shanghai  200001
 				CHINA
 
+E4-A5-EF   (hex)		TRON LINK ELECTRONICS CO., LTD.
+E4A5EF     (base 16)		TRON LINK ELECTRONICS CO., LTD.
+				FLAT A, 20/F., BLOCK 4,ON NING GARDEN,
+				10 SHEUNG NING ROAD,TSEUNG KWAN O,
+				KOWLOON  999077
+				HONG KONG
+
 E4-AB-46   (hex)		UAB Selteka
 E4AB46     (base 16)		UAB Selteka
 				Draugyst�s g. 19
@@ -93928,6 +94054,13 @@ ECBBAE     (base 16)		Digivoice Tecnologia em Eletronica Ltda
 				Barueri Sao Paulo 06455-010
 				BRAZIL
 
+EC-BD-09   (hex)		FUSION Electronics Ltd
+ECBD09     (base 16)		FUSION Electronics Ltd
+				PO Box 137 - 142
+				Parnell
+				Auckland  1151
+				NEW ZEALAND
+
 EC-C3-8A   (hex)		Accuenergy (CANADA) Inc
 ECC38A     (base 16)		Accuenergy (CANADA) Inc
 				2 Lansing Square, Suite 503
@@ -93983,6 +94116,12 @@ ECE9F8     (base 16)		Guang Zhou TRI-SUN Electronics Technology  Co., Ltd
 				9th floor Guangzhou info port building B, Keyun Road, Tianhe District, Guangzhou ,PRC
 				Guangzhou Guangdong 510665
 				CHINA
+
+EC-F2-36   (hex)		NEOMONTANA ELECTRONICS
+ECF236     (base 16)		NEOMONTANA ELECTRONICS
+				Mladost-4, bl. 483, mag. 13
+				Sofia  1715
+				BULGARIA
 
 EC-FA-AA   (hex)		The IMS Company
 ECFAAA     (base 16)		The IMS Company
@@ -94426,6 +94565,12 @@ F4C795     (base 16)		WEY Elektronik AG
 				Dorfstrasse 57
 				Unterengstringen Zurich 8103
 				SWITZERLAND
+
+F4-CA-E5   (hex)		FREEBOX SA
+F4CAE5     (base 16)		FREEBOX SA
+				8 rue de la Ville l'Eveque
+				PARIS IdF 75008
+				FRANCE
 
 F4-CE-46   (hex)		Hewlett Packard
 F4CE46     (base 16)		Hewlett Packard
