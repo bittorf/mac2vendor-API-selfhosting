@@ -28397,10 +28397,10 @@ company_id			Organization
 				San Dieo CA 92128
 				UNITED STATES
 
-00-11-7E   (hex)		Progeny Inc.
-00117E     (base 16)		Progeny Inc.
-				1407 Barclay Boulevard
-				Buffalo Grove IL 60089
+00-11-7E   (hex)		Progeny, A division of Midmark Corp
+00117E     (base 16)		Progeny, A division of Midmark Corp
+				675 Heathrow Drive
+				Lincolnshire IL 60089
 				UNITED STATES
 
 00-11-7F   (hex)		Neotune Information Technology Corporation,.LTD
@@ -78207,11 +78207,11 @@ company_id			Organization
 				EDEN PRAIRIE MN 55344
 				UNITED STATES
 
-00-D0-B3   (hex)		DRS FLIGHT SAFETY AND
-00D0B3     (base 16)		DRS FLIGHT SAFETY AND
-				COMMUNICATIONS
-				40 CONCOURSE GATE NEPEAN
-				CANADA K2E 8A6
+00-D0-B3   (hex)		DRS Technologies Canada Ltd
+00D0B3     (base 16)		DRS Technologies Canada Ltd
+				700 Palladium Drive
+				Suite100
+				Ottawa Ontario K2V 1C6
 				CANADA
 
 00-D0-B4   (hex)		KATSUJIMA CO., LTD.
@@ -80683,6 +80683,12 @@ company_id			Organization
 				1-10-1, Higashikotari
 				Nagaokakyo-shi Kyoto 617-8555
 				JAPAN
+
+04-4A-50   (hex)		Ramaxel Technology (Shenzhen) limited company
+044A50     (base 16)		Ramaxel Technology (Shenzhen) limited company
+				2-5/F,North Block Southeast Industrial and Commercial Building Houhai Road,Shekou Shenzhen 
+				shenzhen guangdong 518067
+				CHINA
 
 04-4F-AA   (hex)		Ruckus Wireless
 044FAA     (base 16)		Ruckus Wireless
@@ -84363,6 +84369,12 @@ company_id			Organization
 				Seattle WA 98109
 				UNITED STATES
 
+20-DC-93   (hex)		Cheetah Hi-Tech, Inc.
+20DC93     (base 16)		Cheetah Hi-Tech, Inc.
+				Rm 804, No. 5, Sec. 2, Anhe Rd.
+				Taipei Taiwan 10680
+				TAIWAN, PROVINCE OF CHINA
+
 20-E5-2A   (hex)		NETGEAR INC.,
 20E52A     (base 16)		NETGEAR INC.,
 				350 EAST PLUMERIA DRIVE
@@ -84957,6 +84969,12 @@ company_id			Organization
 				Finlandsgatan 16
 				Kista  16474
 				SWEDEN
+
+28-91-D0   (hex)		Stage Tec Entwicklungsgesellschaft fuer professionelle Audiotechnik mbH
+2891D0     (base 16)		Stage Tec Entwicklungsgesellschaft fuer professionelle Audiotechnik mbH
+				Tabbertstrasse 10
+				Berlin  12459
+				GERMANY
 
 28-92-4A   (hex)		Hewlett Packard
 28924A     (base 16)		Hewlett Packard
@@ -85616,6 +85634,12 @@ company_id			Organization
 				Heshuikou,Gongming
 				Shenzhen Guang Dong 518106
 				CHINA
+
+30-5D-38   (hex)		Beissbarth 
+305D38     (base 16)		Beissbarth 
+				Hanauer Str. 101
+				Muenchen  80993
+				GERMANY
 
 30-61-18   (hex)		Paradom Inc.
 306118     (base 16)		Paradom Inc.
@@ -86285,7 +86309,8 @@ company_id			Organization
 
 38-A5-B6   (hex)		SHENZHEN MEGMEET ELECTRICAL CO.,LTD
 38A5B6     (base 16)		SHENZHEN MEGMEET ELECTRICAL CO.,LTD
-				5th Floor,Building B, Ziguang Information Harbor,Langshan Rd, North Area of Science &amp; Techonolgy Park,Nanshan District, Shenzhen, 518057, China.
+				5th Floor,Building B, Ziguang Information Harbor
+				,Langshan Rd, North Area of Science & Techonolgy Park
 				Shenzhen Guangdong 518057
 				CHINA
 
@@ -87844,6 +87869,13 @@ company_id			Organization
 				Argenteuil  95100
 				FRANCE
 
+48-B2-53   (hex)		Marketaxess Corporation
+48B253     (base 16)		Marketaxess Corporation
+				299 Park Avenue
+				10th Floor
+				New York NY 10171
+				UNITED STATES
+
 48-C1-AC   (hex)		PLANTRONICS, INC.
 48C1AC     (base 16)		PLANTRONICS, INC.
 				345 ENCINAL STREET
@@ -89029,9 +89061,10 @@ company_id			Organization
 				Sarasota FL 34243
 				UNITED STATES
 
-58-69-6C   (hex)		Fujian Ruijeie Networks co, ltd
-58696C     (base 16)		Fujian Ruijeie Networks co, ltd
-				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road 
+58-69-6C   (hex)		Fujian Ruijie Networks co, ltd
+58696C     (base 16)		Fujian Ruijie Networks co, ltd
+				19# Building,Star-net Science Plaza
+				Juyuanzhou, 618 Jinshan Road 
 				Fuzhou Fujian 350002
 				CHINA
 
@@ -89069,6 +89102,12 @@ company_id			Organization
 				2 rue des champs
 				Saint Marcel  27950
 				FRANCE
+
+58-87-4C   (hex)		LITE-ON CLEAN ENERGY TECHNOLOGY CORP.
+58874C     (base 16)		LITE-ON CLEAN ENERGY TECHNOLOGY CORP.
+				3F, 392, Ruey Kuang Road, Neihu,
+				Taipei  11492
+				TAIWAN, PROVINCE OF CHINA
 
 58-8D-09   (hex)		Cisco Systems
 588D09     (base 16)		Cisco Systems
@@ -89604,6 +89643,13 @@ company_id			Organization
 				15400 Medina Rd
 				Plymouth MN 55447
 				UNITED STATES
+
+60-19-29   (hex)		VOLTRONIC POWER TECHNOLOGY(SHENZHEN) CORP.
+601929     (base 16)		VOLTRONIC POWER TECHNOLOGY(SHENZHEN) CORP.
+				1-4F,Building 5,YuSheng Industrial Park,No.467,Section Xixiang
+				National Highway 107,Xixiang,Bao An District
+				Shenzhen 518000
+				CHINA
 
 60-1D-0F   (hex)		Midnite Solar
 601D0F     (base 16)		Midnite Solar
@@ -91583,6 +91629,13 @@ company_id			Organization
 				17625 El Camino Real Suite 200
 				Houston TX 77058
 				UNITED STATES
+
+74-1E-93   (hex)		Fiberhome Telecommunication Tech.Co.,Ltd.
+741E93     (base 16)		Fiberhome Telecommunication Tech.Co.,Ltd.
+				No.5 DongXin Road
+				Hongsan District
+				Wuhan City Hubei Province 430074
+				CHINA
 
 74-2B-0F   (hex)		Infinidat Ltd.
 742B0F     (base 16)		Infinidat Ltd.
@@ -95971,6 +96024,12 @@ A0E295     (base 16)		DAT System Co.,Ltd
 				573-540
 				KOREA, REPUBLIC OF
 
+A0-E5-34   (hex)		Stratec Biomedical AG
+A0E534     (base 16)		Stratec Biomedical AG
+				Gewerbestrasse 37
+				Birkenfeld Baden Wuertemberg 75217
+				GERMANY
+
 A0-E9-DB   (hex)		Ningbo FreeWings Technologies Co.,Ltd
 A0E9DB     (base 16)		Ningbo FreeWings Technologies Co.,Ltd
 				Room 1107-1108, No 298 XueShi Road Yinzhou District Ningbo, 
@@ -96471,6 +96530,12 @@ A849A5     (base 16)		Lisantech Co., Ltd.
 				Geumcheon-gu
 				Seoul  153-803
 				KOREA, REPUBLIC OF
+
+A8-54-B2   (hex)		Wistron Neweb Corp.
+A854B2     (base 16)		Wistron Neweb Corp.
+				20 Park Avenue II, Hsinchu Science Park,Hsinchu 308, Taiwan, R.O.C.
+				Hsinchu  Taiwan 308
+				TAIWAN, PROVINCE OF CHINA
 
 A8-55-6A   (hex)		Pocketnet Technology Inc.
 A8556A     (base 16)		Pocketnet Technology Inc.
@@ -98915,6 +98980,12 @@ C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
 				Lewes East Sussex BN8 6JL
 				UNITED KINGDOM
 
+C0-BD-42   (hex)		ZPA Smart Energy a.s.
+C0BD42     (base 16)		ZPA Smart Energy a.s.
+				Komenskeho 821
+				Trutnov  54101
+				CZECH REPUBLIC
+
 C0-C1-C0   (hex)		Cisco-Linksys, LLC
 C0C1C0     (base 16)		Cisco-Linksys, LLC
 				121 Theory Drive
@@ -99686,6 +99757,12 @@ C8BCC8     (base 16)		Apple, Inc.
 				Cupertino CA 95014
 				UNITED STATES
 
+C8-BE-19   (hex)		D-Link International
+C8BE19     (base 16)		D-Link International
+				1 International Business Park, #03-12, The Synergy Singapore 609917
+				Singapore Singapore 609917
+				TAIWAN, PROVINCE OF CHINA
+
 C8-C1-26   (hex)		ZPM Industria e Comercio Ltda
 C8C126     (base 16)		ZPM Industria e Comercio Ltda
 				Rua Araguaia, 175
@@ -100332,6 +100409,12 @@ D0-7D-E5   (hex)		Forward Pay Systems, Inc.
 D07DE5     (base 16)		Forward Pay Systems, Inc.
 				9531 West 78th St., #245
 				Eden Prairie MN 55344
+				UNITED STATES
+
+D0-7E-28   (hex)		Hewlett Packard
+D07E28     (base 16)		Hewlett Packard
+				11445 Compaq Center Drive W
+				Houston Texas 77070
 				UNITED STATES
 
 D0-89-99   (hex)		APCON, Inc.
@@ -102097,6 +102180,13 @@ E42C56     (base 16)		Lilee Systems, Ltd.
 				Santa Clara CA 95054
 				UNITED STATES
 
+E4-2F-26   (hex)		Fiberhome Telecommunication Tech.Co.,Ltd.
+E42F26     (base 16)		Fiberhome Telecommunication Tech.Co.,Ltd.
+				No.5 DongXin Road
+				Hongsan District
+				Wuhan City Hubei Province 430074
+				CHINA
+
 E4-2F-F6   (hex)		Unicore communication Inc.
 E42FF6     (base 16)		Unicore communication Inc.
 				Rm.312 Building 2 IRICO, No.11St.4,Shangdi, Haidian District,
@@ -102491,6 +102581,12 @@ E85B5B     (base 16)		LG ELECTRONICS INC
 				19-1, CHEONGHO-RI, JINWI-MYEON
 				PYEONGTAEK GYEONGGI-DO 451-713
 				KOREA, REPUBLIC OF
+
+E8-5B-F0   (hex)		Imaging Diagnostics
+E85BF0     (base 16)		Imaging Diagnostics
+				POB 698
+				Nes Ziona  74106
+				ISRAEL
 
 E8-5E-53   (hex)		Infratec Datentechnik GmbH
 E85E53     (base 16)		Infratec Datentechnik GmbH
@@ -104477,6 +104573,13 @@ FCD4F6     (base 16)		Messana Air.Ray Conditioning s.r.l.
 				Via Venezia 18
 				Oderzo TV 31046
 				ITALY
+
+FC-D6-BD   (hex)		Robert Bosch GmbH
+FCD6BD     (base 16)		Robert Bosch GmbH
+				AE-BE/EKE
+				P.O. Box 16 61
+				Leonberg BW 71206
+				GERMANY
 
 FC-E1-92   (hex)		Sichuan Jinwangtong Electronic Science&Technology Co,.Ltd
 FCE192     (base 16)		Sichuan Jinwangtong Electronic Science&Technology Co,.Ltd
