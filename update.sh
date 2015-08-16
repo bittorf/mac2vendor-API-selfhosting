@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # cron-mode:
-# while :; do rm -f oui.txt && ./update.sh /tmp/oui; git push; date; sleep 9999; done
+# while :; do rm -f oui.txt && ./update.sh /dev/shm/oui; git push; date; sleep 9999; done
 #
 # - this script downloads 'oui.txt' from URL
 # - parse and write out for each OUI-entry a textfile to:
@@ -9,12 +9,12 @@
 #   - e.g. http://server/oui/3c/d9/2b       is a textfile with vendor name + address
 #   - e.g. http://server/oui/3c/d9/2b.json  is a textfile with the same in json-notation
 
-WWWDIR="${1:-/var/www/oui}"	# for testing use e.g. /tmp/oui
+WWWDIR="${1:-/var/www/oui}"	# for testing use e.g. /dev/shm/oui
 FILE="${2:-oui.txt}"		# if file already exists, it is not downloaded
 OPTION="$3"			# e.g. <empty> or 'build_shellscript' (experimental -> ~810k)
 OPTION_ARG="${4:-oui.sh}"	# in shellscript-mode: scriptname
 
-URL='http://standards-oui.ieee.org/oui.txt'
+URL='https://standards-oui.ieee.org/oui.txt'
 NEW=0
 ALL=0
 ADDED=0
@@ -31,7 +31,7 @@ log() { >&2 printf '%s | %s\n' "$(date)" "$1"; }
 e() { printf '%s\n' "$1"; }
 char_tolowercase() { case "$1" in A) C=a ;; B) C=b ;; C) C=c ;; D) C=d ;; E) C=e ;; F) C=f ;; esac; }
 
-if test -f "$FILE" || wget -O "$FILE" "$URL"; then
+if test -f "$FILE" || wget --no-check-certificate -O "$FILE" "$URL"; then
 	# a typical block looks like:
 	#
 	# 3C-D9-2B   (hex)                Hewlett Packard
