@@ -2417,9 +2417,6 @@ E8162B     (base 16)		IDEO Security Co., Ltd.
 				shenzhen  guangdong  518057
 				CN
 
-5C-6B-4F   (hex)		Private
-5C6B4F     (base 16)		Private
-
 EC-E2-FD   (hex)		SKG Electric Group(Thailand) Co., Ltd.
 ECE2FD     (base 16)		SKG Electric Group(Thailand) Co., Ltd.
 				3F,The Second Building,Sanhe village , Longhua Rd, Baoan Dist., Shenzhen, China
@@ -5911,12 +5908,6 @@ EC1120     (base 16)		FloDesign Wind Turbine Corporation
 				Papirfabrikken 28
 				Silkeborg    8600
 				DK
-
-D0-F7-3B   (hex)		Helmut Mauell GmbH
-D0F73B     (base 16)		Helmut Mauell GmbH
-				Am Rosenhügel 1-7
-				Velbert    42553
-				DE
 
 C4-95-A2   (hex)		SHENZHEN WEIJIU INDUSTRY AND TRADE DEVELOPMENT CO., LTD
 C495A2     (base 16)		SHENZHEN WEIJIU INDUSTRY AND TRADE DEVELOPMENT CO., LTD
@@ -26774,6 +26765,30 @@ F09CE9     (base 16)		Aerohive Networks Inc.
 				San Diego  CA  92121
 				US
 
+CC-C5-EF   (hex)		Co-Comm Servicios Telecomunicaciones S.L.
+CCC5EF     (base 16)		Co-Comm Servicios Telecomunicaciones S.L.
+				Lisboa, 20 Las Rozas
+				Madrid  Madrid  28232
+				ES
+
+5C-6B-4F   (hex)		Hello Inc.
+5C6B4F     (base 16)		Hello Inc.
+				438 Shotwell Street
+				San Francisco  CA  94110
+				US
+
+D0-F7-3B   (hex)		Helmut Mauell GmbH Werk Weida
+D0F73B     (base 16)		Helmut Mauell GmbH Werk Weida
+				Am Rosenhügel 1-7
+				Velbert    42553
+				DE
+
+C0-9C-04   (hex)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+C09C04     (base 16)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+				No. 15, the first Gaoxin road Hi-tech development district
+				Xi'an  Shaanxi  710075
+				CN
+
 0C-6F-9C   (hex)		Shaw Communications Inc.
 0C6F9C     (base 16)		Shaw Communications Inc.
 				Suite 900, 630 3rd Avenue S.W.
@@ -28525,12 +28540,6 @@ D8D1CB     (base 16)		Apple, Inc.
 				Immeuble le Sirius
 				Meudon La Foret  Ile de France  92360
 				FR
-
-3C-EF-8C   (hex)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD.
-3CEF8C     (base 16)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD.
-				NO.1199 Bin An Road,Binjiang District,HangZhou,P.R.China
-				HangZhou  ZheJiang  310053
-				CN
 
 98-F4-28   (hex)		zte corporation
 98F428     (base 16)		zte corporation
@@ -30679,12 +30688,6 @@ A8CCC5     (base 16)		Saab AB (publ)
 				Siemensdamm 50
 				Berlin  Berlin  13629
 				DE
-
-AC-D6-57   (hex)		Shaanxi Guolian Digital TV Technology Co., Ltd.
-ACD657     (base 16)		Shaanxi Guolian Digital TV Technology Co., Ltd.
-				Chief Building, Fifth Yannan Road, Qujiang New District
-				xi'an  shaanxi  71000
-				CN
 
 54-1B-5D   (hex)		Techno-Innov
 541B5D     (base 16)		Techno-Innov
@@ -33102,12 +33105,6 @@ E878A1     (base 16)		BEOVIEW INTERCOM DOO
 3057AC     (base 16)		IRLAB LTD.
 				3rd Floor, 2A Biulding, Huihao Industrial Park
 				Shenzhen  Guang Dong  518106
-				CN
-
-90-02-A9   (hex)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD
-9002A9     (base 16)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD
-				NO.1199 BinAn Road
-				Hangzhou  Zhejiang  310053
 				CN
 
 28-AF-0A   (hex)		Sirius XM Radio Inc
@@ -52511,6 +52508,18 @@ C8665D     (base 16)		Aerohive Networks Inc.
 				Piscataway  NJ  08554
 				US
 
+A0-B8-F8   (hex)		Amgen U.S.A. Inc.
+A0B8F8     (base 16)		Amgen U.S.A. Inc.
+				1 Amgen Center Drive
+				Thousand Oaks  CA  91320
+				US
+
+14-A5-1A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+14A51A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 00-19-72   (hex)		Plexus (Xiamen) Co.,ltd.
 001972     (base 16)		Plexus (Xiamen) Co.,ltd.
 				No.6 Xiangxing 2 Road
@@ -53660,16 +53669,28 @@ A81E84     (base 16)		QUANTA COMPUTER INC.
 				Paris    75012
 				FR
 
-A0-B8-F8   (hex)		Amgen U.S.A. Inc.
-A0B8F8     (base 16)		Amgen U.S.A. Inc.
-				1 Amgen Center Drive
-				Thousand Oaks  CA  91320
+90-02-A9   (hex)		Zhejiang Dahua Technology Co., Ltd.
+9002A9     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				NO.1199 BinAn Road
+				Hangzhou  Zhejiang  310053
+				CN
+
+3C-EF-8C   (hex)		Zhejiang Dahua Technology Co., Ltd.
+3CEF8C     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				NO.1199 Bin An Road,Binjiang District,HangZhou,P.R.China
+				HangZhou  ZheJiang  310053
+				CN
+
+C8-16-A5   (hex)		Masimo Corporation
+C816A5     (base 16)		Masimo Corporation
+				40 Parker
+				Irvine  CA  92618
 				US
 
-14-A5-1A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-14A51A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+AC-D6-57   (hex)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+ACD657     (base 16)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+				Chief Building, Fifth Yannan Road, Qujiang New District
+				xi'an  shaanxi  71000
 				CN
 
 58-46-E1   (hex)		Baxter International Inc
@@ -56592,12 +56613,6 @@ A44AD3     (base 16)		ST Electronics(Shanghai) Co.,Ltd
 104E07     (base 16)		Shanghai Genvision Industries Co.,Ltd
 				2/F Building E,NO.55,Luo Jin Road,MinHang District,Shanghai
 				Shanghai  Shanghai  200237
-				CN
-
-4C-11-BF   (hex)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD.
-4C11BF     (base 16)		ZHEJIANG DAHUA TECHNOLOGY CO.,LTD.
-				NO.1199 Bin An Road,Binjiang District,HangZhou,P.R.China
-				HangZhou  ZheJiang  310053
 				CN
 
 FC-D5-D9   (hex)		Shenzhen SDMC Technology Co., Ltd.
@@ -80147,6 +80162,18 @@ CC81DA     (base 16)		SHANGHAI PHICOMM COMMUNICATION CO.,LTD
 				Dongguan    523808
 				CN
 
+4C-11-BF   (hex)		Zhejiang Dahua Technology Co., Ltd.
+4C11BF     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				NO.1199 Bin An Road,Binjiang District,HangZhou,P.R.China
+				HangZhou  ZheJiang  310053
+				CN
+
+EC-0D-9A   (hex)		Mellanox Technologies, Inc.
+EC0D9A     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100
+				Sunnyvale  CA  94085
+				US
+
 D8-6C-E9   (hex)		Sagemcom Broadband SAS
 D86CE9     (base 16)		Sagemcom Broadband SAS
 				250 route de l'Empereur
@@ -94838,12 +94865,6 @@ EC3091     (base 16)		Cisco Systems, Inc
 				Ganseo-gu  Seoul  157-840
 				KR
 
-00-0F-C2   (hex)		Uniwell Corporation
-000FC2     (base 16)		Uniwell Corporation
-				5-25, 3-chome, Tenma, Kita-ku
-				Osaka    530-0043
-				JP
-
 00-0F-C9   (hex)		Allnet GmbH
 000FC9     (base 16)		Allnet GmbH
 				Maistraße 2
@@ -98366,12 +98387,6 @@ EC3091     (base 16)		Cisco Systems, Inc
 				  Hsinchu  Taiwan
 				TW
 
-00-01-E1   (hex)		Kinpo Electronics, Inc.
-0001E1     (base 16)		Kinpo Electronics, Inc.
-				TSAC TI WEI, WAN SHUN TSUN,
-				    CHINA
-				TW
-
 00-01-DD   (hex)		Avail Networks
 0001DD     (base 16)		Avail Networks
 				305 E. Eisenhower Parkway
@@ -101836,12 +101851,6 @@ EC3091     (base 16)		Cisco Systems, Inc
 				ADVAntage House
 				York    YO30 4RY
 				GB
-
-00-80-25   (hex)		STOLLMANN GMBH
-008025     (base 16)		STOLLMANN GMBH
-				MAX-BRAUER-ALLEE 81
-				    
-				DE
 
 00-00-67   (hex)		SOFT * RITE, INC.
 000067     (base 16)		SOFT * RITE, INC.
@@ -106950,6 +106959,30 @@ C81B5C     (base 16)		BCTech
 149D09     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
+				CN
+
+00-80-25   (hex)		Telit Wireless Solutions GmbH
+008025     (base 16)		Telit Wireless Solutions GmbH
+				Mendelssohnstrasse15D
+				Hamburg    22761
+				DE
+
+00-01-E1   (hex)		Kinpo Electronics, Inc.
+0001E1     (base 16)		Kinpo Electronics, Inc.
+				No.147, Sec. 3, Beishen Rd
+				Shenkeng Dist.  New Taipei City  222
+				TW
+
+00-0F-C2   (hex)		Uniwell Corporation
+000FC2     (base 16)		Uniwell Corporation
+				5-25, 3-chome, Tenma, Kita-ku
+				Osaka    530-0043
+				JP
+
+A4-E6-B1   (hex)		Shanghai Joindata Technology Co.,Ltd.
+A4E6B1     (base 16)		Shanghai Joindata Technology Co.,Ltd.
+				26F,Building1,No428,South Yanggao Road,Pudong District
+				Shanghai  Shanghai  200127
 				CN
 
 2C-39-96   (hex)		Sagemcom Broadband SAS
@@ -115051,12 +115084,6 @@ F0BDF1     (base 16)		Sipod Inc.
 				Finlandsgatan 16
 				Kista    16474
 				SE
-
-18-06-75   (hex)		DILAX Intelcom GmbH
-180675     (base 16)		DILAX Intelcom GmbH
-				Alt-Moabit 96b
-				Berlin    10559
-				DE
 
 40-61-8E   (hex)		Stella-Green Co
 40618E     (base 16)		Stella-Green Co
@@ -132833,6 +132860,18 @@ E47DBD     (base 16)		Samsung Electronics Co.,Ltd
 				Suwon  Gyeonggi-Do  443742
 				KR
 
+0C-02-27   (hex)		Technicolor CH USA Inc.
+0C0227     (base 16)		Technicolor CH USA Inc.
+				101 West 103rd St.
+				Indianapolis  IN  46290
+				US
+
+C0-28-8D   (hex)		Logitech, Inc
+C0288D     (base 16)		Logitech, Inc
+				4700 NW Camas Meadows Drive
+				Camas  WA  98607
+				US
+
 A8-AD-3D   (hex)		Alcatel-Lucent Shanghai Bell Co., Ltd
 A8AD3D     (base 16)		Alcatel-Lucent Shanghai Bell Co., Ltd
 				No. 389, Ningqiao Road, Pudong Jinqiao
@@ -134014,3 +134053,15 @@ B4D135     (base 16)		Cloudistics
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+18-06-75   (hex)		Dilax Intelcom GmbH
+180675     (base 16)		Dilax Intelcom GmbH
+				Alt-Moabit 96b
+				Berlin    10559
+				DE
+
+2C-40-2B   (hex)		Smart iBlue Technology Limited
+2C402B     (base 16)		Smart iBlue Technology Limited
+				Unit 12, 10/F., Hong Man Industrial Centre,2 Hong Man Street, Chai Wan, Hong Kong
+				Hong Kong    000
+				HK
