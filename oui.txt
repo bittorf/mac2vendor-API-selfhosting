@@ -2969,12 +2969,6 @@ BC9CC5     (base 16)		Beijing Huafei Technology Co., Ltd.
 				Chino-City  Nagano-Pref.  391-0001
 				JP
 
-D0-0A-AB   (hex)		Yokogawa Digital Computer Corporation
-D00AAB     (base 16)		Yokogawa Digital Computer Corporation
-				2-9-32 Nakacho
-				Musashino-shi  Tokyo  180-8750
-				JP
-
 A4-A4-D3   (hex)		Bluebank Communication Technology Co.Ltd
 A4A4D3     (base 16)		Bluebank Communication Technology Co.Ltd
 				No.13-2.Jiang Ying Road,
@@ -14839,12 +14833,6 @@ A8CE90     (base 16)		CVC
 				2 Floor, South Building of Rainbow Plaza
 				Haidian District  Beijing  100085
 				CN
-
-00-0E-58   (hex)		Sonos, Inc.
-000E58     (base 16)		Sonos, Inc.
-				223 E. De La Guerra St.
-				Santa Barbara  CA  93101
-				US
 
 00-0B-E2   (hex)		Lumenera Corporation
 000BE2     (base 16)		Lumenera Corporation
@@ -26777,17 +26765,35 @@ CCC5EF     (base 16)		Co-Comm Servicios Telecomunicaciones S.L.
 				San Francisco  CA  94110
 				US
 
+C0-9C-04   (hex)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+C09C04     (base 16)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
+				No. 15, the first Gaoxin road Hi-tech development district
+				Xi'an  Shaanxi  710075
+				CN
+
 D0-F7-3B   (hex)		Helmut Mauell GmbH Werk Weida
 D0F73B     (base 16)		Helmut Mauell GmbH Werk Weida
 				Am Rosenhügel 1-7
 				Velbert    42553
 				DE
 
-C0-9C-04   (hex)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
-C09C04     (base 16)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
-				No. 15, the first Gaoxin road Hi-tech development district
-				Xi'an  Shaanxi  710075
+D0-0A-AB   (hex)		Yokogawa Digital Computer Corporation
+D00AAB     (base 16)		Yokogawa Digital Computer Corporation
+				Shinjuku MIDWEST Bldg.4-30-3
+				Yoyogi  Shibuya-ku, Tokyo  151-0053
+				JP
+
+AC-23-3F   (hex)		Shenzhen Minew Technologies Co., Ltd.
+AC233F     (base 16)		Shenzhen Minew Technologies Co., Ltd.
+				H Building, Gangzhilong Science Park, QInglong Road
+				Shenzhen    518109
 				CN
+
+00-0E-58   (hex)		Sonos, Inc.
+000E58     (base 16)		Sonos, Inc.
+				223 E. De La Guerra St.
+				Santa Barbara  CA  93101
+				US
 
 0C-6F-9C   (hex)		Shaw Communications Inc.
 0C6F9C     (base 16)		Shaw Communications Inc.
@@ -36646,9 +36652,6 @@ D0D286     (base 16)		Beckman Coulter K.K.
 				420 S Smith Rd
 				Tempe  AZ  85281
 				US
-
-00-23-4A   (hex)		Private
-00234A     (base 16)		Private
 
 00-23-13   (hex)		Qool Technologies Ltd.
 002313     (base 16)		Qool Technologies Ltd.
@@ -52604,6 +52607,15 @@ C8665D     (base 16)		Aerohive Networks Inc.
 				HangZhou  ZheJiang  310053
 				CN
 
+A0-CC-2B   (hex)		Murata Manufacturing Co., Ltd.
+A0CC2B     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
+00-23-4A   (hex)		Private
+00234A     (base 16)		Private
+
 00-19-72   (hex)		Plexus (Xiamen) Co.,ltd.
 001972     (base 16)		Plexus (Xiamen) Co.,ltd.
 				No.6 Xiangxing 2 Road
@@ -53692,6 +53704,12 @@ ACD657     (base 16)		Shaanxi GuoLian Digital TV Technology Co.,Ltd.
 				Chief Building, Fifth Yannan Road, Qujiang New District
 				xi'an  shaanxi  71000
 				CN
+
+24-4E-7B   (hex)		IEEE Registration Authority
+244E7B     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 58-46-E1   (hex)		Baxter International Inc
 5846E1     (base 16)		Baxter International Inc
@@ -62464,9 +62482,6 @@ A893E6     (base 16)		JIANGXI JINGGANGSHAN CKING COMMUNICATION TECHNOLOGY CO.,LT
 				5825 Jasmine Street
 				Riverside  CA  92504
 				US
-
-00-23-F7   (hex)		Private
-0023F7     (base 16)		Private
 
 00-23-FD   (hex)		AFT Atlas Fahrzeugtechnik GmbH
 0023FD     (base 16)		AFT Atlas Fahrzeugtechnik GmbH
@@ -75140,12 +75155,6 @@ A06A00     (base 16)		Verilink Corporation
 				    
 				CA
 
-00-00-64   (hex)		Yokogawa Electric Corporation
-000064     (base 16)		Yokogawa Electric Corporation
-				2-9-32 Nakacho Musashino-shi
-				    180-8750
-				JP
-
 00-00-2C   (hex)		AUTOTOTE LIMITED
 00002C     (base 16)		AUTOTOTE LIMITED
 				100 BELLEVUE ROAD
@@ -78947,48 +78956,6 @@ A8BD27     (base 16)		Hewlett Packard Enterprise
 				New Taipei City  Taiwan  23585
 				TW
 
-00-1A-AD   (hex)		ARRIS Group, Inc.
-001AAD     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-19-5E   (hex)		ARRIS Group, Inc.
-00195E     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-14-04   (hex)		ARRIS Group, Inc.
-001404     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-1B-DD   (hex)		ARRIS Group, Inc.
-001BDD     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-23-A2   (hex)		ARRIS Group, Inc.
-0023A2     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-1E-8D   (hex)		ARRIS Group, Inc.
-001E8D     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-00-03-E0   (hex)		ARRIS Group, Inc.
-0003E0     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
 70-7E-43   (hex)		ARRIS Group, Inc.
 707E43     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
@@ -79003,6 +78970,12 @@ A8BD27     (base 16)		Hewlett Packard Enterprise
 
 A4-7A-A4   (hex)		ARRIS Group, Inc.
 A47AA4     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-1A-AD   (hex)		ARRIS Group, Inc.
+001AAD     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
@@ -79025,8 +78998,26 @@ E8892C     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-00-15-D1   (hex)		ARRIS Group, Inc.
-0015D1     (base 16)		ARRIS Group, Inc.
+3C-DF-A9   (hex)		ARRIS Group, Inc.
+3CDFA9     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+8C-09-F4   (hex)		ARRIS Group, Inc.
+8C09F4     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+08-3E-0C   (hex)		ARRIS Group, Inc.
+083E0C     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+D4-04-CD   (hex)		ARRIS Group, Inc.
+D404CD     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
@@ -79049,24 +79040,6 @@ C005C2     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-3C-DF-A9   (hex)		ARRIS Group, Inc.
-3CDFA9     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-8C-09-F4   (hex)		ARRIS Group, Inc.
-8C09F4     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-08-3E-0C   (hex)		ARRIS Group, Inc.
-083E0C     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
 00-12-25   (hex)		ARRIS Group, Inc.
 001225     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
@@ -79079,14 +79052,14 @@ C005C2     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-D4-04-CD   (hex)		ARRIS Group, Inc.
-D404CD     (base 16)		ARRIS Group, Inc.
+00-03-E0   (hex)		ARRIS Group, Inc.
+0003E0     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
 
-00-24-93   (hex)		ARRIS Group, Inc.
-002493     (base 16)		ARRIS Group, Inc.
+00-15-D1   (hex)		ARRIS Group, Inc.
+0015D1     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
@@ -79133,14 +79106,14 @@ F8A097     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-00-23-0B   (hex)		ARRIS Group, Inc.
-00230B     (base 16)		ARRIS Group, Inc.
+BC-64-4B   (hex)		ARRIS Group, Inc.
+BC644B     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
 
-00-1B-52   (hex)		ARRIS Group, Inc.
-001B52     (base 16)		ARRIS Group, Inc.
+34-7A-60   (hex)		ARRIS Group, Inc.
+347A60     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
@@ -79187,14 +79160,50 @@ F8A097     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-BC-64-4B   (hex)		ARRIS Group, Inc.
-BC644B     (base 16)		ARRIS Group, Inc.
+00-24-93   (hex)		ARRIS Group, Inc.
+002493     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
 
-34-7A-60   (hex)		ARRIS Group, Inc.
-347A60     (base 16)		ARRIS Group, Inc.
+00-19-5E   (hex)		ARRIS Group, Inc.
+00195E     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-14-04   (hex)		ARRIS Group, Inc.
+001404     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-1B-DD   (hex)		ARRIS Group, Inc.
+001BDD     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-23-A2   (hex)		ARRIS Group, Inc.
+0023A2     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-1E-8D   (hex)		ARRIS Group, Inc.
+001E8D     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-23-0B   (hex)		ARRIS Group, Inc.
+00230B     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-1B-52   (hex)		ARRIS Group, Inc.
+001B52     (base 16)		ARRIS Group, Inc.
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
@@ -79216,90 +79225,6 @@ BC644B     (base 16)		ARRIS Group, Inc.
 				Gulbahar Mahallesi, Avni Diligil Sokak
 				ISTANBUL  ISTANBUL  34394
 				TR
-
-00-17-D5   (hex)		Samsung Electronics Co.,Ltd
-0017D5     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1
-				Gumi-City  Gyeong-Buk  730-350
-				KR
-
-00-12-47   (hex)		Samsung Electronics Co.,Ltd
-001247     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi-City  Gyeong-Buk  730-350
-				KR
-
-E4-12-1D   (hex)		Samsung Electronics Co.,Ltd
-E4121D     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1,Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-68-48-98   (hex)		Samsung Electronics Co.,Ltd
-684898     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1,Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-F4-09-D8   (hex)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
-F409D8     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
-				93Moo5T. Bangsamak
-				Bangpakong  Chachoengsao  24180
-				TH
-
-B4-79-A7   (hex)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
-B479A7     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
-				93Moo5T. Bangsamak
-				Bangpakong  Chachoengsao  24180
-				TH
-
-00-23-39   (hex)		Samsung Electronics Co.,Ltd
-002339     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-D4-87-D8   (hex)		Samsung Electronics Co.,Ltd
-D487D8     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-18-46-17   (hex)		Samsung Electronics Co.,Ltd
-184617     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-50-01-BB   (hex)		Samsung Electronics Co.,Ltd
-5001BB     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-38-0A-94   (hex)		Samsung Electronics Co.,Ltd
-380A94     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-D8-57-EF   (hex)		Samsung Electronics Co.,Ltd
-D857EF     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-1C-66-AA   (hex)		Samsung Electronics Co.,Ltd
-1C66AA     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-58-C3-8B   (hex)		Samsung Electronics Co.,Ltd
-58C38B     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
 
 00-1E-E2   (hex)		Samsung Electronics Co.,Ltd
 001EE2     (base 16)		Samsung Electronics Co.,Ltd
@@ -79349,6 +79274,66 @@ D4E8B2     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
+00-17-D5   (hex)		Samsung Electronics Co.,Ltd
+0017D5     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1
+				Gumi-City  Gyeong-Buk  730-350
+				KR
+
+00-12-47   (hex)		Samsung Electronics Co.,Ltd
+001247     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi-City  Gyeong-Buk  730-350
+				KR
+
+78-52-1A   (hex)		Samsung Electronics Co.,Ltd
+78521A     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1,Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+E4-12-1D   (hex)		Samsung Electronics Co.,Ltd
+E4121D     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1,Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+68-48-98   (hex)		Samsung Electronics Co.,Ltd
+684898     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1,Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+F4-09-D8   (hex)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+F409D8     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+				93Moo5T. Bangsamak
+				Bangpakong  Chachoengsao  24180
+				TH
+
+B4-79-A7   (hex)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+B479A7     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+				93Moo5T. Bangsamak
+				Bangpakong  Chachoengsao  24180
+				TH
+
+18-D2-76   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+18D276     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+1C-66-AA   (hex)		Samsung Electronics Co.,Ltd
+1C66AA     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+58-C3-8B   (hex)		Samsung Electronics Co.,Ltd
+58C38B     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 08-08-C2   (hex)		Samsung Electronics Co.,Ltd
 0808C2     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -79370,6 +79355,42 @@ D890E8     (base 16)		Samsung Electronics Co.,Ltd
 34-AA-8B   (hex)		Samsung Electronics Co.,Ltd
 34AA8B     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1,Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+00-23-39   (hex)		Samsung Electronics Co.,Ltd
+002339     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+D4-87-D8   (hex)		Samsung Electronics Co.,Ltd
+D487D8     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+18-46-17   (hex)		Samsung Electronics Co.,Ltd
+184617     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+50-01-BB   (hex)		Samsung Electronics Co.,Ltd
+5001BB     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+38-0A-94   (hex)		Samsung Electronics Co.,Ltd
+380A94     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+D8-57-EF   (hex)		Samsung Electronics Co.,Ltd
+D857EF     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
 
@@ -79403,17 +79424,23 @@ D890E8     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-78-52-1A   (hex)		Samsung Electronics Co.,Ltd
-78521A     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1,Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
+50-CC-F8   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+50CCF8     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+				Metan Dong 314, Youngtong Gu
+				Suwon  Kyung-gi Do.  443-743
 				KR
 
-18-D2-76   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-18D276     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
+98-0C-82   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+980C82     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+				Metan Dong 314, Youngtong Gu
+				Suwon  Kyung-gi Do.  443-743
+				KR
+
+00-21-19   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+002119     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+				314, Metan 3 dong
+				Suwon  Kyung-gi do  443-743
+				KR
 
 78-25-AD   (hex)		Samsung Electronics Co.,Ltd
 7825AD     (base 16)		Samsung Electronics Co.,Ltd
@@ -79451,6 +79478,18 @@ E47CF9     (base 16)		Samsung Electronics Co.,Ltd
 				Suwon  Gyeonggi-do  443742
 				KR
 
+00-24-54   (hex)		Samsung Electronics Co.,Ltd
+002454     (base 16)		Samsung Electronics Co.,Ltd
+				416, Maetan 3Dong, Yeongtong-Gu
+				Suwon  Geyonggi  443742
+				KR
+
+5C-0A-5B   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+5C0A5B     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
+				314, Maetan3-Dong, Yeongtong-Gu
+				Suwon  Gyunggi-Do  443-743
+				US
+
 90-18-7C   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
 90187C     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
 				314, Maetan3-Dong, Yeongtong-Gu
@@ -79463,30 +79502,6 @@ FC1F19     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
 				Suwon  Gyunggi-Do  443-743
 				US
 
-50-CC-F8   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-50CCF8     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-				Metan Dong 314, Youngtong Gu
-				Suwon  Kyung-gi Do.  443-743
-				KR
-
-98-0C-82   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-980C82     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-				Metan Dong 314, Youngtong Gu
-				Suwon  Kyung-gi Do.  443-743
-				KR
-
-00-21-19   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-002119     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-				314, Metan 3 dong
-				Suwon  Kyung-gi do  443-743
-				KR
-
-00-24-54   (hex)		Samsung Electronics Co.,Ltd
-002454     (base 16)		Samsung Electronics Co.,Ltd
-				416, Maetan 3Dong, Yeongtong-Gu
-				Suwon  Geyonggi  443742
-				KR
-
 20-D5-BF   (hex)		Samsung Electronics Co.,Ltd
 20D5BF     (base 16)		Samsung Electronics Co.,Ltd
 				416, Maetan 3dong, Yeongtong-Gu
@@ -79498,18 +79513,6 @@ FC1F19     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
 				416 MAETAN 3-DONG
 				SUWON- SI  GYEONGGI  443-742
 				US
-
-5C-0A-5B   (hex)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-5C0A5B     (base 16)		SAMSUNG ELECTRO MECHANICS CO., LTD.
-				314, Maetan3-Dong, Yeongtong-Gu
-				Suwon  Gyunggi-Do  443-743
-				US
-
-54-35-30   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-543530     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
 
 30-0E-D5   (hex)		Hon Hai Precision Ind. Co.,Ltd.
 300ED5     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
@@ -79547,50 +79550,26 @@ D02788     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Chongqing  Chongqing  401332
 				CN
 
-00-22-69   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-002269     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+48-E2-44   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+48E244     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Building D21,No.1, East Zone 1st Road
 				Chongqing  Chongqing  401332
 				CN
 
-40-49-0F   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-40490F     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+30-F7-72   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+30F772     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Building D21,No.1, East Zone 1st Road
 				Chongqing  Chongqing  401332
 				CN
 
-28-56-5A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-28565A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+90-48-9A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+90489A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Building D21,No.1, East Zone 1st Road
 				Chongqing  Chongqing  401332
 				CN
 
-00-1F-3A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-001F3A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-50-63-13   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-506313     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-78-E4-00   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-78E400     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-8C-7C-B5   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-8C7CB5     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-EC-55-F9   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-EC55F9     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+54-35-30   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+543530     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Building D21,No.1, East Zone 1st Road
 				Chongqing  Chongqing  401332
 				CN
@@ -79613,26 +79592,44 @@ ACD1B8     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Chongqing  Chongqing  401332
 				CN
 
-48-E2-44   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-48E244     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-30-F7-72   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-30F772     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
-90-48-9A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
-90489A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
-				Building D21,No.1, East Zone 1st Road
-				Chongqing  Chongqing  401332
-				CN
-
 94-39-E5   (hex)		Hon Hai Precision Ind. Co.,Ltd.
 9439E5     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+50-63-13   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+506313     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+78-E4-00   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+78E400     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+40-49-0F   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+40490F     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+28-56-5A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+28565A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+00-1F-3A   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+001F3A     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+00-22-69   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+002269     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Building D21,No.1, East Zone 1st Road
 				Chongqing  Chongqing  401332
 				CN
@@ -79643,17 +79640,23 @@ ACD1B8     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 				Beijing  Beijing  102208
 				CN
 
+8C-7C-B5   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+8C7CB5     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
+EC-55-F9   (hex)		Hon Hai Precision Ind. Co.,Ltd.
+EC55F9     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+				Building D21,No.1, East Zone 1st Road
+				Chongqing  Chongqing  401332
+				CN
+
 C8-B2-1E   (hex)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
 C8B21E     (base 16)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
 				9F,BLOCK A,GARDEN CITY DIGITAL BUILDING,NO.1079 NANHAI ROAD,NANSHAN DISTRICT
 				SHEN ZHEN  GUANG DONG  518000
 				CN
-
-50-3F-98   (hex)		CMITECH
-503F98     (base 16)		CMITECH
-				904-ho, 25, Simin-daero 248beon-gil, Dongan-gu
-				Anyang-si  Gyeonggi-do  14067
-				KR
 
 B0-72-BF   (hex)		Murata Manufacturing Co., Ltd.
 B072BF     (base 16)		Murata Manufacturing Co., Ltd.
@@ -79667,6 +79670,12 @@ B072BF     (base 16)		Murata Manufacturing Co., Ltd.
 				Hangzhou  Zhejiang, P.R.China  310052
 				CN
 
+50-3F-98   (hex)		CMITECH
+503F98     (base 16)		CMITECH
+				904-ho, 25, Simin-daero 248beon-gil, Dongan-gu
+				Anyang-si  Gyeonggi-do  14067
+				KR
+
 C0-9F-05   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 C09F05     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
@@ -79679,6 +79688,12 @@ AC63BE     (base 16)		Amazon Technologies Inc.
 				Reno  NV  89507
 				US
 
+38-52-1A   (hex)		Nokia
+38521A     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
 A4-14-37   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 A41437     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				No.469,Jianghui Road
@@ -79690,12 +79705,6 @@ A41437     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				1290-B Reamwood Ave
 				Sunnyvale  CA  94089
 				US
-
-38-52-1A   (hex)		Nokia
-38521A     (base 16)		Nokia
-				600 March Road
-				Kanata  Ontario  K2K 2E6
-				CA
 
 84-DB-FC   (hex)		Nokia
 84DBFC     (base 16)		Nokia
@@ -79715,6 +79724,18 @@ D4E33F     (base 16)		Nokia
 				Kanata  Ontario  K2K 2E6
 				CA
 
+00-23-3A   (hex)		Samsung Electronics Co.,Ltd
+00233A     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+C8-7E-75   (hex)		Samsung Electronics Co.,Ltd
+C87E75     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 54-54-CF   (hex)		PROBEDIGITAL CO.,LTD
 5454CF     (base 16)		PROBEDIGITAL CO.,LTD
 				#107 Hyundai I-Valley, 31, Galmachi-ro 244beon-gil, Jungwon-gu
@@ -79727,16 +79748,10 @@ F0D5BF     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-C8-7E-75   (hex)		Samsung Electronics Co.,Ltd
-C87E75     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-00-23-3A   (hex)		Samsung Electronics Co.,Ltd
-00233A     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
+74-8A-69   (hex)		Korea Image Technology Co., Ltd
+748A69     (base 16)		Korea Image Technology Co., Ltd
+				125, beolmal road, dongan gu,
+				anyang  gyeonggi  14056
 				KR
 
 1C-9D-3E   (hex)		Integrated Device Technology (Malaysia) Sdn. Bhd.
@@ -79744,12 +79759,6 @@ C87E75     (base 16)		Samsung Electronics Co.,Ltd
 				Phase 3, Bayan Lepas FIZ
 				Bayan Lepas  Penang  11900
 				MY
-
-74-8A-69   (hex)		Korea Image Technology Co., Ltd
-748A69     (base 16)		Korea Image Technology Co., Ltd
-				125, beolmal road, dongan gu,
-				anyang  gyeonggi  14056
-				KR
 
 30-B6-4F   (hex)		Juniper Networks
 30B64F     (base 16)		Juniper Networks
@@ -79775,29 +79784,23 @@ B4EFFA     (base 16)		Lemobile Information Technology (Beijing) Co., Ltd.
 				Beijing  Beijing  100025
 				CN
 
-94-95-A0   (hex)		Google, Inc.
-9495A0     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
-
 00-05-EE   (hex)		Vanderbilt International (SWE) AB 
 0005EE     (base 16)		Vanderbilt International (SWE) AB 
 				Englundavaegen 7
 				Solna    SE-171 41 
 				SE
 
-38-D5-47   (hex)		ASUSTek COMPUTER INC.
-38D547     (base 16)		ASUSTek COMPUTER INC.
-				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
-				Taipei  Taiwan  112
-				TW
-
-38-3A-21   (hex)		IEEE Registration Authority
-383A21     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
+94-95-A0   (hex)		Google, Inc.
+9495A0     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
 				US
+
+CC-FD-17   (hex)		TCT mobile ltd
+CCFD17     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
+				CN
 
 4C-F9-5D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 4CF95D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -79817,11 +79820,29 @@ B4EFFA     (base 16)		Lemobile Information Technology (Beijing) Co., Ltd.
 				Dongguan    523808
 				CN
 
-CC-FD-17   (hex)		TCT mobile ltd
-CCFD17     (base 16)		TCT mobile ltd
-				No.86 hechang 7th road, zhongkai, Hi-Tech District
-				Hui Zhou  Guang Dong  516006
+38-D5-47   (hex)		ASUSTek COMPUTER INC.
+38D547     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
+38-3A-21   (hex)		IEEE Registration Authority
+383A21     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+24-88-94   (hex)		shenzhen lensun Communication Technology LTD
+248894     (base 16)		shenzhen lensun Communication Technology LTD
+				RM 201, Block 19, Zhiheng industry Park, Nantou Check point
+				Shenzhen   Guangdong  518000
 				CN
+
+60-A4-D0   (hex)		Samsung Electronics Co.,Ltd
+60A4D0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 3C-8B-CD   (hex)		Alcatel-Lucent Shanghai Bell Co., Ltd
 3C8BCD     (base 16)		Alcatel-Lucent Shanghai Bell Co., Ltd
@@ -79840,18 +79861,6 @@ E43ED7     (base 16)		Arcadyan Corporation
 				Qinghe Middle street
 				Beijing    100085
 				CN
-
-24-88-94   (hex)		shenzhen lensun Communication Technology LTD
-248894     (base 16)		shenzhen lensun Communication Technology LTD
-				RM 201, Block 19, Zhiheng industry Park, Nantou Check point
-				Shenzhen   Guangdong  518000
-				CN
-
-60-A4-D0   (hex)		Samsung Electronics Co.,Ltd
-60A4D0     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
 
 00-B0-CE   (hex)		Viveris Technologies
 00B0CE     (base 16)		Viveris Technologies
@@ -79901,8 +79910,20 @@ CC2D83     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				DONG GUAN  GUANG DONG  523860
 				CN
 
+4C-32-75   (hex)		Apple, Inc.
+4C3275     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 E0-4F-BD   (hex)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
 E04FBD     (base 16)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
+				FL12,TowerB,Tianyi international Hotel,No.2 West Section One, Second Ring Road,
+				Chengdu  Sichuan  610000
+				CN
+
+AC-E7-7B   (hex)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
+ACE77B     (base 16)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
 				FL12,TowerB,Tianyi international Hotel,No.2 West Section One, Second Ring Road,
 				Chengdu  Sichuan  610000
 				CN
@@ -79913,29 +79934,23 @@ E04FBD     (base 16)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
 				San Jose  CA  94568
 				US
 
-4C-32-75   (hex)		Apple, Inc.
-4C3275     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 00-06-F4   (hex)		Prime Electronics & Satellitics Inc.
 0006F4     (base 16)		Prime Electronics & Satellitics Inc.
 				69,Tung-Yuan Rd
 				Chung-Li City  Tao-Yuan County  32000
 				TW
 
-AC-E7-7B   (hex)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
-ACE77B     (base 16)		SICHUAN TIANYI COMHEART TELECOMCO.,LTD
-				FL12,TowerB,Tianyi international Hotel,No.2 West Section One, Second Ring Road,
-				Chengdu  Sichuan  610000
-				CN
-
 24-A4-3C   (hex)		Ubiquiti Networks Inc.
 24A43C     (base 16)		Ubiquiti Networks Inc.
 				91 E. Tasman Dr.
 				San Jose    95134
 				US
+
+28-EE-52   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+28EE52     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
+				Shenzhen  Guangdong  518057
+				CN
 
 D4-E9-0B   (hex)		CVT CO.,LTD
 D4E90B     (base 16)		CVT CO.,LTD
@@ -79948,12 +79963,6 @@ D4E90B     (base 16)		CVT CO.,LTD
 				2580 Orchard Pkwy
 				San Jose  CA  95131
 				US
-
-28-EE-52   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
-28EE52     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
-				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
-				Shenzhen  Guangdong  518057
-				CN
 
 90-5C-44   (hex)		Compal Broadband Networks, Inc.
 905C44     (base 16)		Compal Broadband Networks, Inc.
@@ -80009,17 +80018,17 @@ B83A9D     (base 16)		Alarm.com
 				Ohta-ku  Tokyo  146-8501
 				JP
 
-1C-14-B3   (hex)		Airwire Technologies
-1C14B3     (base 16)		Airwire Technologies
-				9670 Gateway Drive, Suite 250
-				Reno  NV  89521
-				US
-
 2C-C2-60   (hex)		Oracle Corporation 
 2CC260     (base 16)		Oracle Corporation 
 				Zarhin 13
 				Raanana    4366241
 				IL
+
+1C-14-B3   (hex)		Airwire Technologies
+1C14B3     (base 16)		Airwire Technologies
+				9670 Gateway Drive, Suite 250
+				Reno  NV  89521
+				US
 
 40-71-83   (hex)		Juniper Networks
 407183     (base 16)		Juniper Networks
@@ -80033,19 +80042,13 @@ B83A9D     (base 16)		Alarm.com
 				San Jose  CA  94568
 				US
 
+AC-F8-5C   (hex)		Private
+ACF85C     (base 16)		Private
+
 14-61-2F   (hex)		Avaya Inc
 14612F     (base 16)		Avaya Inc
 				211 Mount Airy Road 
 				Basking Ridge  NJ  07920
-				US
-
-AC-F8-5C   (hex)		Private
-ACF85C     (base 16)		Private
-
-1C-C0-E1   (hex)		IEEE Registration Authority
-1CC0E1     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
 				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
@@ -80065,6 +80068,12 @@ E0D9E3     (base 16)		Eltex Enterprise Ltd.
 				Okruzhnaya 29v
 				Novosibirsk    630020
 				RU
+
+1C-C0-E1   (hex)		IEEE Registration Authority
+1CC0E1     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 50-98-F3   (hex)		Rheem Australia Pty Ltd
 5098F3     (base 16)		Rheem Australia Pty Ltd
@@ -80150,14 +80159,14 @@ CC81DA     (base 16)		SHANGHAI PHICOMM COMMUNICATION CO.,LTD
 				Milton  Queensland  4064
 				AU
 
-3C-FA-43   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-3CFA43     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+14-5F-94   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+145F94     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
 
-14-5F-94   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-145F94     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+3C-FA-43   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3CFA43     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
@@ -80172,6 +80181,27 @@ EC-0D-9A   (hex)		Mellanox Technologies, Inc.
 EC0D9A     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100
 				Sunnyvale  CA  94085
+				US
+
+00-00-64   (hex)		Yokogawa Digital Computer Corporation
+000064     (base 16)		Yokogawa Digital Computer Corporation
+				Shinjuku MIDWEST Bldg.4-30-3
+				Yoyogi  Shibuya-ku, Tokyo  151-0053
+				JP
+
+00-23-F7   (hex)		Private
+0023F7     (base 16)		Private
+
+90-D7-BE   (hex)		Wavelab Global Inc.
+90D7BE     (base 16)		Wavelab Global Inc.
+				12007 Sunrise Valley Drive, Suite 450
+				Reston  VA  20191
+				US
+
+68-69-75   (hex)		Angler Labs Inc
+686975     (base 16)		Angler Labs Inc
+				940 Pearce Mill Rd.
+				Wexford  PA  15090
 				US
 
 D8-6C-E9   (hex)		Sagemcom Broadband SAS
@@ -100355,12 +100385,6 @@ EC3091     (base 16)		Cisco Systems, Inc
 				MOUNTAIN VIEW  CA  94043
 				US
 
-00-60-41   (hex)		Yokogawa Electric Corporation
-006041     (base 16)		Yokogawa Electric Corporation
-				2-9-31 Nakacho, Musashino-shi
-				Tokyo 180-8750    
-				JP
-
 00-60-05   (hex)		FEEDBACK DATA LTD.
 006005     (base 16)		FEEDBACK DATA LTD.
 				PARK ROAD
@@ -105893,6 +105917,18 @@ D4C8B0     (base 16)		Prime Electronics & Satellitics Inc.
 				Chung-Li City  Tao-Yuan County  32000
 				TW
 
+00-0F-C2   (hex)		Uniwell Corporation
+000FC2     (base 16)		Uniwell Corporation
+				5-25, 3-chome, Tenma, Kita-ku
+				Osaka    530-0043
+				JP
+
+A4-E6-B1   (hex)		Shanghai Joindata Technology Co.,Ltd.
+A4E6B1     (base 16)		Shanghai Joindata Technology Co.,Ltd.
+				26F,Building1,No428,South Yanggao Road,Pudong District
+				Shanghai  Shanghai  200127
+				CN
+
 E0-DD-C0   (hex)		vivo Mobile Communication Co., Ltd.
 E0DDC0     (base 16)		vivo Mobile Communication Co., Ltd.
 				#283,BBK Road
@@ -106973,17 +107009,11 @@ C8D3FF     (base 16)		Hewlett Packard
 				Shenkeng Dist.  New Taipei City  222
 				TW
 
-00-0F-C2   (hex)		Uniwell Corporation
-000FC2     (base 16)		Uniwell Corporation
-				5-25, 3-chome, Tenma, Kita-ku
-				Osaka    530-0043
+00-60-41   (hex)		Yokogawa Digital Computer Corporation
+006041     (base 16)		Yokogawa Digital Computer Corporation
+				Shinjuku MIDWEST Bldg.4-30-3
+				Yoyogi  Shibuya-ku, Tokyo  151-0053
 				JP
-
-A4-E6-B1   (hex)		Shanghai Joindata Technology Co.,Ltd.
-A4E6B1     (base 16)		Shanghai Joindata Technology Co.,Ltd.
-				26F,Building1,No428,South Yanggao Road,Pudong District
-				Shanghai  Shanghai  200127
-				CN
 
 2C-39-96   (hex)		Sagemcom Broadband SAS
 2C3996     (base 16)		Sagemcom Broadband SAS
@@ -112699,12 +112729,6 @@ F897CF     (base 16)		DAESHIN-INFORMATION TECHNOLOGY CO., LTD.
 				1301, Zhenye International Business Center,
 				Shenzhen  Guandong  518000
 				CN
-
-B8-E9-37   (hex)		Sonos, Inc.
-B8E937     (base 16)		Sonos, Inc.
-				223 East De La Guerra Street
-				Santa Barbara  CA  93101
-				US
 
 E8-D0-FA   (hex)		MKS Instruments Deutschland GmbH
 E8D0FA     (base 16)		MKS Instruments Deutschland GmbH
@@ -132805,6 +132829,30 @@ E47DBD     (base 16)		Samsung Electronics Co.,Ltd
 				Alt-Moabit 96b
 				Berlin    10559
 				DE
+
+0C-49-33   (hex)		Sichuan Jiuzhou Electronic Technology Co., Ltd.
+0C4933     (base 16)		Sichuan Jiuzhou Electronic Technology Co., Ltd.
+				No. 259, Jiuzhou Road
+				Mianyang City  Sichuan Province  621000
+				CN
+
+30-AE-A4   (hex)		Espressif Inc.
+30AEA4     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Road, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+78-28-CA   (hex)		Sonos, Inc.
+7828CA     (base 16)		Sonos, Inc.
+				614 Chapala Street
+				Santa Barbara  CA  93101
+				US
+
+B8-E9-37   (hex)		Sonos, Inc.
+B8E937     (base 16)		Sonos, Inc.
+				223 East De La Guerra Street
+				Santa Barbara  CA  93101
+				US
 
 A8-AD-3D   (hex)		Alcatel-Lucent Shanghai Bell Co., Ltd
 A8AD3D     (base 16)		Alcatel-Lucent Shanghai Bell Co., Ltd
