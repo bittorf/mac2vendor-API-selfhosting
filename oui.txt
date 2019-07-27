@@ -46757,12 +46757,6 @@ D410CF     (base 16)		Huanshun Network Science and Technology Co., Ltd.
 				Shenzhen  Guangdong  518000
 				CN
 
-D8-D5-B9   (hex)		Rainforest Automation, Inc.
-D8D5B9     (base 16)		Rainforest Automation, Inc.
-				34 West 7th Ave
-				Vancouver  British Columbia  V5Y 1L6
-				CA
-
 24-11-D0   (hex)		Chongqing Ehs Science and Technology Development Co.,Ltd.
 2411D0     (base 16)		Chongqing Ehs Science and Technology Development Co.,Ltd.
 				Saturn Business Center C3-15-7,Starlight No.5 Street
@@ -63823,6 +63817,24 @@ F8893C     (base 16)		Inventec Appliances Corp.
 				37 Wugong 5th road, New Taipei Industrial Park,
 				New Taipei City  Wugu District  24890
 				TW
+
+A8-5E-45   (hex)		ASUSTek COMPUTER INC.
+A85E45     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
+84-9A-40   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+849A40     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+D8-D5-B9   (hex)		Rainforest Automation, Inc.
+D8D5B9     (base 16)		Rainforest Automation, Inc.
+				Unit #L4100, 4225 Kincaid Stree
+				Burnaby  British Columbia  V5G 4P5
+				CA
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -127601,6 +127613,12 @@ F89E28     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
+F8-C4-F3   (hex)		Shanghai Infinity Wireless Technologies Co.,Ltd.
+F8C4F3     (base 16)		Shanghai Infinity Wireless Technologies Co.,Ltd.
+				Room 522, Building A, No.1687 Changyang Road, Yangpu District, Shanghai
+				Shanghai  Shanghai  200082
+				CN
+
 18-D0-C5   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 18D0C5     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
@@ -127613,11 +127631,11 @@ D4772B     (base 16)		Nanjing Ztlink Network Technology Co.,Ltd
 				Nanjing  Jiangsu  211111
 				CN
 
-F8-C4-F3   (hex)		Shanghai Infinity Wireless Technologies Co.,Ltd.
-F8C4F3     (base 16)		Shanghai Infinity Wireless Technologies Co.,Ltd.
-				Room 522, Building A, No.1687 Changyang Road, Yangpu District, Shanghai
-				Shanghai  Shanghai  200082
-				CN
+C4-E9-0A   (hex)		D-Link International
+C4E90A     (base 16)		D-Link International
+				1 Internal Business Park, #03-12,The Synergy, Singapore
+				Singapore  Singapore  609917
+				SG
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -159560,24 +159578,6 @@ A4C939     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				XIAMEN  FUJIAN   361000 
 				CN
 
-44-F9-71   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-44F971     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
-				Shenzhen  Guangdong  518057
-				CN
-
-18-F9-C4   (hex)		BAE Systems
-18F9C4     (base 16)		BAE Systems
-				21 continental boulevard
-				Merrimack  NH  03054
-				US
-
-60-AB-D2   (hex)		Bose Corporation
-60ABD2     (base 16)		Bose Corporation
-				The Mountain
-				Framingham  MA  01701-9168
-				US
-
 C0-DC-DA   (hex)		Samsung Electronics Co.,Ltd
 C0DCDA     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -159595,3 +159595,21 @@ C0DCDA     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+44-F9-71   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+44F971     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
+				Shenzhen  Guangdong  518057
+				CN
+
+18-F9-C4   (hex)		BAE Systems
+18F9C4     (base 16)		BAE Systems
+				21 continental boulevard
+				Merrimack  NH  03054
+				US
+
+60-AB-D2   (hex)		Bose Corporation
+60ABD2     (base 16)		Bose Corporation
+				The Mountain
+				Framingham  MA  01701-9168
+				US
