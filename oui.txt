@@ -32540,6 +32540,18 @@ E8D03C     (base 16)		Shenzhen Jingxun Software Telecommunication Technology Co.
 				Shenzhen  Guangdong  518055
 				CN
 
+F0-B1-07   (hex)		Ericsson AB
+F0B107     (base 16)		Ericsson AB
+				Torshamnsgatan 36
+				Stockholm    SE-164 80
+				SE
+
+D4-2D-C5   (hex)		Panasonic i-PRO Sensing Solutions Co., Ltd.
+D42DC5     (base 16)		Panasonic i-PRO Sensing Solutions Co., Ltd.
+				4-1-62 Minoshima, Hakata-ku
+				Fukuoka City     812-8531
+				JP
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -64099,6 +64111,12 @@ AC61B9     (base 16)		WAMA Technology Limited
 				Room 2205, Westley Square, 48 Hoi Yuen Road, Kwun Tong, Kowloon
 				Hong Kong    00000
 				HK
+
+2C-3A-FD   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+2C3AFD     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+				Alt-Moabit 95
+				Berlin  Berlin  10559
+				DE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -96167,6 +96185,12 @@ E0AAB0     (base 16)		SUNTAILI ENTERPRISE CO. LTD,
 				beijing    100080
 				CN
 
+10-C6-5E   (hex)		Adapt-IP
+10C65E     (base 16)		Adapt-IP
+				1671 Dell Avenue, Suite 130
+				Campbell  CA  95008-6900
+				US
+
 7C-A7-B0   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 7CA7B0     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
@@ -96179,23 +96203,29 @@ E0AAB0     (base 16)		SUNTAILI ENTERPRISE CO. LTD,
 				Wusha,Chang'An  DongGuan City,Guangdong,  523860
 				CN
 
+10-4F-58   (hex)		Aruba, a Hewlett Packard Enterprise Company
+104F58     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
 B4-E8-42   (hex)		Hong Kong Bouffalo Lab Limited
 B4E842     (base 16)		Hong Kong Bouffalo Lab Limited
 				RM 1903, 19/F Lee Garden One 33 Hysan Avenue, Causeway Bay
 				HongKong    999077
 				HK
 
-10-C6-5E   (hex)		Adapt-IP
-10C65E     (base 16)		Adapt-IP
-				1671 Dell Avenue, Suite 130
-				Campbell  CA  95008-6900
-				US
-
 00-03-CB   (hex)		SystemGear Co., Ltd.
 0003CB     (base 16)		SystemGear Co., Ltd.
 				1-9-14 Edobori
 				Osaka  Nishi-ku  550-0002
 				JP
+
+50-62-55   (hex)		IEEE Registration Authority
+506255     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -99652,12 +99682,6 @@ C400AD     (base 16)		Advantech Technology (CHINA) Co., Ltd.
 				The Rainbow City of China Resources
 				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
-
-B4-E9-A3   (hex)		port GmbH
-B4E9A3     (base 16)		port GmbH
-				Regensburger Str. 7b
-				Halle (S.)    06132
-				DE
 
 28-2C-02   (hex)		IEEE Registration Authority
 282C02     (base 16)		IEEE Registration Authority
@@ -128090,17 +128114,29 @@ C809A8     (base 16)		Intel Corporate
 				Phoenix  AZ  85027
 				US
 
+38-E8-EE   (hex)		Nanjing Youkuo Electric Technology Co., Ltd
+38E8EE     (base 16)		Nanjing Youkuo Electric Technology Co., Ltd
+				100 Jiangjun Road,Jiangning
+				Nanjing  Jiangsu  211100
+				CN
+
 80-E4-55   (hex)		New H3C Technologies Co., Ltd
 80E455     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
 				Hangzhou  Zhejiang  310052
 				CN
 
-2C-4C-C6   (hex)		Murata Manufacturing Co., Ltd.
-2C4CC6     (base 16)		Murata Manufacturing Co., Ltd.
-				1-10-1, Higashikotari
-				Nagaokakyo-shi  Kyoto  617-8555
-				JP
+4C-BC-72   (hex)		Primex Wireless
+4CBC72     (base 16)		Primex Wireless
+				965 Wells Street
+				Lake Geneva  WI  53147
+				US
+
+B4-E9-A3   (hex)		port industrial automation GmbH
+B4E9A3     (base 16)		port industrial automation GmbH
+				Regensburger Str. 7b
+				Halle (S.)    06132
+				DE
 
 90-B8-E0   (hex)		SHENZHEN YANRAY TECHNOLOGY CO.,LTD
 90B8E0     (base 16)		SHENZHEN YANRAY TECHNOLOGY CO.,LTD
@@ -128114,16 +128150,16 @@ C809A8     (base 16)		Intel Corporate
 				DONG GUAN  GUANG DONG  523860
 				CN
 
+2C-4C-C6   (hex)		Murata Manufacturing Co., Ltd.
+2C4CC6     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
 7C-21-0D   (hex)		Cisco Systems, Inc
 7C210D     (base 16)		Cisco Systems, Inc
 				80 West Tasman Dr.
 				San Jose  CA  94568
-				US
-
-4C-BC-72   (hex)		Primex Wireless
-4CBC72     (base 16)		Primex Wireless
-				965 Wells Street
-				Lake Geneva  WI  53147
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -160234,3 +160270,21 @@ B4E8C9     (base 16)		XADA Technologies
 				80 West Tasman Dr.
 				San Jose  CA  94568
 				US
+
+44-DC-4E   (hex)		ITEL MOBILE LIMITED
+44DC4E     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
+D8-CF-89   (hex)		Beijing DoSee Science and Technology Co., Ltd.
+D8CF89     (base 16)		Beijing DoSee Science and Technology Co., Ltd.
+				Room 819-158,Floor 8,XinCaiLiao Chuangye Building,No.7 FengHuiZhong Road, Haidian District
+				Beijing    100094
+				CN
+
+04-AA-E1   (hex)		BEIJING MICROVISION TECHNOLOGY CO.,LTD
+04AAE1     (base 16)		BEIJING MICROVISION TECHNOLOGY CO.,LTD
+				ROOM 207-208,2/F,TAIXIANG COMMERCIAL BUILDING,NO.1A,LONGXIANG ROAD,HAIDIAN DISTRICT,BEIJING,P.R.C
+				BEIJING  BEIJING  100191
+				CN
