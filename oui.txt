@@ -64148,6 +64148,12 @@ C4D8F3     (base 16)		iZotope
 				Minneapolis  MN  55404
 				US
 
+34-49-5B   (hex)		Sagemcom Broadband SAS
+34495B     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -160319,24 +160325,6 @@ FCDB21     (base 16)		SAMSARA NETWORKS INC
 				Dallas  TX  75243
 				US
 
-B4-E8-C9   (hex)		XADA Technologies
-B4E8C9     (base 16)		XADA Technologies
-				No. 2-2, Xinyi Road Section 5, Lane 150, 1st Floor
-				Taipei City  Taipei City  110
-				TW
-
-7C-21-0E   (hex)		Cisco Systems, Inc
-7C210E     (base 16)		Cisco Systems, Inc
-				80 West Tasman Dr.
-				San Jose  CA  94568
-				US
-
-44-DC-4E   (hex)		ITEL MOBILE LIMITED
-44DC4E     (base 16)		ITEL MOBILE LIMITED
-				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
-				Hong Kong  KOWLOON  999077
-				HK
-
 D8-CF-89   (hex)		Beijing DoSee Science and Technology Co., Ltd.
 D8CF89     (base 16)		Beijing DoSee Science and Technology Co., Ltd.
 				Room 819-158,Floor 8,XinCaiLiao Chuangye Building,No.7 FengHuiZhong Road, Haidian District
@@ -160349,6 +160337,12 @@ D8CF89     (base 16)		Beijing DoSee Science and Technology Co., Ltd.
 				BEIJING  BEIJING  100191
 				CN
 
+44-DC-4E   (hex)		ITEL MOBILE LIMITED
+44DC4E     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
 38-2A-19   (hex)		Technica Engineering GmbH
 382A19     (base 16)		Technica Engineering GmbH
 				Leopoldstraße 236
@@ -160360,3 +160354,15 @@ D8CF89     (base 16)		Beijing DoSee Science and Technology Co., Ltd.
 				9F, 47, Daehak-ro, Youngtong-gu
 				Suwon-si  Gyeonggi-do  16225
 				KR
+
+B4-E8-C9   (hex)		XADA Technologies
+B4E8C9     (base 16)		XADA Technologies
+				No. 2-2, Xinyi Road Section 5, Lane 150, 1st Floor
+				Taipei City  Taipei City  110
+				TW
+
+7C-21-0E   (hex)		Cisco Systems, Inc
+7C210E     (base 16)		Cisco Systems, Inc
+				80 West Tasman Dr.
+				San Jose  CA  94568
+				US
