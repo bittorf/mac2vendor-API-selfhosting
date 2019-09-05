@@ -32576,12 +32576,6 @@ E04007     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-90-AF-D1   (hex)		netKTI co.,LTD
-90AFD1     (base 16)		netKTI co.,LTD
-				7-10F the-one square, 135, Unjung-ro, Bundang-gu
-				Sengnam-si  Gyeonggi-do  13461
-				KR
-
 38-3F-B3   (hex)		Technicolor CH USA Inc.
 383FB3     (base 16)		Technicolor CH USA Inc.
 				5030 Sugarloaf Parkway Bldg 6 
@@ -32593,6 +32587,18 @@ E04007     (base 16)		Huawei Device Co., Ltd.
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+90-AF-D1   (hex)		netKTI Co., Ltd
+90AFD1     (base 16)		netKTI Co., Ltd
+				7-10F THE-ONE SQUARE, 135, Unjung-ro, Bundang-gu
+				Seongnam-si  Gyeonggi-do  13461
+				KR
+
+F0-72-EA   (hex)		Google, Inc.
+F072EA     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -96389,6 +96395,12 @@ FCDE90     (base 16)		Samsung Electronics Co.,Ltd
 				HongKong  HongKong  999077
 				HK
 
+58-D5-0A   (hex)		Murata Manufacturing Co., Ltd.
+58D50A     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -128395,6 +128407,12 @@ C0B5CD     (base 16)		Huawei Device Co., Ltd.
 				Rigtersbleek-Zandvoort 10
 				Enschede    7521BE 
 				NL
+
+58-EA-FC   (hex)		ELL-IoT Inc
+58EAFC     (base 16)		ELL-IoT Inc
+				32 Journey
+				Aliso Viejo  CA  92656
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -160576,3 +160594,21 @@ C0D2DD     (base 16)		Samsung Electronics Co.,Ltd
 				80 West Tasman Dr.
 				San Jose  CA  94568
 				US
+
+AC-1E-92   (hex)		Samsung Electronics Co.,LTD
+AC1E92     (base 16)		Samsung Electronics Co.,LTD
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon    16677
+				KR
+
+00-68-EB   (hex)		HP Inc.
+0068EB     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+48-21-0B   (hex)		PEGATRON CORPORATION
+48210B     (base 16)		PEGATRON CORPORATION
+				5F No. 76, Ligong St., Beitou District
+				Taipei City  Taiwan  112
+				TW
