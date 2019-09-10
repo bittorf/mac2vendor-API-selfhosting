@@ -96491,6 +96491,12 @@ FCDE90     (base 16)		Samsung Electronics Co.,Ltd
 				Nagaokakyo-shi  Kyoto  617-8555
 				JP
 
+F8-1E-6F   (hex)		EBG compleo GmbH
+F81E6F     (base 16)		EBG compleo GmbH
+				Oberste-Wilms-Straße 15a
+				Dortmund  Nordrhein-Westfalen  44309
+				DE
+
 64-2C-AC   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 642CAC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -96502,24 +96508,6 @@ E884C6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
-
-6C-31-0E   (hex)		Cisco Systems, Inc
-6C310E     (base 16)		Cisco Systems, Inc
-				80 West Tasman Dr.
-				San Jose  CA  94568
-				US
-
-F8-1E-6F   (hex)		EBG compleo GmbH
-F81E6F     (base 16)		EBG compleo GmbH
-				Oberste-Wilms-Straße 15a
-				Dortmund  Nordrhein-Westfalen  44309
-				DE
-
-28-77-F1   (hex)		Apple, Inc.
-2877F1     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
 
 F0-A3-5A   (hex)		Apple, Inc.
 F0A35A     (base 16)		Apple, Inc.
@@ -96539,11 +96527,47 @@ F0A35A     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+08-CC-27   (hex)		Motorola Mobility LLC, a Lenovo Company
+08CC27     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
+
+6C-31-0E   (hex)		Cisco Systems, Inc
+6C310E     (base 16)		Cisco Systems, Inc
+				80 West Tasman Dr.
+				San Jose  CA  94568
+				US
+
+28-77-F1   (hex)		Apple, Inc.
+2877F1     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 74-42-8B   (hex)		Apple, Inc.
 74428B     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+04-D3-95   (hex)		Motorola Mobility LLC, a Lenovo Company
+04D395     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
+
+E0-98-06   (hex)		Espressif Inc.
+E09806     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+F4-CF-A2   (hex)		Espressif Inc.
+F4CFA2     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -128581,6 +128605,12 @@ C0B5CD     (base 16)		Huawei Device Co., Ltd.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+50-2D-BB   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+502DBB     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -160840,3 +160870,9 @@ F84E73     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+5C-80-B6   (hex)		Intel Corporate
+5C80B6     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim  Kedah  09000
+				MY
