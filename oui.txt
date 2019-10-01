@@ -32714,23 +32714,17 @@ F86FDE     (base 16)		Shenzhen Goodix Technology Co.,Ltd.
 				Hangzhou  Zhejiang  310052
 				CN
 
-04-3F-72   (hex)		Mellanox Technologies, Inc.
-043F72     (base 16)		Mellanox Technologies, Inc.
-				350 Oakmead Parkway, Suite 100 
-				Sunnyvale  CA  94085
-				US
+64-66-24   (hex)		Sagemcom Broadband SAS
+646624     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
 
-0C-E4-A0   (hex)		Huawei Device Co., Ltd.
-0CE4A0     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-BC-1A-E4   (hex)		Huawei Device Co., Ltd.
-BC1AE4     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+B0-F5-30   (hex)		Hitron Technologies. Inc
+B0F530     (base 16)		Hitron Technologies. Inc
+				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
+				Hsin-chu  Taiwan  300
+				TW
 
 74-0A-E1   (hex)		Huawei Device Co., Ltd.
 740AE1     (base 16)		Huawei Device Co., Ltd.
@@ -32744,17 +32738,29 @@ B4A898     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-64-66-24   (hex)		Sagemcom Broadband SAS
-646624     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
+0C-E4-A0   (hex)		Huawei Device Co., Ltd.
+0CE4A0     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
 
-B0-F5-30   (hex)		Hitron Technologies. Inc
-B0F530     (base 16)		Hitron Technologies. Inc
-				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
-				Hsin-chu  Taiwan  300
-				TW
+BC-1A-E4   (hex)		Huawei Device Co., Ltd.
+BC1AE4     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+04-3F-72   (hex)		Mellanox Technologies, Inc.
+043F72     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100 
+				Sunnyvale  CA  94085
+				US
+
+1C-4D-66   (hex)		Amazon Technologies Inc.
+1C4D66     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -128972,24 +128978,6 @@ E82E0C     (base 16)		NETINT Technologies Inc.
 				Dallas  TX  75243
 				US
 
-00-22-A0   (hex)		APTIV SERVICES US, LLC
-0022A0     (base 16)		APTIV SERVICES US, LLC
-				5725 Innovation Drive
-				Troy  MI  48098
-				US
-
-40-4C-77   (hex)		ARRIS Group, Inc.
-404C77     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-A8-97-CD   (hex)		ARRIS Group, Inc.
-A897CD     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
 B0-73-5D   (hex)		Huawei Device Co., Ltd.
 B0735D     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -129008,10 +128996,28 @@ F0B4D2     (base 16)		D-Link International
 				Chongqing  Chongqing  401332
 				CN
 
+40-4C-77   (hex)		ARRIS Group, Inc.
+404C77     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+A8-97-CD   (hex)		ARRIS Group, Inc.
+A897CD     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
 2C-E3-10   (hex)		Stratacache
 2CE310     (base 16)		Stratacache
 				40 N Main St, Suite 2600
 				Dayton  OH  45423
+				US
+
+00-22-A0   (hex)		APTIV SERVICES US, LLC
+0022A0     (base 16)		APTIV SERVICES US, LLC
+				5725 Innovation Drive
+				Troy  MI  48098
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
