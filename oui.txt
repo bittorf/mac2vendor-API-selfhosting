@@ -32774,6 +32774,12 @@ BC1AE4     (base 16)		Huawei Device Co., Ltd.
 				Zhuhai  Guangdong  519070
 				CN
 
+F4-FE-FB   (hex)		Samsung Electronics Co.,Ltd
+F4FEFB     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -64547,6 +64553,12 @@ A0224E     (base 16)		IEEE Registration Authority
 30-27-CF   (hex)		Private
 3027CF     (base 16)		Private
 
+38-43-E5   (hex)		Grotech Inc
+3843E5     (base 16)		Grotech Inc
+				19, Ojeongongeop-gil
+				Uiwang-si  Gyeonggi-do  16072
+				KR
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -88814,12 +88826,6 @@ D8D67E     (base 16)		GSK CNC EQUIPMENT CO.,LTD
 				San Clemente  CA  92672
 				US
 
-00-0E-A4   (hex)		Certance Inc.
-000EA4     (base 16)		Certance Inc.
-				1650 Sunflower Ave.
-				Costa Mesa  CA  92626-1513
-				US
-
 00-0E-9D   (hex)		Tiscali UK Ltd
 000E9D     (base 16)		Tiscali UK Ltd
 				20 Broadwick Street
@@ -93221,12 +93227,6 @@ D8D67E     (base 16)		GSK CNC EQUIPMENT CO.,LTD
 				GOLETA  CA  93117
 				US
 
-00-50-84   (hex)		ATL PRODUCTS
-005084     (base 16)		ATL PRODUCTS
-				2801 KELVIN AVENUE
-				IRVINE  CA  92614-5872
-				US
-
 00-50-A9   (hex)		MOLDAT WIRELESS TECHNOLGIES
 0050A9     (base 16)		MOLDAT WIRELESS TECHNOLGIES
 				3 SHIMON ISRAELI STREET
@@ -96925,6 +96925,24 @@ CC5289     (base 16)		SHENZHEN OPTFOCUS TECHNOLOGY.,LTD
 				Floor 3, Building No.7,Tangtou 3rd Industrial Park,Shiyan Street of BaoAn District
 				ShenZhen    518000
 				CN
+
+00-0E-A4   (hex)		Quantum Corp.
+000EA4     (base 16)		Quantum Corp.
+				8560 Upland Dr.
+				Englewood  CA  80112
+				US
+
+00-50-84   (hex)		Quantum Corp.
+005084     (base 16)		Quantum Corp.
+				8560 Upland Dr.
+				Englewood  CO  80112
+				US
+
+BC-F9-F2   (hex)		TEKO
+BCF9F2     (base 16)		TEKO
+				Prospect Pobedy, 19
+				Kazan  Republic of Tatarstan  420138
+				RU
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -129059,6 +129077,12 @@ FC8E5B     (base 16)		China Mobile Iot Limited company
 				Chong Qing  Chong Qing  401120
 				CN
 
+A4-30-7A   (hex)		Samsung Electronics Co.,Ltd
+A4307A     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -158369,12 +158393,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				CHUO-KU, TOKYO 103    
 				JP
 
-00-10-38   (hex)		MICRO RESEARCH INSTITUTE, INC.
-001038     (base 16)		MICRO RESEARCH INSTITUTE, INC.
-				2F, 2L-2-5 MINAMI SHINAGAWA
-				TOKYO    
-				JP
-
 00-10-E0   (hex)		Oracle Corporation 
 0010E0     (base 16)		Oracle Corporation 
 				500 Oracle Parkway
@@ -161438,23 +161456,29 @@ E82689     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Beijing    100000
 				CN
 
-A0-B4-39   (hex)		Cisco Systems, Inc
-A0B439     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
 8C-E3-8E   (hex)		Kioxia Corporation
 8CE38E     (base 16)		Kioxia Corporation
 				1-21, Shibaura 3-chome
 				Minato-ku  Tokyo  108-0023
 				JP
 
+A0-B4-39   (hex)		Cisco Systems, Inc
+A0B439     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 A4-B4-39   (hex)		Cisco Systems, Inc
 A4B439     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+00-10-38   (hex)		Micro Research Ltd.
+001038     (base 16)		Micro Research Ltd.
+				2F Minami-Shinagawa N Bldg., 2-2-10 Minami-Shinagawa
+				Tokyo  Shinagawa-Ku  140-0004
+				JP
 
 E8-1B-4B   (hex)		amnimo Inc.
 E81B4B     (base 16)		amnimo Inc.
