@@ -32834,6 +32834,30 @@ E4A8DF     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD.
 				KUNSHAN  SUZHOU  215300
 				CN
 
+C0-14-B8   (hex)		Nokia
+C014B8     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+00-76-3D   (hex)		Veea
+00763D     (base 16)		Veea
+				164 E 83rd Street
+				New York  NY  10028
+				US
+
+FC-F5-C4   (hex)		Espressif Inc.
+FCF5C4     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+E8-26-B6   (hex)		Inside Biometrics International Limited
+E826B6     (base 16)		Inside Biometrics International Limited
+				Strathpeffer Road
+				Dingwall  Scotland  IV159QF
+				GB
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -64679,6 +64703,24 @@ B89A2A     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
+58-96-1D   (hex)		Intel Corporate
+58961D     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim  Kedah  09000
+				MY
+
+68-AF-FF   (hex)		Shanghai Cambricon Information Technology Co., Ltd.
+68AFFF     (base 16)		Shanghai Cambricon Information Technology Co., Ltd.
+				888 West Huanhu Road No.2, Nanhui New Town, Pudong New Area
+				Shanghai  Shanghai  200000
+				CN
+
+8C-AA-B5   (hex)		Espressif Inc.
+8CAAB5     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -67203,12 +67245,6 @@ D016B4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 00049F     (base 16)		Freescale Semiconductor
 				2100 East  Elliot
 				Tempe  AZ  85284
-				US
-
-00-0C-E6   (hex)		Meru Networks Inc
-000CE6     (base 16)		Meru Networks Inc
-				894 Ross Drive,
-				Sunnyvale  CA  94089
 				US
 
 00-D0-7B   (hex)		COMCAM INTERNATIONAL INC
@@ -97094,11 +97130,17 @@ BCF9F2     (base 16)		TEKO
 				Kazan  Republic of Tatarstan  420138
 				RU
 
-60-10-A2   (hex)		Crompton Instruments
-6010A2     (base 16)		Crompton Instruments
-				12 Freebournes Road
-				Witham  Essex  CM8 3AH
-				GB
+64-90-C1   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+6490C1     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
+CC-5C-DE   (hex)		China Mobile Group Device Co.,Ltd.
+CC5CDE     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
 
 80-9F-9B   (hex)		Sichuan AI-Link Technology Co., Ltd.
 809F9B     (base 16)		Sichuan AI-Link Technology Co., Ltd.
@@ -97124,17 +97166,29 @@ A82BCD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Shenzhen  Guangdong  518000
 				CN
 
-64-90-C1   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
-6490C1     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
-				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
-				Beijing  Beijing  100085
-				CN
+60-10-A2   (hex)		Crompton Instruments
+6010A2     (base 16)		Crompton Instruments
+				12 Freebournes Road
+				Witham  Essex  CM8 3AH
+				GB
 
-CC-5C-DE   (hex)		China Mobile Group Device Co.,Ltd.
-CC5CDE     (base 16)		China Mobile Group Device Co.,Ltd.
-				32 Xuanwumen West Street,Xicheng District
-				Beijing    100053
-				CN
+A8-24-B8   (hex)		Nokia
+A824B8     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+00-0C-E6   (hex)		Fortinet Inc.
+000CE6     (base 16)		Fortinet Inc.
+				899 Kifer Road
+				Sunnyvale  CA  94086
+				US
+
+60-CE-86   (hex)		Sercomm Corporation.
+60CE86     (base 16)		Sercomm Corporation.
+				3F,No.81,Yu-Yih Rd.,Chu-Nan Chen
+				Miao-Lih Hsuan    115
+				TW
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -129304,6 +129358,12 @@ B86142     (base 16)		Beijing Tricolor Technology Co., Ltd
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+34-E3-DA   (hex)		Hoval AG
+34E3DA     (base 16)		Hoval AG
+				Austrasse 70
+				Vaduz    9490
+				LI
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -161767,3 +161827,9 @@ D49AA0     (base 16)		VNPT TECHNOLOGY
 				HoaLac Hi-Tech Park
 				HANOI  HANOI  10000
 				VN
+
+94-29-2F   (hex)		New H3C Technologies Co., Ltd
+94292F     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
