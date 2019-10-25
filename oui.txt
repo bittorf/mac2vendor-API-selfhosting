@@ -32858,23 +32858,11 @@ E826B6     (base 16)		Inside Biometrics International Limited
 				Dingwall  Scotland  IV159QF
 				GB
 
-6C-AE-F6   (hex)		eero inc.
-6CAEF6     (base 16)		eero inc.
-				660 3rd Street
-				San Francisco  CA  94107
-				US
-
 54-CE-69   (hex)		Hikari Trading Co.,Ltd.
 54CE69     (base 16)		Hikari Trading Co.,Ltd.
 				Hikari Building,7-4-14,Ginza,Chuo-ku
 				Tokyo    104-0061
 				JP
-
-4C-E1-76   (hex)		Cisco Systems, Inc
-4CE176     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
 
 6C-C6-3B   (hex)		Taicang T&W Electronics
 6CC63B     (base 16)		Taicang T&W Electronics
@@ -32886,6 +32874,24 @@ E826B6     (base 16)		Inside Biometrics International Limited
 588E81     (base 16)		Silicon Laboratories
 				7000 W. William Cannon Dr.
 				Austin  TX  78735
+				US
+
+48-B0-2D   (hex)		NVIDIA Corporation
+48B02D     (base 16)		NVIDIA Corporation
+				2701 San Tomas Expressway
+				Santa Clara  CA  95050
+				US
+
+4C-E1-76   (hex)		Cisco Systems, Inc
+4CE176     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+6C-AE-F6   (hex)		eero inc.
+6CAEF6     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
 				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -64774,6 +64780,12 @@ B89A2A     (base 16)		Intel Corporate
 				102, Yinhua Road
 				Zhuhai  Guangdong  519000
 				CN
+
+F4-49-55   (hex)		MIMO TECH Co., Ltd.
+F44955     (base 16)		MIMO TECH Co., Ltd.
+				21F.-6, No. 7, Sec. 3, New Taipei Blvd., Xinzhuang Dist.,
+				New Taipei City  Taiwan  24250
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -161923,3 +161935,9 @@ F80FF9     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
 				US
+
+C0-39-37   (hex)		GREE ELECTRIC APPLIANCES, INC. OF ZHUHAI
+C03937     (base 16)		GREE ELECTRIC APPLIANCES, INC. OF ZHUHAI
+				Jinji West Road, Qianshan,
+				Zhuhai  Guangdong  519070
+				CN
