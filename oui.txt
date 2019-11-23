@@ -33041,6 +33041,18 @@ A4FA76     (base 16)		New H3C Technologies Co., Ltd
 				PARIS  IdF  75008
 				FR
 
+4C-63-71   (hex)		Xiaomi Communications Co Ltd
+4C6371     (base 16)		Xiaomi Communications Co Ltd
+				The Rainbow City of China Resources
+				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
+				CN
+
+5C-BA-EF   (hex)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
+5CBAEF     (base 16)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
+				Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District
+				Chongqing  Chongqing  401332
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -97739,6 +97751,18 @@ A02D13     (base 16)		AirTies Wireless Networks
 				WAN CHAI    999077
 				HK
 
+9C-28-F7   (hex)		Xiaomi Communications Co Ltd
+9C28F7     (base 16)		Xiaomi Communications Co Ltd
+				The Rainbow City of China Resources
+				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
+				CN
+
+10-52-1C   (hex)		Espressif Inc.
+10521C     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 6C-42-AB   (hex)		Subscriber Networks, Inc.
 6C42AB     (base 16)		Subscriber Networks, Inc.
 				148 W. State Street
@@ -97763,16 +97787,16 @@ D80BCB     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 				Shanghai    201203
 				CN
 
+F0-F0-A4   (hex)		Amazon Technologies Inc.
+F0F0A4     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
+
 C0-D6-82   (hex)		Arista Networks
 C0D682     (base 16)		Arista Networks
 				5453 Great America Parkway
 				Santa Clara  CA  95054
-				US
-
-80-E5-40   (hex)		ARRIS Group, Inc.
-80E540     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
 				US
 
 CC-2D-1B   (hex)		SFR
@@ -97781,10 +97805,10 @@ CC2D1B     (base 16)		SFR
 				La plaine saint denis   FRANCE  93634
 				FR
 
-F0-F0-A4   (hex)		Amazon Technologies Inc.
-F0F0A4     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102
-				Reno  NV  89507
+80-E5-40   (hex)		ARRIS Group, Inc.
+80E540     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
 				US
 
 00-0D-B4   (hex)		Stormshield
@@ -97792,6 +97816,12 @@ F0F0A4     (base 16)		Amazon Technologies Inc.
 				2-10 rue Marceau
 				ISSY LES MOULINEAUX    92130
 				FR
+
+80-30-49   (hex)		Liteon Technology Corporation
+803049     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -130140,6 +130170,12 @@ E4-AA-EC   (hex)		Tianjin Hualai Technology Co., Ltd
 E4AAEC     (base 16)		Tianjin Hualai Technology Co., Ltd
 				Overseas Chinese business building No. 10, Jinping Road, Nankai District, Tianjin
 				TIANJIN    300190
+				CN
+
+48-3F-DA   (hex)		Espressif Inc.
+483FDA     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -162765,4 +162801,10 @@ A8705D     (base 16)		ARRIS Group, Inc.
 546503     (base 16)		Quectel Wireless Solutions Co., Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
 				Shanghai    200233
+				CN
+
+F4-1C-95   (hex)		BEIJING YUNYI TIMES TECHNOLOGY CO,.LTD
+F41C95     (base 16)		BEIJING YUNYI TIMES TECHNOLOGY CO,.LTD
+				Room 2005, 2f, building B, No.1 Kaituo Road, Shangdi Information Industry base, Haidian District
+				BEIJING    100085
 				CN
