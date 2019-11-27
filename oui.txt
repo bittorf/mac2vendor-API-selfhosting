@@ -33041,16 +33041,28 @@ A4FA76     (base 16)		New H3C Technologies Co., Ltd
 				PARIS  IdF  75008
 				FR
 
-4C-63-71   (hex)		Xiaomi Communications Co Ltd
-4C6371     (base 16)		Xiaomi Communications Co Ltd
-				The Rainbow City of China Resources
-				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
-				CN
+30-AB-6A   (hex)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+30AB6A     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
+				93Moo5T. Bangsamak SEMTHAI, WELLGROW INDUSTRIAL ESTATE
+				Bangpakong  Chachoengsao  24180
+				TH
+
+74-9B-E8   (hex)		Hitron Technologies. Inc
+749BE8     (base 16)		Hitron Technologies. Inc
+				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
+				Hsin-chu  Taiwan  300
+				TW
 
 5C-BA-EF   (hex)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
 5CBAEF     (base 16)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
 				Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District
 				Chongqing  Chongqing  401332
+				CN
+
+4C-63-71   (hex)		Xiaomi Communications Co Ltd
+4C6371     (base 16)		Xiaomi Communications Co Ltd
+				The Rainbow City of China Resources
+				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -65149,6 +65161,12 @@ B0B353     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+A8-4D-4A   (hex)		Audiowise Technology Inc.
+A84D4A     (base 16)		Audiowise Technology Inc.
+				2F, No 1-1, Innovation RD I, Hsinchu Science Park
+				Hsincu  Taiwan  30076
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -97829,6 +97847,36 @@ CC2D1B     (base 16)		SFR
 				Campbell  CA  95008
 				US
 
+28-9A-F7   (hex)		ADVA Optical Networking Ltd.
+289AF7     (base 16)		ADVA Optical Networking Ltd.
+				ADVAntage House
+				York    YO30 4RY
+				GB
+
+E8-49-43   (hex)		YUGE Information technology Co. Ltd
+E84943     (base 16)		YUGE Information technology Co. Ltd
+				Room 303, Building No. 6, ShengRong Rd. 88, Pudong, Shanghai
+				Shanghai    201203
+				CN
+
+2C-F0-5D   (hex)		Micro-Star INTL CO., LTD.
+2CF05D     (base 16)		Micro-Star INTL CO., LTD.
+				No.69, Lide St.,
+				New Taipei City  Taiwan  235
+				TW
+
+94-3B-B0   (hex)		New H3C Technologies Co., Ltd
+943BB0     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+50-14-08   (hex)		AiNET
+501408     (base 16)		AiNET
+				11700 MONTGOMERY RD
+				BELTSVILLE  MD  20705-1159
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -130136,30 +130184,6 @@ C8C750     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Vaduz    9490
 				LI
 
-AC-F8-CC   (hex)		ARRIS Group, Inc.
-ACF8CC     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-8C-5A-25   (hex)		ARRIS Group, Inc.
-8C5A25     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
-6C-5D-3A   (hex)		Microsoft Corporation
-6C5D3A     (base 16)		Microsoft Corporation
-				One Microsoft Way
-				REDMOND    98052
-				US
-
-94-BE-46   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
-94BE46     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
-				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
-				Wuhan  Hubei  430000
-				CN
-
 E0-BB-9E   (hex)		Seiko Epson Corporation
 E0BB9E     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -130178,10 +130202,40 @@ E4AAEC     (base 16)		Tianjin Hualai Technology Co., Ltd
 				TIANJIN    300190
 				CN
 
+94-BE-46   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
+94BE46     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
+				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
+				Wuhan  Hubei  430000
+				CN
+
+AC-F8-CC   (hex)		ARRIS Group, Inc.
+ACF8CC     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+8C-5A-25   (hex)		ARRIS Group, Inc.
+8C5A25     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
 48-3F-DA   (hex)		Espressif Inc.
 483FDA     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
+				CN
+
+6C-5D-3A   (hex)		Microsoft Corporation
+6C5D3A     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND    98052
+				US
+
+C8-53-E1   (hex)		Beijing Bytedance Network Technology Co., Ltd
+C853E1     (base 16)		Beijing Bytedance Network Technology Co., Ltd
+				No.1 Building, Zhonghang Square, West Road of the Northern 3rd Circuit, Haidian Distrct
+				Beijing  Beijing  100098
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -162813,4 +162867,22 @@ A8705D     (base 16)		ARRIS Group, Inc.
 9C9789     (base 16)		1MORE
 				TianliaoBuilding F14, New Materials Industrial Park, Xueyuan Blvd?Nanshan
 				Shenzhen  Guangdong  518055
+				CN
+
+F0-46-3B   (hex)		Comcast Cable Corporation
+F0463B     (base 16)		Comcast Cable Corporation
+				1800 Arch Street
+				Philadelphia  PA  19103
+				US
+
+F8-2E-8E   (hex)		Nanjing Kechen Electric Co., Ltd.
+F82E8E     (base 16)		Nanjing Kechen Electric Co., Ltd.
+				Room 202, Building 12, No. 50 Daguang road
+				Nanjing    210001
+				CN
+
+B4-C9-B9   (hex)		Sichuan AI-Link Technology Co., Ltd.
+B4C9B9     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
 				CN
