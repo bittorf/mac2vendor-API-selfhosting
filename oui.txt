@@ -23726,12 +23726,6 @@ D4C766     (base 16)		Acentic GmbH
 				seoul    137-874
 				KR
 
-00-12-58   (hex)		Activis Polska
-001258     (base 16)		Activis Polska
-				Swierzawska 5
-				Poznan  Wielkopolska  60-321
-				PL
-
 00-12-50   (hex)		Tokyo Aircaft Instrument Co., Ltd.
 001250     (base 16)		Tokyo Aircaft Instrument Co., Ltd.
 				1-35-1, Izumi-Honcho
@@ -33064,6 +33058,18 @@ A4FA76     (base 16)		New H3C Technologies Co., Ltd
 				The Rainbow City of China Resources
 				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
+
+78-50-7C   (hex)		Juniper Networks
+78507C     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+00-12-58   (hex)		TechVoIP Sp z o.o.
+001258     (base 16)		TechVoIP Sp z o.o.
+				Os. Boleslawa Chrobrego 117 
+				Poznan  Wielkopolska  60-681
+				PL
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -65144,16 +65150,28 @@ A87EEA     (base 16)		Intel Corporate
 				Padova    35129
 				IT
 
-48-4E-FC   (hex)		ARRIS Group, Inc.
-484EFC     (base 16)		ARRIS Group, Inc.
-				6450 Sequence Drive
-				San Diego  CA  92121
-				US
-
 2C-57-41   (hex)		Cisco Systems, Inc
 2C5741     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+A8-4D-4A   (hex)		Audiowise Technology Inc.
+A84D4A     (base 16)		Audiowise Technology Inc.
+				2F, No 1-1, Innovation RD I, Hsinchu Science Park
+				Hsincu  Taiwan  30076
+				TW
+
+78-94-E8   (hex)		Radio Bridge
+7894E8     (base 16)		Radio Bridge
+				8601 73rd Ave N, Suite 38
+				Brooklyn Park  MN  55428
+				US
+
+48-4E-FC   (hex)		ARRIS Group, Inc.
+484EFC     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
 				US
 
 B0-B3-53   (hex)		IEEE Registration Authority
@@ -65162,11 +65180,17 @@ B0B353     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-A8-4D-4A   (hex)		Audiowise Technology Inc.
-A84D4A     (base 16)		Audiowise Technology Inc.
-				2F, No 1-1, Innovation RD I, Hsinchu Science Park
-				Hsincu  Taiwan  30076
-				TW
+54-7F-BC   (hex)		iodyne
+547FBC     (base 16)		iodyne
+				35 Miller Ave #175
+				Mill Valley  CA  94941
+				US
+
+38-01-46   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+380146     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -97835,30 +97859,6 @@ CC2D1B     (base 16)		SFR
 				ISSY LES MOULINEAUX    92130
 				FR
 
-80-30-49   (hex)		Liteon Technology Corporation
-803049     (base 16)		Liteon Technology Corporation
-				4F, 90, Chien 1 Road
-				New Taipei City  Taiwan  23585
-				TW
-
-90-43-E2   (hex)		Cornami, Inc
-9043E2     (base 16)		Cornami, Inc
-				300 Orchard City Dr, Suite 131
-				Campbell  CA  95008
-				US
-
-28-9A-F7   (hex)		ADVA Optical Networking Ltd.
-289AF7     (base 16)		ADVA Optical Networking Ltd.
-				ADVAntage House
-				York    YO30 4RY
-				GB
-
-E8-49-43   (hex)		YUGE Information technology Co. Ltd
-E84943     (base 16)		YUGE Information technology Co. Ltd
-				Room 303, Building No. 6, ShengRong Rd. 88, Pudong, Shanghai
-				Shanghai    201203
-				CN
-
 2C-F0-5D   (hex)		Micro-Star INTL CO., LTD.
 2CF05D     (base 16)		Micro-Star INTL CO., LTD.
 				No.69, Lide St.,
@@ -97871,11 +97871,35 @@ E84943     (base 16)		YUGE Information technology Co. Ltd
 				Hangzhou  Zhejiang  310052
 				CN
 
+90-43-E2   (hex)		Cornami, Inc
+9043E2     (base 16)		Cornami, Inc
+				300 Orchard City Dr, Suite 131
+				Campbell  CA  95008
+				US
+
+80-30-49   (hex)		Liteon Technology Corporation
+803049     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
+
+E8-49-43   (hex)		YUGE Information technology Co. Ltd
+E84943     (base 16)		YUGE Information technology Co. Ltd
+				Room 303, Building No. 6, ShengRong Rd. 88, Pudong, Shanghai
+				Shanghai    201203
+				CN
+
 50-14-08   (hex)		AiNET
 501408     (base 16)		AiNET
 				11700 MONTGOMERY RD
 				BELTSVILLE  MD  20705-1159
 				US
+
+28-9A-F7   (hex)		ADVA Optical Networking Ltd.
+289AF7     (base 16)		ADVA Optical Networking Ltd.
+				ADVAntage House
+				York    YO30 4RY
+				GB
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -130242,6 +130266,18 @@ C853E1     (base 16)		Beijing Bytedance Network Technology Co., Ltd
 90E2FC     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
+				US
+
+CC-D4-2E   (hex)		Arcadyan Corporation
+CCD42E     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
+48-A2-E6   (hex)		Resideo
+48A2E6     (base 16)		Resideo
+				2 Corporate Center Dr.
+				Melville  NY  11747
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -162892,3 +162928,27 @@ B4C9B9     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Anzhou, Industrial Park
 				Mianyang  Sichuan  622650
 				CN
+
+1C-05-B7   (hex)		Chongqing Trantor Technology Co., Ltd.
+1C05B7     (base 16)		Chongqing Trantor Technology Co., Ltd.
+				No.69,Huoju Avenue,Jiulongpo District.
+				Chongqing  Chongqing  400050
+				CN
+
+D8-C5-61   (hex)		CommFront Communications Pte Ltd
+D8C561     (base 16)		CommFront Communications Pte Ltd
+				No. 1 Yishun Industrial ST 1, #05-31 A'Posh BizHub
+				SG  SG  768160
+				SG
+
+0C-29-EF   (hex)		Dell Inc.
+0C29EF     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
+
+60-D8-9C   (hex)		HMD Global Oy
+60D89C     (base 16)		HMD Global Oy
+				Bertel Jungin aukio 9
+				Espoo    02600
+				FI
