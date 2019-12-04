@@ -8495,12 +8495,6 @@ F0EE58     (base 16)		PACE Telematics GmbH
 				Karlsruhe    76131
 				DE
 
-4C-A0-03   (hex)		T-21 Technologies LLC
-4CA003     (base 16)		T-21 Technologies LLC
-				3733 University Blvd West Suite 307B
-				Jacksonville  FL  32217
-				US
-
 08-3F-BC   (hex)		zte corporation
 083FBC     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -33070,6 +33064,30 @@ A4FA76     (base 16)		New H3C Technologies Co., Ltd
 				Os. Boleslawa Chrobrego 117 
 				Poznan  Wielkopolska  60-681
 				PL
+
+D8-4D-B9   (hex)		Wu Qi Technologies,Inc.
+D84DB9     (base 16)		Wu Qi Technologies,Inc.
+				14/F, 107 Middle Road, Xiantao Big Data Valley, Yubei District
+				Chongqing  Chongqing  401120
+				CN
+
+A0-4F-85   (hex)		LG Electronics (Mobile Communications)
+A04F85     (base 16)		LG Electronics (Mobile Communications)
+				60-39, Gasan-dong, Geumcheon-gu
+				Seoul    153-801
+				KR
+
+4C-A0-03   (hex)		VITEC
+4CA003     (base 16)		VITEC
+				99 rue Pierre Semard
+				Chatillon    92320
+				FR
+
+34-78-39   (hex)		zte corporation
+347839     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -65191,6 +65209,36 @@ B0B353     (base 16)		IEEE Registration Authority
 				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
 				shenzhen  guangdong  518000
 				CN
+
+1C-97-C5   (hex)		Ynomia Pty Ltd
+1C97C5     (base 16)		Ynomia Pty Ltd
+				153 Tooronga Rd
+				Glen Iris    3146
+				AU
+
+5C-C1-D7   (hex)		Samsung Electronics Co.,Ltd
+5CC1D7     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+7C-DF-A1   (hex)		Espressif Inc.
+7CDFA1     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+98-00-6A   (hex)		zte corporation
+98006A     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+74-B6-B6   (hex)		eero inc.
+74B6B6     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -97901,6 +97949,12 @@ E84943     (base 16)		YUGE Information technology Co. Ltd
 				York    YO30 4RY
 				GB
 
+B0-B1-94   (hex)		zte corporation
+B0B194     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -130256,11 +130310,29 @@ ACF8CC     (base 16)		ARRIS Group, Inc.
 				REDMOND    98052
 				US
 
+CC-D4-2E   (hex)		Arcadyan Corporation
+CCD42E     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
 C8-53-E1   (hex)		Beijing Bytedance Network Technology Co., Ltd
 C853E1     (base 16)		Beijing Bytedance Network Technology Co., Ltd
 				No.1 Building, Zhonghang Square, West Road of the Northern 3rd Circuit, Haidian Distrct
 				Beijing  Beijing  100098
 				CN
+
+14-16-9D   (hex)		Cisco Systems, Inc
+14169D     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+48-A2-E6   (hex)		Resideo
+48A2E6     (base 16)		Resideo
+				2 Corporate Center Dr.
+				Melville  NY  11747
+				US
 
 90-E2-FC   (hex)		IEEE Registration Authority
 90E2FC     (base 16)		IEEE Registration Authority
@@ -130268,16 +130340,16 @@ C853E1     (base 16)		Beijing Bytedance Network Technology Co., Ltd
 				Piscataway  NJ  08554
 				US
 
-CC-D4-2E   (hex)		Arcadyan Corporation
-CCD42E     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
+F0-08-D1   (hex)		Espressif Inc.
+F008D1     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
-48-A2-E6   (hex)		Resideo
-48A2E6     (base 16)		Resideo
-				2 Corporate Center Dr.
-				Melville  NY  11747
+14-AE-85   (hex)		IEEE Registration Authority
+14AE85     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -154406,12 +154478,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				Seoul    135-010
 				KR
 
-00-0E-F3   (hex)		Smarthome
-000EF3     (base 16)		Smarthome
-				16542 Millikan Ave.
-				Irvine  CA  92606
-				US
-
 00-0E-F2   (hex)		Infinico Corporation
 000EF2     (base 16)		Infinico Corporation
 				4F, F-1 Bldg., 1-2-12,
@@ -162911,29 +162977,35 @@ A8705D     (base 16)		ARRIS Group, Inc.
 				Shenzhen  Guangdong  518055
 				CN
 
-F0-46-3B   (hex)		Comcast Cable Corporation
-F0463B     (base 16)		Comcast Cable Corporation
-				1800 Arch Street
-				Philadelphia  PA  19103
-				US
-
-F8-2E-8E   (hex)		Nanjing Kechen Electric Co., Ltd.
-F82E8E     (base 16)		Nanjing Kechen Electric Co., Ltd.
-				Room 202, Building 12, No. 50 Daguang road
-				Nanjing    210001
-				CN
-
-B4-C9-B9   (hex)		Sichuan AI-Link Technology Co., Ltd.
-B4C9B9     (base 16)		Sichuan AI-Link Technology Co., Ltd.
-				Anzhou, Industrial Park
-				Mianyang  Sichuan  622650
-				CN
-
 1C-05-B7   (hex)		Chongqing Trantor Technology Co., Ltd.
 1C05B7     (base 16)		Chongqing Trantor Technology Co., Ltd.
 				No.69,Huoju Avenue,Jiulongpo District.
 				Chongqing  Chongqing  400050
 				CN
+
+00-0E-F3   (hex)		Smartlabs, Inc. 
+000EF3     (base 16)		Smartlabs, Inc. 
+				1621 Alton Parkway, Suite 100
+				Irvine  CA  92606
+				US
+
+A0-43-B0   (hex)		Hangzhou BroadLink Technology Co.,Ltd
+A043B0     (base 16)		Hangzhou BroadLink Technology Co.,Ltd
+				Room 101,1/F,Unit C,Building 1,No.57 Jiang'er Road,Changhe Street,Binjiang District,Hangzhou,Zhejiang,P.R.China
+				Hangzhou  Zhejiang  310052
+				CN
+
+74-AC-B9   (hex)		Ubiquiti Networks Inc.
+74ACB9     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+F4-92-BF   (hex)		Ubiquiti Networks Inc.
+F492BF     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
 
 D8-C5-61   (hex)		CommFront Communications Pte Ltd
 D8C561     (base 16)		CommFront Communications Pte Ltd
@@ -162952,3 +163024,27 @@ D8C561     (base 16)		CommFront Communications Pte Ltd
 				Bertel Jungin aukio 9
 				Espoo    02600
 				FI
+
+F8-2E-8E   (hex)		Nanjing Kechen Electric Co., Ltd.
+F82E8E     (base 16)		Nanjing Kechen Electric Co., Ltd.
+				Room 202, Building 12, No. 50 Daguang road
+				Nanjing    210001
+				CN
+
+B4-C9-B9   (hex)		Sichuan AI-Link Technology Co., Ltd.
+B4C9B9     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
+				CN
+
+F0-46-3B   (hex)		Comcast Cable Corporation
+F0463B     (base 16)		Comcast Cable Corporation
+				1800 Arch Street
+				Philadelphia  PA  19103
+				US
+
+68-D7-9A   (hex)		Ubiquiti Networks Inc.
+68D79A     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
