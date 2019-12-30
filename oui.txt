@@ -33185,6 +33185,12 @@ F4DBE3     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+D4-5E-EC   (hex)		Beijing Xiaomi Electronics Co., Ltd.
+D45EEC     (base 16)		Beijing Xiaomi Electronics Co., Ltd.
+				Building C, QingHe ShunShiJiaYe Technology Park, #66 ZhuFang Rd, HaiDian District
+				Beijing  Beijing  10085
+				CN
+
 74-C9-29   (hex)		Zhejiang Dahua Technology Co., Ltd.
 74C929     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 				No.1199,Waterfront Road 
@@ -33197,28 +33203,22 @@ D4CFF9     (base 16)		Shenzhen SEI Robotics Co.,Ltd
 				Shenzhen  Guangdong  518057
 				CN
 
-D4-5E-EC   (hex)		Beijing Xiaomi Electronics Co., Ltd.
-D45EEC     (base 16)		Beijing Xiaomi Electronics Co., Ltd.
-				Building C, QingHe ShunShiJiaYe Technology Park, #66 ZhuFang Rd, HaiDian District
-				Beijing  Beijing  10085
-				CN
-
 5C-B2-9E   (hex)		ASCO Power Technologies
 5CB29E     (base 16)		ASCO Power Technologies
 				160 Park Avenue
 				Florham Park  NJ  07932
 				US
 
-94-CC-04   (hex)		IEEE Registration Authority
-94CC04     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 9C-C9-EB   (hex)		NETGEAR
 9CC9EB     (base 16)		NETGEAR
 				350 East Plumeria Drive
 				San Jose  CA  95134
+				US
+
+94-CC-04   (hex)		IEEE Registration Authority
+94CC04     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -65545,6 +65545,24 @@ A40801     (base 16)		Amazon Technologies Inc.
 				309, Bongmu-ro, Namsa-myeon, Cheoin-gu
 				Yongin-si  Gyeonggi-do  17118
 				KR
+
+F4-73-35   (hex)		Logitech Far East
+F47335     (base 16)		Logitech Far East
+				#2 Creation Rd. 4,
+				Hsinchu    300
+				TW
+
+90-AD-FC   (hex)		Telechips, Inc.
+90ADFC     (base 16)		Telechips, Inc.
+				19F~23F,Luther Bldg.42, Olympic-ro 35da-gil, Songpa-gu,
+				Seoul  Seoul  05510
+				KR
+
+5C-A6-2D   (hex)		Cisco Systems, Inc
+5CA62D     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
