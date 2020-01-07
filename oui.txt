@@ -6110,12 +6110,6 @@ F42B48     (base 16)		Ubiqam
 				 Longhua New District, Shenzhen  Guangdong  518012
 				CN
 
-54-03-84   (hex)		Hangkong Nano IC Technologies Co., Ltd
-540384     (base 16)		Hangkong Nano IC Technologies Co., Ltd
-				Rm. 19C, Lockhart Ctr., 301-307 Lockhart Rd., Wan Chai, Hong Kong
-				Hong Kong  Hong Kong  999077
-				CN
-
 78-C1-A7   (hex)		zte corporation
 78C1A7     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -33149,12 +33143,6 @@ F419E2     (base 16)		Volterra
 				Hangzhou  Zhejiang  310000
 				CN
 
-88-A4-06   (hex)		Johnson Outdoors Marine Electronics d/b/a Minnkota
-88A406     (base 16)		Johnson Outdoors Marine Electronics d/b/a Minnkota
-				1531 E Madison Ave
-				Mankato  MN  56001
-				US
-
 B4-40-A4   (hex)		Apple, Inc.
 B440A4     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -33262,6 +33250,12 @@ F0F6C1     (base 16)		Sonos, Inc.
 				614 Chapala St
 				Santa Barbara  CA  93101
 				US
+
+54-03-84   (hex)		Hongkong Nano IC Technologies Co., Ltd
+540384     (base 16)		Hongkong Nano IC Technologies Co., Ltd
+				Rm. 19C, Lockhart Ctr., 301-307 Lockhart Rd., Wan Chai, Hong Kong
+				Hong Kong  Hong Kong  999077
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -65629,6 +65623,12 @@ A40801     (base 16)		Amazon Technologies Inc.
 				One Dell Way
 				Round Rock  TX  78682
 				US
+
+34-51-80   (hex)		TCL King Electrical Appliances (Huizhou) Co., Ltd
+345180     (base 16)		TCL King Electrical Appliances (Huizhou) Co., Ltd
+				10F, TCL Multimedia Building, TCL International E City, No.1001 Zhongshanyuan Rd., Nanshan District
+				Shenzhen  Guangdong  518052
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -98489,11 +98489,29 @@ D85F77     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 				Cupertino  CA  95014
 				US
 
-08-BF-A0   (hex)		Samsung Electronics Co.,Ltd
-08BFA0     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+38-F6-01   (hex)		SOLID STATE STORAGE TECHNOLOGY CORPORATION
+38F601     (base 16)		SOLID STATE STORAGE TECHNOLOGY CORPORATION
+				21F, 392, Ruey Kuang Road, Neihu
+				 Taipei    11492
+				TW
+
+F0-10-90   (hex)		New H3C Technologies Co., Ltd
+F01090     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+20-50-E7   (hex)		AMPAK Technology,Inc.
+2050E7     (base 16)		AMPAK Technology,Inc.
+				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
+				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
+				TW
+
+38-22-E2   (hex)		HP Inc.
+3822E2     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
 
 70-1F-3C   (hex)		Samsung Electronics Co.,Ltd
 701F3C     (base 16)		Samsung Electronics Co.,Ltd
@@ -98525,28 +98543,16 @@ D8A8C8     (base 16)		zte corporation
 				shenzhen  guangdong  518057
 				CN
 
-38-F6-01   (hex)		SOLID STATE STORAGE TECHNOLOGY CORPORATION
-38F601     (base 16)		SOLID STATE STORAGE TECHNOLOGY CORPORATION
-				21F, 392, Ruey Kuang Road, Neihu
-				 Taipei    11492
-				TW
+08-BF-A0   (hex)		Samsung Electronics Co.,Ltd
+08BFA0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
-F0-10-90   (hex)		New H3C Technologies Co., Ltd
-F01090     (base 16)		New H3C Technologies Co., Ltd
-				466 Changhe Road, Binjiang District
-				Hangzhou  Zhejiang  310052
-				CN
-
-20-50-E7   (hex)		AMPAK Technology,Inc.
-2050E7     (base 16)		AMPAK Technology,Inc.
-				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
-				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
-				TW
-
-38-22-E2   (hex)		HP Inc.
-3822E2     (base 16)		HP Inc.
-				10300 Energy Dr
-				Spring  TX  77389
+5C-55-78   (hex)		iryx corp
+5C5578     (base 16)		iryx corp
+				14 Hughes
+				Irvine  CA  92618
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -131112,6 +131118,42 @@ CC-7F-76   (hex)		Cisco Systems, Inc
 CC7F76     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+3C-80-6B   (hex)		Hunan Voc Acoustics Technology Co., Ltd.
+3C806B     (base 16)		Hunan Voc Acoustics Technology Co., Ltd.
+				State Industrialpark, Jiulong Development Zone, Yanling County
+				Zhuzhou  Hunan  412500
+				CN
+
+60-DE-35   (hex)		GITSN, Inc.
+60DE35     (base 16)		GITSN, Inc.
+				 #601~602, Daerung Post Tower 1, 288, Digital-ro
+				Guro-gu  Seoul  08390
+				KR
+
+28-31-7E   (hex)		Hongkong Nano IC Technologies Co., Ltd
+28317E     (base 16)		Hongkong Nano IC Technologies Co., Ltd
+				 Rm. 19C, Lockhart Ctr., 301-307 Lockhart Rd., Wan Chai, Hong Kong.
+				Hongkong    999077
+				CN
+
+40-BC-68   (hex)		Wuhan Funshion Online Technologies Co.,Ltd
+40BC68     (base 16)		Wuhan Funshion Online Technologies Co.,Ltd
+				5th Floor,Financial Port Building A9,No.77 Optical Valley Avenue, East Lake High-Tech Development Zone, Wuhan
+				Wuhan  CN/Hubei  430000
+				CN
+
+B8-02-A4   (hex)		Aeonsemi, Inc.
+B802A4     (base 16)		Aeonsemi, Inc.
+				Cassia Court, Suite 716, 10 Market Street
+				Camana Bay  Grand Cayman  KY1-9006
+				KY
+
+94-05-BB   (hex)		IEEE Registration Authority
+9405BB     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
