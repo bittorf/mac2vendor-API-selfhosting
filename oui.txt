@@ -33389,6 +33389,12 @@ B0B5C3     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				DONG GUAN  GUANG DONG  523860
 				CN
 
+AC-4A-56   (hex)		Cisco Systems, Inc
+AC4A56     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -58601,12 +58607,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				Austin  TX  78730
 				US
 
-00-09-91   (hex)		GE Fanuc Automation Manufacturing, Inc.
-000991     (base 16)		GE Fanuc Automation Manufacturing, Inc.
-				Route 606 & Route 29N
-				Charlottesville  Virginia  22911
-				US
-
 00-09-67   (hex)		Tachyon, Inc
 000967     (base 16)		Tachyon, Inc
 				9339 Carroll Park Drive
@@ -65852,6 +65852,18 @@ AC4A67     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+70-CA-97   (hex)		Ruckus Wireless
+70CA97     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
+
+00-09-91   (hex)		Intelligent Platforms, LLC.
+000991     (base 16)		Intelligent Platforms, LLC.
+				2500 Austin Drive
+				Charlottesville  VA  22911
+				US
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -67873,12 +67885,6 @@ F47DEF     (base 16)		Samsung Electronics Co.,Ltd
 				No. 6 Innovation Road II, Science Park
 				Hsichu  Taiwan  300
 				TW
-
-98-ED-5C   (hex)		Tesla Motors, Inc
-98ED5C     (base 16)		Tesla Motors, Inc
-				3500 Deer Creek Road
-				Palo Alto  CA  94304
-				US
 
 78-70-52   (hex)		Welotec GmbH
 787052     (base 16)		Welotec GmbH
@@ -98902,6 +98908,18 @@ B86392     (base 16)		GUANGDONG GENIUS TECHNOLOGY CO., LTD.
 				466 Changhe Road, Binjiang District
 				Hangzhou  Zhejiang  310052
 				CN
+
+98-ED-5C   (hex)		Tesla,Inc.
+98ED5C     (base 16)		Tesla,Inc.
+				3500 Deer Creek Road
+				Palo Alto  CA  94304
+				US
+
+C4-42-68   (hex)		CRESTRON ELECTRONICS, INC.
+C44268     (base 16)		CRESTRON ELECTRONICS, INC.
+				15 Volvo Drive
+				Rockleigh  NJ  07647
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -131594,24 +131612,6 @@ CCA7C1     (base 16)		Google, Inc.
 				Mountain View  CA  94043
 				US
 
-B4-22-00   (hex)		Brother Industries, LTD.
-B42200     (base 16)		Brother Industries, LTD.
-				15-1, Naeshirocho, Mizuho-ku
-				NAGOYA    4678561
-				JP
-
-48-7A-FF   (hex)		ESSYS
-487AFF     (base 16)		ESSYS
-				gaetbeol-ro
-				Incheon    21999
-				KR
-
-C0-95-DA   (hex)		NXP India Private Limited
-C095DA     (base 16)		NXP India Private Limited
-				1st Floor, Muttha Towers, Don Bosco Marg, Off Airport Road, Yerwada
-				Pune  Maharashtra  411006
-				IN
-
 38-84-79   (hex)		Cisco Meraki
 388479     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
@@ -131636,11 +131636,29 @@ C095DA     (base 16)		NXP India Private Limited
 				DONG GUAN  GUANG DONG  523860
 				CN
 
+C0-95-DA   (hex)		NXP India Private Limited
+C095DA     (base 16)		NXP India Private Limited
+				1st Floor, Muttha Towers, Don Bosco Marg, Off Airport Road, Yerwada
+				Pune  Maharashtra  411006
+				IN
+
 9C-61-1D   (hex)		Panasonic Corporation of North America
 9C611D     (base 16)		Panasonic Corporation of North America
 				1200 Ridgeway Ave
 				Rochester  NY  14615
 				US
+
+B4-22-00   (hex)		Brother Industries, LTD.
+B42200     (base 16)		Brother Industries, LTD.
+				15-1, Naeshirocho, Mizuho-ku
+				NAGOYA    4678561
+				JP
+
+48-7A-FF   (hex)		ESSYS
+487AFF     (base 16)		ESSYS
+				gaetbeol-ro
+				Incheon    21999
+				KR
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -160832,12 +160850,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				LENEXA  KS  66215-1239
 				US
 
-00-10-7F   (hex)		CRESTRON ELECTRONICS, INC.
-00107F     (base 16)		CRESTRON ELECTRONICS, INC.
-				101 BROADWAY
-				CRESSKILL  NJ  07626
-				US
-
 00-10-E2   (hex)		ArrayComm, Inc.
 0010E2     (base 16)		ArrayComm, Inc.
 				3141 ZANKER ROAD
@@ -164613,4 +164625,16 @@ F490CB     (base 16)		IEEE Registration Authority
 2856C1     (base 16)		Harman/Becker Automotive Systems GmbH
 				15th Fl, 400 Atlantic Street
 				Stamford  CT  06901
+				US
+
+6C-61-F4   (hex)		SFR
+6C61F4     (base 16)		SFR
+				12 rue jean-philippe Rameau CS 80001
+				La plaine saint denis   FRANCE  93634
+				FR
+
+00-10-7F   (hex)		CRESTRON ELECTRONICS, INC.
+00107F     (base 16)		CRESTRON ELECTRONICS, INC.
+				15 Volvo Drive
+				Rockleigh  NJ  07647
 				US
