@@ -33413,6 +33413,12 @@ BC5A56     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+30-B2-37   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+30B237     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -98945,12 +98951,6 @@ B86392     (base 16)		GUANGDONG GENIUS TECHNOLOGY CO., LTD.
 				Kitchener  Ontario  N2H4A2
 				CA
 
-C8-83-14   (hex)		Tempo Communicaitons
-C88314     (base 16)		Tempo Communicaitons
-				1390 Aspen Way
-				Vista  CA  92081
-				US
-
 20-6C-8A   (hex)		Extreme Networks, Inc.
 206C8A     (base 16)		Extreme Networks, Inc.
 				1011 McCarthy Blvd
@@ -98991,6 +98991,30 @@ B8-E3-EE   (hex)		Universal Electronics, Inc.
 B8E3EE     (base 16)		Universal Electronics, Inc.
 				201 E. Sandpointe Ave
 				Santa Ana  CA  92707
+				US
+
+D8-91-36   (hex)		Dover Fueling Solutions
+D89136     (base 16)		Dover Fueling Solutions
+				Industrieweg 5
+				Bladel  NBR  5531AD
+				NL
+
+C8-83-14   (hex)		Tempo Communications
+C88314     (base 16)		Tempo Communications
+				1390 Aspen Way
+				Vista  CA  92081
+				US
+
+24-C8-D3   (hex)		McWane India Pvt Ltd
+24C8D3     (base 16)		McWane India Pvt Ltd
+				483, Kamaraj Road, Upplipalayam
+				Coimbatore  Tamil Nadu  641015
+				IN
+
+AC-7A-56   (hex)		Cisco Systems, Inc
+AC7A56     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -123725,12 +123749,6 @@ A07332     (base 16)		Cashmaster International Limited
 				South Lawrence  MA  01843
 				US
 
-00-0C-32   (hex)		Avionic Design Development GmbH
-000C32     (base 16)		Avionic Design Development GmbH
-				Sthamerstrasse 24a
-				Hamburg    22397
-				DE
-
 00-0C-33   (hex)		Compucase Enterprise Co. Ltd.
 000C33     (base 16)		Compucase Enterprise Co. Ltd.
 				225 Lane 54, An Ho Road, Section 2nd.
@@ -131803,6 +131821,18 @@ D41AC8     (base 16)		Nippon Printer Engineering
 				2660 Katsuyama
 				Fujikawaguchiko-town  Yamanashi-Pref.  401-0310
 				JP
+
+00-0C-32   (hex)		Avionic Design GmbH
+000C32     (base 16)		Avionic Design GmbH
+				Wragekamp 10
+				Hamburg    22397
+				DE
+
+A4-B1-C1   (hex)		Intel Corporate
+A4B1C1     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim  Kedah  09000
+				MY
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -164771,10 +164801,28 @@ B82FCB     (base 16)		CMS Electracom
 				Copenhagen    2450
 				DK
 
-EC-68-81   (hex)		Palo Alto Networks
-EC6881     (base 16)		Palo Alto Networks
-				3000 Tannery Way
-				Santa Clara  CA  95054
+CC-AB-2C   (hex)		HUMAX Co., Ltd.
+CCAB2C     (base 16)		HUMAX Co., Ltd.
+				HUMAX Village, 216, Hwangsaeul-ro, Bu
+				Seongnam-si  Gyeonggi-do  463-875
+				KR
+
+58-59-C2   (hex)		Extreme Networks, Inc.
+5859C2     (base 16)		Extreme Networks, Inc.
+				1011 McCarthy Blvd
+				Milpitas  CA  95035
+				US
+
+78-7D-53   (hex)		Extreme Networks, Inc.
+787D53     (base 16)		Extreme Networks, Inc.
+				1011 McCarthy Blvd
+				Milpitas  CA  95035
+				US
+
+7C-95-B1   (hex)		Extreme Networks, Inc.
+7C95B1     (base 16)		Extreme Networks, Inc.
+				1011 McCarthy Blvd
+				Milpitas  CA  95035
 				US
 
 78-6D-94   (hex)		Palo Alto Networks
@@ -164795,30 +164843,6 @@ EC6881     (base 16)		Palo Alto Networks
 				Santa Clara  CA  95054
 				US
 
-58-59-C2   (hex)		Extreme Networks, Inc.
-5859C2     (base 16)		Extreme Networks, Inc.
-				1011 McCarthy Blvd
-				Milpitas  CA  95035
-				US
-
-78-7D-53   (hex)		Extreme Networks, Inc.
-787D53     (base 16)		Extreme Networks, Inc.
-				1011 McCarthy Blvd
-				Milpitas  CA  95035
-				US
-
-7C-95-B1   (hex)		Extreme Networks, Inc.
-7C95B1     (base 16)		Extreme Networks, Inc.
-				1011 McCarthy Blvd
-				Milpitas  CA  95035
-				US
-
-CC-AB-2C   (hex)		HUMAX Co., Ltd.
-CCAB2C     (base 16)		HUMAX Co., Ltd.
-				HUMAX Village, 216, Hwangsaeul-ro, Bu
-				Seongnam-si  Gyeonggi-do  463-875
-				KR
-
 24-43-E2   (hex)		DASAN Network Solutions
 2443E2     (base 16)		DASAN Network Solutions
 				DASAN Tower 8F, 49 Daewangpangyo-ro644beon-gil Bundang-gu
@@ -164830,3 +164854,15 @@ A86ABB     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+EC-68-81   (hex)		Palo Alto Networks
+EC6881     (base 16)		Palo Alto Networks
+				3000 Tannery Way
+				Santa Clara  CA  95054
+				US
+
+6C-6D-09   (hex)		Kyowa Electronics Co.,Ltd.
+6C6D09     (base 16)		Kyowa Electronics Co.,Ltd.
+				4-3-31 Takatsukasa
+				Takarazuka  Hyogo  665-0051
+				JP
