@@ -5978,12 +5978,6 @@ D47DFC     (base 16)		TECNO MOBILE LIMITED
 				New Taipei City  Taiwan  231
 				TW
 
-00-06-31   (hex)		Calix Inc.
-000631     (base 16)		Calix Inc.
-				2777 Orchard Parkway
-				San Jose  CA  95134
-				US
-
 BC-2F-3D   (hex)		vivo Mobile Communication Co., Ltd.
 BC2F3D     (base 16)		vivo Mobile Communication Co., Ltd.
 				#283,BBK Road
@@ -33520,6 +33514,18 @@ CC4E24     (base 16)		Brocade Communications Systems LLC
 				1010 Cambourne Business Park
 				Cambourne  Cambs  CB23 6DP
 				GB
+
+00-06-31   (hex)		Calix Inc.
+000631     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+08-AA-55   (hex)		Motorola Mobility LLC, a Lenovo Company
+08AA55     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -66144,6 +66150,18 @@ D81FCC     (base 16)		Brocade Communications Systems LLC
 0014C9     (base 16)		Brocade Communications Systems LLC
 				1320 Ridder Park Dr
 				San Jose  CA  95131
+				US
+
+94-43-4D   (hex)		Ciena Corporation
+94434D     (base 16)		Ciena Corporation
+				7035 Ridge Road
+				Hanover  MD  21076
+				US
+
+CC-0D-F2   (hex)		Motorola Mobility LLC, a Lenovo Company
+CC0DF2     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -104459,12 +104477,6 @@ B8224F     (base 16)		SICHUAN TIANYI COMHEART TELECOMCO., LTD
 				Pleasanton  CA  94588
 				US
 
-CC-BE-59   (hex)		Calix Inc.
-CCBE59     (base 16)		Calix Inc.
-				2777 Orchard Parkway
-				San Jose  CA  95134
-				US
-
 F8-A3-4F   (hex)		zte corporation
 F8A34F     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -132212,6 +132224,12 @@ B4EF1C     (base 16)		360 AI Technology Co.Ltd
 				Beijing  Beijing  100015
 				CN
 
+CC-BE-59   (hex)		Calix Inc.
+CCBE59     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -132841,12 +132859,6 @@ FCBD67     (base 16)		Arista Networks
 				6FRM, 6F, China Economic Trade Building
 				Shenzhen  Guangdong  518000
 				CN
-
-48-77-46   (hex)		Calix Inc.
-487746     (base 16)		Calix Inc.
-				2777 Orchard Parkway
-				San Jose  CA  95134
-				US
 
 F8-AE-27   (hex)		John Deere Electronic Solutions
 F8AE27     (base 16)		John Deere Electronic Solutions
@@ -134653,12 +134665,6 @@ DC9088     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Victory House, Vision Park, Chivers Way, Histon
 				Cambridge    CB24 9ZR
 				GB
-
-44-65-7F   (hex)		Calix Inc.
-44657F     (base 16)		Calix Inc.
-				2777 Orchard Parkway
-				San Jose  CA  95134
-				US
 
 40-62-EA   (hex)		China Mobile Group Device Co.,Ltd.
 4062EA     (base 16)		China Mobile Group Device Co.,Ltd.
@@ -137535,12 +137541,6 @@ C4-B9-CD   (hex)		Cisco Systems, Inc
 C4B9CD     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
-				US
-
-EC-4F-82   (hex)		Calix Inc.
-EC4F82     (base 16)		Calix Inc.
-				2777 Orchard Parkway
-				San Jose  CA  95134
 				US
 
 D4-61-FE   (hex)		Hangzhou H3C Technologies Co., Limited
@@ -165346,3 +165346,21 @@ C0B101     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
+
+EC-4F-82   (hex)		Calix Inc.
+EC4F82     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+44-65-7F   (hex)		Calix Inc.
+44657F     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+48-77-46   (hex)		Calix Inc.
+487746     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
