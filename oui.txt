@@ -20438,12 +20438,6 @@ D4C766     (base 16)		Acentic GmbH
 				SEOUL    KSXX 0022
 				KR
 
-00-1F-40   (hex)		Speakercraft Inc.
-001F40     (base 16)		Speakercraft Inc.
-				940 Columbia Ave.,
-				Riverside  CA  92507
-				US
-
 00-1F-6C   (hex)		Cisco Systems, Inc
 001F6C     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -22596,12 +22590,6 @@ D4C766     (base 16)		Acentic GmbH
 0015D8     (base 16)		Interlink Electronics
 				546 Flynn Road
 				Camarillo  CA  93012
-				US
-
-00-15-D2   (hex)		Xantech Corporation
-0015D2     (base 16)		Xantech Corporation
-				13100 Telfair Avenue
-				Sylmar  CA  91342-3573
 				US
 
 00-15-D4   (hex)		Emitor AB
@@ -33569,6 +33557,30 @@ C49886     (base 16)		Qorvo Utrecht B.V.
 				Utrecht  Utrecht  3511SB
 				NL
 
+D8-71-4D   (hex)		Texas Instruments
+D8714D     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+0C-EC-80   (hex)		Texas Instruments
+0CEC80     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+00-15-D2   (hex)		Xantech Corporation
+0015D2     (base 16)		Xantech Corporation
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
+				US
+
+00-1F-40   (hex)		Speakercraft Inc.
+001F40     (base 16)		Speakercraft Inc.
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -38950,12 +38962,6 @@ DCD255     (base 16)		Kinpo Electronics, Inc.
 				No.147, Sec. 3, Beishen Rd
 				Shenkeng Dist.  New Taipei City  222
 				TW
-
-00-13-51   (hex)		Niles Audio Corporation
-001351     (base 16)		Niles Audio Corporation
-				12331 SW 130th Street
-				Miami  FL  33186
-				US
 
 A0-2C-36   (hex)		FN-LINK TECHNOLOGY LIMITED
 A02C36     (base 16)		FN-LINK TECHNOLOGY LIMITED
@@ -66266,12 +66272,6 @@ CC0DF2     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Hanover  MD  21076
 				US
 
-00-12-E3   (hex)		Agat Soft LLC
-0012E3     (base 16)		Agat Soft LLC
-				101 pr. Mira #1220,
-				Moscow    129085
-				RU
-
 34-7D-F6   (hex)		Intel Corporate
 347DF6     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3
@@ -66294,6 +66294,24 @@ A84025     (base 16)		Oxide Computer Company
 1065A3     (base 16)		Panamax LLC
 				5919 Sea Otter Place
 				Carlsbad   CA  92010
+				US
+
+B8-80-4F   (hex)		Texas Instruments
+B8804F     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+00-12-E3   (hex)		Agat Soft LLC
+0012E3     (base 16)		Agat Soft LLC
+				building 14, stroenie 15, room 7
+				Moscow  Serebryakova proezd  129343
+				RU
+
+00-13-51   (hex)		Niles Audio Corporation
+001351     (base 16)		Niles Audio Corporation
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -80044,12 +80062,6 @@ E0E631     (base 16)		SNB TECHNOLOGIES LIMITED
 				15A Tung Lee Commercial Building
 				Sheung Wan    852
 				HK
-
-F8-57-2E   (hex)		Core Brands, LLC
-F8572E     (base 16)		Core Brands, LLC
-				1800 South McDowell Blvd.
-				Petaluma  CA  94954
-				US
 
 50-ED-78   (hex)		Changzhou Yongse Infotech Co.,Ltd
 50ED78     (base 16)		Changzhou Yongse Infotech Co.,Ltd
@@ -99497,6 +99509,30 @@ F0B022     (base 16)		TOHO Electronics INC.
 				Beijing    100053
 				CN
 
+F8-AC-65   (hex)		Intel Corporate
+F8AC65     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim  Kedah  09000
+				MY
+
+D4-F8-29   (hex)		Sagemcom Broadband SAS
+D4F829     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+E0-62-34   (hex)		Texas Instruments
+E06234     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+70-8C-BB   (hex)		MIMODISPLAYKOREA
+708CBB     (base 16)		MIMODISPLAYKOREA
+				#812, 19, Ojeongongeop-gil
+				Uiwang-si  Gyeonggi-do  16072
+				KR
+
 B8-48-AA   (hex)		EM Microelectronic
 B848AA     (base 16)		EM Microelectronic
 				Rue des Sors 3
@@ -99509,17 +99545,11 @@ D834EE     (base 16)		Stem Audio
 				Irvine  CA  92614
 				US
 
-70-8C-BB   (hex)		MIMODISPLAYKOREA
-708CBB     (base 16)		MIMODISPLAYKOREA
-				#812, 19, Ojeongongeop-gil
-				Uiwang-si  Gyeonggi-do  16072
-				KR
-
-F8-AC-65   (hex)		Intel Corporate
-F8AC65     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3
-				Kulim  Kedah  09000
-				MY
+F8-57-2E   (hex)		Core Brands, LLC
+F8572E     (base 16)		Core Brands, LLC
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
+				US
 
 00-1C-91   (hex)		Gefen LLC
 001C91     (base 16)		Gefen LLC
@@ -114464,12 +114494,6 @@ F85063     (base 16)		Verathon
 				Bothell  WA  98011
 				US
 
-F0-D1-4F   (hex)		LINEAR LLC
-F0D14F     (base 16)		LINEAR LLC
-				1950 CAMINO VIDA ROBLE #150
-				CARLSBAD  CA  92008-6517
-				US
-
 2C-36-F8   (hex)		Cisco Systems, Inc
 2C36F8     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -122952,12 +122976,6 @@ A07332     (base 16)		Cashmaster International Limited
 001144     (base 16)		Assurance Technology Corp
 				6304 Potomac Avenue
 				Alexandria  Virginia  22307
-				US
-
-00-11-68   (hex)		HomeLogic LLC
-001168     (base 16)		HomeLogic LLC
-				100 Hoods Lane
-				Marblehead  MA  01945
 				US
 
 00-11-63   (hex)		SYSTEM SPA DEPT. ELECTRONICS
@@ -132480,6 +132498,24 @@ E44122     (base 16)		OnePlus Technology (Shenzhen) Co., Ltd
 18DFC1     (base 16)		Aetheros
 				909 Montgomery Street, Suite 104
 				San Francisco    94133
+				US
+
+BC-26-A1   (hex)		FACTORY FIVE Corporation
+BC26A1     (base 16)		FACTORY FIVE Corporation
+				3-391-1, Kamikitadai,
+				 Higashiyamato  Tokyo  207-0023
+				JP
+
+F0-D1-4F   (hex)		LINEAR LLC
+F0D14F     (base 16)		LINEAR LLC
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
+				US
+
+00-11-68   (hex)		HomeLogic LLC
+001168     (base 16)		HomeLogic LLC
+				5919 Sea Otter Place
+				Carlsbad  CA  92010
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
