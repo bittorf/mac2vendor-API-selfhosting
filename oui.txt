@@ -99557,6 +99557,18 @@ F8572E     (base 16)		Core Brands, LLC
 				Carlsbad  CA  92010
 				US
 
+28-B3-71   (hex)		Ruckus Wireless
+28B371     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
+
+08-AC-C4   (hex)		FMTech
+08ACC4     (base 16)		FMTech
+				yuehai
+				ShenZhen    518000
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -132476,12 +132488,6 @@ D46761     (base 16)		XonTel Technology Co.
 				Kuwait    0000
 				KW
 
-74-CB-F3   (hex)		Lava international limited
-74CBF3     (base 16)		Lava international limited
-				A-154D, Sector-63
-				Noida  Uttar Pradesh  201301
-				IN
-
 E4-41-22   (hex)		OnePlus Technology (Shenzhen) Co., Ltd
 E44122     (base 16)		OnePlus Technology (Shenzhen) Co., Ltd
 				18C02, 18C03, 18C04 ,18C05,TAIRAN BUILDING,
@@ -132494,17 +132500,17 @@ E44122     (base 16)		OnePlus Technology (Shenzhen) Co., Ltd
 				dongguan   guangdong  523000
 				CN
 
-18-DF-C1   (hex)		Aetheros
-18DFC1     (base 16)		Aetheros
-				909 Montgomery Street, Suite 104
-				San Francisco    94133
-				US
-
 BC-26-A1   (hex)		FACTORY FIVE Corporation
 BC26A1     (base 16)		FACTORY FIVE Corporation
 				3-391-1, Kamikitadai,
 				 Higashiyamato  Tokyo  207-0023
 				JP
+
+74-CB-F3   (hex)		Lava international limited
+74CBF3     (base 16)		Lava international limited
+				A-154D, Sector-63
+				Noida  Uttar Pradesh  201301
+				IN
 
 F0-D1-4F   (hex)		LINEAR LLC
 F0D14F     (base 16)		LINEAR LLC
@@ -132516,6 +132522,12 @@ F0D14F     (base 16)		LINEAR LLC
 001168     (base 16)		HomeLogic LLC
 				5919 Sea Otter Place
 				Carlsbad  CA  92010
+				US
+
+18-DF-C1   (hex)		Aetheros
+18DFC1     (base 16)		Aetheros
+				909 Montgomery Street, Suite 104
+				San Francisco    94133
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -165688,3 +165700,9 @@ BC33AC     (base 16)		Silicon Laboratories
 				16885 W Bernardo Dr., STE 209
 				San Diego  CA  92127
 				US
+
+DC-1B-A1   (hex)		Intel Corporate
+DC1BA1     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3
+				Kulim  Kedah  09000
+				MY
