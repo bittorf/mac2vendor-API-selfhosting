@@ -66428,11 +66428,8 @@ FCA5D0     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				Shenzhen  Guangdong  518055
 				CN
 
-48-16-93   (hex)		Lear Corporation GmbH
-481693     (base 16)		Lear Corporation GmbH
-				Industriestrasse 48
-				Kronach  Bavaria  96317
-				DE
+A0-62-60   (hex)		Private
+A06260     (base 16)		Private
 
 A4-BD-C4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 A4BDC4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -66446,8 +66443,17 @@ A4BDC4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-A0-62-60   (hex)		Private
-A06260     (base 16)		Private
+48-16-93   (hex)		Lear Corporation GmbH
+481693     (base 16)		Lear Corporation GmbH
+				Industriestrasse 48
+				Kronach  Bavaria  96317
+				DE
+
+B4-79-47   (hex)		Nutanix
+B47947     (base 16)		Nutanix
+				1740 Technology Drive Ste #150
+				San Jose  CA  95110
+				US
 
 04-F8-F8   (hex)		Edgecore Networks Corporation
 04F8F8     (base 16)		Edgecore Networks Corporation
@@ -99758,12 +99764,6 @@ F82F65     (base 16)		Huawei Device Co., Ltd.
 				ShenZhen    518000
 				CN
 
-44-F4-E7   (hex)		Cohesity Inc
-44F4E7     (base 16)		Cohesity Inc
-				300 park ave
-				san jose  CA  95110
-				US
-
 DC-50-3A   (hex)		Nanjing Ticom Tech Co., Ltd.
 DC503A     (base 16)		Nanjing Ticom Tech Co., Ltd.
 				No.35 Fenghui Road, Yuhuatai District
@@ -99776,18 +99776,6 @@ DC503A     (base 16)		Nanjing Ticom Tech Co., Ltd.
 				Chongqing  Chongqing  401332
 				CN
 
-94-25-33   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-942533     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-0C-59-9C   (hex)		Juniper Networks
-0C599C     (base 16)		Juniper Networks
-				1133 Innovation Way
-				Sunnyvale  CA  94089
-				US
-
 D4-77-B2   (hex)		Netix Global B.V.
 D477B2     (base 16)		Netix Global B.V.
 				1119RB Schipol - Rijk, Beechavenue, 113, Schipol,
@@ -99798,6 +99786,36 @@ D477B2     (base 16)		Netix Global B.V.
 70B5E8     (base 16)		Dell Inc.
 				One Dell Way
 				Round Rock  TX  78682
+				US
+
+94-25-33   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+942533     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+60-56-61   (hex)		IXECLOUD Tech
+605661     (base 16)		IXECLOUD Tech
+				118, 3rd Floor, Building 195, Area 1 Beiwa Road,Haidian District, Beijing
+				Beijing    100000
+				CN
+
+0C-59-9C   (hex)		Juniper Networks
+0C599C     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+44-F4-E7   (hex)		Cohesity Inc
+44F4E7     (base 16)		Cohesity Inc
+				300 park ave
+				san jose  CA  95110
+				US
+
+70-69-79   (hex)		IEEE Registration Authority
+706979     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
