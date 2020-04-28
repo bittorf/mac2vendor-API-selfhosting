@@ -133574,54 +133574,6 @@ C0E3A0     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
 				Bayan Lepas  Penang  11900
 				MY
 
-68-88-A1   (hex)		Universal Electronics, Inc.
-6888A1     (base 16)		Universal Electronics, Inc.
-				201 E. Sandpointe Ave
-				Santa Ana  CA  92707
-				US
-
-2C-DB-07   (hex)		Intel Corporate
-2CDB07     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3 
-				Kulim  Kedah  09000
-				MY
-
-98-8D-46   (hex)		Intel Corporate
-988D46     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3 
-				Kulim  Kedah  09000
-				MY
-
-E4-3E-C6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-E43EC6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-38-88-1E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-38881E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-00-63-DE   (hex)		CLOUDWALK TECHNOLOGY CO.,LTD
-0063DE     (base 16)		CLOUDWALK TECHNOLOGY CO.,LTD
-				Five Floors of Block 106, West Jinkai Avenue, Yubei District
-				Chongqing  Chongqing  401120
-				CN
-
-60-A4-23   (hex)		Silicon Laboratories
-60A423     (base 16)		Silicon Laboratories
-				7000 W. William Cannon Dr.
-				Austin  TX  78735
-				US
-
-E0-6C-A6   (hex)		Creotech Instruments S.A.
-E06CA6     (base 16)		Creotech Instruments S.A.
-				ul. Gen. L. Okulickiego 7/9
-				Piaseczno  Mazovia  05-500
-				PL
-
 44-68-0C   (hex)		Wacom Co.,Ltd.
 44680C     (base 16)		Wacom Co.,Ltd.
 				Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1
@@ -133640,12 +133592,6 @@ A830BC     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-78-46-D4   (hex)		Samsung Electronics Co.,Ltd
-7846D4     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
 1C-98-C1   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 1C98C1     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
@@ -133657,6 +133603,60 @@ A09B17     (base 16)		Taicang T&W Electronics
 				89# Jiang Nan RD
 				Suzhou  Jiangsu  215412
 				CN
+
+00-63-DE   (hex)		CLOUDWALK TECHNOLOGY CO.,LTD
+0063DE     (base 16)		CLOUDWALK TECHNOLOGY CO.,LTD
+				Five Floors of Block 106, West Jinkai Avenue, Yubei District
+				Chongqing  Chongqing  401120
+				CN
+
+60-A4-23   (hex)		Silicon Laboratories
+60A423     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Austin  TX  78735
+				US
+
+78-46-D4   (hex)		Samsung Electronics Co.,Ltd
+7846D4     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+E4-3E-C6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+E43EC6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+38-88-1E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+38881E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+2C-DB-07   (hex)		Intel Corporate
+2CDB07     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
+
+98-8D-46   (hex)		Intel Corporate
+988D46     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
+
+E0-6C-A6   (hex)		Creotech Instruments S.A.
+E06CA6     (base 16)		Creotech Instruments S.A.
+				ul. Gen. L. Okulickiego 7/9
+				Piaseczno  Mazovia  05-500
+				PL
+
+68-88-A1   (hex)		Universal Electronics, Inc.
+6888A1     (base 16)		Universal Electronics, Inc.
+				201 E. Sandpointe Ave
+				Santa Ana  CA  92707
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -167068,3 +167068,9 @@ E092A7     (base 16)		Feitian Technologies Co., Ltd
 				1121 Highway 74 S
 				Peachtree City  GA  30269
 				US
+
+8C-0E-60   (hex)		Nanjing Juplink Intelligent Technologies Co., Ltd.
+8C0E60     (base 16)		Nanjing Juplink Intelligent Technologies Co., Ltd.
+				 No. 757 Dixiu Road, Binjiang Economic Development Zone, Jiangning District
+				Nanjing  Jiangsu  211100
+				CN
