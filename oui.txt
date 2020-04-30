@@ -14507,12 +14507,6 @@ A4FCCE     (base 16)		Security Expert Ltd.
 				Perm  Perm region  614000
 				RU
 
-1C-08-C1   (hex)		Lg Innotek
-1C08C1     (base 16)		Lg Innotek
-				978-1 Jangduk dong, Gwangsangu
-				Gwangju  Gwangju  506-731
-				KR
-
 34-A6-8C   (hex)		Shine Profit Development Limited
 34A68C     (base 16)		Shine Profit Development Limited
 				Unit 1401B Telecom Tower
@@ -33773,6 +33767,12 @@ D440D0     (base 16)		OCOSMOS Co., LTD
 				Torino  TO  I-10154
 				IT
 
+DC-D9-AE   (hex)		Nokia Shanghai Bell Co., Ltd.
+DCD9AE     (base 16)		Nokia Shanghai Bell Co., Ltd.
+				No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai
+				Shanghai     201206
+				CN
+
 98-B8-BC   (hex)		Samsung Electronics Co.,Ltd
 98B8BC     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -33791,22 +33791,16 @@ C03D03     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-58-B6-23   (hex)		Beijing Xiaomi Mobile Software Co.,Ltd
-58B623     (base 16)		Beijing Xiaomi Mobile Software Co.,Ltd
-				Xiaomi Campus, No. 33 Xi erqi Middle Road, Haidian District
-				Beijing  Beijing  100085
-				CN
-
-10-74-6F   (hex)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
-10746F     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
-				INNOPLEX, NO. 2A, MEDAN BAYAN LEPAS, BAYAN LEPAS TECHNOPLEX
-				BAYAN LEPAS  PENANG  11900
-				MY
-
 A4-97-B1   (hex)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
 A497B1     (base 16)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
 				Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District
 				Chongqing  Chongqing  401332
+				CN
+
+58-B6-23   (hex)		Beijing Xiaomi Mobile Software Co.,Ltd
+58B623     (base 16)		Beijing Xiaomi Mobile Software Co.,Ltd
+				Xiaomi Campus, No. 33 Xi erqi Middle Road, Haidian District
+				Beijing  Beijing  100085
 				CN
 
 BC-A9-93   (hex)		Cambium Networks Limited
@@ -33814,6 +33808,18 @@ BCA993     (base 16)		Cambium Networks Limited
 				Unit B2, Linhay Business Park,
 				Ashburton  Devon  TQ13 7UP
 				GB
+
+10-74-6F   (hex)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
+10746F     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
+				INNOPLEX, NO. 2A, MEDAN BAYAN LEPAS, BAYAN LEPAS TECHNOPLEX
+				BAYAN LEPAS  PENANG  11900
+				MY
+
+1C-08-C1   (hex)		LG Innotek
+1C08C1     (base 16)		LG Innotek
+				978-1 Jangduk dong, Gwangsangu
+				Gwangju  Gwangju  506-731
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -59765,12 +59771,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				    
 				BE
 
-00-05-C9   (hex)		LG Innotek Co., Ltd.
-0005C9     (base 16)		LG Innotek Co., Ltd.
-				LG Component R&D Center
-				Ansan-si  Gyeonggi-do  426-791
-				KR
-
 00-05-FB   (hex)		ShareGate, Inc.
 0005FB     (base 16)		ShareGate, Inc.
 				9805 Double R Blvd.
@@ -60616,12 +60616,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				7-101 Tachikawa-cho
 				Tottori City    680-8634
 				JP
-
-00-02-C4   (hex)		Vector International BVBA
-0002C4     (base 16)		Vector International BVBA
-				Technologielaan 4
-				3001  Leuven  
-				BE
 
 00-02-BF   (hex)		dotRocket, Inc.
 0002BF     (base 16)		dotRocket, Inc.
@@ -66785,6 +66779,18 @@ C0FFA8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+C0-51-7E   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+C0517E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
+FC-14-99   (hex)		Aimore Acoustics Incorporation
+FC1499     (base 16)		Aimore Acoustics Incorporation
+				16F,Tianliao Building(New Material industrial Park), Xueyuan Avenue, Nanshan District
+				Shenzhen   Guangdong  518055
+				CN
+
 98-C7-A4   (hex)		Shenzhen HS Fiber Communication Equipment CO., LTD
 98C7A4     (base 16)		Shenzhen HS Fiber Communication Equipment CO., LTD
 				6F, Bld#A, Dezhong Industrial Park, Yangmei Village, Bantian Town, Longgang District
@@ -66796,6 +66802,24 @@ C0FFA8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				466 Changhe Road, Binjiang District
 				Hangzhou  Zhejiang  310052
 				CN
+
+00-02-C4   (hex)		OPT Machine Vision Tech Co., Ltd
+0002C4     (base 16)		OPT Machine Vision Tech Co., Ltd
+				no. 8 JInSheng Road, JinXia Zone, Chang'An Town
+				Dongguan  Guangdong  523000
+				CN
+
+AC-F1-08   (hex)		LG Innotek
+ACF108     (base 16)		LG Innotek
+				26, Hanamsandan 5beon-ro
+				Gwangju  Gwangsan-gu  506-731
+				KR
+
+08-ED-9D   (hex)		TECNO MOBILE LIMITED
+08ED9D     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
 
 E8-6D-CB   (hex)		Samsung Electronics Co.,Ltd
 E86DCB     (base 16)		Samsung Electronics Co.,Ltd
@@ -66809,23 +66833,11 @@ E86DCB     (base 16)		Samsung Electronics Co.,Ltd
 				Piscataway  NJ  08554
 				US
 
-C0-51-7E   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
-C0517E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
-				No.555 Qianmo Road
-				Hangzhou  Zhejiang  310052
-				CN
-
-FC-14-99   (hex)		Aimore Acoustics Incorporation
-FC1499     (base 16)		Aimore Acoustics Incorporation
-				16F,Tianliao Building(New Material industrial Park), Xueyuan Avenue, Nanshan District
-				Shenzhen   Guangdong  518055
-				CN
-
-08-ED-9D   (hex)		TECNO MOBILE LIMITED
-08ED9D     (base 16)		TECNO MOBILE LIMITED
-				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
-				Hong Kong  Hong Kong  999077
-				HK
+00-05-C9   (hex)		LG Innotek
+0005C9     (base 16)		LG Innotek
+				LG Component R&D Center
+				Ansan-si  Gyeonggi-do  426-791
+				KR
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -100400,6 +100412,12 @@ C4A151     (base 16)		Sichuan Tianyi Comheart Telecom Co., Ltd.
 				 Geneva, Plan-les-Quates    1228
 				CH
 
+2C-6F-51   (hex)		Herospeed Digital Technology Limited
+2C6F51     (base 16)		Herospeed Digital Technology Limited
+				728 Kaichuang Avenue,Huangpu Distric
+				Guangzhou  Guangdong  510530
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -120113,12 +120131,6 @@ A07332     (base 16)		Cashmaster International Limited
 				Kaohsiung    811
 				TW
 
-00-1E-B2   (hex)		LG innotek
-001EB2     (base 16)		LG innotek
-				Hanyang Univ. 1271, Sa-dong, Sangrok-gu
-				Ansan-si  Gyeonggi-do  426-791
-				KR
-
 00-1E-B7   (hex)		TBTech, Co., Ltd.
 001EB7     (base 16)		TBTech, Co., Ltd.
 				1109, Hyundai Krim, 1330-18, Seocho-dong,
@@ -133686,6 +133698,30 @@ A0-9B-17   (hex)		Taicang T&W Electronics
 A09B17     (base 16)		Taicang T&W Electronics
 				89# Jiang Nan RD
 				Suzhou  Jiangsu  215412
+				CN
+
+00-1E-B2   (hex)		LG Innotek
+001EB2     (base 16)		LG Innotek
+				Hanyang Univ. 1271, Sa-dong, Sangrok-gu
+				Ansan-si  Gyeonggi-do  426-791
+				KR
+
+C0-86-B3   (hex)		Shenzhen Voxtech Co., Ltd.
+C086B3     (base 16)		Shenzhen Voxtech Co., Ltd.
+				Floors 1-4,Factory Building 26,Shancheng Industrial Park,Shiyan Street,Bao'an District,Shenzhen, Guangdong,China
+				Shenzhen     518000
+				CN
+
+44-AD-B1   (hex)		Sagemcom Broadband SAS
+44ADB1     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+44-01-BB   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+4401BB     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -167104,3 +167140,9 @@ BCE92F     (base 16)		HP Inc.
 				 No. 757 Dixiu Road, Binjiang Economic Development Zone, Jiangning District
 				Nanjing  Jiangsu  211100
 				CN
+
+34-0A-33   (hex)		D-Link International
+340A33     (base 16)		D-Link International
+				1 Internal Business Park, #03-12,The Synergy, Singapore
+				Singapore  Singapore  609917
+				SG
