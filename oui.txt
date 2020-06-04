@@ -15083,12 +15083,6 @@ B0ACFA     (base 16)		FUJITSU LIMITED
 				shenzhen  guangdong  518057
 				CN
 
-58-65-E6   (hex)		INFOMARK CO., LTD.
-5865E6     (base 16)		INFOMARK CO., LTD.
-				#801, KINS TOWER, JEONGJA-DONG
-				SEONGNAM  GYOUNGGI  463-847
-				KR
-
 A4-4E-2D   (hex)		Adaptive Wireless Solutions, LLC
 A44E2D     (base 16)		Adaptive Wireless Solutions, LLC
 				577 Main Street
@@ -28634,12 +28628,6 @@ D4C766     (base 16)		Acentic GmbH
 				Roy  UT  84067
 				US
 
-00-50-F1   (hex)		Intel Corporation
-0050F1     (base 16)		Intel Corporation
-				94 Em-Hamoshavot Way.
-				Petach-Tikva    
-				IL
-
 00-50-CB   (hex)		JETTER
 0050CB     (base 16)		JETTER
 				GRAETERSTRASSE 2
@@ -33946,6 +33934,18 @@ A802DB     (base 16)		zte corporation
 				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
 				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
 				TW
+
+58-65-E6   (hex)		infomark
+5865E6     (base 16)		infomark
+				#801, KINS TOWER, JEONGJA-DONG
+				SEONGNAM  GYOUNGGI  463-847
+				KR
+
+00-50-F1   (hex)		Maxlinear, Inc
+0050F1     (base 16)		Maxlinear, Inc
+				94 Em-Hamoshavot Way.
+				Petach-Tikva    
+				IL
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -67141,9 +67141,15 @@ DC41A9     (base 16)		Intel Corporate
 
 08-8F-2C   (hex)		Amber Technology Ltd.
 088F2C     (base 16)		Amber Technology Ltd.
-				1 Clyde Street
-				Silverwater  New South Wales  2128
+				Unit 1, 2 Daydream Street
+				Warriewood  New South Wales  2102
 				AU
+
+C0-B8-E6   (hex)		Ruijie Networks Co.,LTD
+C0B8E6     (base 16)		Ruijie Networks Co.,LTD
+				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
+				Fuzhou  Fujian  350002
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -100880,6 +100886,24 @@ C884A1     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+08-3A-F2   (hex)		Espressif Inc.
+083AF2     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+74-3A-20   (hex)		New H3C Technologies Co., Ltd
+743A20     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+30-C9-AB   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+30C9AB     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -120707,12 +120731,6 @@ A07332     (base 16)		Cashmaster International Limited
 				SEOUL    153-803
 				KR
 
-00-1E-31   (hex)		INFOMARK CO.,LTD.
-001E31     (base 16)		INFOMARK CO.,LTD.
-				5F.,Geown Bldg.,1360-53
-				Seoul  Seocho-dong,Seocho-gu  137-863
-				KR
-
 00-1E-2C   (hex)		CyVerse Corporation
 001E2C     (base 16)		CyVerse Corporation
 				Shoutou Roukubankan Bldg. 4F
@@ -134353,6 +134371,42 @@ E0693A     (base 16)		Innophase Inc.
 				32 Xuanwumen West Street,Xicheng District
 				Beijing    100053
 				CN
+
+40-AA-56   (hex)		China Dragon Technology Limited
+40AA56     (base 16)		China Dragon Technology Limited
+				B4 Bldg.Haoshan 1st Industry Park,
+				Shenzhen  Guangdong  518104
+				CN
+
+68-54-5A   (hex)		Intel Corporate
+68545A     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
+
+00-1E-31   (hex)		infomark
+001E31     (base 16)		infomark
+				5F.,Geown Bldg.,1360-53
+				Seoul  Seocho-dong,Seocho-gu  137-863
+				KR
+
+CC-47-BD   (hex)		Rhombus Systems
+CC47BD     (base 16)		Rhombus Systems
+				770 L St, Suite 1480
+				Sacramento  CA  95814
+				US
+
+34-55-94   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+345594     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
+				CN
+
+4C-93-A6   (hex)		IEEE Registration Authority
+4C93A6     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -152282,12 +152336,6 @@ EC5C69     (base 16)		MITSUBISHI HEAVY INDUSTRIES MECHATRONICS SYSTEMS,LTD.
 				GUNPO-SI  KYUNGGI-DO  435-862
 				KR
 
-AC-9A-96   (hex)		Lantiq Deutschland GmbH
-AC9A96     (base 16)		Lantiq Deutschland GmbH
-				Am Campeon 3
-				Neubiberg  Bavaria  85579
-				DE
-
 80-EE-73   (hex)		Shuttle Inc.
 80EE73     (base 16)		Shuttle Inc.
 				No. 30 Lane 76, Rei Kuang Rd
@@ -167903,36 +167951,6 @@ D89ED4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Tao Yuan Shien    0000
 				TW
 
-58-94-A2   (hex)		KETEK GmbH
-5894A2     (base 16)		KETEK GmbH
-				Hofer Str. 3
-				München    81737
-				DE
-
-00-19-F5   (hex)		Imagination Technologies Ltd
-0019F5     (base 16)		Imagination Technologies Ltd
-				Home Park Estate
-				Kings Langley  Hertfordshire  WD4 8LZ
-				GB
-
-AC-95-72   (hex)		Jovision Technology Co., Ltd.
-AC9572     (base 16)		Jovision Technology Co., Ltd.
-				Floor 12, Building 3, Aosheng Square, No.1166 Xinluo Street
-				Jinan  Shandong  250101
-				CN
-
-00-CB-BD   (hex)		Cambridge Broadband Networks Group
-00CBBD     (base 16)		Cambridge Broadband Networks Group
-				1 Hammersmith Broadway
-				London    W6 9DL
-				GB
-
-40-D2-5F   (hex)		ITEL MOBILE LIMITED
-40D25F     (base 16)		ITEL MOBILE LIMITED
-				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
-				Hong Kong  KOWLOON  999077
-				HK
-
 54-F1-5F   (hex)		Sichuan AI-Link Technology Co., Ltd.
 54F15F     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Anzhou, Industrial Park
@@ -167944,3 +167962,51 @@ E079C4     (base 16)		iRay Technology Company Limited
 				Building 45, No. 1000, Jinhai RD., Pudong New Area
 				Shanghai    201206
 				CN
+
+88-40-67   (hex)		infomark
+884067     (base 16)		infomark
+				3F. Humaxvillage, 216 Hwangsaeul-ro
+				Seongnam-si    13595
+				KR
+
+AC-95-72   (hex)		Jovision Technology Co., Ltd.
+AC9572     (base 16)		Jovision Technology Co., Ltd.
+				Floor 12, Building 3, Aosheng Square, No.1166 Xinluo Street
+				Jinan  Shandong  250101
+				CN
+
+40-D2-5F   (hex)		ITEL MOBILE LIMITED
+40D25F     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
+A8-03-2A   (hex)		Espressif Inc.
+A8032A     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+00-19-F5   (hex)		Imagination Technologies Ltd
+0019F5     (base 16)		Imagination Technologies Ltd
+				Home Park Estate
+				Kings Langley  Hertfordshire  WD4 8LZ
+				GB
+
+00-CB-BD   (hex)		Cambridge Broadband Networks Group
+00CBBD     (base 16)		Cambridge Broadband Networks Group
+				1 Hammersmith Broadway
+				London    W6 9DL
+				GB
+
+58-94-A2   (hex)		KETEK GmbH
+5894A2     (base 16)		KETEK GmbH
+				Hofer Str. 3
+				München    81737
+				DE
+
+AC-9A-96   (hex)		Maxlinear, Inc
+AC9A96     (base 16)		Maxlinear, Inc
+				Am Campeon 3
+				Neubiberg  Bavaria  85579
+				DE
