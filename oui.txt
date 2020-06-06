@@ -67133,6 +67133,30 @@ B460ED     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				Beijing  Beijing  100085
 				CN
 
+D4-F3-37   (hex)		Xunison Ltd.
+D4F337     (base 16)		Xunison Ltd.
+				25 Kilbarbery Business Park, Upper Nangor Road
+				Dublin 22  Co. Dublin  D22 NH32
+				IE
+
+48-A2-B8   (hex)		Chengdu Vision-Zenith Tech.Co,.Ltd
+48A2B8     (base 16)		Chengdu Vision-Zenith Tech.Co,.Ltd
+				China (Sichuan) Free Trade Test Zone Chengdu Hi-tech Zone 300 Jiaozi Avenue 3 buildings 22
+				Chengdu  Sichuan  610041
+				CN
+
+58-E8-73   (hex)		HANGZHOU DANGBEI NETWORK TECH.Co.,Ltd
+58E873     (base 16)		HANGZHOU DANGBEI NETWORK TECH.Co.,Ltd
+				Build C,Wanfu Center,Binkang Road No.228,Binjiang Area
+				China    210051
+				CN
+
+C0-B8-E6   (hex)		Ruijie Networks Co.,LTD
+C0B8E6     (base 16)		Ruijie Networks Co.,LTD
+				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
+				Fuzhou  Fujian  350002
+				CN
+
 8C-94-1F   (hex)		Cisco Systems, Inc
 8C941F     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -67157,16 +67181,22 @@ DC41A9     (base 16)		Intel Corporate
 				Warriewood  New South Wales  2102
 				AU
 
-C0-B8-E6   (hex)		Ruijie Networks Co.,LTD
-C0B8E6     (base 16)		Ruijie Networks Co.,LTD
-				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
-				Fuzhou  Fujian  350002
+B0-30-C8   (hex)		Teal Drones, Inc.
+B030C8     (base 16)		Teal Drones, Inc.
+				5200 South Highland Drive
+				Holladay   UT  84117
+				US
+
+90-F6-44   (hex)		Huawei Device Co., Ltd.
+90F644     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
 				CN
 
-58-E8-73   (hex)		HANGZHOU DANGBEI NETWORK TECH.Co.,Ltd
-58E873     (base 16)		HANGZHOU DANGBEI NETWORK TECH.Co.,Ltd
-				Build C,Wanfu Center,Binkang Road No.228,Binjiang Area
-				China    210051
+A8-35-12   (hex)		Huawei Device Co., Ltd.
+A83512     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -100886,24 +100916,6 @@ F469D5     (base 16)		IEEE Registration Authority
 				Osaka    554-0024
 				JP
 
-00-03-E8   (hex)		Wavesight Limited
-0003E8     (base 16)		Wavesight Limited
-				13 Dencora Way
-				Luton  Sundon Business Park  LU3 3HP
-				GB
-
-3C-1A-9E   (hex)		VitalThings AS
-3C1A9E     (base 16)		VitalThings AS
-				Jarlsoveien 48
-				Tonsberg    3124
-				NO
-
-C8-84-A1   (hex)		Cisco Systems, Inc
-C884A1     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
 08-3A-F2   (hex)		Espressif Inc.
 083AF2     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -100922,11 +100934,35 @@ C884A1     (base 16)		Cisco Systems, Inc
 				Nanning  Guangxi  530007
 				CN
 
+3C-1A-9E   (hex)		VitalThings AS
+3C1A9E     (base 16)		VitalThings AS
+				Jarlsoveien 48
+				Tonsberg    3124
+				NO
+
+C4-D7-38   (hex)		Huawei Device Co., Ltd.
+C4D738     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+C8-84-A1   (hex)		Cisco Systems, Inc
+C884A1     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 D8-77-8B   (hex)		Intelbras
 D8778B     (base 16)		Intelbras
 				BR 101, KM 210
 				São Jose  Santa Catarina  88104-800
 				BR
+
+00-03-E8   (hex)		Wavesight Limited
+0003E8     (base 16)		Wavesight Limited
+				13 Dencora Way
+				Luton  Sundon Business Park  LU3 3HP
+				GB
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -134384,16 +134420,10 @@ E0693A     (base 16)		Innophase Inc.
 				São Jose  Santa Catarina  88104-800
 				BR
 
-54-88-DE   (hex)		Cisco Systems, Inc
-5488DE     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-3C-E3-E7   (hex)		China Mobile Group Device Co.,Ltd.
-3CE3E7     (base 16)		China Mobile Group Device Co.,Ltd.
-				32 Xuanwumen West Street,Xicheng District
-				Beijing    100053
+34-55-94   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+345594     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
 				CN
 
 40-AA-56   (hex)		China Dragon Technology Limited
@@ -134408,11 +134438,11 @@ E0693A     (base 16)		Innophase Inc.
 				Kulim  Kedah  09000
 				MY
 
-00-1E-31   (hex)		infomark
-001E31     (base 16)		infomark
-				5F.,Geown Bldg.,1360-53
-				Seoul  Seocho-dong,Seocho-gu  137-863
-				KR
+3C-E3-E7   (hex)		China Mobile Group Device Co.,Ltd.
+3CE3E7     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
 
 CC-47-BD   (hex)		Rhombus Systems
 CC47BD     (base 16)		Rhombus Systems
@@ -134420,17 +134450,53 @@ CC47BD     (base 16)		Rhombus Systems
 				Sacramento  CA  95814
 				US
 
-34-55-94   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-345594     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-				19-22# Building, Star-net Science Plaza, Juyuanzhou,
-				FUZHOU  FUJIAN  350002
-				CN
+54-88-DE   (hex)		Cisco Systems, Inc
+5488DE     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 4C-93-A6   (hex)		IEEE Registration Authority
 4C93A6     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+00-1E-31   (hex)		infomark
+001E31     (base 16)		infomark
+				5F.,Geown Bldg.,1360-53
+				Seoul  Seocho-dong,Seocho-gu  137-863
+				KR
+
+9C-6B-37   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
+9C6B37     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
+				Phase 3, Bayan Lepas FIZ
+				Bayan Lepas  Penang  11900
+				MY
+
+A8-37-59   (hex)		Huawei Device Co., Ltd.
+A83759     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+50-F7-ED   (hex)		Huawei Device Co., Ltd.
+50F7ED     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+4C-B9-9B   (hex)		WEIFANG GOERTEK ELECTRONICS CO.,LTD
+4CB99B     (base 16)		WEIFANG GOERTEK ELECTRONICS CO.,LTD
+				Gaoxin 2 Road, Free Trade Zone,Weifang,Shandong,261205,P.R.China
+				Weifang  Shandong  261205
+				CN
+
+BC-7E-8B   (hex)		Samsung Electronics Co.,Ltd
+BC7E8B     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -168034,3 +168100,39 @@ AC9A96     (base 16)		Maxlinear, Inc
 				Am Campeon 3
 				Neubiberg  Bavaria  85579
 				DE
+
+D8-EF-42   (hex)		Huawei Device Co., Ltd.
+D8EF42     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+80-CC-12   (hex)		Huawei Device Co., Ltd.
+80CC12     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+18-AA-0F   (hex)		Huawei Device Co., Ltd.
+18AA0F     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+54-D9-C6   (hex)		Huawei Device Co., Ltd.
+54D9C6     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+30-8A-F7   (hex)		Huawei Device Co., Ltd.
+308AF7     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+64-E7-D8   (hex)		Samsung Electronics Co.,Ltd
+64E7D8     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
