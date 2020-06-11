@@ -33965,6 +33965,18 @@ F88200     (base 16)		CaptionCall
 				suzhou    215123
 				CN
 
+F4-E5-78   (hex)		LLC Proizvodstvennaya Kompania TransService
+F4E578     (base 16)		LLC Proizvodstvennaya Kompania TransService
+				Ulitsa Podolskih Kursantov,  build. 3, of. 133
+				Moscow  Moscow  117545
+				RU
+
+08-54-BB   (hex)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+0854BB     (base 16)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+				Unit East Block22-24/F,Skyworth semiconductor design  Bldg., Gaoxin Ave.4.S.,Nanshan District,Shenzhen,China
+				SHENZHEN  GUANGDONG  518057
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -67204,6 +67216,12 @@ D4A651     (base 16)		HANGZHOU AIXIANGJI TECHNOLOGY CO., LTD
 				34/F.,ICBC Tower,3 Garden Road, Central, Hong Kong.
 				Hong Kong  Central Garden Road  510031
 				CN
+
+44-AF-28   (hex)		Intel Corporate
+44AF28     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -100970,6 +100988,12 @@ D8778B     (base 16)		Intelbras
 				Luton  Sundon Business Park  LU3 3HP
 				GB
 
+D4-AF-F7   (hex)		Arista Networks
+D4AFF7     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -134508,6 +134532,12 @@ BC7E8B     (base 16)		Samsung Electronics Co.,Ltd
 54778A     (base 16)		Hewlett Packard Enterprise
 				8000 Foothills Blvd.
 				Roseville  CA  95747
+				US
+
+24-71-52   (hex)		Dell Inc.
+247152     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -168107,28 +168137,10 @@ A8032A     (base 16)		Espressif Inc.
 				München    81737
 				DE
 
-AC-9A-96   (hex)		Maxlinear, Inc
-AC9A96     (base 16)		Maxlinear, Inc
-				Am Campeon 3
-				Neubiberg  Bavaria  85579
-				DE
-
-D8-EF-42   (hex)		Huawei Device Co., Ltd.
-D8EF42     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-80-CC-12   (hex)		Huawei Device Co., Ltd.
-80CC12     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-18-AA-0F   (hex)		Huawei Device Co., Ltd.
-18AA0F     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
+4C-22-19   (hex)		YUANFUDAO HK LIMTED
+4C2219     (base 16)		YUANFUDAO HK LIMTED
+				Building C, global creative center, No. 10, Furong street
+				Beijing    100102
 				CN
 
 54-D9-C6   (hex)		Huawei Device Co., Ltd.
@@ -168148,3 +168160,33 @@ D8EF42     (base 16)		Huawei Device Co., Ltd.
 				129, Samsung-ro, Youngtongl-Gu
 				Suwon  Gyeonggi-Do  16677
 				KR
+
+D8-EF-42   (hex)		Huawei Device Co., Ltd.
+D8EF42     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+80-CC-12   (hex)		Huawei Device Co., Ltd.
+80CC12     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+18-AA-0F   (hex)		Huawei Device Co., Ltd.
+18AA0F     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+B0-A4-60   (hex)		Intel Corporate
+B0A460     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
+
+AC-9A-96   (hex)		Maxlinear, Inc
+AC9A96     (base 16)		Maxlinear, Inc
+				Am Campeon 3
+				Neubiberg  Bavaria  85579
+				DE
