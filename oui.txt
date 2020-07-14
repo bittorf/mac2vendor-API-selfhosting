@@ -34133,6 +34133,18 @@ C49886     (base 16)		Qorvo International Pte. Ltd.
 				#04-01    486058
 				SG
 
+B8-5F-98   (hex)		Amazon Technologies Inc.
+B85F98     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
+
+80-F1-F1   (hex)		Tech4home, Lda
+80F1F1     (base 16)		Tech4home, Lda
+				Rua de Fundoes N151
+				Sao Joao da Madeira  Aveiro  3700-121
+				PT
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -67499,30 +67511,6 @@ CCFF90     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-00-30-54   (hex)		Castlenet Technology Inc.
-003054     (base 16)		Castlenet Technology Inc.
-				5F., No. 10, Daye Rd., Beitou Dist.
-				Taipei City    112030
-				TW
-
-E4-5F-01   (hex)		Raspberry Pi Trading Ltd
-E45F01     (base 16)		Raspberry Pi Trading Ltd
-				Maurice Wilkes Building, Cowley Road
-				Cambridge    CB4 0DS
-				GB
-
-44-A5-4E   (hex)		Qorvo International Pte. Ltd.
-44A54E     (base 16)		Qorvo International Pte. Ltd.
-				1 Changi Business Park Avenue 1
-				#04-01    486058
-				SG
-
-C8-E6-00   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-C8E600     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 D4-D5-1B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 D4D51B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -67547,11 +67535,41 @@ ECF22B     (base 16)		TECNO MOBILE LIMITED
 				Hong Kong  Hong Kong  999077
 				HK
 
+E4-5F-01   (hex)		Raspberry Pi Trading Ltd
+E45F01     (base 16)		Raspberry Pi Trading Ltd
+				Maurice Wilkes Building, Cowley Road
+				Cambridge    CB4 0DS
+				GB
+
+44-A5-4E   (hex)		Qorvo International Pte. Ltd.
+44A54E     (base 16)		Qorvo International Pte. Ltd.
+				1 Changi Business Park Avenue 1
+				#04-01    486058
+				SG
+
+C8-E6-00   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+C8E600     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 FC-B3-BC   (hex)		Intel Corporate
 FCB3BC     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3 
 				Kulim  Kedah  09000
 				MY
+
+30-57-8E   (hex)		eero inc.
+30578E     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
+00-30-54   (hex)		Castlenet Technology Inc.
+003054     (base 16)		Castlenet Technology Inc.
+				5F., No. 10, Daye Rd., Beitou Dist.
+				Taipei City    112030
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -81702,12 +81720,6 @@ E89218     (base 16)		Arcontia International AB
 0075E1     (base 16)		Ampt, LLC
 				4850 Innovation Drive
 				Fort Collins  Colorado  80525
-				US
-
-D4-6A-91   (hex)		Snap AV
-D46A91     (base 16)		Snap AV
-				1800 Continental Blvd
-				Charlotte  North Carolina  28273
 				US
 
 98-CD-B4   (hex)		Virident Systems, Inc.
@@ -101432,6 +101444,18 @@ B0FEE5     (base 16)		Huawei Device Co., Ltd.
 				Macomb  MI  48044
 				US
 
+C8-17-39   (hex)		ITEL MOBILE LIMITED
+C81739     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
+58-D0-61   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+58D061     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 34-EF-B6   (hex)		Edgecore Networks Corporation
 34EFB6     (base 16)		Edgecore Networks Corporation
 				1 Creation RD 3.
@@ -101443,18 +101467,6 @@ E874C7     (base 16)		Sentinhealth
 				5, Avenude du Grand Sablon
 				LA TRONCHE    38700
 				FR
-
-00-1C-7B   (hex)		Castlenet Technology Inc.
-001C7B     (base 16)		Castlenet Technology Inc.
-				5F., No. 10, Daye Rd., Beitou Dist.
-				Taipei City    112030
-				TW
-
-94-02-6B   (hex)		Optictimes Co.,Ltd
-94026B     (base 16)		Optictimes Co.,Ltd
-				Hangzhou City, Zhejiang Province
-				Hangzhou  Zhejiang  310023
-				CN
 
 E4-84-2B   (hex)		HANGZHOU SOFTEL OPTIC CO., LTD
 E4842B     (base 16)		HANGZHOU SOFTEL OPTIC CO., LTD
@@ -101468,23 +101480,35 @@ B8D309     (base 16)		Cox Communications, Inc
 				Atlanta  GA  30328
 				US
 
+94-02-6B   (hex)		Optictimes Co.,Ltd
+94026B     (base 16)		Optictimes Co.,Ltd
+				Hangzhou City, Zhejiang Province
+				Hangzhou  Zhejiang  310023
+				CN
+
 90-CC-DF   (hex)		Intel Corporate
 90CCDF     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3 
 				Kulim  Kedah  09000
 				MY
 
-C8-17-39   (hex)		ITEL MOBILE LIMITED
-C81739     (base 16)		ITEL MOBILE LIMITED
-				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
-				Hong Kong  KOWLOON  999077
-				HK
+D4-6A-91   (hex)		SnapAV
+D46A91     (base 16)		SnapAV
+				1800 Continental Blvd
+				Charlotte  North Carolina  28273
+				US
 
-58-D0-61   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-58D061     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
+00-1C-7B   (hex)		Castlenet Technology Inc.
+001C7B     (base 16)		Castlenet Technology Inc.
+				5F., No. 10, Daye Rd., Beitou Dist.
+				Taipei City    112030
+				TW
+
+08-5B-D6   (hex)		Intel Corporate
+085BD6     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -135187,6 +135211,12 @@ F82E3F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				RM402 Building212, Tairan Technology Park, Futian District
 				Shenzhen  Guangdong  518000
 				CN
+
+3C-7C-3F   (hex)		ASUSTek COMPUTER INC.
+3C7C3F     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -169012,3 +169042,15 @@ C0619A     (base 16)		IEEE Registration Authority
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+A0-D0-DC   (hex)		Amazon Technologies Inc.
+A0D0DC     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
+
+80-CA-4B   (hex)		SHENZHEN GONGJIN ELECTRONICS CO.,LTD
+80CA4B     (base 16)		SHENZHEN GONGJIN ELECTRONICS CO.,LTD
+				No.2, Danzi North Road, Kengzi Street,Pingshan District,
+				SHENZHEN  GUANGDONG  518122
+				CN
