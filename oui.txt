@@ -34157,6 +34157,18 @@ B85F98     (base 16)		Amazon Technologies Inc.
 				Seattle  WA  98104
 				US
 
+94-FF-61   (hex)		China Mobile Group Device Co.,Ltd.
+94FF61     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+10-19-65   (hex)		New H3C Technologies Co., Ltd
+101965     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -67589,6 +67601,18 @@ FCB3BC     (base 16)		Intel Corporate
 				New York  NY  10017
 				US
 
+C8-16-DA   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+C816DA     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+B0-44-14   (hex)		New H3C Technologies Co., Ltd
+B04414     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -99200,12 +99224,6 @@ F0264C     (base 16)		Sigrist-Photometer AG
 				Ennetbürgen    6373
 				CH
 
-D0-3D-52   (hex)		Vaion Limited
-D03D52     (base 16)		Vaion Limited
-				The Charter Building, Charter Place
-				Uxbridge    UB8 1JG 
-				GB
-
 D8-0B-9A   (hex)		Samsung Electronics Co.,Ltd
 D80B9A     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -101533,6 +101551,24 @@ D021F9     (base 16)		Ubiquiti Networks Inc.
 				685 Third Avenue, 27th Floor
 				New York  NY  10017
 				US
+
+D0-3D-52   (hex)		Ava Security Limited
+D03D52     (base 16)		Ava Security Limited
+				The Charter Building, Charter Place
+				Uxbridge    UB8 1JG 
+				GB
+
+80-EE-25   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+80EE25     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+44-87-DB   (hex)		Tymphany Acoustic Technology (Huizhou) Co.,  Ltd.
+4487DB     (base 16)		Tymphany Acoustic Technology (Huizhou) Co.,  Ltd.
+				Tymphany Acoustic Technology (Huizhou) Co., Ltd.
+				Huizhou  Guangdong  516223
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -135241,6 +135277,24 @@ F82E3F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
 				Taipei  Taiwan  112
 				TW
+
+34-91-6F   (hex)		UserGate Ltd.
+34916F     (base 16)		UserGate Ltd.
+				Nikolaeva str., 11, 602
+				Novosibirsk    630090
+				RU
+
+0C-8B-7D   (hex)		Vizio, Inc
+0C8B7D     (base 16)		Vizio, Inc
+				39 Tesla
+				Irvine  CA  92618
+				US
+
+8C-D6-7F   (hex)		EM Microelectronic
+8CD67F     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -169043,18 +169097,6 @@ C0619A     (base 16)		IEEE Registration Authority
 				Kulim  Kedah  09000
 				MY
 
-50-C6-8E   (hex)		Biwin Semiconductor (HK) Company Limted
-50C68E     (base 16)		Biwin Semiconductor (HK) Company Limted
-				5th/F., Block 4, Tongfuyu Industrial Park, Tanglang, Xili, Nanshan
-				Shenzhen  Guangdong  518055
-				CN
-
-04-E7-95   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-04E795     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 14-3F-C3   (hex)		SnapAV
 143FC3     (base 16)		SnapAV
 				1800 Continental Blvd
@@ -169073,11 +169115,29 @@ A0D0DC     (base 16)		Amazon Technologies Inc.
 				Reno  NV  89507
 				US
 
+50-C6-8E   (hex)		Biwin Semiconductor (HK) Company Limted
+50C68E     (base 16)		Biwin Semiconductor (HK) Company Limted
+				5th/F., Block 4, Tongfuyu Industrial Park, Tanglang, Xili, Nanshan
+				Shenzhen  Guangdong  518055
+				CN
+
 80-CA-4B   (hex)		SHENZHEN GONGJIN ELECTRONICS CO.,LTD
 80CA4B     (base 16)		SHENZHEN GONGJIN ELECTRONICS CO.,LTD
 				No.2, Danzi North Road, Kengzi Street,Pingshan District,
 				SHENZHEN  GUANGDONG  518122
 				CN
+
+04-E7-95   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+04E795     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+64-F5-4E   (hex)		EM Microelectronic
+64F54E     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
 10-27-79   (hex)		Sadel S.p.A.
 102779     (base 16)		Sadel S.p.A.
