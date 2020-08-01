@@ -34211,10 +34211,22 @@ AC1D06     (base 16)		Apple, Inc.
 				Dongguan  Guangdong  523808
 				CN
 
-C4-41-37   (hex)		Quectel Wireless Solutions Co., Ltd.
-C44137     (base 16)		Quectel Wireless Solutions Co., Ltd.
-				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
-				Shanghai    200233
+04-05-DD   (hex)		Shenzhen Cultraview Digital Technology Co., Ltd
+0405DD     (base 16)		Shenzhen Cultraview Digital Technology Co., Ltd
+				F6,M6,Maqueling, High-tech park, Nanshan district
+				Shenzhen  Guangdong  518057
+				CN
+
+38-97-A4   (hex)		ELECOM CO.,LTD.
+3897A4     (base 16)		ELECOM CO.,LTD.
+				2F Kudan First Place Bldg. 4-1-28
+				Chiyoda-ku  Kudan Kita  102-0073
+				JP
+
+E4-33-AE   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+E433AE     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
 				CN
 
 DC-E9-94   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
@@ -34223,11 +34235,29 @@ DCE994     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				Nanning  Guangxi  530007
 				CN
 
+38-7A-3C   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+387A3C     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
 B8-2D-28   (hex)		AMPAK Technology,Inc.
 B82D28     (base 16)		AMPAK Technology,Inc.
 				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
 				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
 				TW
+
+C4-41-37   (hex)		Quectel Wireless Solutions Co., Ltd.
+C44137     (base 16)		Quectel Wireless Solutions Co., Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
+8C-CE-4E   (hex)		Espressif Inc.
+8CCE4E     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -67762,6 +67792,12 @@ A0764E     (base 16)		Espressif Inc.
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+6C-09-BF   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+6C09BF     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -101822,6 +101858,24 @@ B8477A     (base 16)		Dasan Electron Co., Ltd.
 				Shenzhen  Nanshan District  518000
 				CN
 
+F4-6F-ED   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+F46FED     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+94-B9-7E   (hex)		Espressif Inc.
+94B97E     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+D8-F3-BC   (hex)		Liteon Technology Corporation
+D8F3BC     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -133517,12 +133571,6 @@ C0B5CD     (base 16)		Huawei Device Co., Ltd.
 				Foshan  Guangdong  528311
 				CN
 
-84-EA-97   (hex)		Shenzhen iComm Semiconductor Co., Ltd.
-84EA97     (base 16)		Shenzhen iComm Semiconductor Co., Ltd.
-				Room 501A,Block B,Digital Building,Garden City,No.1079 Nanhai Road,Nanshan District
-				Shenzhen    518067
-				CN
-
 5C-3A-3D   (hex)		zte corporation
 5C3A3D     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -135614,11 +135662,41 @@ FC449F     (base 16)		zte corporation
 				Cupertino  CA  95014
 				US
 
+84-EA-97   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+84EA97     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 501A,Block B,Digital Building,Garden City,No.1079 Nanhai Road,Nanshan District
+				Shenzhen    518067
+				CN
+
+A4-7D-9F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+A47D9F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 504A,Block B,Digital Building,Gargen City,No.1079,Nanhai Road,Nanshan District,Shenzhen.
+				Shenzhen    518067
+				CN
+
 20-4E-F6   (hex)		AzureWave Technology Inc.
 204EF6     (base 16)		AzureWave Technology Inc.
 				8F., No. 94, Baozhong Rd.
 				New Taipei City  Taiwan  231
 				TW
+
+38-CA-73   (hex)		Shenzhen MiaoMing  Intelligent Technology Co.,Ltd
+38CA73     (base 16)		Shenzhen MiaoMing  Intelligent Technology Co.,Ltd
+				Chudong science and technology park, 111 shaxin road, tangxia town,
+				dongguan city  guangdong province  523710
+				CN
+
+6C-0D-C4   (hex)		Beijing Xiaomi Electronics Co., Ltd.
+6C0DC4     (base 16)		Beijing Xiaomi Electronics Co., Ltd.
+				Building C, QingHe ShunShiJiaYe Technology Park, #66 ZhuFang Rd, HaiDian District
+				Beijing  Beijing  10085
+				CN
+
+C4-40-F6   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+C440F6     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -168935,12 +169013,6 @@ A41162     (base 16)		Arlo Technology
 				Gwangmyeong  Gyeonggi  14322
 				KR
 
-98-C9-7C   (hex)		Shenzhen iComm Semiconductor CO,LTD
-98C97C     (base 16)		Shenzhen iComm Semiconductor CO,LTD
-				Room 504A,Block B,Digital Building,Garden City,No.1079 Nanhai Road,Nanshan District,Shenzhen
-				shenzhen  Guangdong  518067
-				CN
-
 DC-91-BF   (hex)		Amazon Technologies Inc.
 DC91BF     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102
@@ -169540,3 +169612,9 @@ C4DD57     (base 16)		Espressif Inc.
 				6 Telford Close
 				Aylesbury  Buckinghamshire  HP198DG
 				GB
+
+98-C9-7C   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+98C97C     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 504A,Block B,Digital Building,Garden City,No.1079 Nanhai Road,Nanshan District,Shenzhen
+				shenzhen  Guangdong  518067
+				CN
