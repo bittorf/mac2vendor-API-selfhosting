@@ -66344,12 +66344,6 @@ EC7949     (base 16)		FUJITSU LIMITED
 				Rosenheim  BY  83026
 				DE
 
-30-B2-16   (hex)		ABB Power Grids Germany AG – Grid Automation
-30B216     (base 16)		ABB Power Grids Germany AG – Grid Automation
-				Kallstadter Strasse 1
-				Mannheim    68309
-				DE
-
 D4-D2-D6   (hex)		FN-LINK TECHNOLOGY LIMITED
 D4D2D6     (base 16)		FN-LINK TECHNOLOGY LIMITED
 				A Building,HuiXin industial park,No 31, YongHe road, Fuyong town, Bao'an District
@@ -67798,6 +67792,18 @@ A0764E     (base 16)		Espressif Inc.
 				No.5 DongXin Road
 				Wuhan  Hubei  430074
 				CN
+
+FC-6D-D1   (hex)		APRESIA Systems, Ltd.
+FC6DD1     (base 16)		APRESIA Systems, Ltd.
+				Tsukuba Network Technical Center, Kidamari 3550
+				Tsuchiura-shi  Ibaraki-ken  300-0026
+				JP
+
+30-B2-16   (hex)		Hitachi ABB Power Grids – Grid Automation
+30B216     (base 16)		Hitachi ABB Power Grids – Grid Automation
+				Kallstadter Strasse 1
+				Mannheim    68309
+				DE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -164660,12 +164666,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				SEOCHO-KU   SEOUL  
 				KR
 
-00-90-D2   (hex)		ARTEL VIDEO SYSTEMS
-0090D2     (base 16)		ARTEL VIDEO SYSTEMS
-				237 CEDAR HILL ST.
-				MARLBORO  MA  01752
-				US
-
 00-01-FE   (hex)		DIGITAL EQUIPMENT CORPORATION
 0001FE     (base 16)		DIGITAL EQUIPMENT CORPORATION
 				301 ROCKRIMMON BLVD, SOUTH
@@ -169618,3 +169618,9 @@ C4DD57     (base 16)		Espressif Inc.
 				Room 504A,Block B,Digital Building,Garden City,No.1079 Nanhai Road,Nanshan District,Shenzhen
 				shenzhen  Guangdong  518067
 				CN
+
+00-90-D2   (hex)		Artel Video Systems
+0090D2     (base 16)		Artel Video Systems
+				5B Lyberty Way
+				Westford  MA  01886
+				US
