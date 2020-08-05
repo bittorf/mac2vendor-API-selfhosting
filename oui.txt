@@ -67805,6 +67805,12 @@ FC6DD1     (base 16)		APRESIA Systems, Ltd.
 				Mannheim    68309
 				DE
 
+CC-4F-5C   (hex)		IEEE Registration Authority
+CC4F5C     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -101852,18 +101858,6 @@ CCE0DA     (base 16)		Baidu Online Network Technology (Beijing) Co., Ltd
 				 Beijing    100085
 				CN
 
-B8-47-7A   (hex)		Dasan Electron Co., Ltd.
-B8477A     (base 16)		Dasan Electron Co., Ltd.
-				705 HaeAn-Ro #307, SangRok-Gu
-				Ansan  KyungKi  15588
-				KR
-
-14-1B-30   (hex)		Shenzhen Yipingfang Network Technology Co., Ltd.
-141B30     (base 16)		Shenzhen Yipingfang Network Technology Co., Ltd.
-				21 / F, Kangjia R & D building, No.28, Keji South 12th Road, Nanshan District, Shenzhen City, Guangdong Province, China
-				Shenzhen  Nanshan District  518000
-				CN
-
 F4-6F-ED   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 F46FED     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
@@ -101876,11 +101870,35 @@ F46FED     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Shanghai  Shanghai  201203
 				CN
 
+A8-30-1C   (hex)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+A8301C     (base 16)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+				No.218 Qianwangang Road
+				Qingdao  Shangdong  266510
+				CN
+
+7C-78-B2   (hex)		Wyze Labs Inc
+7C78B2     (base 16)		Wyze Labs Inc
+				4030 Lake Washington Boulevard NE
+				Kirkland  WA  98033
+				US
+
+14-1B-30   (hex)		Shenzhen Yipingfang Network Technology Co., Ltd.
+141B30     (base 16)		Shenzhen Yipingfang Network Technology Co., Ltd.
+				21 / F, Kangjia R & D building, No.28, Keji South 12th Road, Nanshan District, Shenzhen City, Guangdong Province, China
+				Shenzhen  Nanshan District  518000
+				CN
+
 D8-F3-BC   (hex)		Liteon Technology Corporation
 D8F3BC     (base 16)		Liteon Technology Corporation
 				4F, 90, Chien 1 Road
 				New Taipei City  Taiwan  23585
 				TW
+
+B8-47-7A   (hex)		Dasan Electron Co., Ltd.
+B8477A     (base 16)		Dasan Electron Co., Ltd.
+				705 HaeAn-Ro #307, SangRok-Gu
+				Ansan  KyungKi  15588
+				KR
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -169624,3 +169642,9 @@ C4DD57     (base 16)		Espressif Inc.
 				5B Lyberty Way
 				Westford  MA  01886
 				US
+
+EC-C3-02   (hex)		HUMAX Co., Ltd.
+ECC302     (base 16)		HUMAX Co., Ltd.
+				HUMAX Village, 216, Hwangsaeul-ro, Bu
+				Seongnam-si  Gyeonggi-do  463-875
+				KR
