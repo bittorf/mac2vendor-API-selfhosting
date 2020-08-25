@@ -34337,6 +34337,12 @@ E884A5     (base 16)		Intel Corporate
 				Dongguan  Guangdong  523808
 				CN
 
+58-95-D8   (hex)		IEEE Registration Authority
+5895D8     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -54575,12 +54581,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				Seoul    140-847
 				KR
 
-00-1B-2E   (hex)		Sinkyo Electron Inc
-001B2E     (base 16)		Sinkyo Electron Inc
-				3-3-21 asahigaoka
-				hino-city  Tokyo  191-0065
-				JP
-
 00-1B-5F   (hex)		Alien Technology
 001B5F     (base 16)		Alien Technology
 				18220 Butterfield Blvd.
@@ -68050,6 +68050,30 @@ B098BC     (base 16)		Huawei Device Co., Ltd.
 				Varshavskoe shosse, 35, Bld. 1
 				Moscow    117105
 				RU
+
+D8-10-CB   (hex)		Andrea Informatique
+D810CB     (base 16)		Andrea Informatique
+				30 Rue Jules Guesde
+				Paris    75014
+				FR
+
+FC-19-28   (hex)		Actions Microelectronics Co., Ltd
+FC1928     (base 16)		Actions Microelectronics Co., Ltd
+				201, No 9 Building, Software Park,Kejizhonger Rd.,
+				Shenzhen  Gangdong  518057
+				CN
+
+00-1B-2E   (hex)		Sinkyo Electron Inc
+001B2E     (base 16)		Sinkyo Electron Inc
+				1-22-19 Daimachi
+				Hachioji-city   Tokyo  193-0931
+				JP
+
+D0-59-19   (hex)		zte corporation
+D05919     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -102272,10 +102296,16 @@ F44FD3     (base 16)		shenzhen hemuwei technology co.,ltd
 				Dongguan  Guangdong  523808
 				CN
 
-C8-B6-D3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-C8B6D3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+40-14-AD   (hex)		Huawei Device Co., Ltd.
+4014AD     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+A8-74-84   (hex)		zte corporation
+A87484     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
 				CN
 
 E0-4B-A6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -102284,10 +102314,10 @@ E04BA6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-40-14-AD   (hex)		Huawei Device Co., Ltd.
-4014AD     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
+C8-B6-D3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+C8B6D3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 FC-8D-3D   (hex)		Leapfive Tech. Ltd.
@@ -136256,6 +136286,24 @@ D021AC     (base 16)		Yo Labs LLC
 				Palo Alto  CA  94304
 				US
 
+34-2B-70   (hex)		Arris
+342B70     (base 16)		Arris
+				2500 Walsh Ave.
+				Santa Clara  CA  95014
+				US
+
+1C-90-BE   (hex)		Ericsson AB
+1C90BE     (base 16)		Ericsson AB
+				Torshamnsgatan 36
+				Stockholm    SE-164 80
+				SE
+
+C0-94-AD   (hex)		zte corporation
+C094AD     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -157511,12 +157559,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				Mountain View  CA  94043
 				US
 
-00-1A-65   (hex)		Seluxit
-001A65     (base 16)		Seluxit
-				Nyhavnsgade 9, 2.sal
-				Aalborg  Nord Jylland  9000
-				DK
-
 00-1A-54   (hex)		Hip Shing Electronics Ltd.
 001A54     (base 16)		Hip Shing Electronics Ltd.
 				Unit 1/2/3, 20/F, New Treasure Center
@@ -170326,3 +170368,9 @@ F06426     (base 16)		Extreme Networks, Inc.
 				Outside No.6 community, Zhongkai high tech Zone, Huizhou
 				Huizhou    516000
 				CN
+
+00-1A-65   (hex)		Seluxit
+001A65     (base 16)		Seluxit
+				Sofiendalsvej 74
+				Aalborg  SV  9200
+				DK
