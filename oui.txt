@@ -18884,12 +18884,6 @@ D4C766     (base 16)		Acentic GmbH
 				Seocho-gu,  Seoul  137-130
 				KR
 
-00-26-4E   (hex)		Rail & Road Protec GmbH
-00264E     (base 16)		Rail & Road Protec GmbH
-				Norderhofenden 12-13
-				Flensburg    24937
-				DE
-
 00-26-4F   (hex)		Krüger &Gothe GmbH
 00264F     (base 16)		Krüger &Gothe GmbH
 				Atzendorfer Straße 19
@@ -34396,6 +34390,12 @@ B4FF98     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				400 West Cesar Chavez Street
 				Austin  TX  78701
 				US
+
+00-26-4E   (hex)		r2p GmbH
+00264E     (base 16)		r2p GmbH
+				Norderhofenden 12-13
+				Flensburg    24937
+				DE
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -68141,30 +68141,6 @@ E0913C     (base 16)		Kyeungin CNS Co., Ltd.
 				Moscow    117105
 				RU
 
-C4-37-72   (hex)		Virtuozzo International GmbH
-C43772     (base 16)		Virtuozzo International GmbH
-				Vordergasse 59
-				Schaffhausen    8200
-				CH
-
-CC-3B-27   (hex)		TECNO MOBILE LIMITED
-CC3B27     (base 16)		TECNO MOBILE LIMITED
-				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
-				Hong Kong  Hong Kong  999077
-				HK
-
-58-24-29   (hex)		Google, Inc.
-582429     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
-
-08-58-A5   (hex)		Beijing Vrv Software Corpoaration Limited.
-0858A5     (base 16)		Beijing Vrv Software Corpoaration Limited.
-				Room 1602, block C, Zhongguancun Science and technology development building, 34 Zhongguancun South Street
-				Beijing  Beijing  100000
-				CN
-
 9C-73-70   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 9C7370     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -68183,11 +68159,41 @@ C03FDD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+08-58-A5   (hex)		Beijing Vrv Software Corpoaration Limited.
+0858A5     (base 16)		Beijing Vrv Software Corpoaration Limited.
+				Room 1602, block C, Zhongguancun Science and technology development building, 34 Zhongguancun South Street
+				Beijing  Beijing  100000
+				CN
+
+CC-3B-27   (hex)		TECNO MOBILE LIMITED
+CC3B27     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
+
 30-32-35   (hex)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
 303235     (base 16)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
 				No.218 Qianwangang Road
 				Qingdao  Shangdong  266510
 				CN
+
+E0-E2-E6   (hex)		Espressif Inc.
+E0E2E6     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+58-24-29   (hex)		Google, Inc.
+582429     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
+C4-37-72   (hex)		Virtuozzo International GmbH
+C43772     (base 16)		Virtuozzo International GmbH
+				Vordergasse 59
+				Schaffhausen    8200
+				CH
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -94031,12 +94037,6 @@ D8D67E     (base 16)		GSK CNC EQUIPMENT CO.,LTD
 				    
 				JP
 
-00-07-89   (hex)		Allradio Co., Ltd
-000789     (base 16)		Allradio Co., Ltd
-				861-5, Gwanyang-Dong, Dongan-Gu,
-				Anyang-si, Gyeonggi-do,    430-803
-				KR
-
 00-07-B9   (hex)		Ginganet Corporation
 0007B9     (base 16)		Ginganet Corporation
 				Kintetsu Shin Namba Building
@@ -102505,6 +102505,12 @@ DC4A9E     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+00-07-89   (hex)		Allradio Co., Ltd
+000789     (base 16)		Allradio Co., Ltd
+				76, Deokcheon-ro 34beon-gil, Manan-gu
+				Anyang-si,Gyeonggi-do  Republic of Korea  430-803
+				KR
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -136501,6 +136507,24 @@ D021AC     (base 16)		Yo Labs LLC
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+5C-61-99   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+5C6199     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+E8-DB-84   (hex)		Espressif Inc.
+E8DB84     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+D0-55-09   (hex)		Nintendo Co.,Ltd
+D05509     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -170619,4 +170643,16 @@ B0ECDD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 6C1414     (base 16)		BUJEON ELECTRONICS Co,.Ltd
 				59, Seonjinan-gil, Sangnok-gu
 				Ansan-si  Gyeonggi-do  15633
+				KR
+
+28-0F-C5   (hex)		Beijing Leadsec Technology Co., Ltd.
+280FC5     (base 16)		Beijing Leadsec Technology Co., Ltd.
+				Venus Plaza No.21Zhongguancun Software Park,No.8 Dongbeiwang Xilu, Haidian District
+				Beijing  Beijing  100193
+				CN
+
+1C-EC-72   (hex)		Allradio Co., Ltd
+1CEC72     (base 16)		Allradio Co., Ltd
+				76, Deokcheon-ro 34beon-gil, Manan-gu
+				Anyang-si,Gyeonggi-do  Republic of Korea  430-803
 				KR
