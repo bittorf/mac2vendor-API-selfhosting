@@ -34421,6 +34421,12 @@ F8B95A     (base 16)		LG Innotek
 				Dongguan  Guangdong  523808
 				CN
 
+8C-FD-DE   (hex)		Sagemcom Broadband SAS
+8CFDDE     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -68219,17 +68225,11 @@ C43772     (base 16)		Virtuozzo International GmbH
 				Schaffhausen    8200
 				CH
 
-68-D4-8B   (hex)		Hailo Technologies Ltd.
-68D48B     (base 16)		Hailo Technologies Ltd.
-				94 Yigal Alon
-				Tel Aviv    6789139
-				IL
-
-40-D4-BD   (hex)		SK Networks Service CO., LTD.
-40D4BD     (base 16)		SK Networks Service CO., LTD.
-				120, Jangan-ro, Jangan-gu
-				Suwon-si  Gyeonggi-do  16312
-				KR
+E8-0A-EC   (hex)		Jiangsu Hengtong Optic-Electric Co., LTD
+E80AEC     (base 16)		Jiangsu Hengtong Optic-Electric Co., LTD
+				88 Hengtong Dadao, Qidu Town, Wujiang District
+				Suzhou  Jiangsu Province  215200
+				CN
 
 84-1B-77   (hex)		Intel Corporate
 841B77     (base 16)		Intel Corporate
@@ -68243,11 +68243,23 @@ C43772     (base 16)		Virtuozzo International GmbH
 				Beijing  Beijing  100085
 				CN
 
-E8-0A-EC   (hex)		Jiangsu Hengtong Optic-Electric Co., LTD
-E80AEC     (base 16)		Jiangsu Hengtong Optic-Electric Co., LTD
-				88 Hengtong Dadao, Qidu Town, Wujiang District
-				Suzhou  Jiangsu Province  215200
-				CN
+40-D4-BD   (hex)		SK Networks Service CO., LTD.
+40D4BD     (base 16)		SK Networks Service CO., LTD.
+				120, Jangan-ro, Jangan-gu
+				Suwon-si  Gyeonggi-do  16312
+				KR
+
+68-D4-8B   (hex)		Hailo Technologies Ltd.
+68D48B     (base 16)		Hailo Technologies Ltd.
+				94 Yigal Alon
+				Tel Aviv    6789139
+				IL
+
+18-EE-86   (hex)		Novatel Wireless Solutions, Inc.
+18EE86     (base 16)		Novatel Wireless Solutions, Inc.
+				9710 Scranton Rd., Suite 200
+				San Diego  CA  92121
+				US
 
 C4-DE-7B   (hex)		Huawei Device Co., Ltd.
 C4DE7B     (base 16)		Huawei Device Co., Ltd.
@@ -102608,6 +102620,9 @@ D8CC98     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+84-60-82   (hex)		Private
+846082     (base 16)		Private
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -136645,6 +136660,12 @@ D05509     (base 16)		Nintendo Co.,Ltd
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+38-FC-98   (hex)		Intel Corporate
+38FC98     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -170793,4 +170814,22 @@ E4DC43     (base 16)		Huawei Device Co., Ltd.
 2430F8     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+94-F2-BB   (hex)		Valeo Vision Systems
+94F2BB     (base 16)		Valeo Vision Systems
+				Dunmore Road
+				Tuam  Co. Galway  H54 Y276
+				IE
+
+FC-B6-9D   (hex)		Zhejiang Dahua Technology Co., Ltd.
+FCB69D     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				No.1199,Waterfront Road 
+				Hangzhou  Zhejiang  310053
+				CN
+
+90-DE-80   (hex)		Shenzhen Century Xinyang Technology Co., Ltd
+90DE80     (base 16)		Shenzhen Century Xinyang Technology Co., Ltd
+				3F, North Building, Bantian High-tech industrial Zone, No. 2 of Bell Road
+				Shenzhen  Guangdong  518129
 				CN
