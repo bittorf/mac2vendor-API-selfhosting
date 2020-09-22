@@ -34493,22 +34493,16 @@ A468BC     (base 16)		Oakley Inc.
 				Foothill Ranch  CA  92610
 				US
 
-60-7E-A4   (hex)		Shanghai Imilab Technology Co.Ltd
-607EA4     (base 16)		Shanghai Imilab Technology Co.Ltd
-				29F, A Tower, New Caohejing International Business Center, Guiping Road, Xuhui District
-				Shanghai  Shanghai  200000
-				CN
-
-14-AB-02   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-14AB02     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 3C-61-05   (hex)		Espressif Inc.
 3C6105     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
+				CN
+
+60-7E-A4   (hex)		Shanghai Imilab Technology Co.Ltd
+607EA4     (base 16)		Shanghai Imilab Technology Co.Ltd
+				29F, A Tower, New Caohejing International Business Center, Guiping Road, Xuhui District
+				Shanghai  Shanghai  200000
 				CN
 
 24-06-AA   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -34521,6 +34515,12 @@ A468BC     (base 16)		Oakley Inc.
 0865F0     (base 16)		JM Zengge Co., Ltd
 				5/F Torch building, Jinou Road#288, Jianghai District
 				Jiangmen  Guangdong  529080
+				CN
+
+14-AB-02   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+14AB02     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -68463,6 +68463,12 @@ DC-8C-1B   (hex)		vivo Mobile Communication Co., Ltd.
 DC8C1B     (base 16)		vivo Mobile Communication Co., Ltd.
 				#283,BBK Road
 				Wusha,Chang'An  DongGuan City,Guangdong,  523860
+				CN
+
+DC-9B-D6   (hex)		TCT mobile ltd
+DC9BD6     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -102916,6 +102922,12 @@ E868E7     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
+
+78-CB-2C   (hex)		Join Digital, Inc.
+78CB2C     (base 16)		Join Digital, Inc.
+				75 E Santa Clara St., 6th Floor
+				San Jose  CA  95113
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -171254,12 +171266,6 @@ FCB69D     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 				San Jose  CA  94568
 				US
 
-84-11-C2   (hex)		IEEE Registration Authority
-8411C2     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 8C-7A-15   (hex)		Ruckus Wireless
 8C7A15     (base 16)		Ruckus Wireless
 				350 West Java Drive
@@ -171271,6 +171277,12 @@ FCB69D     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 				No.65/113, Chamnan Phenjati, 12A Floor, Rama9 road
 				Bangkok  Bangkok  10310
 				TH
+
+10-96-93   (hex)		Amazon Technologies Inc.
+109693     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
 
 5C-C0-A0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 5CC0A0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -171290,14 +171302,20 @@ ECA1D1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+E4-F1-D4   (hex)		vivo Mobile Communication Co., Ltd.
+E4F1D4     (base 16)		vivo Mobile Communication Co., Ltd.
+				#283,BBK Road
+				Wusha,Chang'An  DongGuan City,Guangdong,  523860
+				CN
+
 A4-6D-A4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 A46DA4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
 
-E4-F1-D4   (hex)		vivo Mobile Communication Co., Ltd.
-E4F1D4     (base 16)		vivo Mobile Communication Co., Ltd.
-				#283,BBK Road
-				Wusha,Chang'An  DongGuan City,Guangdong,  523860
-				CN
+84-11-C2   (hex)		IEEE Registration Authority
+8411C2     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
