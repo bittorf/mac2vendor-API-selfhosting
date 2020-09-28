@@ -68555,11 +68555,17 @@ F85329     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-A4-AA-FE   (hex)		Huawei Device Co., Ltd.
-A4AAFE     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+04-E7-7E   (hex)		We Corporation Inc.
+04E77E     (base 16)		We Corporation Inc.
+				201, 33, Deokcheon-ro, Manan-gu
+				Anyang-si  Gyeonggi-do  14088
+				KR
+
+74-EC-B2   (hex)		Amazon Technologies Inc.
+74ECB2     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
 
 F8-3B-7E   (hex)		Huawei Device Co., Ltd.
 F83B7E     (base 16)		Huawei Device Co., Ltd.
@@ -68572,12 +68578,6 @@ F83B7E     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
-
-9C-28-B3   (hex)		Apple, Inc.
-9C28B3     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
 
 A0-78-17   (hex)		Apple, Inc.
 A07817     (base 16)		Apple, Inc.
@@ -68603,6 +68603,12 @@ B41BB0     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+A4-AA-FE   (hex)		Huawei Device Co., Ltd.
+A4AAFE     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 F4-34-F0   (hex)		Apple, Inc.
 F434F0     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -68620,6 +68626,12 @@ B08C75     (base 16)		Apple, Inc.
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
+
+9C-28-B3   (hex)		Apple, Inc.
+9C28B3     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 4C-52-EC   (hex)		SOLARWATT GmbH
 4C52EC     (base 16)		SOLARWATT GmbH
@@ -171664,3 +171676,9 @@ BC62CE     (base 16)		SHENZHEN NETIS TECHNOLOGY CO.,LTD
 				10300 Energy Dr
 				Spring  TX  77389
 				US
+
+78-2E-56   (hex)		China Mobile Group Device Co.,Ltd.
+782E56     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
