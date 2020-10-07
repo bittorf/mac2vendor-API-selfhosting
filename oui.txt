@@ -68699,6 +68699,12 @@ E01FED     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				Dresden    01109
 				DE
 
+30-D9-41   (hex)		Raydium Semiconductor Corp.
+30D941     (base 16)		Raydium Semiconductor Corp.
+				2F, No. 23, LiHsin Rd., Hsinchu Science Park
+				Hsinchu, Taiwan, R.O.C.    TW 300
+				TW
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -137546,6 +137552,18 @@ A89AD7     (base 16)		Nokia
 				San Jose  CA  95002
 				US
 
+F8-7A-41   (hex)		Cisco Systems, Inc
+F87A41     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+84-F1-47   (hex)		Cisco Systems, Inc
+84F147     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -150866,12 +150884,6 @@ CCA0E5     (base 16)		DZG Metering GmbH
 				Oranienburg  Brandenburg  16515
 				DE
 
-60-81-2B   (hex)		Custom Control Concepts
-60812B     (base 16)		Custom Control Concepts
-				6020 S 190th ST
-				Kent  Washington  98032
-				US
-
 1C-1C-FD   (hex)		Dalian Hi-Think Computer Technology, Corp
 1C1CFD     (base 16)		Dalian Hi-Think Computer Technology, Corp
 				Hi-Think Software Building,No.6 Hi-Tech Street, Qixianling Industrial Base, Hi-Tech Zone, Dalian, China
@@ -160291,12 +160303,6 @@ EC6C9F     (base 16)		Chengdu Volans Technology CO.,LTD
 				Koolhovenstraat 1E
 				Barneveld  Gelderland  3772 MT
 				NL
-
-00-14-5A   (hex)		Neratec Solutions AG
-00145A     (base 16)		Neratec Solutions AG
-				Rosswiesstrasse 29
-				CH-8608  Bubikon  ZH
-				CH
 
 00-14-5B   (hex)		SeekerNet Inc.
 00145B     (base 16)		SeekerNet Inc.
@@ -171916,3 +171922,27 @@ C4CB54     (base 16)		Fibocom Auto Inc.
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+00-14-5A   (hex)		Westermo Neratec AG
+00145A     (base 16)		Westermo Neratec AG
+				Rosswiesstrasse 29
+				CH-8608  Bubikon  ZH
+				CH
+
+60-81-2B   (hex)		Astronics Custom Control Concepts
+60812B     (base 16)		Astronics Custom Control Concepts
+				6020 S 190th ST
+				Kent  Washington  98032
+				US
+
+F8-A7-3A   (hex)		Cisco Systems, Inc
+F8A73A     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+B8-11-4B   (hex)		Cisco Systems, Inc
+B8114B     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
