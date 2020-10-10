@@ -1583,12 +1583,6 @@ E09F2A     (base 16)		Iton Technology Corp.
 				Hong Kong  Hong Kong  999077
 				HK
 
-74-95-EC   (hex)		ALPS ELECTRIC CO., LTD.
-7495EC     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
-
 AC-5A-EE   (hex)		China Mobile Group Device Co.,Ltd.
 AC5AEE     (base 16)		China Mobile Group Device Co.,Ltd.
 				32 Xuanwumen West Street,Xicheng District
@@ -1607,30 +1601,6 @@ AC5AEE     (base 16)		China Mobile Group Device Co.,Ltd.
 				Shanghai    200040
 				CN
 
-00-06-F7   (hex)		ALPS ELECTRIC CO., LTD.
-0006F7     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
-
-00-07-04   (hex)		ALPS ELECTRIC CO., LTD.
-000704     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
-
-00-06-F5   (hex)		ALPS ELECTRIC CO., LTD.
-0006F5     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
-
-34-C7-31   (hex)		ALPS ELECTRIC CO., LTD.
-34C731     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
-
 9C-69-B4   (hex)		IEEE Registration Authority
 9C69B4     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -1642,24 +1612,6 @@ AC5AEE     (base 16)		China Mobile Group Device Co.,Ltd.
 				300 Applewood Crescent
 				Concord  Ontario  L4K 5C7
 				CA
-
-64-D4-BD   (hex)		ALPS ELECTRIC CO., LTD.
-64D4BD     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				KAKUDA-CITY  MIYAGI-PREF  981-1595
-				JP
-
-04-98-F3   (hex)		ALPS ELECTRIC CO., LTD.
-0498F3     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1 NISHIDA
-				KAKUDA  MIYAGI PREF  9876-8501
-				JP
-
-00-21-4F   (hex)		ALPS ELECTRIC CO., LTD.
-00214F     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
 
 44-B4-33   (hex)		tide.co.,ltd
 44B433     (base 16)		tide.co.,ltd
@@ -32792,12 +32744,6 @@ B440A4     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-BC-42-8C   (hex)		ALPS ELECTRIC CO., LTD.
-BC428C     (base 16)		ALPS ELECTRIC CO., LTD.
-				nishida  6-1 
-				Kakuda-City  Miyagi-Pref  981-1595
-				JP
-
 F0-7C-C7   (hex)		Juniper Networks
 F07CC7     (base 16)		Juniper Networks
 				1133 Innovation Way
@@ -34649,6 +34595,60 @@ E81E92     (base 16)		Huawei Device Co., Ltd.
 				Piscataway  NJ  08554
 				US
 
+74-95-EC   (hex)		ALPSALPINE CO,.LTD
+7495EC     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
+00-21-4F   (hex)		ALPSALPINE CO,.LTD
+00214F     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+04-98-F3   (hex)		ALPSALPINE CO,.LTD
+0498F3     (base 16)		ALPSALPINE CO,.LTD
+				6-1 NISHIDA
+				KAKUDA  MIYAGI PREF  9876-8501
+				JP
+
+64-D4-BD   (hex)		ALPSALPINE CO,.LTD
+64D4BD     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				KAKUDA-CITY  MIYAGI-PREF  981-1595
+				JP
+
+34-C7-31   (hex)		ALPSALPINE CO,.LTD
+34C731     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
+00-06-F5   (hex)		ALPSALPINE CO,.LTD
+0006F5     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
+00-07-04   (hex)		ALPSALPINE CO,.LTD
+000704     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
+00-06-F7   (hex)		ALPSALPINE CO,.LTD
+0006F7     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
+BC-42-8C   (hex)		ALPSALPINE CO,.LTD
+BC428C     (base 16)		ALPSALPINE CO,.LTD
+				nishida  6-1 
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -36074,35 +36074,11 @@ C80873     (base 16)		Ruckus Wireless
 				Bayan Lepas  Penang  11900
 				MY
 
-04-76-6E   (hex)		ALPS ELECTRIC CO., LTD.
-04766E     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
-
-AC-7A-4D   (hex)		ALPS ELECTRIC CO., LTD.
-AC7A4D     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				KAKUDA-CITY  MIYAGI-PREF  981-1595
-				JP
-
 00-1B-B5   (hex)		Cherry GmbH
 001BB5     (base 16)		Cherry GmbH
 				Cherrystraße 1
 				Auerbach i. d. Opf.  Bayern  D-91275
 				DE
-
-00-26-43   (hex)		ALPS ELECTRIC CO., LTD.
-002643     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-38-C0-96   (hex)		ALPS ELECTRIC CO., LTD.
-38C096     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				KAKUDA-CITY  MIYAGI-PREF  981-1595
-				JP
 
 D0-51-57   (hex)		LEAX Arkivator Telecom
 D05157     (base 16)		LEAX Arkivator Telecom
@@ -68711,6 +68687,30 @@ E01FED     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				Hsinchu, Taiwan, R.O.C.    TW 300
 				TW
 
+00-26-43   (hex)		ALPSALPINE CO,.LTD
+002643     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+38-C0-96   (hex)		ALPSALPINE CO,.LTD
+38C096     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				KAKUDA-CITY  MIYAGI-PREF  981-1595
+				JP
+
+AC-7A-4D   (hex)		ALPSALPINE CO,.LTD
+AC7A4D     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				KAKUDA-CITY  MIYAGI-PREF  981-1595
+				JP
+
+04-76-6E   (hex)		ALPSALPINE CO,.LTD
+04766E     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -69078,12 +69078,6 @@ C4-AC-59   (hex)		Murata Manufacturing Co., Ltd.
 C4AC59     (base 16)		Murata Manufacturing Co., Ltd.
 				1-10-1, Higashikotari
 				Nagaokakyo-shi  Kyoto  617-8555
-				JP
-
-58-16-D7   (hex)		ALPS ELECTRIC CO., LTD.
-5816D7     (base 16)		ALPS ELECTRIC CO., LTD.
-				nishida  6-1 
-				Kakuda-City  Miyagi-Pref  981-1595
 				JP
 
 FC-A4-7A   (hex)		IEEE Registration Authority
@@ -70199,24 +70193,6 @@ D4C93C     (base 16)		Cisco Systems, Inc
 				Hangzhou  Zhejiang  310053
 				CN
 
-00-24-33   (hex)		ALPS ELECTRIC CO., LTD.
-002433     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-00-23-06   (hex)		ALPS ELECTRIC CO., LTD.
-002306     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-B4-EC-02   (hex)		ALPS ELECTRIC CO., LTD.
-B4EC02     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
-
 64-60-38   (hex)		Hirschmann Automation and Control GmbH
 646038     (base 16)		Hirschmann Automation and Control GmbH
 				Stuttgarter Straße 45-51
@@ -70235,30 +70211,6 @@ CCD39D     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-E0-75-0A   (hex)		ALPS ELECTRIC CO., LTD.
-E0750A     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				kakuda-City    981-1595
-				US
-
-00-19-C1   (hex)		ALPS ELECTRIC CO., LTD.
-0019C1     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-00-16-FE   (hex)		ALPS ELECTRIC CO., LTD.
-0016FE     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-9C-8D-7C   (hex)		ALPS ELECTRIC CO., LTD.
-9C8D7C     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
-
 D4-25-CC   (hex)		IEEE Registration Authority
 D425CC     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -70270,18 +70222,6 @@ D425CC     (base 16)		IEEE Registration Authority
 				340 S. Lemon Ave
 				Walnut  CA  91789
 				US
-
-BC-75-36   (hex)		ALPS ELECTRIC CO., LTD.
-BC7536     (base 16)		ALPS ELECTRIC CO., LTD.
-				nishida  6-1 
-				Kakuda-City  Miyagi-Pref  981-1595
-				JP
-
-E0-AE-5E   (hex)		ALPS ELECTRIC CO., LTD.
-E0AE5E     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-3-36 Furukawanakazato,
-				Osaki  Miyagi-pref  989-6181
-				JP
 
 D4-B7-61   (hex)		Sichuan AI-Link Technology Co., Ltd.
 D4B761     (base 16)		Sichuan AI-Link Technology Co., Ltd.
@@ -103259,17 +103199,83 @@ E8C320     (base 16)		Austco Marketing & Service (USA) ltd.
 				Piscataway  NJ  08554
 				US
 
+D4-76-A0   (hex)		Fortinet, Inc.
+D476A0     (base 16)		Fortinet, Inc.
+				899 Kifer Road
+				Sunnyvale    94086
+				US
+
 AC-33-28   (hex)		Huawei Device Co., Ltd.
 AC3328     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
 
+B4-EC-02   (hex)		ALPSALPINE CO,.LTD
+B4EC02     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
 48-70-1E   (hex)		Texas Instruments
 48701E     (base 16)		Texas Instruments
 				12500 TI Blvd
 				Dallas  TX  75243
 				US
+
+00-23-06   (hex)		ALPSALPINE CO,.LTD
+002306     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+00-24-33   (hex)		ALPSALPINE CO,.LTD
+002433     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+9C-8D-7C   (hex)		ALPSALPINE CO,.LTD
+9C8D7C     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
+00-16-FE   (hex)		ALPSALPINE CO,.LTD
+0016FE     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+00-19-C1   (hex)		ALPSALPINE CO,.LTD
+0019C1     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+E0-75-0A   (hex)		ALPSALPINE CO,.LTD
+E0750A     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				kakuda-City    981-1595
+				US
+
+E0-AE-5E   (hex)		ALPSALPINE CO,.LTD
+E0AE5E     (base 16)		ALPSALPINE CO,.LTD
+				6-3-36 Furukawanakazato,
+				Osaki  Miyagi-pref  989-6181
+				JP
+
+BC-75-36   (hex)		ALPSALPINE CO,.LTD
+BC7536     (base 16)		ALPSALPINE CO,.LTD
+				nishida  6-1 
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
+
+58-16-D7   (hex)		ALPSALPINE CO,.LTD
+5816D7     (base 16)		ALPSALPINE CO,.LTD
+				nishida  6-1 
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -104684,23 +104690,11 @@ D43A2E     (base 16)		SHENZHEN MTC CO LTD
 				Ulsan    44922
 				KR
 
-30-C3-D9   (hex)		ALPS ELECTRIC CO., LTD.
-30C3D9     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
-
 00-32-17   (hex)		Cisco Systems, Inc
 003217     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
-
-00-1B-FB   (hex)		ALPS ELECTRIC CO., LTD.
-001BFB     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
 
 94-E0-D6   (hex)		China Dragon Technology Limited
 94E0D6     (base 16)		China Dragon Technology Limited
@@ -137588,6 +137582,18 @@ F87A41     (base 16)		Cisco Systems, Inc
 				Dallas  TX  75243
 				US
 
+30-C3-D9   (hex)		ALPSALPINE CO,.LTD
+30C3D9     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
+00-1B-FB   (hex)		ALPSALPINE CO,.LTD
+001BFB     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -138995,47 +139001,11 @@ F085C1     (base 16)		SHENZHEN RF-LINK TECHNOLOGY CO.,LTD.
 				Shenzhen  Guangdong  518000
 				CN
 
-60-38-0E   (hex)		ALPS ELECTRIC CO., LTD.
-60380E     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi
-				Soma-city  Fukushima  976-8501
-				JP
-
-FC-62-B9   (hex)		ALPS ELECTRIC CO., LTD.
-FC62B9     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				kakuda-city  Miyagi-Pref  981-1595
-				JP
-
-00-02-C7   (hex)		ALPS ELECTRIC CO., LTD.
-0002C7     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi, Sama-City,
-				Sama    00000
-				JP
-
-00-1E-3D   (hex)		ALPS ELECTRIC CO., LTD.
-001E3D     (base 16)		ALPS ELECTRIC CO., LTD.
-				1-2-1, Okinouchi,
-				Soma-city,  Fukushima-pref.,  976-8501
-				JP
-
-28-A1-83   (hex)		ALPS ELECTRIC CO., LTD.
-28A183     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
-
 4C-DD-7D   (hex)		LHP Telematics LLC
 4CDD7D     (base 16)		LHP Telematics LLC
 				17406 Tiller Ct. STE 100
 				westfield  IN  46074
 				US
-
-48-F0-7B   (hex)		ALPS ELECTRIC CO., LTD.
-48F07B     (base 16)		ALPS ELECTRIC CO., LTD.
-				6-1
-				Kakuda  Miyagi-Pref  981-1595
-				JP
 
 B8-BC-5B   (hex)		Samsung Electronics Co.,Ltd
 B8BC5B     (base 16)		Samsung Electronics Co.,Ltd
@@ -171976,3 +171946,39 @@ A86E4E     (base 16)		Huawei Device Co., Ltd.
 				12500 TI Blvd
 				Dallas  TX  75243
 				US
+
+48-F0-7B   (hex)		ALPSALPINE CO,.LTD
+48F07B     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
+28-A1-83   (hex)		ALPSALPINE CO,.LTD
+28A183     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				Kakuda  Miyagi-Pref  981-1595
+				JP
+
+00-1E-3D   (hex)		ALPSALPINE CO,.LTD
+001E3D     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi,
+				Soma-city,  Fukushima-pref.,  976-8501
+				JP
+
+00-02-C7   (hex)		ALPSALPINE CO,.LTD
+0002C7     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi, Sama-City,
+				Sama    00000
+				JP
+
+FC-62-B9   (hex)		ALPSALPINE CO,.LTD
+FC62B9     (base 16)		ALPSALPINE CO,.LTD
+				6-1
+				kakuda-city  Miyagi-Pref  981-1595
+				JP
+
+60-38-0E   (hex)		ALPSALPINE CO,.LTD
+60380E     (base 16)		ALPSALPINE CO,.LTD
+				1-2-1, Okinouchi
+				Soma-city  Fukushima  976-8501
+				JP
