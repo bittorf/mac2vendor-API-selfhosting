@@ -34703,6 +34703,12 @@ D012CB     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 				Berlin  Berlin  10559
 				DE
 
+58-B0-FE   (hex)		Team EPS GmbH
+58B0FE     (base 16)		Team EPS GmbH
+				Am Herdicksbach 2 - Halle 9
+				Waltrop    45731
+				DE
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -56405,12 +56411,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				SE-331 02  Värnamo    SE-331 02
 				SE
 
-00-15-E7   (hex)		Quantec Tontechnik
-0015E7     (base 16)		Quantec Tontechnik
-				Mittenwalderstr.63
-				München    D-81377
-				DE
-
 00-15-D3   (hex)		Pantech&Curitel Communications, Inc.
 0015D3     (base 16)		Pantech&Curitel Communications, Inc.
 				1451-34, Seocho-dong, Seocho-Gu
@@ -68789,24 +68789,6 @@ AC7A4D     (base 16)		ALPSALPINE CO,.LTD
 				Soma-city,  Fukushima-pref.,  976-8501
 				JP
 
-40-8F-9D   (hex)		Juniper Networks
-408F9D     (base 16)		Juniper Networks
-				1133 Innovation Way
-				Sunnyvale  CA  94089
-				US
-
-D8-00-93   (hex)		Aurender Inc.
-D80093     (base 16)		Aurender Inc.
-				 #1612, OBIZTOWER, 126, Beolmal-ro, Dongan-gu
-				Anyang-si  Gyeonggi-do  14057
-				KR
-
-38-90-52   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-389052     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 C0-F6-EC   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 C0F6EC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -68824,6 +68806,30 @@ CC208C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.20,Park Avenue II,Hsinchu Science Park
 				Hsin-Chu  R.O.C.  308
 				TW
+
+D8-00-93   (hex)		Aurender Inc.
+D80093     (base 16)		Aurender Inc.
+				 #1612, OBIZTOWER, 126, Beolmal-ro, Dongan-gu
+				Anyang-si  Gyeonggi-do  14057
+				KR
+
+38-90-52   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+389052     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+40-8F-9D   (hex)		Juniper Networks
+408F9D     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+00-15-E7   (hex)		Quantec Tontechnik
+0015E7     (base 16)		Quantec Tontechnik
+				Maenherstr. 35
+				München    D-81375
+				DE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -103385,24 +103391,6 @@ B4EC02     (base 16)		ALPSALPINE CO,.LTD
 				Kakuda  Miyagi-Pref  981-1595
 				JP
 
-1C-39-29   (hex)		OHSUNG
-1C3929     (base 16)		OHSUNG
-				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
-				GUMI  GYEONG BUK  730-030
-				KR
-
-C8-3A-6B   (hex)		Roku, Inc
-C83A6B     (base 16)		Roku, Inc
-				1155 Coleman Ave
-				San Jose  CA  95110
-				US
-
-8C-49-62   (hex)		Roku, Inc
-8C4962     (base 16)		Roku, Inc
-				1155 Coleman Ave
-				San Jose  CA  95110
-				US
-
 E4-27-61   (hex)		Honor Device Co., Ltd.
 E42761     (base 16)		Honor Device Co., Ltd.
 				A1701, Block AB, Building 1, Tianan Yungu Phase I, Gangtou Community, Bantian Street
@@ -103414,6 +103402,18 @@ E42761     (base 16)		Honor Device Co., Ltd.
 				Tianyuan Road No.99, High Tech Zone West
 				Chengdu  Sichuan Province  611731 
 				CN
+
+1C-39-29   (hex)		OHSUNG
+1C3929     (base 16)		OHSUNG
+				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
+				GUMI  GYEONG BUK  730-030
+				KR
+
+E4-D3-AA   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+E4D3AA     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
 
 C8-A4-0D   (hex)		Cooler Master Technology Inc
 C8A40D     (base 16)		Cooler Master Technology Inc
@@ -103427,11 +103427,23 @@ C8A40D     (base 16)		Cooler Master Technology Inc
 				Santa Barbara  CA  93101
 				US
 
-E4-D3-AA   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-E4D3AA     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-				Sanki Yamato Building, 7-10-1 Chuorinkan
-				Yamato  Kanagawa  242-8588
-				JP
+C8-3A-6B   (hex)		Roku, Inc
+C83A6B     (base 16)		Roku, Inc
+				1155 Coleman Ave
+				San Jose  CA  95110
+				US
+
+A4-53-EE   (hex)		IEEE Registration Authority
+A453EE     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+8C-49-62   (hex)		Roku, Inc
+8C4962     (base 16)		Roku, Inc
+				1155 Coleman Ave
+				San Jose  CA  95110
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
