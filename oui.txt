@@ -23201,12 +23201,6 @@ D4C766     (base 16)		Acentic GmbH
 				Irving  Texas  75063
 				US
 
-00-12-93   (hex)		GE Energy
-001293     (base 16)		GE Energy
-				1501 Roanoke Blvd.
-				Salem  VA  24153
-				US
-
 00-12-94   (hex)		SUMITOMO ELECTRIC DEVICE INNOVATIONS, INC
 001294     (base 16)		SUMITOMO ELECTRIC DEVICE INNOVATIONS, INC
 				1000 Kamisukiawara,Showa-cho
@@ -34714,6 +34708,24 @@ A8CC6F     (base 16)		HMD Global Oy
 				680 Folsom St
 				San Francisco  CA  94107
 				US
+
+74-8B-29   (hex)		Micobiomed
+748B29     (base 16)		Micobiomed
+				54 Changeop-ro
+				54 Changeop-ro  Gyeonggi-do  13449
+				KR
+
+00-12-93   (hex)		ABB Power Protection (CH)
+001293     (base 16)		ABB Power Protection (CH)
+				1501 Roanoke Blvd.
+				Salem  VA  24153
+				US
+
+DC-CD-74   (hex)		Japan E.M.Solutions Co., Ltd.
+DCCD74     (base 16)		Japan E.M.Solutions Co., Ltd.
+				35 Saho
+				Kato    673-1447
+				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -53747,12 +53759,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				Daejeon    305-510
 				KR
 
-00-1F-F5   (hex)		Kongsberg Defence & Aerospace
-001FF5     (base 16)		Kongsberg Defence & Aerospace
-				Olav Brunborgs vei 6
-				Billingstad    1396
-				NO
-
 00-1F-F2   (hex)		VIA Technologies, Inc.
 001FF2     (base 16)		VIA Technologies, Inc.
 				1F, 531, Chung-Cheng Road
@@ -68848,6 +68854,12 @@ D80093     (base 16)		Aurender Inc.
 				No.555 Qianmo Road
 				Hangzhou  Zhejiang  310052
 				CN
+
+00-1F-F5   (hex)		Kongsberg Defence & Aerospace
+001FF5     (base 16)		Kongsberg Defence & Aerospace
+				Kirkegaardsveien 45  P.O.Box 1003
+				Kongsberg    NO-3601
+				NO
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -103397,6 +103409,18 @@ C83A6B     (base 16)		Roku, Inc
 				Hsinchu City  Hsinchu  30071
 				TW
 
+4C-11-54   (hex)		Mobiwire Mobiles (NingBo) Co., LTD
+4C1154     (base 16)		Mobiwire Mobiles (NingBo) Co., LTD
+				No.999 Dacheng East Road, Fenghua District, Ningbo City , Zhejiang Province, PRC
+				Ningbo  Zhejiang  315500
+				CN
+
+C4-BF-60   (hex)		TECNO MOBILE LIMITED
+C4BF60     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
+
 E4-27-61   (hex)		Honor Device Co., Ltd.
 E42761     (base 16)		Honor Device Co., Ltd.
 				A1701, Block AB, Building 1, Tianan Yungu Phase I, Gangtou Community, Bantian Street
@@ -103420,24 +103444,6 @@ C8A40D     (base 16)		Cooler Master Technology Inc
 				614 Chapala St
 				Santa Barbara  CA  93101
 				US
-
-E4-D3-AA   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-E4D3AA     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-				Sanki Yamato Building, 7-10-1 Chuorinkan
-				Yamato  Kanagawa  242-8588
-				JP
-
-A4-53-EE   (hex)		IEEE Registration Authority
-A453EE     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-C8-E2-65   (hex)		Intel Corporate
-C8E265     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3 
-				Kulim  Kedah  09000
-				MY
 
 8C-8D-28   (hex)		Intel Corporate
 8C8D28     (base 16)		Intel Corporate
@@ -103463,11 +103469,41 @@ B40EDE     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
+E4-D3-AA   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+E4D3AA     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
+
+C8-E2-65   (hex)		Intel Corporate
+C8E265     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3 
+				Kulim  Kedah  09000
+				MY
+
 E0-2B-E9   (hex)		Intel Corporate
 E02BE9     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+D0-56-BF   (hex)		AMOSENSE
+D056BF     (base 16)		AMOSENSE
+				Narutu street 56
+				SEOUL  Sucho gu  06527
+				KR
+
+A4-53-EE   (hex)		IEEE Registration Authority
+A453EE     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+D0-40-EF   (hex)		Murata Manufacturing Co., Ltd.
+D040EF     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -137849,11 +137885,11 @@ A46BB6     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-00-0E-B6   (hex)		Riverbed Technology, Inc.
-000EB6     (base 16)		Riverbed Technology, Inc.
-				680 Folsom St
-				San Francisco  CA  94107
-				US
+8C-DE-F9   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+8CDEF9     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
 
 A0-3D-6E   (hex)		Cisco Systems, Inc
 A03D6E     (base 16)		Cisco Systems, Inc
@@ -137865,6 +137901,30 @@ B0-8B-D0   (hex)		Cisco Systems, Inc
 B08BD0     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+D0-3C-1F   (hex)		Intel Corporate
+D03C1F     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+00-0E-B6   (hex)		Riverbed Technology, Inc.
+000EB6     (base 16)		Riverbed Technology, Inc.
+				680 Folsom St
+				San Francisco  CA  94107
+				US
+
+84-44-AF   (hex)		Zhejiang Tmall Technology Co., Ltd.
+8444AF     (base 16)		Zhejiang Tmall Technology Co., Ltd.
+				Ali Center,No.3331 Keyuan South RD (Shenzhen bay), Nanshan District, Shenzhen Guangdong province
+				Shenzhen  GuangDong  518000
+				CN
+
+E4-BF-FA   (hex)		Technicolor CH USA Inc.
+E4BFFA     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -172345,3 +172405,9 @@ BCE712     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+50-C3-A2   (hex)		nFore Technology Co.,Ltd.
+50C3A2     (base 16)		nFore Technology Co.,Ltd.
+				5F., No.31, Ln. 258, Ruiguang Rd. Neihu Dist., Taipei City 114, Taiwan
+				Taipei    114
+				TW
