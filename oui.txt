@@ -34727,6 +34727,12 @@ DCCD74     (base 16)		Japan E.M.Solutions Co., Ltd.
 				Kato    673-1447
 				JP
 
+44-D4-53   (hex)		Sagemcom Broadband SAS
+44D453     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -172346,36 +172352,6 @@ C0E3FB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Ettlingen  Baden-Württemberg  76275
 				DE
 
-80-4B-50   (hex)		Silicon Laboratories
-804B50     (base 16)		Silicon Laboratories
-				400 West Cesar Chavez Street
-				Austin  TX  78701
-				US
-
-68-3F-7D   (hex)		INGRAM MICRO SERVICES
-683F7D     (base 16)		INGRAM MICRO SERVICES
-				100 CHEMIN DE BAILLOT
-				MONTAUBAN    82000
-				FR
-
-74-8F-4D   (hex)		duagon Germany GmbH
-748F4D     (base 16)		duagon Germany GmbH
-				Neuwieder Straße 1-7
-				Nuremberg  Bavaria  90411
-				DE
-
-B0-7D-64   (hex)		Intel Corporate
-B07D64     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-00-42-38   (hex)		Intel Corporate
-004238     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
 40-89-A8   (hex)		WiredIQ, LLC
 4089A8     (base 16)		WiredIQ, LLC
 				1 South School Avenue
@@ -172406,8 +172382,38 @@ BCE712     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+B0-7D-64   (hex)		Intel Corporate
+B07D64     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+00-42-38   (hex)		Intel Corporate
+004238     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
 50-C3-A2   (hex)		nFore Technology Co.,Ltd.
 50C3A2     (base 16)		nFore Technology Co.,Ltd.
 				5F., No.31, Ln. 258, Ruiguang Rd. Neihu Dist., Taipei City 114, Taiwan
 				Taipei    114
 				TW
+
+80-4B-50   (hex)		Silicon Laboratories
+804B50     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
+68-3F-7D   (hex)		INGRAM MICRO SERVICES
+683F7D     (base 16)		INGRAM MICRO SERVICES
+				100 CHEMIN DE BAILLOT
+				MONTAUBAN    82000
+				FR
+
+74-8F-4D   (hex)		duagon Germany GmbH
+748F4D     (base 16)		duagon Germany GmbH
+				Neuwieder Straße 1-7
+				Nuremberg  Bavaria  90411
+				DE
