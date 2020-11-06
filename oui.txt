@@ -34763,10 +34763,22 @@ DCCD74     (base 16)		Japan E.M.Solutions Co., Ltd.
 				Salem  VA  24153
 				US
 
-C4-E2-87   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-C4E287     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+A0-3B-01   (hex)		Kyung In Electronics
+A03B01     (base 16)		Kyung In Electronics
+				#1411, Byucksan Digital Valley 2, 184, Gasan Digital2-ro, Geumcheon-gu
+				 Seoul    08501
+				KR
+
+18-18-8B   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+18188B     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
+
+14-5E-69   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+145E69     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
 				CN
 
 48-4C-29   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -34805,29 +34817,17 @@ EC0DE4     (base 16)		Amazon Technologies Inc.
 				INCHEON    22830
 				KR
 
-A0-3B-01   (hex)		Kyung In Electronics
-A03B01     (base 16)		Kyung In Electronics
-				#1411, Byucksan Digital Valley 2, 184, Gasan Digital2-ro, Geumcheon-gu
-				 Seoul    08501
-				KR
-
-18-18-8B   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-18188B     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-				Sanki Yamato Building, 7-10-1 Chuorinkan
-				Yamato  Kanagawa  242-8588
-				JP
-
-14-5E-69   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-145E69     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
 E8-D2-FF   (hex)		Sagemcom Broadband SAS
 E8D2FF     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+C4-E2-87   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+C4E287     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 F4-B3-01   (hex)		Intel Corporate
 F4B301     (base 16)		Intel Corporate
@@ -69037,6 +69037,18 @@ AC78D1     (base 16)		Juniper Networks
 
 48-51-C5   (hex)		Intel Corporate
 4851C5     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+EC-BE-5F   (hex)		Vestel Elektronik San ve Tic. A.Ş.
+ECBE5F     (base 16)		Vestel Elektronik San ve Tic. A.Ş.
+				Organize san
+				Manisa  Turket  45030
+				TR
+
+70-CF-49   (hex)		Intel Corporate
+70CF49     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
@@ -138257,6 +138269,12 @@ B08BD0     (base 16)		Cisco Systems, Inc
 				Hsinchu    30077
 				TW
 
+2C-79-3D   (hex)		Boditech Med
+2C793D     (base 16)		Boditech Med
+				43, Geodudanji 1-gil, Dongnae-myeon, 
+				Chuncheon-si, Gangwon-do    24398
+				KR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -172813,3 +172831,9 @@ B0BD1B     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+14-18-C3   (hex)		Intel Corporate
+1418C3     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
