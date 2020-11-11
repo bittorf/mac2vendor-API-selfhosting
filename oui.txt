@@ -34817,18 +34817,6 @@ DCA120     (base 16)		Nokia
 				Kanata  Ontario  K2K 2E6
 				CA
 
-E8-D2-FF   (hex)		Sagemcom Broadband SAS
-E8D2FF     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
-
-F4-B3-01   (hex)		Intel Corporate
-F4B301     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
 5C-DE-34   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 5CDE34     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
@@ -34847,12 +34835,6 @@ A0A3F0     (base 16)		D-Link International
 				Hangzhou  Zhejiang  310052
 				CN
 
-68-78-48   (hex)		WESTUNITIS CO., LTD.
-687848     (base 16)		WESTUNITIS CO., LTD.
-				29F Grand Front Osaka Tower-A, 4-20, Ofukacho,
-				Osaka  Kita-ku  530-0011
-				JP
-
 9C-82-3F   (hex)		Huawei Device Co., Ltd.
 9C823F     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -34863,6 +34845,36 @@ A0A3F0     (base 16)		D-Link International
 54F607     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+E8-D2-FF   (hex)		Sagemcom Broadband SAS
+E8D2FF     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+F4-B3-01   (hex)		Intel Corporate
+F4B301     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+68-78-48   (hex)		WESTUNITIS CO., LTD.
+687848     (base 16)		WESTUNITIS CO., LTD.
+				29F Grand Front Osaka Tower-A, 4-20, Ofukacho,
+				Osaka  Kita-ku  530-0011
+				JP
+
+E8-A0-CD   (hex)		Nintendo Co.,Ltd
+E8A0CD     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
+34-F7-16   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+34F716     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
+				Shenzhen  Guangdong  518057
 				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -69106,6 +69118,24 @@ A4423B     (base 16)		Intel Corporate
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+F4-2A-7D   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+F42A7D     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
+				Shenzhen  Guangdong  518057
+				CN
+
+04-F9-93   (hex)		Infinix mobility limited
+04F993     (base 16)		Infinix mobility limited
+				RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG
+				HongKong  HongKong  999077
+				HK
+
+BC-BD-9E   (hex)		ITEL MOBILE LIMITED
+BCBD9E     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -103847,6 +103877,12 @@ F04F7C     (base 16)		Amazon Technologies Inc.
 				Dongguan  Guangdong  523808
 				CN
 
+5C-A4-A4   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+5CA4A4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -138376,6 +138412,30 @@ D05AFD     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+6C-02-E0   (hex)		HP Inc.
+6C02E0     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+58-41-20   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+584120     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
+				Shenzhen  Guangdong  518057
+				CN
+
+3C-06-A7   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+3C06A7     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
+				Shenzhen  Guangdong  518057
+				CN
+
+24-E9-27   (hex)		TomTom International BV
+24E927     (base 16)		TomTom International BV
+				Oosterdoksstraat 114
+				Amsterdam  North Holland  1011 DK
+				NL
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -172975,3 +173035,21 @@ DCD7A0     (base 16)		Huawei Device Co., Ltd.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+9C-68-65   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+9C6865     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+38-3D-5B   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+383D5B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+A0-62-FB   (hex)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+A062FB     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+				Qianwangang Road 218
+				Qingdao  Shandong  266510
+				CN
