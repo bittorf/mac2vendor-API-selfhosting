@@ -5243,12 +5243,6 @@ F4B7B3     (base 16)		vivo Mobile Communication Co., Ltd.
 				Wusha,Chang'An  DongGuan City,Guangdong,  523860
 				CN
 
-CC-03-D9   (hex)		Cisco Meraki
-CC03D9     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
-
 FC-A6-67   (hex)		Amazon Technologies Inc.
 FCA667     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102
@@ -6196,12 +6190,6 @@ B47447     (base 16)		CoreOS
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
-
-0C-8D-DB   (hex)		Cisco Meraki
-0C8DDB     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 AC-58-7B   (hex)		JCT Healthcare
 AC587B     (base 16)		JCT Healthcare
@@ -34949,11 +34937,11 @@ F0258E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Kulim  Kedah  09000
 				MY
 
-0C-51-D0   (hex)		Altice Labs S.A.
-0C51D0     (base 16)		Altice Labs S.A.
-				NIF 504705610, Rua Eng. José Ferreira Pinto Basto
-				Aveiro    3810-106
-				PT
+08-B4-B1   (hex)		Google, Inc.
+08B4B1     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
 
 34-58-7C   (hex)		MIRAE INFORMATION TECHNOLOGY CO., LTD.
 34587C     (base 16)		MIRAE INFORMATION TECHNOLOGY CO., LTD.
@@ -34967,23 +34955,17 @@ AC8247     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-08-B4-B1   (hex)		Google, Inc.
-08B4B1     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
-
 74-9A-C0   (hex)		Cachengo, Inc.
 749AC0     (base 16)		Cachengo, Inc.
 				9575 Hwy 22
 				Huntingdon  TN  38344
 				US
 
-00-36-BE   (hex)		Northwest Towers
-0036BE     (base 16)		Northwest Towers
-				12119 NE 99th St, Suite 2000
-				Vancouver  WA  98682
-				US
+0C-51-D0   (hex)		Altice Labs S.A.
+0C51D0     (base 16)		Altice Labs S.A.
+				NIF 504705610, Rua Eng. José Ferreira Pinto Basto
+				Aveiro    3810-106
+				PT
 
 A4-5E-5A   (hex)		ACTIVIO Inc.
 A45E5A     (base 16)		ACTIVIO Inc.
@@ -34991,17 +34973,11 @@ A45E5A     (base 16)		ACTIVIO Inc.
 				Shinjuku-ku  Tokyo  1690075
 				JP
 
-54-09-10   (hex)		Apple, Inc.
-540910     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-9C-FC-28   (hex)		Apple, Inc.
-9CFC28     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+5C-56-A4   (hex)		Wanan Hongsheng Electronic Co.Ltd
+5C56A4     (base 16)		Wanan Hongsheng Electronic Co.Ltd
+				1st section of industrial pack,Wan'An County,Ji'An City,jiangxi province
+				Wanan  China/jiangxi  343800
+				CN
 
 B4-85-E1   (hex)		Apple, Inc.
 B485E1     (base 16)		Apple, Inc.
@@ -35021,6 +34997,24 @@ B485E1     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+3C-9B-C6   (hex)		Huawei Device Co., Ltd.
+3C9BC6     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+54-09-10   (hex)		Apple, Inc.
+540910     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+9C-FC-28   (hex)		Apple, Inc.
+9CFC28     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 CC-69-FA   (hex)		Apple, Inc.
 CC69FA     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -35033,17 +35027,23 @@ CC69FA     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-5C-56-A4   (hex)		Wanan Hongsheng Electronic Co.Ltd
-5C56A4     (base 16)		Wanan Hongsheng Electronic Co.Ltd
-				1st section of industrial pack,Wan'An County,Ji'An City,jiangxi province
-				Wanan  China/jiangxi  343800
-				CN
+0C-8D-DB   (hex)		Cisco Meraki
+0C8DDB     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
-3C-9B-C6   (hex)		Huawei Device Co., Ltd.
-3C9BC6     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+CC-03-D9   (hex)		Cisco Meraki
+CC03D9     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+00-36-BE   (hex)		Northwest Towers
+0036BE     (base 16)		Northwest Towers
+				12119 NE 99th St, Suite 2000
+				Vancouver  WA  98682
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -36193,12 +36193,6 @@ F46F4E     (base 16)		Echowell
 				7F-8, No. 8, Sec 1, JunShing Rd.
 				New Taipei City    24872
 				TW
-
-2C-3F-0B   (hex)		Cisco Meraki
-2C3F0B     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 5C-88-16   (hex)		Rockwell Automation
 5C8816     (base 16)		Rockwell Automation
@@ -69443,6 +69437,18 @@ C0D026     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+2C-3F-0B   (hex)		Cisco Meraki
+2C3F0B     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+80-C5-01   (hex)		OctoGate IT Security Systems GmbH
+80C501     (base 16)		OctoGate IT Security Systems GmbH
+				Friedrich List Strasse 42
+				Paderborn  NRW  33100
+				DE
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -69871,12 +69877,6 @@ B452A9     (base 16)		Texas Instruments
 				2F., No.179, Dongmin Rd.
 				Toufen City, Miaoli County    351
 				TW
-
-B8-07-56   (hex)		Cisco Meraki
-B80756     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 D0-C8-57   (hex)		IEEE Registration Authority
 D0C857     (base 16)		IEEE Registration Authority
@@ -73630,12 +73630,6 @@ E084F3     (base 16)		High Grade Controls Corporation
 				130 Kings Road
 				Brentwood  Essex  08854
 				GB
-
-34-56-FE   (hex)		Cisco Meraki
-3456FE     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 70-70-8B   (hex)		Cisco Systems, Inc
 70708B     (base 16)		Cisco Systems, Inc
@@ -104273,6 +104267,18 @@ C43960     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				San Jose  CA  94568
 				US
 
+00-A0-FB   (hex)		Toray Engineering D Solutions Co., Ltd.
+00A0FB     (base 16)		Toray Engineering D Solutions Co., Ltd.
+				1-45, OE 1-CHOME
+				OTSU CITY    520-2141
+				JP
+
+70-61-BE   (hex)		Wistron Neweb Corporation
+7061BE     (base 16)		Wistron Neweb Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
+
 34-8A-12   (hex)		Aruba, a Hewlett Packard Enterprise Company
 348A12     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
@@ -104285,23 +104291,11 @@ C43960     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				San Jose  CA  95131
 				US
 
-38-B5-D3   (hex)		SecuWorks
-38B5D3     (base 16)		SecuWorks
-				#709, 218 Gajeong-ro
-				Yuseong -gu  Daejeon  34129
-				KR
-
-44-6F-D8   (hex)		IEEE Registration Authority
-446FD8     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-34-31-8F   (hex)		Apple, Inc.
-34318F     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+D8-47-BB   (hex)		Huawei Device Co., Ltd.
+D847BB     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
 
 C4-14-11   (hex)		Apple, Inc.
 C41411     (base 16)		Apple, Inc.
@@ -104315,23 +104309,35 @@ CCC95D     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-00-A0-FB   (hex)		Toray Engineering D Solutions Co., Ltd.
-00A0FB     (base 16)		Toray Engineering D Solutions Co., Ltd.
-				1-45, OE 1-CHOME
-				OTSU CITY    520-2141
-				JP
+38-B5-D3   (hex)		SecuWorks
+38B5D3     (base 16)		SecuWorks
+				#709, 218 Gajeong-ro
+				Yuseong -gu  Daejeon  34129
+				KR
 
-70-61-BE   (hex)		Wistron Neweb Corporation
-7061BE     (base 16)		Wistron Neweb Corporation
-				No.20,Park Avenue II,Hsinchu Science Park
-				Hsin-Chu  R.O.C.  308
-				TW
+34-31-8F   (hex)		Apple, Inc.
+34318F     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
-D8-47-BB   (hex)		Huawei Device Co., Ltd.
-D847BB     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+44-6F-D8   (hex)		IEEE Registration Authority
+446FD8     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+34-56-FE   (hex)		Cisco Meraki
+3456FE     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+B8-07-56   (hex)		Cisco Meraki
+B80756     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -106871,12 +106877,6 @@ FCFBFB     (base 16)		Cisco Systems, Inc
 				Seoul    153-801
 				KR
 
-68-3A-1E   (hex)		Cisco Meraki
-683A1E     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
-
 00-10-17   (hex)		Bosch Access Systems GmbH
 001017     (base 16)		Bosch Access Systems GmbH
 				Charlottenburger Allee 50            
@@ -108652,12 +108652,6 @@ B8F8BE     (base 16)		BLUECOM
 				1/11 Queens Road
 				consolidation    consolidation
 				AU
-
-E0-CB-BC   (hex)		Cisco Meraki
-E0CBBC     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 64-47-E0   (hex)		Feitian Technologies Co., Ltd
 6447E0     (base 16)		Feitian Technologies Co., Ltd
@@ -138947,6 +138941,12 @@ B06088     (base 16)		Intel Corporate
 				Miao-Lih Hsuan    115
 				TW
 
+5C-C3-36   (hex)		ittim
+5CC336     (base 16)		ittim
+				1202, No.6, Zhongguancun South Street, Haidian District,
+				beijing    100080
+				CN
+
 FC-04-1C   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 FC041C     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
@@ -138983,11 +138983,17 @@ F06F46     (base 16)		Ubiik
 				Cupertino  CA  95014
 				US
 
-5C-C3-36   (hex)		ittim
-5CC336     (base 16)		ittim
-				1202, No.6, Zhongguancun South Street, Haidian District,
-				beijing    100080
-				CN
+E0-CB-BC   (hex)		Cisco Meraki
+E0CBBC     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+68-3A-1E   (hex)		Cisco Meraki
+683A1E     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -140063,12 +140069,6 @@ E446DA     (base 16)		Xiaomi Communications Co Ltd
 				Reno  NV  89507
 				US
 
-4C-C8-A1   (hex)		Cisco Meraki
-4CC8A1     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
-
 4C-BC-98   (hex)		IEEE Registration Authority
 4CBC98     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -141033,12 +141033,6 @@ BC5EA1     (base 16)		PsiKick, Inc.
 944F4C     (base 16)		Sound United LLC
 				One Viper Way
 				Vista  CA  92081
-				US
-
-98-18-88   (hex)		Cisco Meraki
-981888     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
 				US
 
 18-81-0E   (hex)		Apple, Inc.
@@ -142204,12 +142198,6 @@ A057E3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				10F,No.119,JIANKANG RD,ZHONGHE DIST
 				NEW TAIPEI  TAIWAN  23585
 				TW
-
-AC-17-C8   (hex)		Cisco Meraki
-AC17C8     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco  null  94158
-				US
 
 F4-84-4C   (hex)		Texas Instruments
 F4844C     (base 16)		Texas Instruments
@@ -173719,3 +173707,21 @@ B0E5F9     (base 16)		Apple, Inc.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+AC-17-C8   (hex)		Cisco Meraki
+AC17C8     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+98-18-88   (hex)		Cisco Meraki
+981888     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+4C-C8-A1   (hex)		Cisco Meraki
+4CC8A1     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
