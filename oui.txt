@@ -69515,12 +69515,6 @@ E428A4     (base 16)		Prama India Private Limited
 				DONGGUAN    523450
 				CN
 
-14-50-51   (hex)		SHARP Corporation
-145051     (base 16)		SHARP Corporation
-				1 Takumi-cho, Sakai-ku
-				Sakai City  Osaka  590-8522
-				JP
-
 00-2D-B3   (hex)		AMPAK Technology,Inc.
 002DB3     (base 16)		AMPAK Technology,Inc.
 				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
@@ -69538,6 +69532,30 @@ E4FD45     (base 16)		Intel Corporate
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
+
+14-50-51   (hex)		SHARP Corporation
+145051     (base 16)		SHARP Corporation
+				1 Takumi-cho, Sakai-ku
+				Sakai City  Osaka  590-8522
+				JP
+
+C4-D0-E3   (hex)		Intel Corporate
+C4D0E3     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+18-4C-AE   (hex)		CONTINENTAL
+184CAE     (base 16)		CONTINENTAL
+				1 AVENUE PAUL OURLIAC
+				TOULOUSE    31100
+				FR
+
+B0-5D-D4   (hex)		ARRIS Group, Inc.
+B05DD4     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -104459,6 +104477,36 @@ C833E5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+AC-5A-FC   (hex)		Intel Corporate
+AC5AFC     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+B8-44-AE   (hex)		TCT mobile ltd
+B844AE     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
+				CN
+
+E4-F7-5B   (hex)		ARRIS Group, Inc.
+E4F75B     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+F8-79-0A   (hex)		ARRIS Group, Inc.
+F8790A     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+1C-93-7C   (hex)		ARRIS Group, Inc.
+1C937C     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -121856,12 +121904,6 @@ F8472D     (base 16)		X2gen Digital Corp. Ltd
 				Pin-Jhen City,     324
 				TW
 
-84-90-00   (hex)		Arnold & Richter Cine Technik
-849000     (base 16)		Arnold & Richter Cine Technik
-				Tuerkenstrasse 89
-				Munich  Bavaria  80799
-				DE
-
 08-18-4C   (hex)		A. S. Thomas, Inc.
 08184C     (base 16)		A. S. Thomas, Inc.
 				355 Providence Hwy
@@ -139145,17 +139187,35 @@ E0CBBC     (base 16)		Cisco Meraki
 				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
 
-00-E0-DF   (hex)		DZS GmbH
-00E0DF     (base 16)		DZS GmbH
-				Wohlenbergstr. 3
-				Hannover    30179
-				DE
-
 98-27-82   (hex)		IEEE Registration Authority
 982782     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+84-90-00   (hex)		Arnold&Richter Cine Technik GmbH & Co. Betriebs KG
+849000     (base 16)		Arnold&Richter Cine Technik GmbH & Co. Betriebs KG
+				Herbert-Bayer-Str. 10
+				Munchen  Bavaria  80807
+				DE
+
+E4-C9-0B   (hex)		Radwin
+E4C90B     (base 16)		Radwin
+				Habarzel 27
+				Tel Aviv  -- select --  6971039
+				IL
+
+70-DF-F7   (hex)		ARRIS Group, Inc.
+70DFF7     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
+				US
+
+00-E0-DF   (hex)		DZS GmbH
+00E0DF     (base 16)		DZS GmbH
+				Wohlenbergstrasse. 3
+				Hannover    30179
+				DE
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -173952,4 +174012,10 @@ AC17C8     (base 16)		Cisco Meraki
 58FB96     (base 16)		Ruckus Wireless
 				350 West Java Drive
 				Sunnyvale  CA  94089
+				US
+
+2C-00-AB   (hex)		ARRIS Group, Inc.
+2C00AB     (base 16)		ARRIS Group, Inc.
+				6450 Sequence Drive
+				San Diego  CA  92121
 				US
