@@ -35231,24 +35231,6 @@ E0E656     (base 16)		Nethesis  srl
 				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
 
-40-44-FD   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-4044FD     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
-				CN
-
-E8-FD-35   (hex)		Huawei Device Co., Ltd.
-E8FD35     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-EC-C5-D2   (hex)		Huawei Device Co., Ltd.
-ECC5D2     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 24-45-6B   (hex)		Huawei Device Co., Ltd.
 24456B     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -35267,11 +35249,41 @@ ECC5D2     (base 16)		Huawei Device Co., Ltd.
 				Lippstadt    59557
 				DE
 
+1C-D1-E0   (hex)		Cisco Systems, Inc
+1CD1E0     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+40-44-FD   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+4044FD     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+E8-FD-35   (hex)		Huawei Device Co., Ltd.
+E8FD35     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+EC-C5-D2   (hex)		Huawei Device Co., Ltd.
+ECC5D2     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 B4-60-8C   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 B4608C     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
 				Wuhan  Hubei  430074
 				CN
+
+B8-14-DB   (hex)		OHSUNG
+B814DB     (base 16)		OHSUNG
+				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
+				GUMI  GYEONG BUK  730-030
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -69904,6 +69916,18 @@ E86CC7     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+14-7D-05   (hex)		SERCOMM PHILIPPINES INC
+147D05     (base 16)		SERCOMM PHILIPPINES INC
+				Lot 1 & 5, Phase 1, Filinvest Technology Park 1, Brgy. Punta, Calamba City
+				Calamba    Lot 1
+				PH
+
+78-7A-6F   (hex)		Juice Technology AG
+787A6F     (base 16)		Juice Technology AG
+				Gewerbestrasse 7
+				Cham  Select State  CH-6330
+				CH
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -105008,6 +105032,24 @@ B0227A     (base 16)		HP Inc.
 				Changsha City  Hunan Province  410000
 				CN
 
+7C-F8-80   (hex)		Cisco Systems, Inc
+7CF880     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+D8-CD-2C   (hex)		WUXI NEIHUA NETWORK TECHNOLOGY CO., LTD
+D8CD2C     (base 16)		WUXI NEIHUA NETWORK TECHNOLOGY CO., LTD
+				16 Lexing Road, Xinwu  District
+				Wuxi  Jiangsu  214000
+				CN
+
+58-D3-91   (hex)		Quectel Wireless Solutions Co., Ltd.
+58D391     (base 16)		Quectel Wireless Solutions Co., Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -135092,12 +135134,6 @@ A06A00     (base 16)		Verilink Corporation
 				BEDFORD  TX  76021
 				US
 
-00-C0-6A   (hex)		ZAHNER-ELEKTRIK GMBH & CO. KG
-00C06A     (base 16)		ZAHNER-ELEKTRIK GMBH & CO. KG
-				P.O. BOX 1846
-				    
-				DE
-
 00-C0-E3   (hex)		OSITECH COMMUNICATIONS, INC.
 00C0E3     (base 16)		OSITECH COMMUNICATIONS, INC.
 				679 SOUTHGATE DRIVE
@@ -139897,6 +139933,36 @@ E44164     (base 16)		Nokia
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+48-51-CF   (hex)		Intelbras
+4851CF     (base 16)		Intelbras
+				BR 101, km 210, S/N°
+				São José  Santa Catarina  88104800
+				BR
+
+4C-5D-3C   (hex)		Cisco Systems, Inc
+4C5D3C     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+34-73-2D   (hex)		Cisco Systems, Inc
+34732D     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+00-C0-6A   (hex)		Zahner-Elektrik Ingeborg Zahner-Schiller GmbH & Co. KG.
+00C06A     (base 16)		Zahner-Elektrik Ingeborg Zahner-Schiller GmbH & Co. KG.
+				P.O. BOX 1846
+				    
+				DE
+
+8C-43-61   (hex)		Hailo Digital Hub GmbH & Co. KG
+8C4361     (base 16)		Hailo Digital Hub GmbH & Co. KG
+				Lahnstrasse 3a
+				Giessen  Hessen  35398
+				DE
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
