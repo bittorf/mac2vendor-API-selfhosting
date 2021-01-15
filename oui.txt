@@ -35390,6 +35390,18 @@ CC3331     (base 16)		Texas Instruments
 				Sunnyvale  CA  94089
 				US
 
+C8-9B-AD   (hex)		Honor Device Co., Ltd.
+C89BAD     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District,Shenzhen, Guangdong 518040, People's Republic of China
+				Shenzhen    518040
+				CN
+
+C4-5B-BE   (hex)		Espressif Inc.
+C45BBE     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -70141,6 +70153,36 @@ F4C7AA     (base 16)		Marvell Semiconductors
 				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
 				KYOTO  KYOTO  601-8501
 				JP
+
+F8-AB-E5   (hex)		shenzhen worldelite electronics co., LTD
+F8ABE5     (base 16)		shenzhen worldelite electronics co., LTD
+				Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist
+				Shenzhen  Guangdong  51800
+				CN
+
+08-BB-3C   (hex)		Flextronics Tech.(Ind) Pvt Ltd
+08BB3C     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
+				surveyno 381, padur road, Kuthambakkam village, Poonamalle Taluk, Thiruvallur District
+				Chennai  Tamil Nadu  602107
+				IN
+
+18-48-59   (hex)		Castlenet Technology Inc.
+184859     (base 16)		Castlenet Technology Inc.
+				5th Fl., No.159-1, Sec.3, Beishen Rd., Shenkeng Dist., 
+				New Taipei City    222004
+				TW
+
+14-51-7E   (hex)		New H3C Technologies Co., Ltd
+14517E     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+08-3A-38   (hex)		New H3C Technologies Co., Ltd
+083A38     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -105305,11 +105347,17 @@ F845C4     (base 16)		Shenzhen Netforward Micro-Electronic Co., Ltd.
 				Pordenone  Pordenone  33170
 				IT
 
-D8-EB-46   (hex)		Google, Inc.
-D8EB46     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
+D0-97-FE   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+D097FE     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+84-3A-5B   (hex)		Inventec(Chongqing) Corporation
+843A5B     (base 16)		Inventec(Chongqing) Corporation
+				No.66 West District 2nd Rd, Shapingba District
+				Chongqing  Chongqing  401331
+				CN
 
 54-49-DF   (hex)		Peloton Interactive, Inc
 5449DF     (base 16)		Peloton Interactive, Inc
@@ -105335,17 +105383,29 @@ F83E95     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-CC-32-96   (hex)		Huawei Device Co., Ltd.
-CC3296     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+D8-EB-46   (hex)		Google, Inc.
+D8EB46     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
 
 2C-17-E0   (hex)		SYSTEMES ET TECHNOLOGIES IDENTIFICATION (STid)
 2C17E0     (base 16)		SYSTEMES ET TECHNOLOGIES IDENTIFICATION (STid)
 				20 Parc d’activités des Pradeaux
 				GREASQUE  Select State  F-13850
 				FR
+
+CC-32-96   (hex)		Huawei Device Co., Ltd.
+CC3296     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+98-CD-AC   (hex)		Espressif Inc.
+98CDAC     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
 80-8A-F7   (hex)		Nanoleaf
 808AF7     (base 16)		Nanoleaf
@@ -122299,12 +122359,6 @@ E01CEE     (base 16)		Bravo Tech, Inc.
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
-
-F4-C7-95   (hex)		WEY Elektronik AG
-F4C795     (base 16)		WEY Elektronik AG
-				Dorfstrasse 57
-				Unterengstringen  Zurich  8103
-				CH
 
 78-11-85   (hex)		NBS Payment Solutions Inc.
 781185     (base 16)		NBS Payment Solutions Inc.
@@ -140375,17 +140429,41 @@ CC86EC     (base 16)		Silicon Laboratories
 				Austin    78701
 				US
 
+40-41-01   (hex)		Rockwell Automation
+404101     (base 16)		Rockwell Automation
+				1 Allen-Bradley Dr.
+				Mayfield Heights  OH  44124-6118
+				US
+
 7C-55-A7   (hex)		Kastle Systems
 7C55A7     (base 16)		Kastle Systems
 				6402 Arlington Blvd
 				Falls Church  VA  22042
 				US
 
+40-BE-EE   (hex)		Shenzhen Yunding Information Technology Co.,Ltd
+40BEEE     (base 16)		Shenzhen Yunding Information Technology Co.,Ltd
+				32G, Tower E, CR Land Building, Tong Gu Road 5#, Nanshan District,,Guangdong,CN
+				 Shenzhen  Guangdong  518000
+				CN
+
+A4-4C-62   (hex)		Hangzhou Microimage Software Co., Ltd
+A44C62     (base 16)		Hangzhou Microimage Software Co., Ltd
+				Room 313, Unit B, Building 2, 399 Danfeng Road, Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
 FC-E8-06   (hex)		Edifier International
 FCE806     (base 16)		Edifier International
 				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
 				Hong Kong    070
 				CN
+
+F4-C7-95   (hex)		WEY Technology AG
+F4C795     (base 16)		WEY Technology AG
+				Dorfstrasse 57
+				Unterengstringen  Zurich  8103
+				CH
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -175424,17 +175502,29 @@ F4A80D     (base 16)		Wistron InfoComm(Kunshan)Co.,Ltd.
 				New York  NY  10002
 				US
 
-AC-1F-0F   (hex)		Texas Instruments
-AC1F0F     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
+14-3B-42   (hex)		Realfit(Shenzhen) Intelligent Technology Co., Ltd
+143B42     (base 16)		Realfit(Shenzhen) Intelligent Technology Co., Ltd
+				Room 201, building a, No.1 Qianwan 1st Road, Shenzhen Hong Kong cooperation zone, Qianhai
+				Shenzhen  Guangdong  518000
+				CN
 
-74-D2-85   (hex)		Texas Instruments
-74D285     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
+EC-2E-98   (hex)		AzureWave Technology Inc.
+EC2E98     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+38-F3-AB   (hex)		LCFC(HeFei) Electronics Technology co., ltd
+38F3AB     (base 16)		LCFC(HeFei) Electronics Technology co., ltd
+				YunGu Road 3188-1
+				Hefei  Anhui  230000
+				CN
+
+50-AE-86   (hex)		Linkintec Co., Ltd
+50AE86     (base 16)		Linkintec Co., Ltd
+				3rd floor, building A3, phase I, Zhihui Industrial Park, intersection of Chongqing Road and Yan'an Road, Baohe Economic Development Zone
+				Hefei City  Anhui  230041
+				CN
 
 38-B3-F7   (hex)		Huawei Device Co., Ltd.
 38B3F7     (base 16)		Huawei Device Co., Ltd.
@@ -175448,14 +175538,26 @@ AC1F0F     (base 16)		Texas Instruments
 				Dongguan  Guangdong  523808
 				CN
 
-14-3B-42   (hex)		Realfit(Shenzhen) Intelligent Technology Co., Ltd
-143B42     (base 16)		Realfit(Shenzhen) Intelligent Technology Co., Ltd
-				Room 201, building a, No.1 Qianwan 1st Road, Shenzhen Hong Kong cooperation zone, Qianhai
-				Shenzhen  Guangdong  518000
-				CN
+AC-1F-0F   (hex)		Texas Instruments
+AC1F0F     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+74-D2-85   (hex)		Texas Instruments
+74D285     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 60-15-92   (hex)		IEEE Registration Authority
 601592     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
+				US
+
+A0-4A-5E   (hex)		Microsoft Corporation
+A04A5E     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
 				US
