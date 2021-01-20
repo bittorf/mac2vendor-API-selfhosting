@@ -917,12 +917,6 @@ C4B36A     (base 16)		Cisco Systems, Inc
 				Hsinchu    30077
 				TW
 
-C8-C6-4A   (hex)		Flextronics Tech.(Ind) Pvt Ltd
-C8C64A     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
-				SURVEYNO.381, PADUR ROAD, KUTHAMBAKKAM VILLAGE, 602107 POONAMALLEE TALUK, THIRUVALLUR DISTRIC
-				Chennai    602107
-				IN
-
 30-EA-26   (hex)		Sycada BV
 30EA26     (base 16)		Sycada BV
 				Burgemeester Stramanweg 105B
@@ -35401,6 +35395,12 @@ CC3331     (base 16)		Texas Instruments
 				12500 TI Blvd
 				Dallas  TX  75243
 				US
+
+C8-C6-4A   (hex)		Flextronics Tech.(Ind) Pvt Ltd
+C8C64A     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
+				365, Benjamin Road
+				Sricity  Vardahiah Palem(M),Chilamathur Village, Chittoor Distict  517646
+				IN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -69962,12 +69962,6 @@ A41B34     (base 16)		China Mobile Group Device Co.,Ltd.
 				Kulim  Kedah  09000
 				MY
 
-84-C7-8F   (hex)		APS Networks GmbH
-84C78F     (base 16)		APS Networks GmbH
-				Rosenwiesstr. 17
-				Stuttgart    70567
-				DK
-
 64-17-59   (hex)		Intellivision Holdings, LLC
 641759     (base 16)		Intellivision Holdings, LLC
 				1844 E Carnegie
@@ -70148,46 +70142,10 @@ CCED21     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				Stockholm    SE-164 80
 				SE
 
-70-F0-88   (hex)		Nintendo Co.,Ltd
-70F088     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
-
-F8-AB-E5   (hex)		shenzhen worldelite electronics co., LTD
-F8ABE5     (base 16)		shenzhen worldelite electronics co., LTD
-				Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist
-				Shenzhen  Guangdong  51800
-				CN
-
-08-BB-3C   (hex)		Flextronics Tech.(Ind) Pvt Ltd
-08BB3C     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
-				surveyno 381, padur road, Kuthambakkam village, Poonamalle Taluk, Thiruvallur District
-				Chennai  Tamil Nadu  602107
-				IN
-
-18-48-59   (hex)		Castlenet Technology Inc.
-184859     (base 16)		Castlenet Technology Inc.
-				5th Fl., No.159-1, Sec.3, Beishen Rd., Shenkeng Dist., 
-				New Taipei City    222004
-				TW
-
-14-51-7E   (hex)		New H3C Technologies Co., Ltd
-14517E     (base 16)		New H3C Technologies Co., Ltd
-				466 Changhe Road, Binjiang District
-				Hangzhou  Zhejiang  310052
-				CN
-
-08-3A-38   (hex)		New H3C Technologies Co., Ltd
-083A38     (base 16)		New H3C Technologies Co., Ltd
-				466 Changhe Road, Binjiang District
-				Hangzhou  Zhejiang  310052
-				CN
-
-E0-DB-D1   (hex)		Technicolor CH USA Inc.
-E0DBD1     (base 16)		Technicolor CH USA Inc.
-				5030 Sugarloaf Parkway Bldg 6 
-				Lawrenceville  GA  30044
+50-9A-46   (hex)		Safetrust Inc
+509A46     (base 16)		Safetrust Inc
+				8112 Mill Creek Rd
+				Fremont  CA  94539
 				US
 
 10-D5-61   (hex)		Tuya Smart Inc.
@@ -70202,17 +70160,59 @@ F0A3B2     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
 				Hui Zhou  Guangdong  516006
 				CN
 
-50-9A-46   (hex)		Safetrust Inc
-509A46     (base 16)		Safetrust Inc
-				8112 Mill Creek Rd
-				Fremont  CA  94539
+14-51-7E   (hex)		New H3C Technologies Co., Ltd
+14517E     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+08-3A-38   (hex)		New H3C Technologies Co., Ltd
+083A38     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+08-BB-3C   (hex)		Flextronics Tech.(Ind) Pvt Ltd
+08BB3C     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
+				365, Benjamin Road
+				Sricity  Vardahiah Palem(M),Chilamathur Village, Chittoor Distict  517646
+				IN
+
+E0-DB-D1   (hex)		Technicolor CH USA Inc.
+E0DBD1     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
 				US
+
+18-48-59   (hex)		Castlenet Technology Inc.
+184859     (base 16)		Castlenet Technology Inc.
+				5th Fl., No.159-1, Sec.3, Beishen Rd., Shenkeng Dist., 
+				New Taipei City    222004
+				TW
+
+70-F0-88   (hex)		Nintendo Co.,Ltd
+70F088     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
 
 F0-4A-02   (hex)		Cisco Systems, Inc
 F04A02     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+F8-AB-E5   (hex)		shenzhen worldelite electronics co., LTD
+F8ABE5     (base 16)		shenzhen worldelite electronics co., LTD
+				Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist
+				Shenzhen  Guangdong  51800
+				CN
+
+84-C7-8F   (hex)		APS Networks GmbH
+84C78F     (base 16)		APS Networks GmbH
+				Rosenwiesstr. 17
+				Stuttgart    70567
+				DE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -105431,6 +105431,24 @@ CC3296     (base 16)		Huawei Device Co., Ltd.
 				Toronto  Ontario  M5A 1E1
 				CA
 
+B0-3D-C2   (hex)		Wasp artificial intelligence(Shenzhen) Co.,ltd
+B03DC2     (base 16)		Wasp artificial intelligence(Shenzhen) Co.,ltd
+				A402,Block ABCD,Building 3,Phase 1,Tianan Yungu Industrial Park,Gangtou Comunity,Bantian Street,Longhua District,Shenzhen
+				Shenzhen  Select State  518000
+				CN
+
+C8-4D-34   (hex)		LIONS Taiwan Technology Inc.
+C84D34     (base 16)		LIONS Taiwan Technology Inc.
+				3F-2, 120, Sec. 2, Gongdao 5th Rd.
+				Hsinchu  Taiwan  30072
+				TW
+
+44-6F-F8   (hex)		Dyson Limited
+446FF8     (base 16)		Dyson Limited
+				Tetbury Hill
+				Malmesbury  Wiltshire  SN16 0RP
+				GB
+
 D0-97-FE   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 D097FE     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
@@ -105443,16 +105461,22 @@ D097FE     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Chongqing  Chongqing  401331
 				CN
 
-9C-76-13   (hex)		Ring LLC
-9C7613     (base 16)		Ring LLC
-				1523 26th St
-				Santa Monica  CA  90404
-				US
-
 28-AF-FD   (hex)		Cisco Systems, Inc
 28AFFD     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+6C-1B-3F   (hex)		MiraeSignal Co., Ltd
+6C1B3F     (base 16)		MiraeSignal Co., Ltd
+				#701,C-dong Bundang Techno Park Pangyoro 744
+				Bundang-gu Sungnam-si  Kyungkido  13510
+				KR
+
+9C-76-13   (hex)		Ring LLC
+9C7613     (base 16)		Ring LLC
+				1523 26th St
+				Santa Monica  CA  90404
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -106661,12 +106685,6 @@ D058C0     (base 16)		Qingdao Haier Multimedia Limited.
 				Qingdao  Shandong  266103
 				CN
 
-F8-D4-78   (hex)		Flextronics Tech.(Ind) Pvt Ltd
-F8D478     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
-				SURVEYNO.381, PADUR ROAD, KUTHAMBAKKAM VILLAGE, 602107 POONAMALLEE TALUK, THIRUVALLUR DISTRIC
-				Chennai    602107
-				IN
-
 48-C3-B0   (hex)		Pharos Co.Ltd
 48C3B0     (base 16)		Pharos Co.Ltd
 				503 Ogong-ro 144  Deokjin-gu
@@ -106726,12 +106744,6 @@ DC6723     (base 16)		barox Kommunikation GmbH
 				Marie-Curie-Strasse 8
 				Lörrach    DE-79539
 				DE
-
-44-B4-62   (hex)		Flextronics Tech.(Ind) Pvt Ltd
-44B462     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
-				SURVEYNO.381, PADUR ROAD, KUTHAMBAKKAM VILLAGE, 602107 POONAMALLEE TALUK, THIRUVALLUR DISTRIC
-				Chennai    602107
-				IN
 
 94-B4-0F   (hex)		Aruba, a Hewlett Packard Enterprise Company
 94B40F     (base 16)		Aruba, a Hewlett Packard Enterprise Company
@@ -140483,12 +140495,6 @@ B4107B     (base 16)		Texas Instruments
 				Falls Church  VA  22042
 				US
 
-F4-C7-95   (hex)		WEY Technology AG
-F4C795     (base 16)		WEY Technology AG
-				Dorfstrasse 57
-				Unterengstringen  Zurich  8103
-				CH
-
 A4-4C-62   (hex)		Hangzhou Microimage Software Co., Ltd
 A44C62     (base 16)		Hangzhou Microimage Software Co., Ltd
 				Room 313, Unit B, Building 2, 399 Danfeng Road, Binjiang District
@@ -140507,10 +140513,46 @@ A44C62     (base 16)		Hangzhou Microimage Software Co., Ltd
 				Mayfield Heights  OH  44124-6118
 				US
 
+F4-C7-95   (hex)		WEY Technology AG
+F4C795     (base 16)		WEY Technology AG
+				Dorfstrasse 57
+				Unterengstringen  Zurich  8103
+				CH
+
+44-B4-62   (hex)		Flextronics Tech.(Ind) Pvt Ltd
+44B462     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
+				365, Benjamin Road
+				Sricity  Vardahiah Palem(M),Chilamathur Village, Chittoor Distict  517646
+				IN
+
+F8-D4-78   (hex)		Flextronics Tech.(Ind) Pvt Ltd
+F8D478     (base 16)		Flextronics Tech.(Ind) Pvt Ltd
+				365, Benjamin Road
+				Sricity  Vardahiah Palem(M),Chilamathur Village, Chittoor Distict  517646
+				IN
+
+50-C2-ED   (hex)		GN Audio A/S
+50C2ED     (base 16)		GN Audio A/S
+				Lautrupbjerg 7
+				Ballerup    DK-2750
+				DK
+
+90-A8-22   (hex)		Amazon Technologies Inc.
+90A822     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 74-AD-98   (hex)		Cisco Systems, Inc
 74AD98     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+0C-5C-B5   (hex)		IEEE Registration Authority
+0C5CB5     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -175633,3 +175675,15 @@ D47798     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+A4-DA-D4   (hex)		Yamato Denki Co.,Ltd.
+A4DAD4     (base 16)		Yamato Denki Co.,Ltd.
+				3-2-14,Koyama
+				Shinagawa-ku,Tokyo    142-0062
+				JP
+
+F4-B1-C2   (hex)		Zhejiang Dahua Technology Co., Ltd.
+F4B1C2     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				No.1199,Waterfront Road 
+				Hangzhou  Zhejiang  310053
+				CN
