@@ -35597,12 +35597,6 @@ C42360     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-DC-21-5C   (hex)		Intel Corporate
-DC215C     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
 08-01-0F   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
 08010F     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				FL12,TowerB,Tianyi international Hotel,No.2 West Section One, Second Ring Road,
@@ -35621,17 +35615,23 @@ E0C63C     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Chengdu  Sichuan  610000
 				CN
 
-F8-BA-E6   (hex)		Nokia
-F8BAE6     (base 16)		Nokia
-				600 March Road
-				Kanata  Ontario  K2K 2E6
-				CA
+DC-21-5C   (hex)		Intel Corporate
+DC215C     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
 
 BC-EC-A0   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 BCECA0     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
 				KUNSHAN  SUZHOU  215300
 				CN
+
+F8-BA-E6   (hex)		Nokia
+F8BAE6     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -106282,6 +106282,24 @@ E805DC     (base 16)		Verifone Inc.
 
 48-06-2B   (hex)		Private
 48062B     (base 16)		Private
+
+C8-05-9E   (hex)		Hefei Symboltek Co.,Ltd
+C8059E     (base 16)		Hefei Symboltek Co.,Ltd
+				Standard factory building 2 layer,Tianmen Lake 1#,No.36 Fairview Avenue District Econmic Development Zone Hefei, Anhui 
+				Hefei  Anhui  230601
+				CN
+
+34-FC-A1   (hex)		Micronet union Technology(Chengdu)Co., Ltd.
+34FCA1     (base 16)		Micronet union Technology(Chengdu)Co., Ltd.
+				No.502, Building 5, No. 528, Yuefei Road, Shibantan Street, Xindu District
+				Chengdu  Sichuan  610000
+				CN
+
+4C-F5-DC   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+4CF5DC     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
