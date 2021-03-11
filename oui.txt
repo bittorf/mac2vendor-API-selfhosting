@@ -35663,11 +35663,11 @@ A45590     (base 16)		Xiaomi Communications Co Ltd
 				Seongnam-si  Gyeonggi-do  13590
 				KR
 
-40-C4-8C   (hex)		N-iTUS CO.,LTD.
-40C48C     (base 16)		N-iTUS CO.,LTD.
-				NiTUS 85, Deokcheon-ro
-				Anyang-si  Gyeonggi-do, Korea  14086
-				KR
+4C-71-67   (hex)		PoLabs d.o.o.
+4C7167     (base 16)		PoLabs d.o.o.
+				Volavlje 30
+				Ljubljana    1000
+				SI
 
 04-71-53   (hex)		SERNET (SUZHOU) TECHNOLOGIES CORPORATION
 047153     (base 16)		SERNET (SUZHOU) TECHNOLOGIES CORPORATION
@@ -35680,6 +35680,12 @@ A45590     (base 16)		Xiaomi Communications Co Ltd
 				8F., No. 94, Baozhong Rd.
 				New Taipei City  Taiwan  231
 				TW
+
+40-C4-8C   (hex)		N-iTUS CO.,LTD.
+40C48C     (base 16)		N-iTUS CO.,LTD.
+				NiTUS 85, Deokcheon-ro
+				Anyang-si  Gyeonggi-do, Korea  14086
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -70876,6 +70882,24 @@ E408E7     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
 				Hong Kong  Hong Kong  999077
 				HK
+
+90-80-60   (hex)		Nilfisk A/S
+908060     (base 16)		Nilfisk A/S
+				Kornmarksvej 1
+				Broendby     2605
+				DK
+
+70-A6-CC   (hex)		Intel Corporate
+70A6CC     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+84-EB-EF   (hex)		Cisco Systems, Inc
+84EBEF     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -106487,6 +106511,18 @@ C8F5D6     (base 16)		IEEE Registration Authority
 				New Taipei City    231
 				TW
 
+98-43-FA   (hex)		Intel Corporate
+9843FA     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+E8-5C-0A   (hex)		Cisco Systems, Inc
+E85C0A     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -141929,6 +141965,18 @@ C0FBF9     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
+20-CF-AE   (hex)		Cisco Systems, Inc
+20CFAE     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+98-49-9F   (hex)		Domo Tactical Communications
+98499F     (base 16)		Domo Tactical Communications
+				DTC Fusion 2, 1100 Parkway
+				Whiteley  Hampshire  PO15 7AB
+				GB
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -177329,6 +177377,24 @@ E8DA00     (base 16)		Kivo Technology, Inc.
 				Kirkland    98033
 				US
 
+CC-B5-D1   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+CCB5D1     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
+78-D6-DC   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
+78D6DC     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
+				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
+				Wuhan  Hubei  430000
+				CN
+
+0C-43-14   (hex)		Silicon Laboratories
+0C4314     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
 78-86-B6   (hex)		Shenzhen YOUHUA Technology Co., Ltd
 7886B6     (base 16)		Shenzhen YOUHUA Technology Co., Ltd
 				Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District
@@ -177347,14 +177413,14 @@ F4C02F     (base 16)		BlueBite
 				Anyang-si  Gyeonggi-do  14067
 				KR
 
-78-D6-DC   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
-78D6DC     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
-				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
-				Wuhan  Hubei  430000
-				CN
-
-0C-43-14   (hex)		Silicon Laboratories
-0C4314     (base 16)		Silicon Laboratories
-				400 West Cesar Chavez Street
-				Austin  TX  78701
+A4-78-06   (hex)		Cisco Systems, Inc
+A47806     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
+
+B8-D5-6B   (hex)		Mirka Ltd.
+B8D56B     (base 16)		Mirka Ltd.
+				Pensalavägen 210
+				Jeppo    66850
+				FI
