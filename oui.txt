@@ -4667,12 +4667,6 @@ CC5A53     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-D4-38-9C   (hex)		Sony Mobile Communications Inc
-D4389C     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 00-C0-EE   (hex)		KYOCERA Display Corporation
 00C0EE     (base 16)		KYOCERA Display Corporation
 				2-14-9 TAMAGAWADAI
@@ -9350,60 +9344,6 @@ A4DB30     (base 16)		Liteon Technology Corporation
 				Hsinchu    300
 				US
 
-00-23-45   (hex)		Sony Mobile Communications Inc
-002345     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-6C-0E-0D   (hex)		Sony Mobile Communications Inc
-6C0E0D     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-6C-23-B9   (hex)		Sony Mobile Communications Inc
-6C23B9     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-30-17-C8   (hex)		Sony Mobile Communications Inc
-3017C8     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-12-EE   (hex)		Sony Mobile Communications Inc
-0012EE     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-16-20   (hex)		Sony Mobile Communications Inc
-001620     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-19-63   (hex)		Sony Mobile Communications Inc
-001963     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-1F-E4   (hex)		Sony Mobile Communications Inc
-001FE4     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-20-54-76   (hex)		Sony Mobile Communications Inc
-205476     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 00-1A-80   (hex)		Sony Corporation
 001A80     (base 16)		Sony Corporation
 				Gotenyama Tec, 5-1-2 Kitashinagawa
@@ -13777,12 +13717,6 @@ A03B1B     (base 16)		Inspire Tech
 				1 Sky street
 				Misgav    20179
 				IL
-
-68-76-4F   (hex)		Sony Mobile Communications Inc
-68764F     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 34-A5-E1   (hex)		Sensorist ApS
 34A5E1     (base 16)		Sensorist ApS
@@ -35879,12 +35813,6 @@ CCFA66     (base 16)		Huawei Device Co., Ltd.
 				Yokohama  Kanagawa  220-8668
 				JP
 
-24-08-5D   (hex)		Continental Aftermarket & Services GmbH
-24085D     (base 16)		Continental Aftermarket & Services GmbH
-				Sodener Strasse 9
-				Schwalbach am Taunus  Hessen  65824
-				DE
-
 0C-71-8C   (hex)		TCT mobile ltd
 0C718C     (base 16)		TCT mobile ltd
 				No.86 hechang 7th road, zhongkai, Hi-Tech District
@@ -35897,6 +35825,66 @@ E030F9     (base 16)		Juniper Networks
 				Sunnyvale  CA  94089
 				US
 
+00-1F-E4   (hex)		Sony Corporation
+001FE4     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-19-63   (hex)		Sony Corporation
+001963     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+00-16-20   (hex)		Sony Corporation
+001620     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+00-12-EE   (hex)		Sony Corporation
+0012EE     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+6C-23-B9   (hex)		Sony Corporation
+6C23B9     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+6C-0E-0D   (hex)		Sony Corporation
+6C0E0D     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-23-45   (hex)		Sony Corporation
+002345     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+24-08-5D   (hex)		Continental Aftermarket & Services GmbH
+24085D     (base 16)		Continental Aftermarket & Services GmbH
+				Sodener Strasse 9
+				Schwalbach am Taunus  Hessen  65824
+				DE
+
+20-54-76   (hex)		Sony Corporation
+205476     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+30-17-C8   (hex)		Sony Corporation
+3017C8     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
 F4-46-37   (hex)		Intel Corporate
 F44637     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
@@ -35908,6 +35896,18 @@ F44637     (base 16)		Intel Corporate
 				Winterseistrasse 22
 				Hasle-Rüegsau  Bern  3415
 				CH
+
+68-76-4F   (hex)		Sony Corporation
+68764F     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+D4-38-9C   (hex)		Sony Corporation
+D4389C     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -44219,24 +44219,6 @@ ACE010     (base 16)		Liteon Technology Corporation
 				Hsinchu    300
 				TW
 
-00-1E-45   (hex)		Sony Mobile Communications Inc
-001E45     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-1C-A4   (hex)		Sony Mobile Communications Inc
-001CA4     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-1A-75   (hex)		Sony Mobile Communications Inc
-001A75     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 78-84-3C   (hex)		Sony Corporation
 78843C     (base 16)		Sony Corporation
 				Gotenyama Tec,5-1-12,
@@ -44247,24 +44229,6 @@ ACE010     (base 16)		Liteon Technology Corporation
 0013A9     (base 16)		Sony Corporation
 				Gotenyama Tec, 5-1-2 Kitashinagawa
 				Tokyo    141-0001
-				JP
-
-00-0A-D9   (hex)		Sony Mobile Communications Inc
-000AD9     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-0E-07   (hex)		Sony Mobile Communications Inc
-000E07     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-94-CE-2C   (hex)		Sony Mobile Communications Inc
-94CE2C     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
 				JP
 
 FC-0F-E6   (hex)		Sony Interactive Entertainment Inc.
@@ -44320,12 +44284,6 @@ FC0FE6     (base 16)		Sony Interactive Entertainment Inc.
 				No.1,Jen Ai Road
 				Hsinchu    30352
 				TW
-
-00-23-F1   (hex)		Sony Mobile Communications Inc
-0023F1     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 54-E4-BD   (hex)		FN-LINK TECHNOLOGY LIMITED
 54E4BD     (base 16)		FN-LINK TECHNOLOGY LIMITED
@@ -47477,12 +47435,6 @@ B0966C     (base 16)		Lanbowan Technology Ltd.
 				Berkeley  CA  94704
 				US
 
-C4-3A-BE   (hex)		Sony Mobile Communications Inc
-C43ABE     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 88-3B-8B   (hex)		Cheering Connection Co. Ltd.
 883B8B     (base 16)		Cheering Connection Co. Ltd.
 				Room 602, Shenzhen Software Park T2-B
@@ -47911,12 +47863,6 @@ D062A0     (base 16)		China Essence Technology (Zhumadian) Co., Ltd.
 				579,Yuan Shan Road
 				New Taipei  Taiwan  235
 				
-
-30-75-12   (hex)		Sony Mobile Communications Inc
-307512     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 64-00-2D   (hex)		Powerlinq Co., LTD
 64002D     (base 16)		Powerlinq Co., LTD
@@ -48661,12 +48607,6 @@ E47723     (base 16)		zte corporation
 				Barsebäcksvägen 27
 				Löddeköpinge    24630
 				SE
-
-B4-52-7E   (hex)		Sony Mobile Communications Inc
-B4527E     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 94-B9-B4   (hex)		Aptos Technology
 94B9B4     (base 16)		Aptos Technology
@@ -71303,29 +71243,11 @@ ACEC85     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
-3C-CD-57   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
-3CCD57     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
-				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
-				Beijing  Beijing  100085
+70-86-CE   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+7086CE     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
 				CN
-
-80-8A-BD   (hex)		Samsung Electronics Co.,Ltd
-808ABD     (base 16)		Samsung Electronics Co.,Ltd
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
-
-20-E7-B6   (hex)		Universal Electronics, Inc.
-20E7B6     (base 16)		Universal Electronics, Inc.
-				201 E. Sandpointe Ave
-				Santa Ana  CA  92707
-				US
-
-EC-A8-1F   (hex)		Technicolor CH USA Inc.
-ECA81F     (base 16)		Technicolor CH USA Inc.
-				5030 Sugarloaf Parkway Bldg 6 
-				Lawrenceville  GA  30044
-				US
 
 90-B5-7F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
 90B57F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
@@ -71345,17 +71267,101 @@ DC8D8A     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 				München  Bavaria  D-81541
 				DE
 
-70-86-CE   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
-7086CE     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
-				Midea Global Innovation Center,Beijiao Town,Shunde
-				Foshan  Guangdong  528311
+C0-F8-27   (hex)		Rapidmax Technology Corporation
+C0F827     (base 16)		Rapidmax Technology Corporation
+				3F., No.531, Zhongzheng Rd. Xindian Dist.
+				New Taipei City    23148
+				TW
+
+B4-52-7E   (hex)		Sony Corporation
+B4527E     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+3C-CD-57   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+3CCD57     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
 				CN
+
+80-8A-BD   (hex)		Samsung Electronics Co.,Ltd
+808ABD     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+EC-A8-1F   (hex)		Technicolor CH USA Inc.
+ECA81F     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
+				US
+
+20-E7-B6   (hex)		Universal Electronics, Inc.
+20E7B6     (base 16)		Universal Electronics, Inc.
+				201 E. Sandpointe Ave
+				Santa Ana  CA  92707
+				US
 
 50-0F-59   (hex)		STMicrolectronics International NV
 500F59     (base 16)		STMicrolectronics International NV
 				39, Chemin du Champ-des-Filles
 				 Geneva, Plan-les-Quates    1228
 				CH
+
+30-75-12   (hex)		Sony Corporation
+307512     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+C4-3A-BE   (hex)		Sony Corporation
+C43ABE     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+94-CE-2C   (hex)		Sony Corporation
+94CE2C     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-23-F1   (hex)		Sony Corporation
+0023F1     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1A-75   (hex)		Sony Corporation
+001A75     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1C-A4   (hex)		Sony Corporation
+001CA4     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1E-45   (hex)		Sony Corporation
+001E45     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-0E-07   (hex)		Sony Corporation
+000E07     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+00-0A-D9   (hex)		Sony Corporation
+000AD9     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -74644,12 +74650,6 @@ E0E62E     (base 16)		TCT mobile ltd
 				No.86 hechang 7th road, zhongkai, Hi-Tech District
 				Hui Zhou  Guang Dong  516006
 				CN
-
-38-78-62   (hex)		Sony Mobile Communications Inc
-387862     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 E4-2D-7B   (hex)		China Mobile IOT Company Limited
 E42D7B     (base 16)		China Mobile IOT Company Limited
@@ -78191,12 +78191,6 @@ E09DFA     (base 16)		Wanan Hongsheng Electronic Co.Ltd
 				Seongnam-Shi    13215
 				KR
 
-84-C7-EA   (hex)		Sony Mobile Communications Inc
-84C7EA     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 24-E4-3F   (hex)		Wenzhou Kunmei Communication Technology Co.,Ltd.
 24E43F     (base 16)		Wenzhou Kunmei Communication Technology Co.,Ltd.
 				Baitawang industrial zone,Yueqing,Zhejiang
@@ -79673,12 +79667,6 @@ F45C89     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-9C-5C-F9   (hex)		Sony Mobile Communications Inc
-9C5CF9     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 00-11-D1   (hex)		Soft Imaging System GmbH
 0011D1     (base 16)		Soft Imaging System GmbH
 				Johann-Krane-Weg 39
@@ -80369,30 +80357,6 @@ E8F724     (base 16)		Hewlett Packard Enterprise
 				Roseville  CA  95747
 				US
 
-5C-B5-24   (hex)		Sony Mobile Communications Inc
-5CB524     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-90-C1-15   (hex)		Sony Mobile Communications Inc
-90C115     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-D0-51-62   (hex)		Sony Mobile Communications Inc
-D05162     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-18-00-2D   (hex)		Sony Mobile Communications Inc
-18002D     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 28-0D-FC   (hex)		Sony Interactive Entertainment Inc.
 280DFC     (base 16)		Sony Interactive Entertainment Inc.
 				1-7-1 Konan
@@ -80440,30 +80404,6 @@ D0DF9A     (base 16)		Liteon Technology Corporation
 				4F,90,Chien 1 Road,ChungHo
 				New Taipei City  Taipei  23585
 				TW
-
-00-24-EF   (hex)		Sony Mobile Communications Inc
-0024EF     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-25-E7   (hex)		Sony Mobile Communications Inc
-0025E7     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-58-17-0C   (hex)		Sony Mobile Communications Inc
-58170C     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-16-B8   (hex)		Sony Mobile Communications Inc
-0016B8     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 7C-BF-B1   (hex)		ARRIS Group, Inc.
 7CBFB1     (base 16)		ARRIS Group, Inc.
@@ -83237,12 +83177,6 @@ D404CD     (base 16)		ARRIS Group, Inc.
 				San Diego  CA  92121
 				US
 
-58-48-22   (hex)		Sony Mobile Communications Inc
-584822     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 74-73-36   (hex)		MICRODIGTAL Inc
 747336     (base 16)		MICRODIGTAL Inc
 				10F, Ace High-End Tower 9th,
@@ -83818,12 +83752,6 @@ A8D88A     (base 16)		Wyconn
 				5F,Tower B,Beifa Plaza,No.16 Building
 				Haisdian District  Beijing  100088
 				CN
-
-84-8E-DF   (hex)		Sony Mobile Communications Inc
-848EDF     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 A4-9D-49   (hex)		Ketra, Inc.
 A49D49     (base 16)		Ketra, Inc.
@@ -84431,12 +84359,6 @@ D8492F     (base 16)		CANON INC.
 				Salo  N.A.  24101
 				FI
 
-30-A8-DB   (hex)		Sony Mobile Communications Inc
-30A8DB     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 18-FF-2E   (hex)		Shenzhen Rui Ying Da Technology Co., Ltd
 18FF2E     (base 16)		Shenzhen Rui Ying Da Technology Co., Ltd
 				KaiXinda Electronic Science and Technology Park, Zhoushi Road 49,Shiyan Street,Baoan  District,ShenZhen,China
@@ -84661,12 +84583,6 @@ F03A4B     (base 16)		Bloombase, Inc.
 				955 Benecia Ave
 				Sunnyvale  California  94085
 				US
-
-A0-E4-53   (hex)		Sony Mobile Communications Inc
-A0E453     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 40-4A-18   (hex)		Addrek Smart Solutions
 404A18     (base 16)		Addrek Smart Solutions
@@ -107141,18 +107057,6 @@ E87829     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-8C-1F-64   (hex)		IEEE Registration Authority
-8C1F64     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-B4-C8-10   (hex)		Umpi srl
-B4C810     (base 16)		Umpi srl
-				Via Consolare Rimini-San Marino, 11
-				 Rimini    47923
-				IT
-
 EC-94-68   (hex)		META SYSTEM SPA 
 EC9468     (base 16)		META SYSTEM SPA 
 				VIA LAGHETTO 1
@@ -107165,17 +107069,119 @@ EC9468     (base 16)		META SYSTEM SPA
 				Santa Ana  CA  92707
 				US
 
-C0-25-A5   (hex)		Dell Inc.
-C025A5     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
+A0-E4-53   (hex)		Sony Corporation
+A0E453     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+30-A8-DB   (hex)		Sony Corporation
+30A8DB     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+84-8E-DF   (hex)		Sony Corporation
+848EDF     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+58-48-22   (hex)		Sony Corporation
+584822     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
 
 64-C4-03   (hex)		Quectel Wireless Solutions Co.,Ltd.
 64C403     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
 				Shanghai    200233
 				CN
+
+C0-25-A5   (hex)		Dell Inc.
+C025A5     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
+
+8C-1F-64   (hex)		IEEE Registration Authority
+8C1F64     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+B4-C8-10   (hex)		Umpi srl
+B4C810     (base 16)		Umpi srl
+				Via Consolare Rimini-San Marino, 11
+				 Rimini    47923
+				IT
+
+18-00-2D   (hex)		Sony Corporation
+18002D     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+D0-51-62   (hex)		Sony Corporation
+D05162     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+90-C1-15   (hex)		Sony Corporation
+90C115     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+5C-B5-24   (hex)		Sony Corporation
+5CB524     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+58-17-0C   (hex)		Sony Corporation
+58170C     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-25-E7   (hex)		Sony Corporation
+0025E7     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-24-EF   (hex)		Sony Corporation
+0024EF     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-16-B8   (hex)		Sony Corporation
+0016B8     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+9C-5C-F9   (hex)		Sony Corporation
+9C5CF9     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+84-C7-EA   (hex)		Sony Corporation
+84C7EA     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+38-78-62   (hex)		Sony Corporation
+387862     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -108850,12 +108856,6 @@ D89685     (base 16)		GoPro
 				3000 Clearview Way
 				San Mateo  CA  94402
 				US
-
-3C-01-EF   (hex)		Sony Mobile Communications Inc
-3C01EF     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 C0-BD-C8   (hex)		Samsung Electronics Co.,Ltd
 C0BDC8     (base 16)		Samsung Electronics Co.,Ltd
@@ -115373,12 +115373,6 @@ E0469A     (base 16)		NETGEAR
 				Shinagawa-ku  Tokyo  141-0001
 				JP
 
-00-0F-DE   (hex)		Sony Mobile Communications Inc
-000FDE     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 0C-FE-45   (hex)		Sony Interactive Entertainment Inc.
 0CFE45     (base 16)		Sony Interactive Entertainment Inc.
 				1-7-1 Konan
@@ -115391,34 +115385,10 @@ E0469A     (base 16)		NETGEAR
 				New Taipei City  Taipei  23585
 				TW
 
-E0-63-E5   (hex)		Sony Mobile Communications Inc
-E063E5     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 F8-D0-AC   (hex)		Sony Interactive Entertainment Inc.
 F8D0AC     (base 16)		Sony Interactive Entertainment Inc.
 				1-7-1 Konan
 				Minato-ku  Tokyo  108-0075
-				JP
-
-24-21-AB   (hex)		Sony Mobile Communications Inc
-2421AB     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-B8-F9-34   (hex)		Sony Mobile Communications Inc
-B8F934     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-8C-64-22   (hex)		Sony Mobile Communications Inc
-8C6422     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
 				JP
 
 20-E5-64   (hex)		ARRIS Group, Inc.
@@ -115438,18 +115408,6 @@ B8F934     (base 16)		Sony Mobile Communications Inc
 				6450 Sequence Drive
 				San Diego  CA  92121
 				US
-
-00-1B-59   (hex)		Sony Mobile Communications Inc
-001B59     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-22-98   (hex)		Sony Mobile Communications Inc
-002298     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 00-17-E2   (hex)		ARRIS Group, Inc.
 0017E2     (base 16)		ARRIS Group, Inc.
@@ -118493,12 +118451,6 @@ F4E9D4     (base 16)		QLogic Corporation
 				Taipei  Taiwan  112
 				TW
 
-40-B8-37   (hex)		Sony Mobile Communications Inc
-40B837     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 4C-EE-B0   (hex)		SHC Netzwerktechnik GmbH
 4CEEB0     (base 16)		SHC Netzwerktechnik GmbH
 				Ludwigstrasse 33-37
@@ -120068,12 +120020,6 @@ BC2B6B     (base 16)		Beijing Haier IC Design Co.,Ltd
 				Shenzhen  Guangzhou  518100
 				CN
 
-1C-7B-21   (hex)		Sony Mobile Communications Inc
-1C7B21     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 E0-AF-4B   (hex)		Pluribus Networks, Inc.
 E0AF4B     (base 16)		Pluribus Networks, Inc.
 				1808 Embarcadero Rd Suite B
@@ -120253,12 +120199,6 @@ DCAE04     (base 16)		CELOXICA Ltd
 				581,huoju Avenue,BinJiang District
 				 Hangzhou  Zhejiang Province  310053
 				CN
-
-4C-21-D0   (hex)		Sony Mobile Communications Inc
-4C21D0     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 90-7A-0A   (hex)		Gebr. Bode GmbH & Co KG
 907A0A     (base 16)		Gebr. Bode GmbH & Co KG
@@ -142772,16 +142712,16 @@ E84FA7     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-7C-10-C9   (hex)		ASUSTek COMPUTER INC.
-7C10C9     (base 16)		ASUSTek COMPUTER INC.
-				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
-				Taipei  Taiwan  112
-				TW
+4C-21-D0   (hex)		Sony Corporation
+4C21D0     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
 
-00-C0-6F   (hex)		KOMATSU LTD.
-00C06F     (base 16)		KOMATSU LTD.
-				3-25-1, Shinomiya
-				Hiratsuka-Shi  Kanagawa-Ken  254-8555
+1C-7B-21   (hex)		Sony Corporation
+1C7B21     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
 				JP
 
 A8-67-1E   (hex)		RATP
@@ -142796,11 +142736,77 @@ A8671E     (base 16)		RATP
 				Hangzhou  Zhejiang  310053
 				CN
 
+7C-10-C9   (hex)		ASUSTek COMPUTER INC.
+7C10C9     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
 08-85-5B   (hex)		Kontron Europe GmbH
 08855B     (base 16)		Kontron Europe GmbH
 				Gutenbergstraße 2
 				Ismaning    85737
 				DE
+
+00-C0-6F   (hex)		KOMATSU LTD.
+00C06F     (base 16)		KOMATSU LTD.
+				3-25-1, Shinomiya
+				Hiratsuka-Shi  Kanagawa-Ken  254-8555
+				JP
+
+40-B8-37   (hex)		Sony Corporation
+40B837     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+E0-63-E5   (hex)		Sony Corporation
+E063E5     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+8C-64-22   (hex)		Sony Corporation
+8C6422     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+B8-F9-34   (hex)		Sony Corporation
+B8F934     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+24-21-AB   (hex)		Sony Corporation
+2421AB     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-22-98   (hex)		Sony Corporation
+002298     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1B-59   (hex)		Sony Corporation
+001B59     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-0F-DE   (hex)		Sony Corporation
+000FDE     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+3C-01-EF   (hex)		Sony Corporation
+3C01EF     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -147788,12 +147794,6 @@ E0C0D1     (base 16)		CK Telecom (Shenzhen) Limited
 				Shenzhen  Guangdong  518057
 				CN
 
-00-21-9E   (hex)		Sony Mobile Communications Inc
-00219E     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 AC-B5-7D   (hex)		Liteon Technology Corporation
 ACB57D     (base 16)		Liteon Technology Corporation
 				4F, 90, Chien 1 Road
@@ -147889,12 +147889,6 @@ D8325A     (base 16)		Shenzhen YOUHUA Technology Co., Ltd
 				Lot 8, Jalan Hi-Tech 2/3
 				Kulim  Kedah  09000
 				MY
-
-28-3F-69   (hex)		Sony Mobile Communications Inc
-283F69     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 00-2C-C8   (hex)		Cisco Systems, Inc
 002CC8     (base 16)		Cisco Systems, Inc
@@ -151973,30 +151967,6 @@ A47AA4     (base 16)		ARRIS Group, Inc.
 				TaiPei  TaiWan  23585
 				TW
 
-84-00-D2   (hex)		Sony Mobile Communications Inc
-8400D2     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-30-39-26   (hex)		Sony Mobile Communications Inc
-303926     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-EB-2D   (hex)		Sony Mobile Communications Inc
-00EB2D     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-B4-52-7D   (hex)		Sony Mobile Communications Inc
-B4527D     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 00-D9-D1   (hex)		Sony Interactive Entertainment Inc.
 00D9D1     (base 16)		Sony Interactive Entertainment Inc.
 				1-7-1 Konan
@@ -152025,30 +151995,6 @@ EC086B     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 00014A     (base 16)		Sony Corporation
 				Gotenyama Tec, 5-1-2 Kitashinagawa
 				Tokyo    141-0001
-				JP
-
-00-1E-DC   (hex)		Sony Mobile Communications Inc
-001EDC     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-1D-28   (hex)		Sony Mobile Communications Inc
-001D28     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-00-18-13   (hex)		Sony Mobile Communications Inc
-001813     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
-40-2B-A1   (hex)		Sony Mobile Communications Inc
-402BA1     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
 				JP
 
 98-3B-16   (hex)		AMPAK Technology, Inc.
@@ -154601,12 +154547,6 @@ C40049     (base 16)		Kamama
 				Kirkland  WA  98033
 				US
 
-40-40-A7   (hex)		Sony Mobile Communications Inc
-4040A7     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 C0-4A-09   (hex)		Zhejiang Everbright Communication Equip. Co,. Ltd
 C04A09     (base 16)		Zhejiang Everbright Communication Equip. Co,. Ltd
 				291# Wei 19th Rd.
@@ -155333,12 +155273,6 @@ ECE2FD     (base 16)		SKG Electric Group(Thailand) Co., Ltd.
 				Sydney  Other  2000
 				AU
 
-BC-6E-64   (hex)		Sony Mobile Communications Inc
-BC6E64     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 BC-B3-08   (hex)		HONGKONG RAGENTEK COMMUNICATION TECHNOLOGY CO.,LIMITED
 BCB308     (base 16)		HONGKONG RAGENTEK COMMUNICATION TECHNOLOGY CO.,LIMITED
 				Building D10-D11
@@ -155789,12 +155723,6 @@ A00627     (base 16)		NEXPA System
 				Ipswich  Suffolk  IP11RJ
 				GB
 
-44-74-6C   (hex)		Sony Mobile Communications Inc
-44746C     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
-
 4C-9E-FF   (hex)		Zyxel Communications Corporation
 4C9EFF     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
@@ -155950,12 +155878,6 @@ C03D46     (base 16)		Shanghai Sango Network Technology Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
-
-44-D4-E0   (hex)		Sony Mobile Communications Inc
-44D4E0     (base 16)		Sony Mobile Communications Inc
-				4-12-3 Higashi – Shinagawa
-				Shinagawa-ku  Tokyo  140-0002
-				JP
 
 FC-D5-D9   (hex)		Shenzhen SDMC Technology Co., Ltd.
 FCD5D9     (base 16)		Shenzhen SDMC Technology Co., Ltd.
@@ -178379,17 +178301,65 @@ D0C24E     (base 16)		Samsung Electronics Co.,Ltd
 				Yokohama    220-8668
 				JP
 
+84-01-12   (hex)		Kaonmedia CO., LTD.
+840112     (base 16)		Kaonmedia CO., LTD.
+				884-3, Seongnam-daero, Bundang-gu
+				Seongnam-si  Gyeonggi-do  13517
+				KR
+
 5C-0C-E6   (hex)		Nintendo Co.,Ltd
 5C0CE6     (base 16)		Nintendo Co.,Ltd
 				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
 				KYOTO  KYOTO  601-8501
 				JP
 
-70-CD-0D   (hex)		Intel Corporate
-70CD0D     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
+B4-52-7D   (hex)		Sony Corporation
+B4527D     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-EB-2D   (hex)		Sony Corporation
+00EB2D     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+30-39-26   (hex)		Sony Corporation
+303926     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+84-00-D2   (hex)		Sony Corporation
+8400D2     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+44-D4-E0   (hex)		Sony Corporation
+44D4E0     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+44-74-6C   (hex)		Sony Corporation
+44746C     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+BC-6E-64   (hex)		Sony Corporation
+BC6E64     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+40-40-A7   (hex)		Sony Corporation
+4040A7     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
 
 04-39-26   (hex)		China Dragon Technology Limited
 043926     (base 16)		China Dragon Technology Limited
@@ -178397,8 +178367,44 @@ D0C24E     (base 16)		Samsung Electronics Co.,Ltd
 				Shenzhen  Guangdong  518104
 				CN
 
-84-01-12   (hex)		Kaonmedia CO., LTD.
-840112     (base 16)		Kaonmedia CO., LTD.
-				884-3, Seongnam-daero, Bundang-gu
-				Seongnam-si  Gyeonggi-do  13517
-				KR
+70-CD-0D   (hex)		Intel Corporate
+70CD0D     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+40-2B-A1   (hex)		Sony Corporation
+402BA1     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-18-13   (hex)		Sony Corporation
+001813     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1D-28   (hex)		Sony Corporation
+001D28     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+00-1E-DC   (hex)		Sony Corporation
+001EDC     (base 16)		Sony Corporation
+				4-12-3 Higashi – Shinagawa
+				Shinagawa-ku  Tokyo  140-0002
+				JP
+
+28-3F-69   (hex)		Sony Corporation
+283F69     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
+
+00-21-9E   (hex)		Sony Corporation
+00219E     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
