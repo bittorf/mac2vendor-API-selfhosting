@@ -36143,6 +36143,12 @@ A45590     (base 16)		Xiaomi Communications Co Ltd
 				Piscataway  NJ  08554
 				US
 
+BC-D7-A5   (hex)		Aruba, a Hewlett Packard Enterprise Company
+BCD7A5     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -71830,6 +71836,18 @@ E0C58F     (base 16)		China Mobile IOT Company Limited
 				C-6 ideamonto industril 7002 Songbai Road Guangming District Shenzhen City Guangdong, China
 				Shenzhen    518108
 				CN
+
+5C-DF-B8   (hex)		Shenzhen Unionmemory Information System Limited
+5CDFB8     (base 16)		Shenzhen Unionmemory Information System Limited
+				Factory Flat D24/F-02, Dong Jiao Tou, Houhai Road, Shekou, Nan Shan District
+				Shenzhen  Guangdong  518067
+				CN
+
+E0-0A-F6   (hex)		Liteon Technology Corporation
+E00AF6     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -107849,6 +107867,18 @@ DCB72E     (base 16)		Xiaomi Communications Co Ltd
 				Pyeongtaek-si  Gyeonggi-do  451-713
 				KR
 
+0C-0E-76   (hex)		D-Link International
+0C0E76     (base 16)		D-Link International
+				1 Internal Business Park, #03-12,The Synergy
+				Singapore   Singapore  609917
+				SG
+
+70-3E-97   (hex)		Iton Technology Corp.
+703E97     (base 16)		Iton Technology Corp.
+				Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District
+				Shenzhen  Guangdong   518116
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -143708,29 +143738,17 @@ F0B13F     (base 16)		Huawei Device Co., Ltd.
 				New York    10017
 				US
 
-90-F1-57   (hex)		Garmin International
-90F157     (base 16)		Garmin International
-				1200 E. 151st St
-				Olathe  KS  66062
-				US
-
-FC-5C-45   (hex)		Ruckus Wireless
-FC5C45     (base 16)		Ruckus Wireless
-				350 West Java Drive
-				Sunnyvale  CA  94089
-				US
-
-40-E1-E4   (hex)		Nokia Solutions and Networks GmbH & Co. KG
-40E1E4     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
-				Werinherstrasse 91
-				München  Bavaria  D-81541
-				DE
-
-4C-02-20   (hex)		Xiaomi Communications Co Ltd
-4C0220     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
+10-F6-05   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+10F605     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
 				CN
+
+5C-8F-40   (hex)		TECNO MOBILE LIMITED
+5C8F40     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
 
 10-3F-44   (hex)		Xiaomi Communications Co Ltd
 103F44     (base 16)		Xiaomi Communications Co Ltd
@@ -143768,23 +143786,41 @@ FC5C45     (base 16)		Ruckus Wireless
 				Beijing  Haidian District  100085
 				CN
 
+90-F1-57   (hex)		Garmin International
+90F157     (base 16)		Garmin International
+				1200 E. 151st St
+				Olathe  KS  66062
+				US
+
+FC-5C-45   (hex)		Ruckus Wireless
+FC5C45     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
+
 E0-CB-56   (hex)		Shenzhen iComm Semiconductor CO.,LTD
 E0CB56     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
 				Room 504A,Block B,Digital Building,Gargen City,No.1079,Nanhai Road,Nanshan District,Shenzhen.
 				Shenzhen    518067
 				CN
 
-10-F6-05   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-10F605     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
+4C-02-20   (hex)		Xiaomi Communications Co Ltd
+4C0220     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
 				CN
 
-5C-8F-40   (hex)		TECNO MOBILE LIMITED
-5C8F40     (base 16)		TECNO MOBILE LIMITED
-				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
-				Hong Kong  Hong Kong  999077
-				HK
+40-E1-E4   (hex)		Nokia Solutions and Networks GmbH & Co. KG
+40E1E4     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
+				Werinherstrasse 91
+				München  Bavaria  D-81541
+				DE
+
+E4-46-B0   (hex)		Fujitsu Client Computing Limited
+E446B0     (base 16)		Fujitsu Client Computing Limited
+				1-1-2 Kashimada, Saiwai-ku
+				Kawasaki  Kanagawa  212-0058
+				JP
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -179614,3 +179650,9 @@ B83BCC     (base 16)		Xiaomi Communications Co Ltd
 				14F-12, No. 79, Section 1, Hsin Tai Wu Road, Hsi-Chih District,
 				New Taipei City  Taiwan  22101
 				TW
+
+20-41-81   (hex)		ESYSE GmbH Embedded Systems Engineering
+204181     (base 16)		ESYSE GmbH Embedded Systems Engineering
+				Ruth-Niehaus Str. 8
+				Meerbusch  Nordrhein-Westfalen  40667
+				DE
