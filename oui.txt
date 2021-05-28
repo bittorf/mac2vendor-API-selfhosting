@@ -36233,6 +36233,12 @@ D494FB     (base 16)		Continental Automotive Systems Inc.
 				Bayan Lepas  Penang  11900
 				MY
 
+10-41-21   (hex)		TELLESCOM INDUSTRIA E COMERCIO EM TELECOMUNICACAO 
+104121     (base 16)		TELLESCOM INDUSTRIA E COMERCIO EM TELECOMUNICACAO 
+				Av. Buriti, 1900 – Setor B – Distrito Industrial
+				Manaus  Amazonas  69075-000
+				BR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -71975,6 +71981,18 @@ E0C58F     (base 16)		China Mobile IOT Company Limited
 				shenzhen  guangdong  518057
 				CN
 
+F8-7F-A5   (hex)		GREATEK
+F87FA5     (base 16)		GREATEK
+				ESTRADA MUNICIPAL PEDRO R SILVA
+				EXTREMA  MG  37640000
+				BR
+
+50-3D-EB   (hex)		Zhejiang Tmall Technology Co., Ltd.
+503DEB     (base 16)		Zhejiang Tmall Technology Co., Ltd.
+				Ali Center,No.3331 Keyuan South RD (Shenzhen bay), Nanshan District, Shenzhen Guangdong province
+				Shenzhen  GuangDong  518000
+				CN
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -76479,12 +76497,6 @@ A47758     (base 16)		Ningbo Freewings Technologies Co.,Ltd
 58A0CB     (base 16)		TrackNet, Inc
 				900 Lafayette Street #329
 				Santa Clara  CA  95050
-				US
-
-00-0C-EC   (hex)		Spectracom Corp.
-000CEC     (base 16)		Spectracom Corp.
-				95 Methodist Hill Drive
-				Rochester  NY  14623
 				US
 
 E0-60-89   (hex)		Cloudleaf, Inc.
@@ -108022,6 +108034,18 @@ A0941A     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
 				CN
+
+1C-2C-E0   (hex)		Shanghai  Mountain View Silicon
+1C2CE0     (base 16)		Shanghai  Mountain View Silicon
+				Suite 4C, Building 3,  1238 Zhangjiang Rd., Pudong
+				Shanghai    201210
+				CN
+
+00-0C-EC   (hex)		Orolia USA
+000CEC     (base 16)		Orolia USA
+				45 Becker Road  Suite A
+				West Henrietta  NY  14586
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -143966,22 +143990,16 @@ E446B0     (base 16)		Fujitsu Client Computing Limited
 				Kawasaki  Kanagawa  212-0058
 				JP
 
-F4-CE-48   (hex)		Extreme Networks, Inc.
-F4CE48     (base 16)		Extreme Networks, Inc.
-				6480 Via Del Oro
-				San Jose  CA  95119
-				US
+80-CB-BC   (hex)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+80CBBC     (base 16)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+				No.218 Qianwangang Road
+				Qingdao  Shangdong  266510
+				CN
 
 E0-75-AA   (hex)		Beijing Jingling Information System Technology Co., Ltd.
 E075AA     (base 16)		Beijing Jingling Information System Technology Co., Ltd.
 				2002.2nd Floor, A 36, Haidian Street, Haidian District
 				Beijing    100080
-				CN
-
-80-CB-BC   (hex)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
-80CBBC     (base 16)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
-				No.218 Qianwangang Road
-				Qingdao  Shangdong  266510
 				CN
 
 54-CE-82   (hex)		zte corporation
@@ -143990,11 +144008,23 @@ E075AA     (base 16)		Beijing Jingling Information System Technology Co., Ltd.
 				shenzhen  guangdong  518057
 				CN
 
+F4-CE-48   (hex)		Extreme Networks, Inc.
+F4CE48     (base 16)		Extreme Networks, Inc.
+				6480 Via Del Oro
+				San Jose  CA  95119
+				US
+
 58-48-49   (hex)		IEEE Registration Authority
 584849     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+18-F8-7F   (hex)		Wha Yu Industrial Co., Ltd.
+18F87F     (base 16)		Wha Yu Industrial Co., Ltd.
+				No.326, Sec 2. Kung Tao 5 Road
+				HsinChu City  Taiwan  30070
+				TW
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -158809,12 +158839,6 @@ E4A7FD     (base 16)		Cellco Partnership
 				9F, -2, No. 188, Sec. 3, Ta-Tung Rd.,
 				New Taipei City,     22103
 				TW
-
-2C-35-57   (hex)		ELLIY Power CO..Ltd
-2C3557     (base 16)		ELLIY Power CO..Ltd
-				1-6-4, Osaki
-				Shinagawa-ku  TOKYO  141-0032
-				US
 
 B8-04-15   (hex)		Bayan Audio
 B80415     (base 16)		Bayan Audio
@@ -179859,4 +179883,10 @@ DCBB96     (base 16)		Full Solution Telecom
 941F3A     (base 16)		Ambiq
 				6500 River Place Blvd., Building 7, Suite 200 
 				Austin  TX  78730
+				US
+
+2C-35-57   (hex)		ELIIY Power CO., Ltd.
+2C3557     (base 16)		ELIIY Power CO., Ltd.
+				1-6-4, Osaki
+				Shinagawa-ku  TOKYO  141-0032
 				US
