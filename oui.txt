@@ -36257,22 +36257,10 @@ E89526     (base 16)		Luxshare Precision Industry CO., LTD.
 				Nagoya  Aichi prefecture  453-0801
 				JP
 
-D4-93-90   (hex)		CLEVO CO.
-D49390     (base 16)		CLEVO CO.
-				NO. 129, XINGDE ROAD
-				New TAIPEI CITY    241
-				TW
-
-BC-06-2D   (hex)		Wacom Co.,Ltd.
-BC062D     (base 16)		Wacom Co.,Ltd.
-				Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1
-				Nishi-shinjuku,Shinjuku-ku  Tokyo  160-6131
-				JP
-
-3C-93-F4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-3C93F4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+50-0A-52   (hex)		Huiwan Technologies Co. Ltd
+500A52     (base 16)		Huiwan Technologies Co. Ltd
+				A603,Wuhan University SZ IER Bldg., 6 Yuexing 2nd Rd., Nanshan Dist., Shenzhen
+				Shenzhen  Guang Dong  518108
 				CN
 
 50-4B-9E   (hex)		Huawei Device Co., Ltd.
@@ -36287,11 +36275,35 @@ BC062D     (base 16)		Wacom Co.,Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+BC-06-2D   (hex)		Wacom Co.,Ltd.
+BC062D     (base 16)		Wacom Co.,Ltd.
+				Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1
+				Nishi-shinjuku,Shinjuku-ku  Tokyo  160-6131
+				JP
+
+3C-93-F4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3C93F4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 64-33-B5   (hex)		IEEE Registration Authority
 6433B5     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+D4-93-90   (hex)		CLEVO CO.
+D49390     (base 16)		CLEVO CO.
+				NO. 129, XINGDE ROAD
+				New TAIPEI CITY    241
+				TW
+
+80-7E-B4   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+807EB4     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
+				Shenzhen  Guangdong  518000
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -72123,6 +72135,30 @@ D867D3     (base 16)		Huawei Device Co., Ltd.
 806F1C     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+4C-BC-E9   (hex)		LG Innotek
+4CBCE9     (base 16)		LG Innotek
+				26, Hanamsandan 5beon-ro
+				Gwangju  Gwangsan-gu  506-731
+				KR
+
+7C-84-37   (hex)		China Post Communications Equipment Co., Ltd.
+7C8437     (base 16)		China Post Communications Equipment Co., Ltd.
+				6 / F, block D, No.156, Beijing International Financial Building, Fuxingmennei street,Xicheng District
+				Beijing  Beijing  100031
+				CN
+
+B8-4D-43   (hex)		HUNAN FN-LINK TECHNOLOGY LIMITED
+B84D43     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
+				No.8, Litong Road, Liuyan Economic & Tec
+				Changsha  HUNAN  410329
+				CN
+
+E0-A2-58   (hex)		Wanbang Digital Energy Co.,Ltd
+E0A258     (base 16)		Wanbang Digital Energy Co.,Ltd
+				NO.39 Longhui Road,Wujin District
+				Changzhou    213100
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -108227,6 +108263,12 @@ A8D081     (base 16)		Huawei Device Co., Ltd.
 				Kyoto-Shi  Kyoto-Fu  606-8357
 				JP
 
+1C-9D-C2   (hex)		Espressif Inc.
+1C9DC2     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -112048,12 +112090,6 @@ D86162     (base 16)		Wistron Neweb Corporation
 				1410 Sharp Ave,
 				Campbell  CA  95008
 				US
-
-80-61-5F   (hex)		Beijing Sinead Technology Co., Ltd. 
-80615F     (base 16)		Beijing Sinead Technology Co., Ltd. 
-				Room 504,Block A, New material Building, Yongfeng industrial, Haiding District, Beijing.China
-				Beijing  Beijing  100000
-				CN
 
 2C-D2-E7   (hex)		Nokia Corporation
 2CD2E7     (base 16)		Nokia Corporation
@@ -144246,6 +144282,12 @@ EC354D     (base 16)		Wingtech Mobile Communications Co.,Ltd
 44AE44     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+80-61-5F   (hex)		Beijing Sinead Technology Co., Ltd. 
+80615F     (base 16)		Beijing Sinead Technology Co., Ltd. 
+				Room 504,Block A, New material Building, Yongfeng industrial, Haiding District, Beijing.China
+				Beijing  Beijing  100094
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -180101,12 +180143,6 @@ DCBB96     (base 16)		Full Solution Telecom
 				Austin  TX  78730
 				US
 
-B4-37-D8   (hex)		D-Link (Shanghai) Limited Corp.
-B437D8     (base 16)		D-Link (Shanghai) Limited Corp.
-				Room 612, Floor 6, No.88, Taigu Road,
-				Shanghai    200131
-				CN
-
 70-66-E1   (hex)		dnt Innovation GmbH
 7066E1     (base 16)		dnt Innovation GmbH
 				Maiburger Straße 29
@@ -180125,16 +180161,10 @@ CC9DA2     (base 16)		Eltex Enterprise Ltd.
 				Novosibirsk    630020
 				RU
 
-00-40-66   (hex)		APRESIA Systems Ltd
-004066     (base 16)		APRESIA Systems Ltd
-				Tsukuba Network Technical Center, Kidamari 3550
-				Tsuchiura-shi  Ibaraki-ken  300-0026
-				JP
-
-2C-35-57   (hex)		ELIIY Power CO., Ltd.
-2C3557     (base 16)		ELIIY Power CO., Ltd.
-				1-6-4, Osaki
-				Shinagawa-ku    141-0032
+80-D2-E5   (hex)		Nintendo Co.,Ltd
+80D2E5     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
 				JP
 
 60-53-75   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -180153,4 +180183,28 @@ A0-31-DB   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 A031DB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
+				CN
+
+B4-37-D8   (hex)		D-Link (Shanghai) Limited Corp.
+B437D8     (base 16)		D-Link (Shanghai) Limited Corp.
+				Room 612, Floor 6, No.88, Taigu Road,
+				Shanghai    200131
+				CN
+
+00-40-66   (hex)		APRESIA Systems Ltd
+004066     (base 16)		APRESIA Systems Ltd
+				Tsukuba Network Technical Center, Kidamari 3550
+				Tsuchiura-shi  Ibaraki-ken  300-0026
+				JP
+
+2C-35-57   (hex)		ELIIY Power CO., Ltd.
+2C3557     (base 16)		ELIIY Power CO., Ltd.
+				1-6-4, Osaki
+				Shinagawa-ku    141-0032
+				JP
+
+58-BF-25   (hex)		Espressif Inc.
+58BF25     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
