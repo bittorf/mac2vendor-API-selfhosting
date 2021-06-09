@@ -6119,12 +6119,6 @@ C0210D     (base 16)		SHENZHEN RF-LINK TECHNOLOGY CO.,LTD.
 				Shenzhen  Guangdong  518000
 				CN
 
-4C-E2-F1   (hex)		sclak srl
-4CE2F1     (base 16)		sclak srl
-				via borgonuovo 7
-				milano  mi  20121
-				IT
-
 50-4B-5B   (hex)		CONTROLtronic GmbH
 504B5B     (base 16)		CONTROLtronic GmbH
 				Schragenhofstr. 35
@@ -36304,6 +36298,12 @@ E0B9E5     (base 16)		Technicolor Delivery Technologies Belgium NV
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+4C-E2-F1   (hex)		Udino srl
+4CE2F1     (base 16)		Udino srl
+				Via Amedeo Avogadro 24
+				Torino    10121
+				IT
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -72160,6 +72160,12 @@ E0A258     (base 16)		Wanbang Digital Energy Co.,Ltd
 				26, Hanamsandan 5beon-ro
 				Gwangju  Gwangsan-gu  506-731
 				KR
+
+D0-F8-65   (hex)		ITEL MOBILE LIMITED
+D0F865     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -108245,12 +108251,6 @@ F8CA85     (base 16)		NEC Corporation
 				Shanghai  Shanghai  201203
 				CN
 
-58-98-35   (hex)		Technicolor Delivery Technologies Belgium NV
-589835     (base 16)		Technicolor Delivery Technologies Belgium NV
-				Prins Boudewijnlaan 47
-				Edegem - Belgium    B-2650
-				BE
-
 C4-EA-1D   (hex)		Technicolor Delivery Technologies Belgium NV
 C4EA1D     (base 16)		Technicolor Delivery Technologies Belgium NV
 				Prins Boudewijnlaan 47
@@ -108274,6 +108274,24 @@ ECC1AB     (base 16)		Guangzhou Shiyuan Electronic Technology Company Limited
 				No.6, 4th Yunpu Road, Yunpu industry District
 				Guangzhou  Guangdong  510530
 				CN
+
+EC-93-7D   (hex)		Technicolor CH USA Inc.
+EC937D     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
+				US
+
+18-FC-26   (hex)		Qorvo International Pte. Ltd.
+18FC26     (base 16)		Qorvo International Pte. Ltd.
+				1 Changi Business Park Avenue 1
+				#04-01    486058
+				SG
+
+58-98-35   (hex)		Technicolor Delivery Technologies Belgium NV
+589835     (base 16)		Technicolor Delivery Technologies Belgium NV
+				Prins Boudewijnlaan 47
+				Edegem - Belgium    B-2650
+				BE
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -144296,6 +144314,24 @@ A4B1E9     (base 16)		Technicolor Delivery Technologies Belgium NV
 				Edegem - Belgium    B-2650
 				BE
 
+0C-E5-A3   (hex)		SharkNinja
+0CE5A3     (base 16)		SharkNinja
+				85 Cude Ln
+				Madison  TN  37115
+				US
+
+30-56-96   (hex)		Infinix mobility limited
+305696     (base 16)		Infinix mobility limited
+				RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG
+				HongKong  HongKong  999077
+				HK
+
+7C-B0-73   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+7CB073     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -180214,3 +180250,9 @@ A031DB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				1-6-4, Osaki
 				Shinagawa-ku    141-0032
 				JP
+
+5C-75-C6   (hex)		China Mobile Group Device Co.,Ltd.
+5C75C6     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
