@@ -36419,9 +36419,21 @@ D8BE1F     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+10-B7-A8   (hex)		CableFree Networks Limited
+10B7A8     (base 16)		CableFree Networks Limited
+				G6, Magdalen Centre, The Oxford Science Park, Robert Robinson Avenue
+				Oxford  ---  OX4 4GA
+				GB
+
+08-9B-F1   (hex)		eero inc.
+089BF1     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
 00-11-14   (hex)		EverFocus Electronics Corp.
 001114     (base 16)		EverFocus Electronics Corp.
-				2F., No.12, Ln. 270, Sec. 3, Beishen Rd.
+				2F., No.8, Ln. 270, Sec. 3, Beishen Rd.,
 				New Taipei City  Shenkeng Dist.  222
 				TW
 
@@ -36435,6 +36447,18 @@ D03F27     (base 16)		Wyze Labs Inc
 50297B     (base 16)		China Mobile Group Device Co.,Ltd.
 				32 Xuanwumen West Street,Xicheng District
 				Beijing    100053
+				CN
+
+6C-DD-EF   (hex)		EPCOMM Inc.
+6CDDEF     (base 16)		EPCOMM Inc.
+				31072 San Antonio Street
+				Hayward  CA  94544
+				US
+
+D0-F1-21   (hex)		Xi'an LINKSCI Technology Co., Ltd
+D0F121     (base 16)		Xi'an LINKSCI Technology Co., Ltd
+				C301, block C, main building, ZTE Industrial Park, No.10, Tangyan South Road, Hi-tech Zone
+				Xi'an  Shanxi  710076
 				CN
 
 EC-1C-5D   (hex)		Siemens AG
@@ -72407,17 +72431,17 @@ DCF4CA     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-78-5E-A2   (hex)		Sunitec Enterprise Co.,Ltd
-785EA2     (base 16)		Sunitec Enterprise Co.,Ltd
-				3F.,No.98-1,Mincyuan Rd.Sindian City
-				Taipei County 231    231141
+18-EF-3A   (hex)		Sichuan AI-Link Technology Co., Ltd.
+18EF3A     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
 				CN
 
-04-CD-15   (hex)		Silicon Laboratories
-04CD15     (base 16)		Silicon Laboratories
-				400 West Cesar Chavez Street
-				Austin    78701
-				US
+A0-FF-22   (hex)		SHENZHEN APICAL TECHNOLOGY CO., LTD
+A0FF22     (base 16)		SHENZHEN APICAL TECHNOLOGY CO., LTD
+				9/F.B Building,Tsinghua Unis Infoport ,LangShan Road,North  District,Hi-tech Industrial Park,Nanshan
+				Shenzhen    518000
+				CN
 
 00-04-1B   (hex)		Bridgeworks Ltd.
 00041B     (base 16)		Bridgeworks Ltd.
@@ -72431,16 +72455,34 @@ DCF4CA     (base 16)		Apple, Inc.
 				Jiangyin City  Jiangsu Province  214400
 				CN
 
+E4-28-05   (hex)		Pivotal Optics
+E42805     (base 16)		Pivotal Optics
+				125 Wolf Road Suite 315
+				Albany  NY  12205
+				US
+
+5C-02-14   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+5C0214     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
+78-5E-A2   (hex)		Sunitec Enterprise Co.,Ltd
+785EA2     (base 16)		Sunitec Enterprise Co.,Ltd
+				3F.,No.98-1,Mincyuan Rd.Sindian City
+				Taipei County 231    231141
+				CN
+
 38-1F-8D   (hex)		Tuya Smart Inc.
 381F8D     (base 16)		Tuya Smart Inc.
 				160 Greentree Drive, Suite 101
 				Dover  DE  19904
 				US
 
-E4-28-05   (hex)		Pivotal Optics
-E42805     (base 16)		Pivotal Optics
-				125 Wolf Road Suite 315
-				Albany  NY  12205
+04-CD-15   (hex)		Silicon Laboratories
+04CD15     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin    78701
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -108719,6 +108761,12 @@ B8374A     (base 16)		Apple, Inc.
 				Shenzhen  Guangdong  518057
 				CN
 
+C0-F5-35   (hex)		AMPAK Technology,Inc.
+C0F535     (base 16)		AMPAK Technology,Inc.
+				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
+				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
+				TW
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -144923,6 +144971,12 @@ A0D2B1     (base 16)		Amazon Technologies Inc.
 				Mountain View  CA  94043
 				US
 
+88-AC-9E   (hex)		Shenzhen YOUHUA Technology Co., Ltd
+88AC9E     (base 16)		Shenzhen YOUHUA Technology Co., Ltd
+				Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District
+				Shenzhen  Guangdong  518055
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -181021,3 +181075,15 @@ B06A41     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
 				US
+
+B4-AC-8C   (hex)		Berner Fachhochschule
+B4AC8C     (base 16)		Berner Fachhochschule
+				Dammweg 3
+				Bern  Bern  3013
+				CH
+
+BC-CE-25   (hex)		Nintendo Co.,Ltd
+BCCE25     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
