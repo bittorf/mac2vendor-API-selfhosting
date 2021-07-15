@@ -145211,18 +145211,6 @@ C8BD4D     (base 16)		Samsung Electronics Co.,Ltd
 				Dallas  TX  75243
 				US
 
-E8-97-9A   (hex)		Quectel Wireless Solutions Co.,Ltd.
-E8979A     (base 16)		Quectel Wireless Solutions Co.,Ltd.
-				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
-				Shanghai    200233
-				CN
-
-5C-A6-E6   (hex)		TP-Link Corporation Limited
-5CA6E6     (base 16)		TP-Link Corporation Limited
-				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
-				 Tsim Sha Tsui  Kowloon  999077
-				HK
-
 B4-B0-24   (hex)		TP-Link Corporation Limited
 B4B024     (base 16)		TP-Link Corporation Limited
 				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
@@ -145247,17 +145235,35 @@ B4B024     (base 16)		TP-Link Corporation Limited
 				New Delhi  Delhi  110092
 				IN
 
-2C-53-D7   (hex)		Sonova AG
-2C53D7     (base 16)		Sonova AG
-				Laubisruetistrasse 28
-				Staefa    8712
-				CH
+E8-97-9A   (hex)		Quectel Wireless Solutions Co.,Ltd.
+E8979A     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
+5C-A6-E6   (hex)		TP-Link Corporation Limited
+5CA6E6     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
 
 B8-8A-72   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
 B88A72     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
 				Phase 3, Bayan Lepas FIZ
 				Bayan Lepas  Penang  11900
 				MY
+
+C4-36-C0   (hex)		BUFFALO.INC
+C436C0     (base 16)		BUFFALO.INC
+				AKAMONDORI Bld.,30-20,Ohsu 3-chome,Naka-ku
+				Nagoya  Aichi Pref.  460-8315
+				JP
+
+2C-53-D7   (hex)		Sonova AG
+2C53D7     (base 16)		Sonova AG
+				Laubisruetistrasse 28
+				Staefa    8712
+				CH
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -181441,3 +181447,9 @@ AC4D16     (base 16)		Texas Instruments
 				12500 TI Blvd
 				Dallas  TX  75243
 				US
+
+6C-3C-7C   (hex)		CANON INC.
+6C3C7C     (base 16)		CANON INC.
+				30-2 Shimomaruko 3-chome,
+				Ohta-ku  Tokyo  146-8501
+				JP
