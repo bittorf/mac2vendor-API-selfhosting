@@ -36551,12 +36551,6 @@ B89470     (base 16)		Calix Inc.
 				San Jose  CA  95131
 				US
 
-40-CA-63   (hex)		Seongji Industry Company
-40CA63     (base 16)		Seongji Industry Company
-				 54-33, Dongtanhana 1-gil
-				Hwaseong-si  Gyeonggi-do  18423
-				KR
-
 60-7D-DD   (hex)		Shenzhen Shichuangyi Electronics Co.,Ltd
 607DDD     (base 16)		Shenzhen Shichuangyi Electronics Co.,Ltd
 				East Shangnan Road,Xinqiao Street Bao An District
@@ -36587,11 +36581,29 @@ AC5E14     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+D4-8A-3B   (hex)		HUNAN FN-LINK TECHNOLOGY LIMITED
+D48A3B     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
+				No.8, Litong Road, Liuyan Economic & Tec
+				Changsha  HUNAN  410329
+				CN
+
 BC-22-28   (hex)		D-Link International
 BC2228     (base 16)		D-Link International
 				1 Internal Business Park, #03-12,The Synergy
 				Singapore   Singapore  609917
 				SG
+
+40-CA-63   (hex)		Seongji Industry Company
+40CA63     (base 16)		Seongji Industry Company
+				 54-33, Dongtanhana 1-gil
+				Hwaseong-si  Gyeonggi-do  18423
+				KR
+
+A0-B4-BF   (hex)		Infinet-EKB LLC
+A0B4BF     (base 16)		Infinet-EKB LLC
+				office 11, 24 S.Deryabinoy st.
+				Yekaterinburg  Sverdlovsk region  620102
+				RU
 
 C4-CA-2B   (hex)		Arista Networks
 C4CA2B     (base 16)		Arista Networks
@@ -36599,17 +36611,17 @@ C4CA2B     (base 16)		Arista Networks
 				Santa Clara  CA  95054
 				US
 
-D4-8A-3B   (hex)		HUNAN FN-LINK TECHNOLOGY LIMITED
-D48A3B     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
-				No.8, Litong Road, Liuyan Economic & Tec
-				Changsha  HUNAN  410329
-				CN
-
 40-06-D5   (hex)		Cisco Systems, Inc
 4006D5     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+10-3C-59   (hex)		zte corporation
+103C59     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -72765,6 +72777,18 @@ FC5F49     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 6CB0FD     (base 16)		Shenzhen Xinghai Iot Technology Co.,Ltd
 				South 8th Road, science and Technology Park, Nanshan District
 				Shenzhen    518063
+				CN
+
+54-1F-8D   (hex)		zte corporation
+541F8D     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+2C-F1-BB   (hex)		zte corporation
+2CF1BB     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -109193,6 +109217,18 @@ D86C5A     (base 16)		HUMAX Co., Ltd.
 				Hangzhou  Zhejiang  310052
 				CN
 
+D0-C3-5A   (hex)		Jabil Circuit de Chihuahua
+D0C35A     (base 16)		Jabil Circuit de Chihuahua
+				C/O SPACE BORDER LOGISTICS, INC 9560 Joe Rodriguez Dr. Docks 17 & 18
+				El Paso  TX  79927
+				US
+
+84-B6-30   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+84B630     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -145601,6 +145637,12 @@ EC01D5     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+28-93-7D   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+28937D     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -181808,10 +181850,10 @@ FCA84A     (base 16)		Sentinum GmbH
 				Nuremberg    90429
 				DE
 
-1C-5E-E6   (hex)		SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.
-1C5EE6     (base 16)		SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.
-				Nangang Industrial Building, Tangtou Industrial Park, Shiyan, Baoan
-				Shenzhen  Guangdong  518108
+30-4F-00   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+304F00     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
 				CN
 
 34-6F-24   (hex)		AzureWave Technology Inc.
@@ -181826,14 +181868,14 @@ DC9166     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+1C-5E-E6   (hex)		SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.
+1C5EE6     (base 16)		SHENZHEN TWOWING TECHNOLOGIES CO.,LTD.
+				Nangang Industrial Building, Tangtou Industrial Park, Shiyan, Baoan
+				Shenzhen  Guangdong  518108
+				CN
+
 F8-2F-5B   (hex)		eGauge Systems LLC
 F82F5B     (base 16)		eGauge Systems LLC
 				1644 Conestoga St, Suite 2
 				Boulder  CO  80301
 				US
-
-30-4F-00   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-304F00     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
