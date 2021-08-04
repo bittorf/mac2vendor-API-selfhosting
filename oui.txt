@@ -72881,6 +72881,18 @@ DC2C6E     (base 16)		Routerboard.com
 				Riga  Riga  LV1009
 				LV
 
+14-00-E9   (hex)		Mitel Networks Corporation
+1400E9     (base 16)		Mitel Networks Corporation
+				4000 Innovation Drive
+				Kanata  Ontario  K2K3K1
+				CA
+
+D4-B7-D0   (hex)		Ciena Corporation
+D4B7D0     (base 16)		Ciena Corporation
+				7035 Ridge Road
+				Hanover  MD  21076
+				US
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -145850,6 +145862,12 @@ D4ADFC     (base 16)		Private
 				Kulim  Kedah  09000
 				MY
 
+40-5F-7D   (hex)		TCT mobile ltd
+405F7D     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -182093,23 +182111,11 @@ B894E7     (base 16)		Xiaomi Communications Co Ltd
 				Dongguan  Guangdong  523860
 				CN
 
-FC-1D-2A   (hex)		vivo Mobile Communication Co., Ltd.
-FC1D2A     (base 16)		vivo Mobile Communication Co., Ltd.
-				No.1, vivo Road, Chang'an
-				Dongguan  Guangdong  523860
-				CN
-
 DC-84-E9   (hex)		Shenzhen Qihoo Intelligent Technology Co.,Ltd
 DC84E9     (base 16)		Shenzhen Qihoo Intelligent Technology Co.,Ltd
 				Building A2, Chi Yuen Technology Park, 1001 College Avenue, Nanshan District, Shenzhen, P.R.C.
 				Shenzhen  Guangdong  518000
 				CN
-
-C0-6B-55   (hex)		Motorola Mobility LLC, a Lenovo Company
-C06B55     (base 16)		Motorola Mobility LLC, a Lenovo Company
-				222 West Merchandise Mart Plaza
-				Chicago  IL  60654
-				US
 
 70-11-35   (hex)		Livesecu co., Ltd
 701135     (base 16)		Livesecu co., Ltd
@@ -182117,10 +182123,16 @@ C06B55     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				anyang city  Gyeonggi-do  14118
 				KR
 
-64-32-16   (hex)		Weidu Technology (Beijing) Co., Ltd.
-643216     (base 16)		Weidu Technology (Beijing) Co., Ltd.
-				1129-106, 11F, No.18 Zhongguancun Street, Haidian District,
-				Beijing    100080
+C0-6B-55   (hex)		Motorola Mobility LLC, a Lenovo Company
+C06B55     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
+
+FC-1D-2A   (hex)		vivo Mobile Communication Co., Ltd.
+FC1D2A     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
 				CN
 
 78-67-0E   (hex)		Wistron Neweb Corporation
@@ -182128,3 +182140,9 @@ C06B55     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				No.20,Park Avenue II,Hsinchu Science Park
 				Hsin-Chu  R.O.C.  308
 				TW
+
+64-32-16   (hex)		Weidu Technology (Beijing) Co., Ltd.
+643216     (base 16)		Weidu Technology (Beijing) Co., Ltd.
+				1129-106, 11F, No.18 Zhongguancun Street, Haidian District,
+				Beijing    100080
+				CN
