@@ -36647,11 +36647,17 @@ B43D08     (base 16)		GX International BV
 				TOYONAKA CITY,OSAKA    560-0035
 				JP
 
-64-CB-E9   (hex)		LG Innotek
-64CBE9     (base 16)		LG Innotek
-				26, Hanamsandan 5beon-ro
-				Gwangju  Gwangsan-gu  506-731
-				KR
+B8-20-8E   (hex)		Panasonic Corporation  Connected Solutions Company
+B8208E     (base 16)		Panasonic Corporation  Connected Solutions Company
+				4-1-62 Minoshima, Hakata-ku
+				Fukuoka-shi  Fukuoka  812-8531
+				JP
+
+90-38-0C   (hex)		Espressif Inc.
+90380C     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
 84-7B-57   (hex)		Intel Corporate
 847B57     (base 16)		Intel Corporate
@@ -36659,11 +36665,11 @@ B43D08     (base 16)		GX International BV
 				Kulim  Kedah  09000
 				MY
 
-B8-20-8E   (hex)		Panasonic Corporation  Connected Solutions Company
-B8208E     (base 16)		Panasonic Corporation  Connected Solutions Company
-				4-1-62 Minoshima, Hakata-ku
-				Fukuoka-shi  Fukuoka  812-8531
-				JP
+64-CB-E9   (hex)		LG Innotek
+64CBE9     (base 16)		LG Innotek
+				26, Hanamsandan 5beon-ro
+				Gwangju  Gwangsan-gu  506-731
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -109391,6 +109397,12 @@ BC5729     (base 16)		Shenzhen KKM Co., Ltd
 				ShenZhen  Guangdong  518000
 				CN
 
+0C-CA-FB   (hex)		TPVision Europe B.V
+0CCAFB     (base 16)		TPVision Europe B.V
+				Prins Bernhardplein 200
+				Amsterdam  Noord-Holland  1097 JB
+				NL
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -145823,12 +145835,6 @@ B8D43E     (base 16)		vivo Mobile Communication Co., Ltd.
 				Dongguan  Guangdong  523860
 				CN
 
-04-D9-21   (hex)		Occuspace
-04D921     (base 16)		Occuspace
-				302 Washington Street Suite 315
-				San Diego  CA  92103
-				US
-
 D4-C3-B0   (hex)		Gearlinx Pty Ltd
 D4C3B0     (base 16)		Gearlinx Pty Ltd
 				518 Haven Road, Haven Road
@@ -145841,19 +145847,16 @@ E070EA     (base 16)		HP Inc.
 				Spring  TX  77389
 				US
 
-D4-AD-FC   (hex)		Private
-D4ADFC     (base 16)		Private
-
-98-6E-E8   (hex)		IEEE Registration Authority
-986EE8     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 94-29-57   (hex)		Airpo Networks Technology Co.,Ltd.
 942957     (base 16)		Airpo Networks Technology Co.,Ltd.
 				Room 209,Building 3, Jianda Industrial Park, Xin an San Lu, Baoan District,
 				shenzhen  GuangDong  518000
+				CN
+
+40-5F-7D   (hex)		TCT mobile ltd
+405F7D     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
 				CN
 
 4C-03-4F   (hex)		Intel Corporate
@@ -145862,10 +145865,31 @@ D4ADFC     (base 16)		Private
 				Kulim  Kedah  09000
 				MY
 
-40-5F-7D   (hex)		TCT mobile ltd
-405F7D     (base 16)		TCT mobile ltd
-				No.86 hechang 7th road, zhongkai, Hi-Tech District
-				Hui Zhou  Guang Dong  516006
+04-D9-21   (hex)		Occuspace
+04D921     (base 16)		Occuspace
+				302 Washington Street Suite 315
+				San Diego  CA  92103
+				US
+
+98-6E-E8   (hex)		IEEE Registration Authority
+986EE8     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+D4-AD-FC   (hex)		Private
+D4ADFC     (base 16)		Private
+
+34-A5-B4   (hex)		NAVTECH PTE LTD
+34A5B4     (base 16)		NAVTECH PTE LTD
+				101 CECIL STREET
+				SINGAPORE    437872
+				SG
+
+E8-9F-6D   (hex)		Espressif Inc.
+E89F6D     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
