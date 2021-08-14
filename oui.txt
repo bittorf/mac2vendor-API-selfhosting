@@ -36743,6 +36743,12 @@ E86D6E     (base 16)		voestalpine Signaling UK Ltd.
 				Whiteley  Hampshire  PO15 7FT
 				GB
 
+A0-D7-F3   (hex)		Samsung Electronics Co.,Ltd
+A0D7F3     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -73012,6 +73018,24 @@ D4B7D0     (base 16)		Ciena Corporation
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+C4-14-9A   (hex)		Mako Networks Ltd
+C4149A     (base 16)		Mako Networks Ltd
+				1355 N Maclean Blvd
+				Elgin  IL  60123
+				US
+
+C8-41-8A   (hex)		Samsung Electronics.,LTD
+C8418A     (base 16)		Samsung Electronics.,LTD
+				129, Samsung-ro, Yeongtong-gu
+				Suwon  Gyeonggi-Do  443-742
+				KR
+
+4C-AB-F8   (hex)		ASKEY COMPUTER CORP
+4CABF8     (base 16)		ASKEY COMPUTER CORP
+				10F,No.119,JIANKANG RD,ZHONGHE DIST
+				NEW TAIPEI  TAIWAN  23585
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -109556,10 +109580,10 @@ F8F7B9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Shenzhen  Guangdong  518000
 				CN
 
-28-56-3A   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-28563A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
+90-EB-48   (hex)		Shanghai ChipFresh Internet of Things Technology C
+90EB48     (base 16)		Shanghai ChipFresh Internet of Things Technology C
+				Room 601,6F ,No.1399 Minsheng Road,Pudong New Area,Shanghai,China
+				Shanghai    200120
 				CN
 
 E0-1F-2B   (hex)		Nokia Solutions and Networks GmbH & Co. KG
@@ -109568,16 +109592,16 @@ E01F2B     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 				München  Bavaria  D-81541
 				DE
 
-90-EB-48   (hex)		Shanghai ChipFresh Internet of Things Technology C
-90EB48     (base 16)		Shanghai ChipFresh Internet of Things Technology C
-				Room 601,6F ,No.1399 Minsheng Road,Pudong New Area,Shanghai,China
-				Shanghai    200120
-				CN
-
 A0-82-22   (hex)		Qingdao Haier Technology Co.,Ltd
 A08222     (base 16)		Qingdao Haier Technology Co.,Ltd
 				Building A01,Haier Information Park, No.1 Haier Road,
 				Qingdao  Shandong  266101
+				CN
+
+28-56-3A   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+28563A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
 				CN
 
 04-C4-61   (hex)		Murata Manufacturing Co., Ltd.
@@ -109585,6 +109609,12 @@ A08222     (base 16)		Qingdao Haier Technology Co.,Ltd
 				1-10-1, Higashikotari
 				Nagaokakyo-shi  Kyoto  617-8555
 				JP
+
+44-48-FF   (hex)		Qingdao Haier Technology Co.,Ltd
+4448FF     (base 16)		Qingdao Haier Technology Co.,Ltd
+				Building A01,Haier Information Park, No.1 Haier Road,
+				Qingdao  Shandong  266101
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -182479,3 +182509,9 @@ DC0E96     (base 16)		Palo Alto Networks
 				3000 Tannery Way
 				Santa Clara  CA  95054
 				US
+
+E0-9D-13   (hex)		Samsung Electronics Co.,Ltd
+E09D13     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
