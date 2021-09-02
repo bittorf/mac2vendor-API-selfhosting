@@ -73319,6 +73319,12 @@ A04C0C     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
 				Dongguan    523808
 				CN
 
+40-AC-BF   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+40ACBF     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -109988,24 +109994,6 @@ BCDB09     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
-F8-95-22   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-F89522     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-F8-B1-32   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-F8B132     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-E8-B5-D0   (hex)		Dell Inc.
-E8B5D0     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 04-34-F6   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
 0434F6     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
 				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
@@ -110022,6 +110010,30 @@ E8B5D0     (base 16)		Dell Inc.
 14019C     (base 16)		Ubyon Inc.
 				10080 N. Wolfe Rd. SW3-200
 				Cupertino    95014
+				US
+
+F8-95-22   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F89522     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+F8-B1-32   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F8B132     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+78-57-B0   (hex)		GERTEC BRASIL LTDA
+7857B0     (base 16)		GERTEC BRASIL LTDA
+				Avenida Jabaquara, 3060, room 601
+				Sao Paulo  São Paulo  04046500
+				BR
+
+E8-B5-D0   (hex)		Dell Inc.
+E8B5D0     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -183214,3 +183226,15 @@ C08B05     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				202,NO.1 Building,Software Park,KeJiZhongEr Road,GaoXinQu,NanShan,
 				Shenzhen  Guangdong  518057
 				CN
+
+24-12-81   (hex)		China Mobile Group Device Co.,Ltd.
+241281     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+F4-70-0C   (hex)		IEEE Registration Authority
+F4700C     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
