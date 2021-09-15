@@ -30527,12 +30527,6 @@ D4C766     (base 16)		Acentic GmbH
 				HUNTSVILLE  AL  35805-1993
 				US
 
-00-40-36   (hex)		Zoom Telephonics, Inc
-004036     (base 16)		Zoom Telephonics, Inc
-				207 South St
-				Boston  MA  02111
-				US
-
 00-40-16   (hex)		ADC - Global Connectivity Solutions Division
 004016     (base 16)		ADC - Global Connectivity Solutions Division
 				P.O. Box 1101
@@ -36947,6 +36941,18 @@ A861DF     (base 16)		China Mobile Group Device Co.,Ltd.
 				Moscow    117105
 				RU
 
+38-4B-24   (hex)		SIEMENS AG
+384B24     (base 16)		SIEMENS AG
+				Oestliche Rheinbrückenstraße 50
+				Karlsruhe  Baden-Württemberg  76181
+				DE
+
+F0-AE-66   (hex)		Cosonic Intelligent Technologies Co., Ltd.
+F0AE66     (base 16)		Cosonic Intelligent Technologies Co., Ltd.
+				Room 506, No.1 Building, No.6, South Industrial Road, Songshan Lake National High-tech Industrial Development Zone
+				Dongguan City, Guangdong Province    523808
+				CN
+
 20-80-97   (hex)		Shenzhen OXO Technology limited
 208097     (base 16)		Shenzhen OXO Technology limited
 				Room 1712-2, Building 4, Tian 'an Yungu Industrial Park, Gangtou Community, Bantian Street, Longgang District
@@ -36958,12 +36964,6 @@ A861DF     (base 16)		China Mobile Group Device Co.,Ltd.
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
-
-C4-1C-07   (hex)		Samsung Electronics Co.,Ltd
-C41C07     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
 
 40-11-C3   (hex)		Samsung Electronics Co.,Ltd
 4011C3     (base 16)		Samsung Electronics Co.,Ltd
@@ -36980,29 +36980,35 @@ C47D9F     (base 16)		Samsung Electronics Co.,Ltd
 9C-54-40   (hex)		Private
 9C5440     (base 16)		Private
 
-38-4B-24   (hex)		SIEMENS AG
-384B24     (base 16)		SIEMENS AG
-				Oestliche Rheinbrückenstraße 50
-				Karlsruhe  Baden-Württemberg  76181
-				DE
-
-F0-AE-66   (hex)		Cosonic Intelligent Technologies Co., Ltd.
-F0AE66     (base 16)		Cosonic Intelligent Technologies Co., Ltd.
-				Room 506, No.1 Building, No.6, South Industrial Road, Songshan Lake National High-tech Industrial Development Zone
-				Dongguan City, Guangdong Province    523808
-				CN
-
 3C-A9-16   (hex)		Huawei Device Co., Ltd.
 3CA916     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
 
+C4-1C-07   (hex)		Samsung Electronics Co.,Ltd
+C41C07     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 58-FC-C6   (hex)		TOZO INC
 58FCC6     (base 16)		TOZO INC
 				1546 NW 56TH ST # 743
 				SEATTLE  WA  98107-5209
 				US
+
+00-40-36   (hex)		Minim Inc.
+004036     (base 16)		Minim Inc.
+				848 Elm Street
+				Manchester  NH  03101
+				US
+
+44-85-02   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+448502     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
+				Shenzhen  Guangdong  518000
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -73448,6 +73454,12 @@ FCAFBE     (base 16)		TireCheck GmbH
 				Heidenheim/Brenz  Baden-Württemberg  89520
 				DE
 
+9C-EC-61   (hex)		Huawei Device Co., Ltd.
+9CEC61     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 B0-33-66   (hex)		vivo Mobile Communication Co., Ltd.
 B03366     (base 16)		vivo Mobile Communication Co., Ltd.
 				No.1, vivo Road, Chang'an
@@ -73459,12 +73471,6 @@ B03366     (base 16)		vivo Mobile Communication Co., Ltd.
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
-
-9C-EC-61   (hex)		Huawei Device Co., Ltd.
-9CEC61     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
 
 74-70-69   (hex)		Huawei Device Co., Ltd.
 747069     (base 16)		Huawei Device Co., Ltd.
@@ -73483,6 +73489,12 @@ B03366     (base 16)		vivo Mobile Communication Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+D4-13-F8   (hex)		Peplink International Ltd.
+D413F8     (base 16)		Peplink International Ltd.
+				A5, 5/F, HK Spinners Industrial Building, Phase 6, 481 Castle Peak Road
+				Cheung Sha Wan  Kowloon  0
+				HK
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -183670,3 +183682,15 @@ FC777B     (base 16)		Hitron Technologies. Inc
 				1-1 Shibaura 1-Chome, Minato-Ku
 				Tokyo    105-8001
 				JP
+
+98-19-2C   (hex)		Edgecore Networks Corporation
+98192C     (base 16)		Edgecore Networks Corporation
+				1 Creation RD 3.
+				Hsinchu    30077
+				TW
+
+70-FD-88   (hex)		Nanjing Jiahao Technology Co., Ltd.
+70FD88     (base 16)		Nanjing Jiahao Technology Co., Ltd.
+				Moling Industrial Park, Development Zone, Jiangning, Nanjing
+				Nanjing  Jiangsu  211111
+				CN
