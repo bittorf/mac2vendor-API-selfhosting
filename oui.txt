@@ -37010,6 +37010,18 @@ C41C07     (base 16)		Samsung Electronics Co.,Ltd
 				Shenzhen  Guangdong  518000
 				CN
 
+F4-A4-54   (hex)		IEEE Registration Authority
+F4A454     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+A0-6C-65   (hex)		Texas Instruments
+A06C65     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -73495,6 +73507,24 @@ D413F8     (base 16)		Peplink International Ltd.
 				A5, 5/F, HK Spinners Industrial Building, Phase 6, 481 Castle Peak Road
 				Cheung Sha Wan  Kowloon  0
 				HK
+
+48-B4-23   (hex)		Amazon Technologies Inc.
+48B423     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+70-70-AA   (hex)		Amazon Technologies Inc.
+7070AA     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+94-A9-A8   (hex)		Texas Instruments
+94A9A8     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -110266,6 +110296,24 @@ D07880     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
 				Wuhan  Hubei  430074
 				CN
+
+64-BE-63   (hex)		STORDIS GmbH
+64BE63     (base 16)		STORDIS GmbH
+				Rosenwiesstr. 17
+				Stuttgart    70567
+				DE
+
+18-B9-6E   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+18B96E     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
+				CN
+
+34-08-E1   (hex)		Texas Instruments
+3408E1     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -147044,6 +147092,12 @@ C44F96     (base 16)		Alps Alpine
 				Wuhan  Hubei  430074
 				CN
 
+60-E8-5B   (hex)		Texas Instruments
+60E85B     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -183623,48 +183677,6 @@ F4700C     (base 16)		IEEE Registration Authority
 				Kanata  Ontario  K2K 2E6
 				CA
 
-FC-0F-E7   (hex)		Microchip Technology Inc.
-FC0FE7     (base 16)		Microchip Technology Inc.
-				2355 W. Chandler Blvd.
-				Chandler  AZ  85224
-				US
-
-C8-5C-CC   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
-C85CCC     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
-				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
-				Beijing  Beijing  100085
-				CN
-
-E8-A7-2F   (hex)		Microsoft Corporation
-E8A72F     (base 16)		Microsoft Corporation
-				One Microsoft Way
-				REDMOND  WA  98052
-				US
-
-D4-05-DE   (hex)		eero inc.
-D405DE     (base 16)		eero inc.
-				660 3rd Street
-				San Francisco  CA  94107
-				US
-
-38-38-4B   (hex)		vivo Mobile Communication Co., Ltd.
-38384B     (base 16)		vivo Mobile Communication Co., Ltd.
-				No.1, vivo Road, Chang'an
-				Dongguan  Guangdong  523860
-				CN
-
-48-73-CB   (hex)		Tiinlab Corporation
-4873CB     (base 16)		Tiinlab Corporation
-				No. 3333, Liuxian Avenue, Tower A, 32th Floor, Tanglang City, Nanshan District
-				Shenzhen  Guangdong  518055
-				CN
-
-78-9F-AA   (hex)		Huawei Device Co., Ltd.
-789FAA     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 FC-77-7B   (hex)		Hitron Technologies. Inc
 FC777B     (base 16)		Hitron Technologies. Inc
 				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
@@ -183683,14 +183695,68 @@ FC777B     (base 16)		Hitron Technologies. Inc
 				Tokyo    105-8001
 				JP
 
-98-19-2C   (hex)		Edgecore Networks Corporation
-98192C     (base 16)		Edgecore Networks Corporation
-				1 Creation RD 3.
-				Hsinchu    30077
-				TW
+E8-A7-2F   (hex)		Microsoft Corporation
+E8A72F     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
+
+D4-05-DE   (hex)		eero inc.
+D405DE     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
+FC-0F-E7   (hex)		Microchip Technology Inc.
+FC0FE7     (base 16)		Microchip Technology Inc.
+				2355 W. Chandler Blvd.
+				Chandler  AZ  85224
+				US
+
+C8-5C-CC   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+C85CCC     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
 
 70-FD-88   (hex)		Nanjing Jiahao Technology Co., Ltd.
 70FD88     (base 16)		Nanjing Jiahao Technology Co., Ltd.
 				Moling Industrial Park, Development Zone, Jiangning, Nanjing
 				Nanjing  Jiangsu  211111
 				CN
+
+48-73-CB   (hex)		Tiinlab Corporation
+4873CB     (base 16)		Tiinlab Corporation
+				No. 3333, Liuxian Avenue, Tower A, 32th Floor, Tanglang City, Nanshan District
+				Shenzhen  Guangdong  518055
+				CN
+
+38-38-4B   (hex)		vivo Mobile Communication Co., Ltd.
+38384B     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
+78-9F-AA   (hex)		Huawei Device Co., Ltd.
+789FAA     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+98-19-2C   (hex)		Edgecore Networks Corporation
+98192C     (base 16)		Edgecore Networks Corporation
+				1 Creation RD 3.
+				Hsinchu    30077
+				TW
+
+38-BE-AB   (hex)		AltoBeam (China) Inc.
+38BEAB     (base 16)		AltoBeam (China) Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+E0-7E-5F   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
+E07E5F     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
+				Phase 3, Bayan Lepas FIZ
+				Bayan Lepas  Penang  11900
+				MY
