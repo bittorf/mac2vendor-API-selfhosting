@@ -37022,6 +37022,18 @@ A06C65     (base 16)		Texas Instruments
 				Dallas  TX  75243
 				US
 
+84-15-D3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+8415D3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+D4-94-00   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D49400     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -73530,6 +73542,30 @@ D413F8     (base 16)		Peplink International Ltd.
 9C8566     (base 16)		Wingtech Mobile Communications Co.,Ltd.
 				1F-3F,Yinfeng Mansion,No.5097 of Luosha Road,Luohu District
 				Shenzhen    518011
+				CN
+
+FC-29-E3   (hex)		Infinix mobility limited
+FC29E3     (base 16)		Infinix mobility limited
+				RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG
+				HongKong  HongKong  999077
+				HK
+
+9C-1C-6D   (hex)		HEFEI DATANG STORAGE TECHNOLOGY CO.,LTD
+9C1C6D     (base 16)		HEFEI DATANG STORAGE TECHNOLOGY CO.,LTD
+				7F BLOCK C J2 BUILDING INNOVATION PARK HIGH TECH DISTRICT
+				HEFEI  AN HUI PROVINCE PR CHINA  220038
+				CN
+
+88-C2-27   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+88C227     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+80-54-D9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+8054D9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -110291,35 +110327,11 @@ C4F122     (base 16)		Nexar Ltd.
 				Tel Aviv  Tel Aviv  6777016
 				IL
 
-14-CB-65   (hex)		Microsoft Corporation
-14CB65     (base 16)		Microsoft Corporation
-				One Microsoft Way
-				REDMOND  WA  98052
-				US
-
-D0-78-80   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-D07880     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
-
 64-BE-63   (hex)		STORDIS GmbH
 64BE63     (base 16)		STORDIS GmbH
 				Rosenwiesstr. 17
 				Stuttgart    70567
 				DE
-
-18-B9-6E   (hex)		Dongguan Liesheng Electronic Co., Ltd.
-18B96E     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
-				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
-				dongguan   guangdong  523000
-				CN
-
-34-08-E1   (hex)		Texas Instruments
-3408E1     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
 
 0C-C6-FD   (hex)		Xiaomi Communications Co Ltd
 0CC6FD     (base 16)		Xiaomi Communications Co Ltd
@@ -110332,6 +110344,54 @@ D07880     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
 				CN
+
+18-B9-6E   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+18B96E     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
+				CN
+
+54-69-90   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+546990     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+D8-0A-60   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D80A60     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+3C-86-9A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3C869A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+2C-27-68   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+2C2768     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+D0-78-80   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+D07880     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+14-CB-65   (hex)		Microsoft Corporation
+14CB65     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
+
+34-08-E1   (hex)		Texas Instruments
+3408E1     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -147121,6 +147181,36 @@ B4BA02     (base 16)		Agatel Ltd
 				Apex House, Calthrope Road
 				Birmingham  —  B15 1TR
 				GB
+
+D4-84-57   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+D48457     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
+14-EB-B6   (hex)		TP-Link Corporation Limited
+14EBB6     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
+54-AF-97   (hex)		TP-Link Corporation Limited
+54AF97     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
+54-CF-8D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+54CF8D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+D4-88-66   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D48866     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
