@@ -37112,24 +37112,6 @@ D42C46     (base 16)		BUFFALO.INC
 				Shanghai  Shanghai  201203
 				CN
 
-78-04-7A   (hex)		Edge Networks LLC
-78047A     (base 16)		Edge Networks LLC
-				14 Whistler Hill Lane 
-				HUNTINGTON  NY  11743
-				US
-
-78-62-99   (hex)		BITSTREAM sp. z o.o.
-786299     (base 16)		BITSTREAM sp. z o.o.
-				Melgiewska, 7/9
-				Lublin    20-209
-				PL
-
-CC-5B-31   (hex)		Nintendo Co.,Ltd
-CC5B31     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
-
 C0-2B-31   (hex)		Phytium Technology Co.,Ltd.
 C02B31     (base 16)		Phytium Technology Co.,Ltd.
 				Building5,XinAn Business Square,Haiyuan Middle Road Binhai New District,
@@ -37142,11 +37124,47 @@ C02B31     (base 16)		Phytium Technology Co.,Ltd.
 				Shanghai  Shanghai  201203
 				CN
 
+78-04-7A   (hex)		Edge Networks LLC
+78047A     (base 16)		Edge Networks LLC
+				14 Whistler Hill Lane 
+				HUNTINGTON  NY  11743
+				US
+
+B0-3C-DC   (hex)		Intel Corporate
+B03CDC     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+CC-5B-31   (hex)		Nintendo Co.,Ltd
+CC5B31     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
 00-09-B0   (hex)		Onkyo Technology K.K.
 0009B0     (base 16)		Onkyo Technology K.K.
 				Lux Building (5th floor),1-1-41 Kawamata
 				Higashiosaka City  Osaka  577-0063
 				JP
+
+78-62-99   (hex)		BITSTREAM sp. z o.o.
+786299     (base 16)		BITSTREAM sp. z o.o.
+				Melgiewska, 7/9
+				Lublin    20-209
+				PL
+
+4C-C4-49   (hex)		Icotera A/S
+4CC449     (base 16)		Icotera A/S
+				Vibeholms Allé 16
+				Brøndby    2605
+				DK
+
+BC-45-5B   (hex)		Samsung Electronics Co.,Ltd
+BC455B     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -110645,11 +110663,11 @@ D46624     (base 16)		Cisco Systems, Inc
 				Pleasanton  CA  94566
 				US
 
-04-CE-09   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-04CE09     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
+1C-86-9A   (hex)		Samsung Electronics Co.,Ltd
+1C869A     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
 
 D8-FB-D6   (hex)		Amazon Technologies Inc.
 D8FBD6     (base 16)		Amazon Technologies Inc.
@@ -110662,6 +110680,18 @@ D8FBD6     (base 16)		Amazon Technologies Inc.
 				Am Schlahn 1
 				Potsdam  Brandenburg  D-14476
 				DE
+
+04-CE-09   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+04CE09     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+70-A8-D3   (hex)		Intel Corporate
+70A8D3     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -147572,6 +147602,12 @@ F814FE     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 				Shanghai  Shanghai  201203
 				CN
 
+14-9E-5D   (hex)		JSC IB Reform
+149E5D     (base 16)		JSC IB Reform
+				Varshavskoe shosse, 125, bld. 1, s. 3, fl. 6, room 10/23
+				Moscow    117587
+				RU
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -184313,10 +184349,10 @@ CC3F1D     (base 16)		HMS Industrial Networks SLU
 				Ballerup    DK-2750
 				DK
 
-B8-F2-55   (hex)		Universal Electronics, Inc.
-B8F255     (base 16)		Universal Electronics, Inc.
-				201 E. Sandpointe Ave
-				Santa Ana  CA  92707
+94-94-4A   (hex)		Particle Industries Inc.
+94944A     (base 16)		Particle Industries Inc.
+				548 Market St PMB 34833
+				San Francisco  CA  94104
 				US
 
 2C-A3-27   (hex)		Oraimo Technology Limited
@@ -184325,8 +184361,14 @@ B8F255     (base 16)		Universal Electronics, Inc.
 				HONG KONG  HONG KONG  999077
 				HK
 
-94-94-4A   (hex)		Particle Industries Inc.
-94944A     (base 16)		Particle Industries Inc.
-				548 Market St PMB 34833
-				San Francisco  CA  94104
+B8-F2-55   (hex)		Universal Electronics, Inc.
+B8F255     (base 16)		Universal Electronics, Inc.
+				201 E. Sandpointe Ave
+				Santa Ana  CA  92707
+				US
+
+10-AE-A5   (hex)		Duskrise inc.
+10AEA5     (base 16)		Duskrise inc.
+				Empire State Building 350 Fifth Avenue 41st Floor 
+				new york  NY  10118
 				US
