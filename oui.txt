@@ -37238,10 +37238,40 @@ A05950     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
+50-87-4D   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+50874D     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
 50-89-D1   (hex)		Huawei Device Co., Ltd.
 5089D1     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+00-62-0B   (hex)		Broadcom Limited
+00620B     (base 16)		Broadcom Limited
+				15191 Alton Parkway
+				Irvine  CA  92618
+				US
+
+A4-17-52   (hex)		Hifocus Electronics India Private Limited
+A41752     (base 16)		Hifocus Electronics India Private Limited
+				No. 3 Sunguvar Street, Chintadripet
+				Chennai  Tamil Nadu  600002
+				IN
+
+2C-DD-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+2CDD5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 504A,Block B,Digital Building,Gargen City,No.1079,Nanhai Road,Nanshan District,Shenzhen.
+				Shenzhen    518067
+				CN
+
+40-FE-95   (hex)		New H3C Technologies Co., Ltd
+40FE95     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
 				CN
 
 BC-D0-74   (hex)		Apple, Inc.
@@ -73952,18 +73982,6 @@ D8AA59     (base 16)		TCL Technoly Electronics(Huizhou).,Ltd
 				Shanghai    200233
 				CN
 
-E8-FA-23   (hex)		Huawei Device Co., Ltd.
-E8FA23     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-EC-3A-52   (hex)		Huawei Device Co., Ltd.
-EC3A52     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 44-1B-88   (hex)		Apple, Inc.
 441B88     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -73982,23 +74000,59 @@ EC3A52     (base 16)		Huawei Device Co., Ltd.
 				Cupertino  CA  95014
 				US
 
-60-10-9E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-60109E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 C8-89-F3   (hex)		Apple, Inc.
 C889F3     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
 
+E8-FA-23   (hex)		Huawei Device Co., Ltd.
+E8FA23     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+EC-3A-52   (hex)		Huawei Device Co., Ltd.
+EC3A52     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+60-10-9E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+60109E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 10-B9-C4   (hex)		Apple, Inc.
 10B9C4     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+7C-B5-66   (hex)		Intel Corporate
+7CB566     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+9C-2F-9D   (hex)		Liteon Technology Corporation
+9C2F9D     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
+
+A4-F3-3B   (hex)		zte corporation
+A4F33B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -100928,12 +100982,6 @@ D8D67E     (base 16)		GSK CNC EQUIPMENT CO.,LTD
 				Seoul  Seoul  Korea
 				KR
 
-00-02-A3   (hex)		ABB Switzerland Ltd, Power Systems
-0002A3     (base 16)		ABB Switzerland Ltd, Power Systems
-				Bruggerstrasse 72
-				Baden    
-				CH
-
 00-02-A0   (hex)		Flatstack Ltd.
 0002A0     (base 16)		Flatstack Ltd.
 				1112 Budapest
@@ -110978,11 +111026,11 @@ F03A4B     (base 16)		Bloombase, Inc.
 				Redwood City  CA  94065
 				US
 
-20-9B-E6   (hex)		Guangzhou Shiyuan Electronic Technology Company Limited
-209BE6     (base 16)		Guangzhou Shiyuan Electronic Technology Company Limited
-				No.6, 4th Yunpu Road, Yunpu industry District
-				Guangzhou  Guangdong  510530
-				CN
+00-02-A3   (hex)		Hitachi Energy Switzerland Ltd
+0002A3     (base 16)		Hitachi Energy Switzerland Ltd
+				Bruggerstrasse 72
+				Baden    5400
+				CH
 
 38-F7-F1   (hex)		Huawei Device Co., Ltd.
 38F7F1     (base 16)		Huawei Device Co., Ltd.
@@ -111007,6 +111055,12 @@ F438C1     (base 16)		Huawei Device Co., Ltd.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+20-9B-E6   (hex)		Guangzhou Shiyuan Electronic Technology Company Limited
+209BE6     (base 16)		Guangzhou Shiyuan Electronic Technology Company Limited
+				No.6, 4th Yunpu Road, Yunpu industry District
+				Guangzhou  Guangdong  510530
+				CN
 
 B8-E6-0C   (hex)		Apple, Inc.
 B8E60C     (base 16)		Apple, Inc.
@@ -111036,6 +111090,36 @@ B8E60C     (base 16)		Apple, Inc.
 44DA30     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
+				US
+
+84-16-0C   (hex)		Broadcom Limited
+84160C     (base 16)		Broadcom Limited
+				15191 Alton Parkway
+				Irvine  CA  92618
+				US
+
+A8-58-7C   (hex)		Shoogee GmbH & Co. KG
+A8587C     (base 16)		Shoogee GmbH & Co. KG
+				Alter Fischmarkt 11a
+				Muenster  Nordrhein-Westfalen  48143
+				DE
+
+74-E6-B8   (hex)		LG Electronics
+74E6B8     (base 16)		LG Electronics
+				222 LG-ro, JINWI-MYEON
+				Pyeongtaek-si  Gyeonggi-do  451-713
+				KR
+
+28-D0-F5   (hex)		Ruijie Networks Co.,LTD
+28D0F5     (base 16)		Ruijie Networks Co.,LTD
+				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
+				Fuzhou  Fujian  350002
+				CN
+
+94-18-65   (hex)		NETGEAR
+941865     (base 16)		NETGEAR
+				350 East Plumeria Drive
+				San Jose  CA  95134
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -135260,12 +135344,6 @@ A07332     (base 16)		Cashmaster International Limited
 				Tainan City    70942
 				TW
 
-00-0C-36   (hex)		SHARP TAKAYA ELECTRONICS INDUSTRY CO.,LTD.
-000C36     (base 16)		SHARP TAKAYA ELECTRONICS INDUSTRY CO.,LTD.
-				3121-1 Satomi Satosho-cho
-				Asakuchi-gun  Okayama  719-0301
-				JP
-
 00-0B-F6   (hex)		Nitgen Co., Ltd
 000BF6     (base 16)		Nitgen Co., Ltd
 				4th FL. 1337-31 Seocho-dong, Seocho-ku
@@ -147977,6 +148055,12 @@ F82551     (base 16)		Seiko Epson Corporation
 				Matsumoto-shi  Nagano-ken  399-8702
 				JP
 
+E4-84-D3   (hex)		Xiaomi Communications Co Ltd
+E484D3     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 04-10-6B   (hex)		Xiaomi Communications Co Ltd
 04106B     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
@@ -148001,22 +148085,10 @@ F82551     (base 16)		Seiko Epson Corporation
 				Dongguan    523808
 				CN
 
-94-D2-BC   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-94D2BC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 E0-A2-5A   (hex)		Shanghai Mo xiang Network Technology CO.,ltd
 E0A25A     (base 16)		Shanghai Mo xiang Network Technology CO.,ltd
 				Room#418-421, ShaHeXiLi, 2-2 XiLi North Road, LiCheng Community, Xili Street, NanShan District, Shenzhen City
 				Shenzhen  Guangdong  518071
-				CN
-
-E4-84-D3   (hex)		Xiaomi Communications Co Ltd
-E484D3     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
 				CN
 
 14-7E-A1   (hex)		Britania Eletrônicos S.A.
@@ -148031,11 +148103,29 @@ E81656     (base 16)		Hangzhou BroadLink Technology Co.,Ltd
 				Hangzhou  Zhejiang  310052
 				CN
 
+94-D2-BC   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+94D2BC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 74-53-A8   (hex)		ACL Airshop BV
 7453A8     (base 16)		ACL Airshop BV
 				Kantoorweg 7
 				West Knollendam  NH  1525 RJ
 				NL
+
+68-C8-EB   (hex)		Rockwell Automation
+68C8EB     (base 16)		Rockwell Automation
+				1 Allen-Bradley Dr.
+				Mayfield Heights  OH  44124-6118
+				US
+
+34-85-11   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+348511     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
 
 20-1F-54   (hex)		Raisecom Technology CO., LTD
 201F54     (base 16)		Raisecom Technology CO., LTD
@@ -148066,6 +148156,18 @@ C83E9E     (base 16)		Huawei Device Co., Ltd.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+E0-D0-45   (hex)		Intel Corporate
+E0D045     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+00-0C-36   (hex)		S-Takaya Electronics Industry Co.,Ltd.
+000C36     (base 16)		S-Takaya Electronics Industry Co.,Ltd.
+				3121-1 Satomi Satosyo-cho
+				Asakuchi-gun  Okayama  719-0301
+				JP
 
 EC-A9-07   (hex)		Apple, Inc.
 ECA907     (base 16)		Apple, Inc.
@@ -184916,11 +185018,23 @@ A083B4     (base 16)		HeNet B.V.
 				Haps    5443NA
 				NL
 
-74-B7-E6   (hex)		Zegna-Daidong Limited
-74B7E6     (base 16)		Zegna-Daidong Limited
-				 Rooms 14-17, 18/F, Nan Fung Commercial, Centre 19 Lam Lok Street, Kowloon Bay
-				Hong Kong    999077
-				HK
+04-FF-08   (hex)		Huawei Device Co., Ltd.
+04FF08     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+00-A4-5F   (hex)		Huawei Device Co., Ltd.
+00A45F     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+FC-E2-6C   (hex)		Apple, Inc.
+FCE26C     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 48-5A-EA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 485AEA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
@@ -184940,24 +185054,6 @@ A083B4     (base 16)		HeNet B.V.
 				Wuhan  Hubei  430074
 				CN
 
-04-FF-08   (hex)		Huawei Device Co., Ltd.
-04FF08     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-00-A4-5F   (hex)		Huawei Device Co., Ltd.
-00A45F     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-FC-E2-6C   (hex)		Apple, Inc.
-FCE26C     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 4C-79-75   (hex)		Apple, Inc.
 4C7975     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -184976,8 +185072,44 @@ FCE26C     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+98-B7-85   (hex)		Shenzhen 10Gtek Transceivers Co., Limited
+98B785     (base 16)		Shenzhen 10Gtek Transceivers Co., Limited
+				Blg 3, COFCO, Liuxian 2nd Road,
+				Shenzhen  Guangdong  518000
+				CN
+
+EC-DA-59   (hex)		New H3C Technologies Co., Ltd
+ECDA59     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+74-B7-E6   (hex)		Zegna-Daidong Limited
+74B7E6     (base 16)		Zegna-Daidong Limited
+				 Rooms 14-17, 18/F, Nan Fung Commercial, Centre 19 Lam Lok Street, Kowloon Bay
+				Hong Kong    999077
+				HK
+
 6C-E5-C9   (hex)		Apple, Inc.
 6CE5C9     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+10-B1-DF   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+10B1DF     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+F4-F6-47   (hex)		zte corporation
+F4F647     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+E8-81-75   (hex)		zte corporation
+E88175     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
