@@ -5069,12 +5069,6 @@ B090D4     (base 16)		Shenzhen Hoin Internet Technology Co., Ltd
 				Shenzhen  Guangdong  518000
 				CN
 
-C0-BA-E6   (hex)		Application Solutions (Electronics and Vision) Ltd
-C0BAE6     (base 16)		Application Solutions (Electronics and Vision) Ltd
-				The Riverside Centre
-				Lewes  East Sussex  BN7 2AQ
-				GB
-
 8C-9F-3B   (hex)		Qingdao Hisense Communications Co.,Ltd.
 8C9F3B     (base 16)		Qingdao Hisense Communications Co.,Ltd.
 				Qianwangang Road 218
@@ -37279,6 +37273,30 @@ BCD074     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+C0-BA-E6   (hex)		Application Solutions (Safety and Security) Ltd
+C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
+				The Riverside Centre
+				Lewes  East Sussex  BN7 2AQ
+				GB
+
+F0-61-C0   (hex)		Aruba, a Hewlett Packard Enterprise Company
+F061C0     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
+DC-CC-E6   (hex)		Samsung Electronics Co.,Ltd
+DCCCE6     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+F0-65-AE   (hex)		Samsung Electronics Co.,Ltd
+F065AE     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -74024,17 +74042,11 @@ EC3A52     (base 16)		Huawei Device Co., Ltd.
 				Dongguan    523808
 				CN
 
-10-B9-C4   (hex)		Apple, Inc.
-10B9C4     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
+90-11-95   (hex)		Amazon Technologies Inc.
+901195     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
 				US
-
-7C-B5-66   (hex)		Intel Corporate
-7CB566     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
 
 30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -74053,6 +74065,30 @@ A4F33B     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
+
+7C-B5-66   (hex)		Intel Corporate
+7CB566     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+10-B9-C4   (hex)		Apple, Inc.
+10B9C4     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+44-EA-30   (hex)		Samsung Electronics Co.,Ltd
+44EA30     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+84-5F-04   (hex)		Samsung Electronics Co.,Ltd
+845F04     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -111122,6 +111158,24 @@ A8587C     (base 16)		Shoogee GmbH & Co. KG
 				San Jose  CA  95134
 				US
 
+D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
+D004B0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
+98B08B     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+9C-25-95   (hex)		Samsung Electronics Co.,Ltd
+9C2595     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -148175,6 +148229,24 @@ ECA907     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+28-87-BA   (hex)		TP-Link Corporation Limited
+2887BA     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
+34-60-F9   (hex)		TP-Link Corporation Limited
+3460F9     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
+68-4A-E9   (hex)		Samsung Electronics Co.,Ltd
+684AE9     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -185113,3 +185185,27 @@ E88175     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
+
+40-F6-BC   (hex)		Amazon Technologies Inc.
+40F6BC     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
+DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
+				CN
+
+78-F2-38   (hex)		Samsung Electronics Co.,Ltd
+78F238     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+64-D0-D6   (hex)		Samsung Electronics Co.,Ltd
+64D0D6     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
