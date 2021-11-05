@@ -25010,12 +25010,6 @@ D4C766     (base 16)		Acentic GmbH
 				Richardson  Texas  75081
 				US
 
-00-09-E5   (hex)		Hottinger Baldwin Messtechnik GmbH
-0009E5     (base 16)		Hottinger Baldwin Messtechnik GmbH
-				Im Tiefen See 45
-				Darmstadt  Hessen  64293
-				DE
-
 00-09-DE   (hex)		Samjin Information & Communications Co., Ltd.
 0009DE     (base 16)		Samjin Information & Communications Co., Ltd.
 				MajangMyun DukPyungRi 235-2
@@ -37268,12 +37262,6 @@ BCD074     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-C0-BA-E6   (hex)		Application Solutions (Safety and Security) Ltd
-C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
-				The Riverside Centre
-				Lewes  East Sussex  BN7 2AQ
-				GB
-
 F0-61-C0   (hex)		Aruba, a Hewlett Packard Enterprise Company
 F061C0     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
@@ -37291,6 +37279,12 @@ F065AE     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+1C-70-C9   (hex)		Jiangsu Aisida Electronic Co., Ltd
+1C70C9     (base 16)		Jiangsu Aisida Electronic Co., Ltd
+				Aisida Industrial Park,Lanling Road,Danyang Development Zone
+				DanYang  JiangSu  212300
+				CN
 
 9C-B8-B4   (hex)		AMPAK Technology,Inc.
 9CB8B4     (base 16)		AMPAK Technology,Inc.
@@ -37310,11 +37304,29 @@ A05394     (base 16)		Shenzhen zediel co., Ltd.
 				Shenzhen  guangdong  518000
 				CN
 
+C0-BA-E6   (hex)		Application Solutions (Safety and Security) Ltd
+C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
+				The Riverside Centre
+				Lewes  East Sussex  BN7 2AQ
+				GB
+
 04-EE-E8   (hex)		IEEE Registration Authority
 04EEE8     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+3C-F7-D1   (hex)		OMRON Corporation
+3CF7D1     (base 16)		OMRON Corporation
+				Shiokoji Horikawa, Shimogyo-ku
+				Kyoto    600-8530
+				JP
+
+00-09-E5   (hex)		Hottinger Baldwin Messtechnik GmbH
+0009E5     (base 16)		Hottinger Baldwin Messtechnik GmbH
+				Teknikerbyen 28
+				Virum    DK-2830
+				DK
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -74060,17 +74072,11 @@ EC3A52     (base 16)		Huawei Device Co., Ltd.
 				Dongguan    523808
 				CN
 
-90-11-95   (hex)		Amazon Technologies Inc.
-901195     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
-30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
+44-EA-30   (hex)		Samsung Electronics Co.,Ltd
+44EA30     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 9C-2F-9D   (hex)		Liteon Technology Corporation
 9C2F9D     (base 16)		Liteon Technology Corporation
@@ -74084,23 +74090,29 @@ A4F33B     (base 16)		zte corporation
 				shenzhen  guangdong  518057
 				CN
 
+30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
 7C-B5-66   (hex)		Intel Corporate
 7CB566     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
 
+90-11-95   (hex)		Amazon Technologies Inc.
+901195     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 10-B9-C4   (hex)		Apple, Inc.
 10B9C4     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
-
-44-EA-30   (hex)		Samsung Electronics Co.,Ltd
-44EA30     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
 
 84-5F-04   (hex)		Samsung Electronics Co.,Ltd
 845F04     (base 16)		Samsung Electronics Co.,Ltd
@@ -111188,30 +111200,6 @@ B8E60C     (base 16)		Apple, Inc.
 				Fuzhou  Fujian  350002
 				CN
 
-98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
-98B08B     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-9C-25-95   (hex)		Samsung Electronics Co.,Ltd
-9C2595     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-A8-58-7C   (hex)		Shoogee GmbH & Co. KG
-A8587C     (base 16)		Shoogee GmbH & Co. KG
-				Alter Fischmarkt 11a
-				Muenster  Nordrhein-Westfalen  48143
-				DE
-
-D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
-D004B0     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
 94-18-65   (hex)		NETGEAR
 941865     (base 16)		NETGEAR
 				350 East Plumeria Drive
@@ -111229,6 +111217,30 @@ C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				BanTian
 				SHENZHEN  GUANGDONG  518000
 				CN
+
+D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
+D004B0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
+98B08B     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+A8-58-7C   (hex)		Shoogee GmbH & Co. KG
+A8587C     (base 16)		Shoogee GmbH & Co. KG
+				Alter Fischmarkt 11a
+				Muenster  Nordrhein-Westfalen  48143
+				DE
+
+9C-25-95   (hex)		Samsung Electronics Co.,Ltd
+9C2595     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 6C-D8-69   (hex)		Guangzhou Sat Infrared Co.,LTD
 6CD869     (base 16)		Guangzhou Sat Infrared Co.,LTD
@@ -185252,17 +185264,17 @@ E88175     (base 16)		zte corporation
 				shenzhen  guangdong  518057
 				CN
 
-40-F6-BC   (hex)		Amazon Technologies Inc.
-40F6BC     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
-DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
-DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
-				Anzhou, Industrial Park
-				Mianyang  Sichuan  622650
+40-F4-FD   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
+40F4FD     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
+				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
+				Huizhou  Guangdong  516025
 				CN
+
+9C-0B-05   (hex)		eero inc.
+9C0B05     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
 
 78-F2-38   (hex)		Samsung Electronics Co.,Ltd
 78F238     (base 16)		Samsung Electronics Co.,Ltd
@@ -185276,16 +185288,22 @@ DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Gumi  Gyeongbuk  730-350
 				KR
 
-40-F4-FD   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
-40F4FD     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
-				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
-				Huizhou  Guangdong  516025
+DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
+DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
 				CN
 
-9C-0B-05   (hex)		eero inc.
-9C0B05     (base 16)		eero inc.
-				660 3rd Street
-				San Francisco  CA  94107
+F4-F7-0C   (hex)		neterbit
+F4F70C     (base 16)		neterbit
+				No 56, 16th St., Ghanbarzadeh St., Beheshti Ave
+				Tehran  Tehran  1533963361
+				IR
+
+40-F6-BC   (hex)		Amazon Technologies Inc.
+40F6BC     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
 				US
 
 20-AF-1B   (hex)		SteelSeries ApS
