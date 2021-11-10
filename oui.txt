@@ -37262,6 +37262,18 @@ BCD074     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+1C-70-C9   (hex)		Jiangsu Aisida Electronic Co., Ltd
+1C70C9     (base 16)		Jiangsu Aisida Electronic Co., Ltd
+				Aisida Industrial Park,Lanling Road,Danyang Development Zone
+				DanYang  JiangSu  212300
+				CN
+
+3C-F7-D1   (hex)		OMRON Corporation
+3CF7D1     (base 16)		OMRON Corporation
+				Shiokoji Horikawa, Shimogyo-ku
+				Kyoto    600-8530
+				JP
+
 F0-61-C0   (hex)		Aruba, a Hewlett Packard Enterprise Company
 F061C0     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
@@ -37279,12 +37291,6 @@ F065AE     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
-
-1C-70-C9   (hex)		Jiangsu Aisida Electronic Co., Ltd
-1C70C9     (base 16)		Jiangsu Aisida Electronic Co., Ltd
-				Aisida Industrial Park,Lanling Road,Danyang Development Zone
-				DanYang  JiangSu  212300
-				CN
 
 9C-B8-B4   (hex)		AMPAK Technology,Inc.
 9CB8B4     (base 16)		AMPAK Technology,Inc.
@@ -37304,29 +37310,11 @@ A05394     (base 16)		Shenzhen zediel co., Ltd.
 				Shenzhen  guangdong  518000
 				CN
 
-C0-BA-E6   (hex)		Application Solutions (Safety and Security) Ltd
-C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
-				The Riverside Centre
-				Lewes  East Sussex  BN7 2AQ
-				GB
-
 04-EE-E8   (hex)		IEEE Registration Authority
 04EEE8     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
-
-3C-F7-D1   (hex)		OMRON Corporation
-3CF7D1     (base 16)		OMRON Corporation
-				Shiokoji Horikawa, Shimogyo-ku
-				Kyoto    600-8530
-				JP
-
-00-09-E5   (hex)		Hottinger Baldwin Messtechnik GmbH
-0009E5     (base 16)		Hottinger Baldwin Messtechnik GmbH
-				Teknikerbyen 28
-				Virum    DK-2830
-				DK
 
 84-B4-DB   (hex)		Silicon Laboratories
 84B4DB     (base 16)		Silicon Laboratories
@@ -37345,6 +37333,24 @@ E007C2     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 				19-22# Building, Star-net Science Plaza, Juyuanzhou,
 				FUZHOU  FUJIAN  350002
 				CN
+
+C0-BA-E6   (hex)		Application Solutions (Safety and Security) Ltd
+C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
+				Unit 17, Cliffe Industrial Estate 
+				Lewes  East Sussex  BN8 6JL
+				GB
+
+2C-FD-B4   (hex)		Shenzhen Jingxun Software Telecommunication Technology Co.,Ltd
+2CFDB4     (base 16)		Shenzhen Jingxun Software Telecommunication Technology Co.,Ltd
+				3/F,A5 Building Zhiyuan Community No.1001,Xueyuan Road Nanshan District
+				Shenzhen  Guangdong  518055
+				CN
+
+00-09-E5   (hex)		Hottinger Brüel & Kjaer GmbH
+0009E5     (base 16)		Hottinger Brüel & Kjaer GmbH
+				Im Tiefen See 45
+				Darmstadt    D-64293
+				DE
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -74084,11 +74090,17 @@ EC3A52     (base 16)		Huawei Device Co., Ltd.
 				Dongguan    523808
 				CN
 
-44-EA-30   (hex)		Samsung Electronics Co.,Ltd
-44EA30     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+90-11-95   (hex)		Amazon Technologies Inc.
+901195     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
 
 9C-2F-9D   (hex)		Liteon Technology Corporation
 9C2F9D     (base 16)		Liteon Technology Corporation
@@ -74102,23 +74114,11 @@ A4F33B     (base 16)		zte corporation
 				shenzhen  guangdong  518057
 				CN
 
-30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
 7C-B5-66   (hex)		Intel Corporate
 7CB566     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
-
-90-11-95   (hex)		Amazon Technologies Inc.
-901195     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
 
 10-B9-C4   (hex)		Apple, Inc.
 10B9C4     (base 16)		Apple, Inc.
@@ -74136,6 +74136,12 @@ CC7D5B     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 749552     (base 16)		Xuzhou WIKA Electronics Control Technology Co., Ltd.
 				No.11 BaoLianSi Road Xuzhou Economic Development Zone
 				Xuzhou  JiangSu,PRC  221001
+				CN
+
+4C-FE-2E   (hex)		DongGuan Siyoto Electronics Co., Ltd       
+4CFE2E     (base 16)		DongGuan Siyoto Electronics Co., Ltd       
+				Hecheng Industrial District, QiaoTou Town
+				DongGuan City  Guangdong  523520
 				CN
 
 A8-13-06   (hex)		vivo Mobile Communication Co., Ltd.
@@ -74156,11 +74162,11 @@ B43161     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Chongqing   China  401120
 				CN
 
-4C-FE-2E   (hex)		DongGuan Siyoto Electronics Co., Ltd       
-4CFE2E     (base 16)		DongGuan Siyoto Electronics Co., Ltd       
-				Hecheng Industrial District, QiaoTou Town
-				DongGuan City  Guangdong  523520
-				CN
+44-EA-30   (hex)		Samsung Electronics Co.,Ltd
+44EA30     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 84-5F-04   (hex)		Samsung Electronics Co.,Ltd
 845F04     (base 16)		Samsung Electronics Co.,Ltd
@@ -74176,9 +74182,15 @@ F8C116     (base 16)		Juniper Networks
 
 4C-63-EB   (hex)		Application Solutions (Electronics and Vision) Ltd
 4C63EB     (base 16)		Application Solutions (Electronics and Vision) Ltd
-				Unit 17, Cliffe Industrial, Estate,
-				Lewes  East Sussex  BN8 6JL
+				Unit 2 York Road, Burgess Hill
+				England  West Sussex, England, RH15 9TT  RH15 9TT
 				GB
+
+EC-9B-2D   (hex)		China Mobile Group Device Co.,Ltd.
+EC9B2D     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -111236,32 +111248,14 @@ B8E60C     (base 16)		Apple, Inc.
 				Fuzhou  Fujian  350002
 				CN
 
-94-18-65   (hex)		NETGEAR
-941865     (base 16)		NETGEAR
-				350 East Plumeria Drive
-				San Jose  CA  95134
-				US
-
-C8-9B-D7   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
-				CN
-
-28-B1-33   (hex)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
-28B133     (base 16)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
-				BanTian
-				SHENZHEN  GUANGDONG  518000
-				CN
-
-D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
-D004B0     (base 16)		Samsung Electronics Co.,Ltd
+98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
+98B08B     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
 
-98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
-98B08B     (base 16)		Samsung Electronics Co.,Ltd
+9C-25-95   (hex)		Samsung Electronics Co.,Ltd
+9C2595     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
@@ -111272,11 +111266,41 @@ A8587C     (base 16)		Shoogee GmbH & Co. KG
 				Muenster  Nordrhein-Westfalen  48143
 				DE
 
-9C-25-95   (hex)		Samsung Electronics Co.,Ltd
-9C2595     (base 16)		Samsung Electronics Co.,Ltd
+D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
+D004B0     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+94-18-65   (hex)		NETGEAR
+941865     (base 16)		NETGEAR
+				350 East Plumeria Drive
+				San Jose  CA  95134
+				US
+
+98-5F-4F   (hex)		Tongfang Computer Co.,Ltd.
+985F4F     (base 16)		Tongfang Computer Co.,Ltd.
+				 No. 118, Chunsun East Road, Xishan Economic Development Zone (Dongting)
+				Wuxi  Jiangsu   214101
+				CN
+
+34-F8-6E   (hex)		Parker Hannifin Corporation
+34F86E     (base 16)		Parker Hannifin Corporation
+				6035 Parkland Blvd
+				Cleveland  OH  44124
+				US
+
+C8-9B-D7   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+0C-AE-BD   (hex)		Edifier International
+0CAEBD     (base 16)		Edifier International
+				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
+				Hong Kong    070
+				CN
 
 6C-D8-69   (hex)		Guangzhou Sat Infrared Co.,LTD
 6CD869     (base 16)		Guangzhou Sat Infrared Co.,LTD
@@ -111296,23 +111320,11 @@ A8587C     (base 16)		Shoogee GmbH & Co. KG
 				Hong Kong  Hong Kong  999077
 				HK
 
-0C-AE-BD   (hex)		Edifier International
-0CAEBD     (base 16)		Edifier International
-				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
-				Hong Kong    070
+28-B1-33   (hex)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
+28B133     (base 16)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
+				BanTian
+				SHENZHEN  GUANGDONG  518000
 				CN
-
-98-5F-4F   (hex)		Tongfang Computer Co.,Ltd.
-985F4F     (base 16)		Tongfang Computer Co.,Ltd.
-				 No. 118, Chunsun East Road, Xishan Economic Development Zone (Dongting)
-				Wuxi  Jiangsu   214101
-				CN
-
-34-F8-6E   (hex)		Parker Hannifin Corporation
-34F86E     (base 16)		Parker Hannifin Corporation
-				6035 Parkland Blvd
-				Cleveland  OH  44124
-				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -185306,6 +185318,24 @@ ECDA59     (base 16)		New H3C Technologies Co., Ltd
 				Cupertino  CA  95014
 				US
 
+7C-77-16   (hex)		Zyxel Communications Corporation
+7C7716     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+94-3F-BB   (hex)		JSC RPC Istok named after Shokin
+943FBB     (base 16)		JSC RPC Istok named after Shokin
+				Room 65, Floor 2,  Building 1,  2A, Vokzalnaya Street
+				Fryazino  Moscow Region  141190
+				RU
+
+50-E7-B7   (hex)		vivo Mobile Communication Co., Ltd.
+50E7B7     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
 10-B1-DF   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 10B1DF     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
@@ -185322,6 +185352,18 @@ E8-81-75   (hex)		zte corporation
 E88175     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
+				CN
+
+40-F6-BC   (hex)		Amazon Technologies Inc.
+40F6BC     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
+DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
 				CN
 
 40-F4-FD   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
@@ -185348,23 +185390,11 @@ E88175     (base 16)		zte corporation
 				Gumi  Gyeongbuk  730-350
 				KR
 
-DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
-DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
-				Anzhou, Industrial Park
-				Mianyang  Sichuan  622650
-				CN
-
 F4-F7-0C   (hex)		neterbit
 F4F70C     (base 16)		neterbit
 				No 56, 16th St., Ghanbarzadeh St., Beheshti Ave
 				Tehran  Tehran  1533963361
 				IR
-
-40-F6-BC   (hex)		Amazon Technologies Inc.
-40F6BC     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
 
 20-AF-1B   (hex)		SteelSeries ApS
 20AF1B     (base 16)		SteelSeries ApS
@@ -185372,26 +185402,14 @@ F4F70C     (base 16)		neterbit
 				Chicago  IL  60661
 				US
 
-7C-77-16   (hex)		Zyxel Communications Corporation
-7C7716     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
-94-3F-BB   (hex)		JSC RPC Istok named after Shokin
-943FBB     (base 16)		JSC RPC Istok named after Shokin
-				Room 65, Floor 2,  Building 1,  2A, Vokzalnaya Street
-				Fryazino  Moscow Region  141190
-				RU
-
-50-E7-B7   (hex)		vivo Mobile Communication Co., Ltd.
-50E7B7     (base 16)		vivo Mobile Communication Co., Ltd.
-				No.1, vivo Road, Chang'an
-				Dongguan  Guangdong  523860
-				CN
-
 00-80-DA   (hex)		Hottinger Brüel & Kjær A/S
 0080DA     (base 16)		Hottinger Brüel & Kjær A/S
 				Teknikerbyen 28
 				Virum    DK-2830
 				DK
+
+F4-44-2C   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+F4442C     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
+				Shenzhen  Guangdong  518000
+				CN
