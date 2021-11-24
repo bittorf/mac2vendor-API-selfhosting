@@ -37256,18 +37256,6 @@ BCD074     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-1C-70-C9   (hex)		Jiangsu Aisida Electronic Co., Ltd
-1C70C9     (base 16)		Jiangsu Aisida Electronic Co., Ltd
-				Aisida Industrial Park,Lanling Road,Danyang Development Zone
-				DanYang  JiangSu  212300
-				CN
-
-3C-F7-D1   (hex)		OMRON Corporation
-3CF7D1     (base 16)		OMRON Corporation
-				Shiokoji Horikawa, Shimogyo-ku
-				Kyoto    600-8530
-				JP
-
 F0-61-C0   (hex)		Aruba, a Hewlett Packard Enterprise Company
 F061C0     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
@@ -37285,6 +37273,12 @@ F065AE     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+1C-70-C9   (hex)		Jiangsu Aisida Electronic Co., Ltd
+1C70C9     (base 16)		Jiangsu Aisida Electronic Co., Ltd
+				Aisida Industrial Park,Lanling Road,Danyang Development Zone
+				DanYang  JiangSu  212300
+				CN
 
 9C-B8-B4   (hex)		AMPAK Technology,Inc.
 9CB8B4     (base 16)		AMPAK Technology,Inc.
@@ -37309,6 +37303,12 @@ A05394     (base 16)		Shenzhen zediel co., Ltd.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+3C-F7-D1   (hex)		OMRON Corporation
+3CF7D1     (base 16)		OMRON Corporation
+				Shiokoji Horikawa, Shimogyo-ku
+				Kyoto    600-8530
+				JP
 
 84-B4-DB   (hex)		Silicon Laboratories
 84B4DB     (base 16)		Silicon Laboratories
@@ -37358,11 +37358,11 @@ C0BAE6     (base 16)		Application Solutions (Safety and Security) Ltd
 				Darmstadt    D-64293
 				DE
 
-C0-FB-C1   (hex)		ITEL MOBILE LIMITED
-C0FBC1     (base 16)		ITEL MOBILE LIMITED
-				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
-				Hong Kong  KOWLOON  999077
-				HK
+D8-B6-73   (hex)		Texas Instruments
+D8B673     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 98-50-A3   (hex)		SIGNALTEK JSC
 9850A3     (base 16)		SIGNALTEK JSC
@@ -37370,11 +37370,11 @@ C0FBC1     (base 16)		ITEL MOBILE LIMITED
 				Moscow   2 Ivovaya street, floor 4, office 1,  Room 45    129329
 				RU
 
-D8-B6-73   (hex)		Texas Instruments
-D8B673     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
+C0-FB-C1   (hex)		ITEL MOBILE LIMITED
+C0FBC1     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
 
 E8-17-FC   (hex)		Fujitsu Cloud Technologies Limited
 E817FC     (base 16)		Fujitsu Cloud Technologies Limited
@@ -37411,6 +37411,36 @@ B48C9D     (base 16)		AzureWave Technology Inc.
 				Midea Global Innovation Center,Beijiao Town,Shunde
 				Foshan  Guangdong  528311
 				CN
+
+94-E6-86   (hex)		Espressif Inc.
+94E686     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+F8-28-C9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F828C9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+FC-11-93   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+FC1193     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+E4-38-83   (hex)		Ubiquiti Networks Inc.
+E43883     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+34-B8-83   (hex)		Cisco Systems, Inc
+34B883     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -74135,17 +74165,11 @@ EC3A52     (base 16)		Huawei Device Co., Ltd.
 				Dongguan    523808
 				CN
 
-90-11-95   (hex)		Amazon Technologies Inc.
-901195     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
-30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
+44-EA-30   (hex)		Samsung Electronics Co.,Ltd
+44EA30     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 9C-2F-9D   (hex)		Liteon Technology Corporation
 9C2F9D     (base 16)		Liteon Technology Corporation
@@ -74159,11 +74183,23 @@ A4F33B     (base 16)		zte corporation
 				shenzhen  guangdong  518057
 				CN
 
+30-E7-BC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
 7C-B5-66   (hex)		Intel Corporate
 7CB566     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+90-11-95   (hex)		Amazon Technologies Inc.
+901195     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
 
 10-B9-C4   (hex)		Apple, Inc.
 10B9C4     (base 16)		Apple, Inc.
@@ -74181,12 +74217,6 @@ CC7D5B     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 749552     (base 16)		Xuzhou WIKA Electronics Control Technology Co., Ltd.
 				No.11 BaoLianSi Road Xuzhou Economic Development Zone
 				Xuzhou  JiangSu,PRC  221001
-				CN
-
-4C-FE-2E   (hex)		DongGuan Siyoto Electronics Co., Ltd       
-4CFE2E     (base 16)		DongGuan Siyoto Electronics Co., Ltd       
-				Hecheng Industrial District, QiaoTou Town
-				DongGuan City  Guangdong  523520
 				CN
 
 A8-13-06   (hex)		vivo Mobile Communication Co., Ltd.
@@ -74207,11 +74237,11 @@ B43161     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Chongqing   China  401120
 				CN
 
-44-EA-30   (hex)		Samsung Electronics Co.,Ltd
-44EA30     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+4C-FE-2E   (hex)		DongGuan Siyoto Electronics Co., Ltd       
+4CFE2E     (base 16)		DongGuan Siyoto Electronics Co., Ltd       
+				Hecheng Industrial District, QiaoTou Town
+				DongGuan City  Guangdong  523520
+				CN
 
 84-5F-04   (hex)		Samsung Electronics Co.,Ltd
 845F04     (base 16)		Samsung Electronics Co.,Ltd
@@ -74231,12 +74261,6 @@ EC9B2D     (base 16)		China Mobile Group Device Co.,Ltd.
 				Beijing    100053
 				CN
 
-60-8C-DF   (hex)		Beamtrail-Sole Proprietorship
-608CDF     (base 16)		Beamtrail-Sole Proprietorship
-				Level 7 Aldar HQ
-				Abu Dhabi  Abu Dhabi  29836
-				AE
-
 AC-93-C4   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 AC93C4     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				Midea Global Innovation Center,Beijiao Town,Shunde
@@ -74255,11 +74279,11 @@ AC93C4     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				England  West Sussex, England, RH15 9TT  RH15 9TT
 				GB
 
-0C-4E-C0   (hex)		Maxlinear Inc
-0C4EC0     (base 16)		Maxlinear Inc
-				1060 Rincon Circle 
-				San Jose  CA  95131
-				US
+60-8C-DF   (hex)		Beamtrail-Sole Proprietorship
+608CDF     (base 16)		Beamtrail-Sole Proprietorship
+				Level 7 Aldar HQ
+				Abu Dhabi  Abu Dhabi  29836
+				AE
 
 D0-1B-1F   (hex)		OHSUNG
 D01B1F     (base 16)		OHSUNG
@@ -74267,10 +74291,10 @@ D01B1F     (base 16)		OHSUNG
 				GUMI  GYEONG BUK  730-030
 				KR
 
-CC-8C-BF   (hex)		Tuya Smart Inc.
-CC8CBF     (base 16)		Tuya Smart Inc.
-				160 Greentree Drive, Suite 101
-				Dover  DE  19904
+0C-4E-C0   (hex)		Maxlinear Inc
+0C4EC0     (base 16)		Maxlinear Inc
+				1060 Rincon Circle 
+				San Jose  CA  95131
 				US
 
 FC-38-C4   (hex)		China Grand Communications Co.,Ltd.
@@ -74285,17 +74309,23 @@ FC38C4     (base 16)		China Grand Communications Co.,Ltd.
 				Hangzhou  Zhejiang  310053
 				CN
 
+D8-AA-59   (hex)		Tonly Technology Co. Ltd 
+D8AA59     (base 16)		Tonly Technology Co. Ltd 
+				Section 37, Zhongkai Hi-Tech Development Zone
+				Huizhou  Guangdong  516006
+				CN
+
 2C-FD-B3   (hex)		Tonly Technology Co. Ltd 
 2CFDB3     (base 16)		Tonly Technology Co. Ltd 
 				Section 37, Zhongkai Hi-Tech Development Zone
 				Huizhou  Guangdong  516006
 				CN
 
-D8-AA-59   (hex)		Tonly Technology Co. Ltd 
-D8AA59     (base 16)		Tonly Technology Co. Ltd 
-				Section 37, Zhongkai Hi-Tech Development Zone
-				Huizhou  Guangdong  516006
-				CN
+CC-8C-BF   (hex)		Tuya Smart Inc.
+CC8CBF     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
+				US
 
 04-CF-4B   (hex)		Intel Corporate
 04CF4B     (base 16)		Intel Corporate
@@ -74308,6 +74338,36 @@ C01803     (base 16)		HP Inc.
 				10300 Energy Dr
 				Spring  TX  77389
 				US
+
+6C-6C-0F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+6C6C0F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+E0-AE-A2   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+E0AEA2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+44-45-6F   (hex)		SHENZHEN ONEGA TECHNOLOGY CO.,LTD
+44456F     (base 16)		SHENZHEN ONEGA TECHNOLOGY CO.,LTD
+				2 / F, building 3, zone B, Xusheng Xifa, Bao'an District, Shenzhen
+				Shenzhen  Guangdong  518126
+				CN
+
+E8-FD-F8   (hex)		Shanghai High-Flying Electronics  Technology Co., Ltd
+E8FDF8     (base 16)		Shanghai High-Flying Electronics  Technology Co., Ltd
+				Room 1002,#1Building,No.3000 Longdong Avenue,Pudong
+				Shanghai  Shanghai  201202
+				CN
+
+F8-97-A9   (hex)		Ericsson AB
+F897A9     (base 16)		Ericsson AB
+				Torshamnsgatan 36
+				Stockholm    SE-164 80
+				SE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -111353,14 +111413,32 @@ B8E60C     (base 16)		Apple, Inc.
 				Fuzhou  Fujian  350002
 				CN
 
-98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
-98B08B     (base 16)		Samsung Electronics Co.,Ltd
+94-18-65   (hex)		NETGEAR
+941865     (base 16)		NETGEAR
+				350 East Plumeria Drive
+				San Jose  CA  95134
+				US
+
+C8-9B-D7   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+28-B1-33   (hex)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
+28B133     (base 16)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
+				BanTian
+				SHENZHEN  GUANGDONG  518000
+				CN
+
+D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
+D004B0     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
 
-9C-25-95   (hex)		Samsung Electronics Co.,Ltd
-9C2595     (base 16)		Samsung Electronics Co.,Ltd
+98-B0-8B   (hex)		Samsung Electronics Co.,Ltd
+98B08B     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
@@ -111371,47 +111449,11 @@ A8587C     (base 16)		Shoogee GmbH & Co. KG
 				Muenster  Nordrhein-Westfalen  48143
 				DE
 
-D0-04-B0   (hex)		Samsung Electronics Co.,Ltd
-D004B0     (base 16)		Samsung Electronics Co.,Ltd
+9C-25-95   (hex)		Samsung Electronics Co.,Ltd
+9C2595     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
-
-94-18-65   (hex)		NETGEAR
-941865     (base 16)		NETGEAR
-				350 East Plumeria Drive
-				San Jose  CA  95134
-				US
-
-98-5F-4F   (hex)		Tongfang Computer Co.,Ltd.
-985F4F     (base 16)		Tongfang Computer Co.,Ltd.
-				 No. 118, Chunsun East Road, Xishan Economic Development Zone (Dongting)
-				Wuxi  Jiangsu   214101
-				CN
-
-34-F8-6E   (hex)		Parker Hannifin Corporation
-34F86E     (base 16)		Parker Hannifin Corporation
-				6035 Parkland Blvd
-				Cleveland  OH  44124
-				US
-
-C8-9B-D7   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
-				CN
-
-0C-AE-BD   (hex)		Edifier International
-0CAEBD     (base 16)		Edifier International
-				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
-				Hong Kong    070
-				CN
-
-6C-D8-69   (hex)		Guangzhou Sat Infrared Co.,LTD
-6CD869     (base 16)		Guangzhou Sat Infrared Co.,LTD
-				No.10 Dongjiang Ave. GETDD
-				Guangzhou  Guangdong  510730
-				CN
 
 90-F2-60   (hex)		Shenzhen Honesty Electronics Co.,Ltd.
 90F260     (base 16)		Shenzhen Honesty Electronics Co.,Ltd.
@@ -111425,10 +111467,64 @@ C89BD7     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Hong Kong  Hong Kong  999077
 				HK
 
-28-B1-33   (hex)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
-28B133     (base 16)		SHINEMAN(SHENZHEN) Tech. Cor., Ltd.
-				BanTian
-				SHENZHEN  GUANGDONG  518000
+98-5F-4F   (hex)		Tongfang Computer Co.,Ltd.
+985F4F     (base 16)		Tongfang Computer Co.,Ltd.
+				 No. 118, Chunsun East Road, Xishan Economic Development Zone (Dongting)
+				Wuxi  Jiangsu   214101
+				CN
+
+34-F8-6E   (hex)		Parker Hannifin Corporation
+34F86E     (base 16)		Parker Hannifin Corporation
+				6035 Parkland Blvd
+				Cleveland  OH  44124
+				US
+
+0C-AE-BD   (hex)		Edifier International
+0CAEBD     (base 16)		Edifier International
+				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
+				Hong Kong    070
+				CN
+
+6C-D8-69   (hex)		Guangzhou Sat Infrared Co.,LTD
+6CD869     (base 16)		Guangzhou Sat Infrared Co.,LTD
+				No.10 Dongjiang Ave. GETDD
+				Guangzhou  Guangdong  510730
+				CN
+
+38-1E-C7   (hex)		 Chipsea Technologies(Shenzhen) Corp.
+381EC7     (base 16)		 Chipsea Technologies(Shenzhen) Corp.
+				9F,Block A,Garden City Digital Building,No.1079 Nanhai Road,Nanshan District,Shenzhen
+				Shenzhen    518000
+				CN
+
+08-92-04   (hex)		Dell Inc.
+089204     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
+
+40-67-9B   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+40679B     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+F0-A6-54   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+F0A654     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+3C-CF-B4   (hex)		Telink Semiconductor (Shanghai) Co., Ltd.
+3CCFB4     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
+				No. 1500 Zuchongzhi Rd, Building #3
+				Shanghai    201203
+				CN
+
+04-3C-E8   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+043CE8     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
+				Shenzhen  Guangdong  518000
 				CN
 
 A8-E6-21   (hex)		Amazon Technologies Inc.
@@ -111443,28 +111539,10 @@ E831CD     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-10-37-11   (hex)		NORBIT ITS
-103711     (base 16)		NORBIT ITS
-				Otto Nielsens Veg 12
-				Trondheim    N-7004
-				NO
-
-3C-CF-B4   (hex)		Telink Semiconductor (Shanghai) Co., Ltd.
-3CCFB4     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
-				No. 1500 Zuchongzhi Rd, Building #3
-				Shanghai    201203
-				CN
-
-04-3C-E8   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
-043CE8     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
-				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
-				Shenzhen  Guangdong  518000
-				CN
-
-38-1E-C7   (hex)		 Chipsea Technologies(Shenzhen) Corp.
-381EC7     (base 16)		 Chipsea Technologies(Shenzhen) Corp.
-				9F,Block A,Garden City Digital Building,No.1079 Nanhai Road,Nanshan District,Shenzhen
-				Shenzhen    518000
+88-D0-39   (hex)		Tonly Technology Co. Ltd 
+88D039     (base 16)		Tonly Technology Co. Ltd 
+				Section 37, Zhongkai Hi-Tech Development Zone
+				Huizhou  Guangdong  516006
 				CN
 
 E8-F3-75   (hex)		Nokia
@@ -111473,29 +111551,11 @@ E8F375     (base 16)		Nokia
 				Kanata  Ontario  K2K 2E6
 				CA
 
-08-92-04   (hex)		Dell Inc.
-089204     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
-88-D0-39   (hex)		Tonly Technology Co. Ltd 
-88D039     (base 16)		Tonly Technology Co. Ltd 
-				Section 37, Zhongkai Hi-Tech Development Zone
-				Huizhou  Guangdong  516006
-				CN
-
-40-67-9B   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-40679B     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
-F0-A6-54   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-F0A654     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
-				Nanning  Guangxi  530007
-				CN
+10-37-11   (hex)		NORBIT ITS
+103711     (base 16)		NORBIT ITS
+				Otto Nielsens Veg 12
+				Trondheim    N-7004
+				NO
 
 EC-5C-84   (hex)		Murata Manufacturing Co., Ltd.
 EC5C84     (base 16)		Murata Manufacturing Co., Ltd.
@@ -111508,6 +111568,24 @@ C0886D     (base 16)		Securosys SA
 				Technopark 1
 				Zürich  ZH  8005
 				CH
+
+24-81-3B   (hex)		Cisco Systems, Inc
+24813B     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+C4-09-B7   (hex)		Juniper Networks
+C409B7     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+0C-B8-E8   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
+0CB8E8     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
+				Phase 3, Bayan Lepas FIZ
+				Bayan Lepas  Penang  11900
+				MY
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -148574,17 +148652,17 @@ ECA907     (base 16)		Apple, Inc.
 				Woodland Hills  CA  91367
 				US
 
-4C-72-74   (hex)		shenzhenshi  xinzhongxin Technology Co.Ltd
-4C7274     (base 16)		shenzhenshi  xinzhongxin Technology Co.Ltd
-				Block 3, Dong Huan Industrial Park, Sha Jing Town, Bao’an District, Shenzhen City, Guangdong Province, China
-				ShenZHEN  GuangDong  518104
-				CN
-
 54-AC-FC   (hex)		LIZN ApS
 54ACFC     (base 16)		LIZN ApS
 				Stejlbjergparken 37
 				Vejle    7120
 				DK
+
+4C-72-74   (hex)		shenzhenshi  xinzhongxin Technology Co.Ltd
+4C7274     (base 16)		shenzhenshi  xinzhongxin Technology Co.Ltd
+				Block 3, Dong Huan Industrial Park, Sha Jing Town, Bao’an District, Shenzhen City, Guangdong Province, China
+				ShenZHEN  GuangDong  518104
+				CN
 
 F4-B8-98   (hex)		Texas Instruments
 F4B898     (base 16)		Texas Instruments
@@ -148592,11 +148670,17 @@ F4B898     (base 16)		Texas Instruments
 				Dallas  TX  75243
 				US
 
-B0-38-93   (hex)		Onda TLC GmbH
-B03893     (base 16)		Onda TLC GmbH
-				Lakeside Science and Technology Park B13a
-				Klagenfurt    9020
-				AT
+B0-D2-78   (hex)		Texas Instruments
+B0D278     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+A4-39-B3   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+A439B3     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
 
 6C-FF-CE   (hex)		Sagemcom Broadband SAS
 6CFFCE     (base 16)		Sagemcom Broadband SAS
@@ -148610,40 +148694,16 @@ C899B2     (base 16)		Arcadyan Corporation
 				Hsinchu City  Hsinchu  30071
 				TW
 
-A4-39-B3   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
-A439B3     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
-				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
-				Beijing  Beijing  100085
-				CN
+B0-38-93   (hex)		Onda TLC GmbH
+B03893     (base 16)		Onda TLC GmbH
+				Lakeside Science and Technology Park B13a
+				Klagenfurt    9020
+				AT
 
 1C-9D-72   (hex)		Technicolor CH USA Inc.
 1C9D72     (base 16)		Technicolor CH USA Inc.
 				5030 Sugarloaf Parkway Bldg 6 
 				Lawrenceville  GA  30044
-				US
-
-A0-92-08   (hex)		Tuya Smart Inc.
-A09208     (base 16)		Tuya Smart Inc.
-				160 Greentree Drive, Suite 101
-				Dover  DE  19904
-				US
-
-B0-D2-78   (hex)		Texas Instruments
-B0D278     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
-
-00-F8-71   (hex)		Demant A/S
-00F871     (base 16)		Demant A/S
-				Kongebakken 9
-				Smørum    2765
-				DK
-
-80-0C-F9   (hex)		Amazon Technologies Inc.
-800CF9     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
 				US
 
 0C-B8-15   (hex)		Espressif Inc.
@@ -148652,22 +148712,46 @@ B0D278     (base 16)		Texas Instruments
 				Shanghai  Shanghai  201203
 				CN
 
+80-0C-F9   (hex)		Amazon Technologies Inc.
+800CF9     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+A0-92-08   (hex)		Tuya Smart Inc.
+A09208     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
+				US
+
 C8-72-7E   (hex)		Nokia
 C8727E     (base 16)		Nokia
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
 
-50-C2-75   (hex)		GN Audio A/S
-50C275     (base 16)		GN Audio A/S
-				Lautrupbjerg 7
-				Ballerup    DK-2750
+00-F8-71   (hex)		Demant A/S
+00F871     (base 16)		Demant A/S
+				Kongebakken 9
+				Smørum    2765
 				DK
 
-AC-73-52   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-AC7352     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
+60-A6-C5   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+60A6C5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+20-8C-86   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+208C86     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+F0-A9-51   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F0A951     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 00-90-3F   (hex)		WorldCast Systems
@@ -148682,11 +148766,53 @@ AC7352     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				Kulim  Kedah  09000
 				MY
 
+18-5E-0B   (hex)		zte corporation
+185E0B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+D0-BB-61   (hex)		zte corporation
+D0BB61     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+AC-73-52   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+AC7352     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
 58-8F-CF   (hex)		Hangzhou Ezviz Software Co.,Ltd.
 588FCF     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
 				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
 				Hangzhou  Zhejiang  310051
 				CN
+
+94-2A-6F   (hex)		Ubiquiti Networks Inc.
+942A6F     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+F4-E2-C6   (hex)		Ubiquiti Networks Inc.
+F4E2C6     (base 16)		Ubiquiti Networks Inc.
+				2580 Orchard Pkwy
+				San Jose  CA  95131
+				US
+
+A8-4F-B1   (hex)		Cisco Systems, Inc
+A84FB1     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+50-C2-75   (hex)		GN Audio A/S
+50C275     (base 16)		GN Audio A/S
+				Lautrupbjerg 7
+				Ballerup    DK-2750
+				DK
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -185597,24 +185723,6 @@ ECDA59     (base 16)		New H3C Technologies Co., Ltd
 				Cupertino  CA  95014
 				US
 
-7C-77-16   (hex)		Zyxel Communications Corporation
-7C7716     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
-94-3F-BB   (hex)		JSC RPC Istok named after Shokin
-943FBB     (base 16)		JSC RPC Istok named after Shokin
-				Room 65, Floor 2,  Building 1,  2A, Vokzalnaya Street
-				Fryazino  Moscow Region  141190
-				RU
-
-50-E7-B7   (hex)		vivo Mobile Communication Co., Ltd.
-50E7B7     (base 16)		vivo Mobile Communication Co., Ltd.
-				No.1, vivo Road, Chang'an
-				Dongguan  Guangdong  523860
-				CN
-
 10-B1-DF   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 10B1DF     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
@@ -185631,18 +185739,6 @@ E8-81-75   (hex)		zte corporation
 E88175     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
-				CN
-
-40-F6-BC   (hex)		Amazon Technologies Inc.
-40F6BC     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
-DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
-DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
-				Anzhou, Industrial Park
-				Mianyang  Sichuan  622650
 				CN
 
 40-F4-FD   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
@@ -185669,28 +185765,46 @@ DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Gumi  Gyeongbuk  730-350
 				KR
 
+DC-97-58   (hex)		Sichuan AI-Link Technology Co., Ltd.
+DC9758     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
+				CN
+
+40-F6-BC   (hex)		Amazon Technologies Inc.
+40F6BC     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 20-AF-1B   (hex)		SteelSeries ApS
 20AF1B     (base 16)		SteelSeries ApS
 				656 West Randolph, Suite 2E
 				Chicago  IL  60661
 				US
 
+7C-77-16   (hex)		Zyxel Communications Corporation
+7C7716     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+94-3F-BB   (hex)		JSC RPC Istok named after Shokin
+943FBB     (base 16)		JSC RPC Istok named after Shokin
+				Room 65, Floor 2,  Building 1,  2A, Vokzalnaya Street
+				Fryazino  Moscow Region  141190
+				RU
+
+50-E7-B7   (hex)		vivo Mobile Communication Co., Ltd.
+50E7B7     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
 14-9B-D7   (hex)		MULI FURNITURE QIDONG CO.,LTD
 149BD7     (base 16)		MULI FURNITURE QIDONG CO.,LTD
 				No. 55, Huanghai Road, Qidong High-tech Industrial Development Zone
 				Qidong  Jiangsu  226255
-				CN
-
-F4-44-2C   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
-F4442C     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
-				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
-				Shenzhen  Guangdong  518000
-				CN
-
-F0-BE-25   (hex)		Dongguan Cannice Precision Manufacturing Co., Ltd.
-F0BE25     (base 16)		Dongguan Cannice Precision Manufacturing Co., Ltd.
-				No. 21, Nange West Road, Daojiao Town
-				Dongguan  Guangdong  523170
 				CN
 
 F4-F7-0C   (hex)		Avang - neterbit
@@ -185705,17 +185819,23 @@ E0FFF1     (base 16)		Texas Instruments
 				Dallas  TX  75243
 				US
 
+F4-44-2C   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+F4442C     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
+				Shenzhen  Guangdong  518000
+				CN
+
+F0-BE-25   (hex)		Dongguan Cannice Precision Manufacturing Co., Ltd.
+F0BE25     (base 16)		Dongguan Cannice Precision Manufacturing Co., Ltd.
+				No. 21, Nange West Road, Daojiao Town
+				Dongguan  Guangdong  523170
+				CN
+
 00-80-DA   (hex)		Hottinger Brüel & Kjær A/S
 0080DA     (base 16)		Hottinger Brüel & Kjær A/S
 				Teknikerbyen 28
 				Virum    DK-2830
 				DK
-
-00-0D-9C   (hex)		K.A. Schmersal GmbH & Co. KG
-000D9C     (base 16)		K.A. Schmersal GmbH & Co. KG
-				Im Ostpark 2 
-				Wettenberg  Hessen  35435
-				DE
 
 70-4C-B6   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
 704CB6     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
@@ -185728,6 +185848,12 @@ E0FFF1     (base 16)		Texas Instruments
 				2-3 Kandatsukasamachi
 				Chiyodaku  Tokyo  101-8532
 				JP
+
+88-25-10   (hex)		Aruba, a Hewlett Packard Enterprise Company
+882510     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
 
 44-8C-00   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 448C00     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
@@ -185753,17 +185879,53 @@ D0E828     (base 16)		Radiant Industries Incorporated
 				Guangzhou  Guangdong  511455
 				CN
 
-88-25-10   (hex)		Aruba, a Hewlett Packard Enterprise Company
-882510     (base 16)		Aruba, a Hewlett Packard Enterprise Company
-				3333 Scott Blvd
-				Santa Clara  CA  95054
-				US
-
 18-C2-93   (hex)		Laird Connectivity
 18C293     (base 16)		Laird Connectivity
 				3F.-1, No.145, Xianzheng 9th Rd.,
 				Zhubei    30251
 				TW
+
+00-0D-9C   (hex)		K.A. Schmersal GmbH & Co. KG
+000D9C     (base 16)		K.A. Schmersal GmbH & Co. KG
+				Im Ostpark 2 
+				Wettenberg  Hessen  35435
+				DE
+
+24-4C-AB   (hex)		Espressif Inc.
+244CAB     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+E0-41-02   (hex)		zte corporation
+E04102     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+D8-40-08   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D84008     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+6C-04-7A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+6C047A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+6C-55-8D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+6C558D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+78-48-2C   (hex)		START USA, INC.
+78482C     (base 16)		START USA, INC.
+				6860 Dallas Pkwy, Ste 200
+				Plano  TX  75024
+				US
 
 7C-45-D0   (hex)		Shenzhen Wewins Wireless Co., ltd
 7C45D0     (base 16)		Shenzhen Wewins Wireless Co., ltd
@@ -185777,8 +185939,14 @@ A42A95     (base 16)		D-Link International
 				Singapore   Singapore  609917
 				SG
 
-78-48-2C   (hex)		START USA, INC.
-78482C     (base 16)		START USA, INC.
-				6860 Dallas Pkwy, Ste 200
-				Plano  TX  75024
+30-CB-C7   (hex)		Cambium Networks Limited
+30CBC7     (base 16)		Cambium Networks Limited
+				Unit B2, Linhay Business Park,
+				Ashburton  Devon  TQ13 7UP
+				GB
+
+48-2E-72   (hex)		Cisco Systems, Inc
+482E72     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
