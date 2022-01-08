@@ -37682,6 +37682,12 @@ B4695F     (base 16)		TCT mobile ltd
 				Hui Zhou  Guang Dong  516006
 				CN
 
+7C-6A-60   (hex)		China Mobile Group Device Co.,Ltd.
+7C6A60     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -74878,6 +74884,18 @@ B83FD2     (base 16)		Mellanox Technologies, Inc.
 				2777 Orchard Pkwy
 				San Jose  CA  95131
 				US
+
+6C-A4-01   (hex)		essensys plc
+6CA401     (base 16)		essensys plc
+				Aldgate Tower, Leman Street
+				London    E1 8FA
+				GB
+
+34-92-C2   (hex)		Square Route Co., Ltd.
+3492C2     (base 16)		Square Route Co., Ltd.
+				Area-Shinagawa 13F, 1-9-36, Konan, Minato-ku
+				Tokyo  Tokyo  108-0075
+				JP
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -112371,6 +112389,12 @@ B87EE5     (base 16)		Intelbras
 80691A     (base 16)		Belkin International Inc.
 				12045 East Waterfront Drive
 				Playa Vista    90094
+				US
+
+50-DC-D0   (hex)		Observint Technologies, Inc.
+50DCD0     (base 16)		Observint Technologies, Inc.
+				11000 N Mopac Expressway Suite 300
+				Austin  TX  78759
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -149882,11 +149906,11 @@ D8365F     (base 16)		Intelbras
 				Moscow\    117335
 				RU
 
-10-63-4B   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-10634B     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
-				Shenzhen  Guangdong  518057
-				CN
+54-78-C9   (hex)		AMPAK Technology,Inc.
+5478C9     (base 16)		AMPAK Technology,Inc.
+				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
+				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
+				TW
 
 FC-10-1A   (hex)		Palo Alto Networks
 FC101A     (base 16)		Palo Alto Networks
@@ -149906,11 +149930,23 @@ FC101A     (base 16)		Palo Alto Networks
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
 
-B8-5D-C3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-B85DC3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+10-63-4B   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+10634B     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
+				Shenzhen  Guangdong  518057
 				CN
+
+E8-4D-EC   (hex)		Xerox Corporation
+E84DEC     (base 16)		Xerox Corporation
+				800 Phillips Rd
+				Webster  NY  14450
+				US
+
+C8-B8-2F   (hex)		eero inc.
+C8B82F     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
 
 B4-3A-E2   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 B43AE2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -149924,11 +149960,11 @@ F0C8B5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-54-78-C9   (hex)		AMPAK Technology,Inc.
-5478C9     (base 16)		AMPAK Technology,Inc.
-				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
-				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
-				TW
+B8-5D-C3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B85DC3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -187295,24 +187331,6 @@ A0092E     (base 16)		zte corporation
 				Kulim  Kedah  09000
 				MY
 
-20-89-8A   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-20898A     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
-48-27-C5   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-4827C5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-BC-D2-06   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-BCD206     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 A8-B1-3B   (hex)		HP Inc.
 A8B13B     (base 16)		HP Inc.
 				10300 Energy Dr
@@ -187331,8 +187349,26 @@ C43875     (base 16)		Sonos, Inc.
 				Reno  NV  89507
 				US
 
+20-89-8A   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+20898A     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
 DC-A9-56   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 DCA956     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
+				CN
+
+48-27-C5   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+4827C5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+BC-D2-06   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+BCD206     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
