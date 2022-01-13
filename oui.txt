@@ -37736,6 +37736,12 @@ B4695F     (base 16)		TCT mobile ltd
 				Dallas  TX  75243
 				US
 
+6C-0F-61   (hex)		Hypervolt Ltd
+6C0F61     (base 16)		Hypervolt Ltd
+				25 Churchill Place
+				London    E14 5EY
+				GB
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -74933,23 +74939,11 @@ B83FD2     (base 16)		Mellanox Technologies, Inc.
 				San Jose  CA  95131
 				US
 
-6C-A4-01   (hex)		essensys plc
-6CA401     (base 16)		essensys plc
-				Aldgate Tower, Leman Street
-				London    E1 8FA
-				GB
-
-34-92-C2   (hex)		Square Route Co., Ltd.
-3492C2     (base 16)		Square Route Co., Ltd.
-				Area-Shinagawa 13F, 1-9-36, Konan, Minato-ku
-				Tokyo  Tokyo  108-0075
-				JP
-
-00-D4-9E   (hex)		Intel Corporate
-00D49E     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
+BC-6E-6D   (hex)		EM Microelectronic
+BC6E6D     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
 B0-4A-6A   (hex)		Samsung Electronics Co.,Ltd
 B04A6A     (base 16)		Samsung Electronics Co.,Ltd
@@ -74969,11 +74963,29 @@ A8798D     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
+34-92-C2   (hex)		Square Route Co., Ltd.
+3492C2     (base 16)		Square Route Co., Ltd.
+				Area-Shinagawa 13F, 1-9-36, Konan, Minato-ku
+				Tokyo  Tokyo  108-0075
+				JP
+
 28-3D-C2   (hex)		Samsung Electronics Co.,Ltd
 283DC2     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+00-D4-9E   (hex)		Intel Corporate
+00D49E     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+6C-A4-01   (hex)		essensys plc
+6CA401     (base 16)		essensys plc
+				Aldgate Tower, Leman Street
+				London    E1 8FA
+				GB
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -187511,35 +187523,11 @@ BCD206     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-78-AF-08   (hex)		Intel Corporate
-78AF08     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
 CC-82-7F   (hex)		Advantech Technology (CHINA) Co., Ltd.
 CC827F     (base 16)		Advantech Technology (CHINA) Co., Ltd.
 				No.666, Han-Pu Rd. Yu-Shan
 				Kun-Shan  Jiang Su  215316
 				CN
-
-C8-BE-35   (hex)		Extreme Networks, Inc.
-C8BE35     (base 16)		Extreme Networks, Inc.
-				6480 Via Del Oro
-				San Jose  CA  95119
-				US
-
-88-3F-0C   (hex)		system a.v. co., ltd.
-883F0C     (base 16)		system a.v. co., ltd.
-				5-16-1,Aoe,KIta-Ku
-				Okayama  Okayama  700-0941
-				JP
-
-F4-E2-04   (hex)		COYOTE SYSTEM
-F4E204     (base 16)		COYOTE SYSTEM
-				1, rue Royale
-				Saint-Cloud    92210
-				FR
 
 F8-4E-58   (hex)		Samsung Electronics Co.,Ltd
 F84E58     (base 16)		Samsung Electronics Co.,Ltd
@@ -187565,8 +187553,56 @@ B47064     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
+D8-10-68   (hex)		Murata Manufacturing Co., Ltd.
+D81068     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
+5C-04-5A   (hex)		Company NA Stage & Light
+5C045A     (base 16)		Company NA Stage & Light
+				Lambertu 9
+				M?rupe    LV-2167
+				LV
+
+88-3F-0C   (hex)		system a.v. co., ltd.
+883F0C     (base 16)		system a.v. co., ltd.
+				5-16-1,Aoe,KIta-Ku
+				Okayama  Okayama  700-0941
+				JP
+
+C8-BE-35   (hex)		Extreme Networks, Inc.
+C8BE35     (base 16)		Extreme Networks, Inc.
+				6480 Via Del Oro
+				San Jose  CA  95119
+				US
+
+78-AF-08   (hex)		Intel Corporate
+78AF08     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+F4-E2-04   (hex)		COYOTE SYSTEM
+F4E204     (base 16)		COYOTE SYSTEM
+				1, rue Royale
+				Saint-Cloud    92210
+				FR
+
 00-16-A3   (hex)		INGETEAM
 0016A3     (base 16)		INGETEAM
 				C/ Usausuaga, 7
 				Basauri  Bizkaia  48970
 				ES
+
+58-C3-56   (hex)		EM Microelectronic
+58C356     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+18-3C-98   (hex)		Shenzhen Hengyi Technology Co., LTD
+183C98     (base 16)		Shenzhen Hengyi Technology Co., LTD
+				Floor 5, Zone 1, Block B, Mingyou Purchasing Center, Baoyuan Road, Xixiang Street
+				Shenzhen  Guangdong  518102
+				CN
