@@ -75251,12 +75251,6 @@ B48351     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-54-43-B2   (hex)		Espressif Inc.
-5443B2     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
 34-AD-61   (hex)		CELESTICA INC.
 34AD61     (base 16)		CELESTICA INC.
 				1900-5140 Yonge Street PO Box 42   
@@ -75269,10 +75263,22 @@ B48351     (base 16)		Intel Corporate
 				Sunnyvale  CA  94085
 				US
 
+54-43-B2   (hex)		Espressif Inc.
+5443B2     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 C0-DD-8A   (hex)		Facebook Technologies, LLC
 C0DD8A     (base 16)		Facebook Technologies, LLC
 				1601 Willow Rd
 				Menlo Park  CA  94025
+				US
+
+AC-D3-1D   (hex)		Cisco Meraki
+ACD31D     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -150734,6 +150740,12 @@ D021AC     (base 16)		Yohana
 				Cambridge    CB4 0DS
 				GB
 
+EC-21-25   (hex)		Toshiba Corp.
+EC2125     (base 16)		Toshiba Corp.
+				1-1 Shibaura 1-Chome, Minato-Ku
+				Tokyo    105-8001
+				JP
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -188356,3 +188368,21 @@ CC3E79     (base 16)		ARRIS Group, Inc.
 				Parque Tecnologico de Bizkaia, Edificio 110
 				Zamudio  Bizkaia  48170
 				ES
+
+C8-F0-9E   (hex)		Espressif Inc.
+C8F09E     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+DC-54-75   (hex)		Espressif Inc.
+DC5475     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+0C-7B-C8   (hex)		Cisco Meraki
+0C7BC8     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
