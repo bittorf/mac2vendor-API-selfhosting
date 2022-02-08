@@ -31043,12 +31043,6 @@ D4C766     (base 16)		Acentic GmbH
 				GOLDEN  CO  80401
 				US
 
-00-00-BD   (hex)		Mitsubishi Cable Industries, Ltd. / Ryosei Systems
-0000BD     (base 16)		Mitsubishi Cable Industries, Ltd. / Ryosei Systems
-				 8, NISHINO-CHO, HIGASHI-MUKOJIMA
-				AMAGASAKI  HYOGO  660-0856
-				JP
-
 00-00-2E   (hex)		SOCIETE EVIRA
 00002E     (base 16)		SOCIETE EVIRA
 				ZONE PORTUAIRE DE BREGAILLON
@@ -37897,6 +37891,12 @@ C8120B     (base 16)		Samsung Electronics Co.,Ltd
 				129, Samsung-ro, Youngtongl-Gu
 				Suwon  Gyeonggi-Do  16677
 				KR
+
+00-00-BD   (hex)		RYOSEI, Ltd.
+0000BD     (base 16)		RYOSEI, Ltd.
+				16-4, kitahatsushima-cho
+				Amagasaki-shi  Hyogo   660-0834
+				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -75310,6 +75310,12 @@ ACBF71     (base 16)		Bose Corporation
 				The Mountain
 				Framingham  MA  01701-9168
 				US
+
+10-96-1A   (hex)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
+10961A     (base 16)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
+				9F,BLOCK A,GARDEN CITY DIGITAL BUILDING,NO.1079 NANHAI ROAD,NANSHAN DISTRICT
+				SHEN ZHEN  GUANG DONG  518000
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -112985,18 +112991,6 @@ C0A938     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-00-0D-A9   (hex)		INGETEAM
-000DA9     (base 16)		INGETEAM
-				Parque Tecnologico de Bizkaia, Edificio 110
-				Zamudio  Bizkaia  48170
-				ES
-
-BC-C7-46   (hex)		Hon Hai Precision IND.CO.,LTD
-BCC746     (base 16)		Hon Hai Precision IND.CO.,LTD
-				No. 66 Chung Shan Road TU-Cheng Industrial district TAIPEI TAIWAN 
-				TAIPEI  TAIWAN  33859
-				CN
-
 5C-24-E2   (hex)		Suzhou Denbom Electronic S&T Co., Ltd
 5C24E2     (base 16)		Suzhou Denbom Electronic S&T Co., Ltd
 				3F,Building 2, No.415,Changyang Street
@@ -113008,6 +113002,30 @@ BCC746     (base 16)		Hon Hai Precision IND.CO.,LTD
 				5 rue Edmond Michelet
 				NEUILLY PLAISANCE  Ile-de-France  93360
 				FR
+
+BC-C7-46   (hex)		Hon Hai Precision IND.CO.,LTD
+BCC746     (base 16)		Hon Hai Precision IND.CO.,LTD
+				No. 66 Chung Shan Road TU-Cheng Industrial district TAIPEI TAIWAN 
+				TAIPEI  TAIWAN  33859
+				CN
+
+B0-EB-AA   (hex)		Phyplus Microelectronics Limited
+B0EBAA     (base 16)		Phyplus Microelectronics Limited
+				304 Building 1 No.608 Sheng Xia Road
+				Shanghai    200000
+				CN
+
+30-E8-E4   (hex)		Qorvo International Pte. Ltd.
+30E8E4     (base 16)		Qorvo International Pte. Ltd.
+				1 Changi Business Park Avenue 1
+				#04-01    486058
+				SG
+
+00-0D-A9   (hex)		INGETEAM
+000DA9     (base 16)		INGETEAM
+				Parque Tecnologico de Bizkaia, Edificio 110
+				Zamudio  Bizkaia  48170
+				ES
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -150787,6 +150805,12 @@ EC2125     (base 16)		Toshiba Corp.
 				Alt-Moabit 95
 				Berlin  Berlin  10559
 				DE
+
+78-20-BD   (hex)		Polysense (Beijing) Technologies Co. Ltd
+7820BD     (base 16)		Polysense (Beijing) Technologies Co. Ltd
+				9  Shangdi 3rd Street, D508B3/5(4)F Bldg D, Haidian Dist.
+				Beijing    100085
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
