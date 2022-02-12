@@ -37916,6 +37916,18 @@ EC30B3     (base 16)		Xiaomi Communications Co Ltd
 				Beijing  Haidian District  100085
 				CN
 
+00-CB-7A   (hex)		Technicolor CH USA Inc.
+00CB7A     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
+				US
+
+A8-A2-37   (hex)		Arcadyan Corporation
+A8A237     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -44908,12 +44920,6 @@ E47B3F     (base 16)		BEIJING CO-CLOUD TECHNOLOGY LTD.
 				No. 777, Xinjun Ring Road, Pujiang Hi-Tech Park, Minhang District
 				Shanghai  Shanghai  201114
 				CN
-
-00-18-48   (hex)		Vecima Networks Inc.
-001848     (base 16)		Vecima Networks Inc.
-				150 Cardinal Place
-				Saskatoon  SK  S7L 6H7
-				CA
 
 00-16-FB   (hex)		SHENZHEN MTC CO LTD
 0016FB     (base 16)		SHENZHEN MTC CO LTD
@@ -75299,12 +75305,6 @@ B48351     (base 16)		Intel Corporate
 				Toronto  Ontario  M2N 6L7
 				CA
 
-2C-55-3C   (hex)		Vecima Networks Inc.
-2C553C     (base 16)		Vecima Networks Inc.
-				295 Santa Ana Court
-				Sunnyvale  CA  94085
-				US
-
 54-43-B2   (hex)		Espressif Inc.
 5443B2     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -75323,28 +75323,40 @@ ACD31D     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
-AC-BF-71   (hex)		Bose Corporation
-ACBF71     (base 16)		Bose Corporation
-				The Mountain
-				Framingham  MA  01701-9168
-				US
-
 10-96-1A   (hex)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
 10961A     (base 16)		CHIPSEA TECHNOLOGIES (SHENZHEN) CORP.
 				9F,BLOCK A,GARDEN CITY DIGITAL BUILDING,NO.1079 NANHAI ROAD,NANSHAN DISTRICT
 				SHEN ZHEN  GUANG DONG  518000
 				CN
 
-18-A5-9C   (hex)		IEEE Registration Authority
-18A59C     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 BC-E9-E2   (hex)		Brocade Communications Systems LLC
 BCE9E2     (base 16)		Brocade Communications Systems LLC
 				1320 Ridder Park Dr
 				San Jose  CA  95131
+				US
+
+00-18-48   (hex)		Vecima Networks Inc.
+001848     (base 16)		Vecima Networks Inc.
+				150 Cardinal Place 
+				Saskatoon  SK  S7L 6H7
+				CA
+
+2C-55-3C   (hex)		Vecima Networks Inc.
+2C553C     (base 16)		Vecima Networks Inc.
+				150 Cardinal Place 
+				Saskatoon  SK  S7L 6H7
+				CA
+
+AC-BF-71   (hex)		Bose Corporation
+ACBF71     (base 16)		Bose Corporation
+				The Mountain
+				Framingham  MA  01701-9168
+				US
+
+18-A5-9C   (hex)		IEEE Registration Authority
+18A59C     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -113062,6 +113074,12 @@ FCB97E     (base 16)		GE Appliances
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+48-DC-9D   (hex)		Grandprint(Beijing) Technology Co., LTD.
+48DC9D     (base 16)		Grandprint(Beijing) Technology Co., LTD.
+				Room 259, 2 / F, Building 5, 8 Dongbeiwang West Road, Haidian District,
+				Beijing    100089
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -150854,6 +150872,18 @@ F04DD4     (base 16)		Sagemcom Broadband SAS
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
 
+00-E5-F1   (hex)		BUFFALO.INC
+00E5F1     (base 16)		BUFFALO.INC
+				AKAMONDORI Bld.,30-20,Ohsu 3-chome,Naka-ku
+				Nagoya  Aichi Pref.  460-8315
+				JP
+
+34-EE-2A   (hex)		ConMet
+34EE2A     (base 16)		ConMet
+				5701 SE Columbia Way
+				Vancouver    WA  98661
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -188499,4 +188529,10 @@ F0-6C-5D   (hex)		Xiaomi Communications Co Ltd
 F06C5D     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
+				CN
+
+24-CF-24   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+24CF24     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
 				CN
