@@ -38129,6 +38129,12 @@ F4B3B1     (base 16)		Silicon Laboratories
 				Austin  TX  78701
 				US
 
+B8-50-D8   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+B850D8     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -60134,12 +60140,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				Soenderborg  DK  6400
 				DK
 
-00-13-B4   (hex)		Appear TV
-0013B4     (base 16)		Appear TV
-				P.O. Box 8 Lilleaker
-				Oslo    NO-0216
-				NO
-
 00-13-AE   (hex)		Radiance Technologies, Inc.
 0013AE     (base 16)		Radiance Technologies, Inc.
 				350 Wynn Dr.
@@ -75804,6 +75804,24 @@ A47EFA     (base 16)		Withings
 70AC08     (base 16)		Silicon Laboratories
 				400 West Cesar Chavez Street
 				Austin  TX  78701
+				US
+
+E0-80-6B   (hex)		Xiaomi Communications Co Ltd
+E0806B     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+00-13-B4   (hex)		Appear AS
+0013B4     (base 16)		Appear AS
+				P.O. Box 8 Lilleaker
+				Oslo    NO-0216
+				NO
+
+70-50-E7   (hex)		IEEE Registration Authority
+7050E7     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -92827,12 +92845,6 @@ B4A4E3     (base 16)		Cisco Systems, Inc
 				No.3 Keji 1st Load.
 				Tainan    70955
 				TW
-
-AC-83-F0   (hex)		ImmediaTV Corporation
-AC83F0     (base 16)		ImmediaTV Corporation
-				2005 De La Cruz Blvd
-				Santa Clara  California  95050
-				US
 
 CC-6B-98   (hex)		Minetec Wireless Technologies
 CC6B98     (base 16)		Minetec Wireless Technologies
@@ -113630,17 +113642,17 @@ D834EE     (base 16)		SHURE INCORPORATED
 				Olathe  KS  66062
 				US
 
-B0-28-5B   (hex)		JUHUA Technology Inc.
-B0285B     (base 16)		JUHUA Technology Inc.
-				No.8,Yanbao Block,Hutian Road,Pingdi Street,Longgang District
-				Shenzhen City  Guangdong Province  518117
+48-9B-E0   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+489BE0     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
 				CN
 
-74-97-79   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-749779     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
-				Nanning  Guangxi  530007
-				CN
+5C-FA-25   (hex)		Sagemcom Broadband SAS
+5CFA25     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
 
 B0-A2-E7   (hex)		Shenzhen TINNO Mobile Technology Corp.
 B0A2E7     (base 16)		Shenzhen TINNO Mobile Technology Corp.
@@ -113666,23 +113678,35 @@ BC4101     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				Nanshan District, Shenzhen  PRC  518053
 				CN
 
+74-97-79   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+749779     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+34-CF-6C   (hex)		Hangzhou Taili wireless communication equipment Co.,Ltd
+34CF6C     (base 16)		Hangzhou Taili wireless communication equipment Co.,Ltd
+				Room 1901, No.258,  Zhonghe Middle Road, Shangcheng District, Hangzhou
+				Hangzhou  Zhejiang  310003
+				CN
+
 F8-CD-C8   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
 F8CDC8     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
 				Chengdu  Sichuan  611330
 				CN
 
-48-9B-E0   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-489BE0     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
+B0-28-5B   (hex)		JUHUA Technology Inc.
+B0285B     (base 16)		JUHUA Technology Inc.
+				No.8,Yanbao Block,Hutian Road,Pingdi Street,Longgang District
+				Shenzhen City  Guangdong Province  518117
 				CN
 
-5C-FA-25   (hex)		Sagemcom Broadband SAS
-5CFA25     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
+AC-83-F0   (hex)		Cobalt Digital Inc.
+AC83F0     (base 16)		Cobalt Digital Inc.
+				2506 Galen Drive
+				Champaign  IL  61821
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -151607,12 +151631,6 @@ C8D6B7     (base 16)		Solidigm Technology
 				Dinslaken    46537
 				DE
 
-DC-71-DD   (hex)		AXNY Technology
-DC71DD     (base 16)		AXNY Technology
-				1400 Broadway, 18th Floor
-				New York City  NY  10018
-				US
-
 20-64-DE   (hex)		Sunitec Enterprise Co.,Ltd
 2064DE     (base 16)		Sunitec Enterprise Co.,Ltd
 				3F.,No.98-1,Mincyuan Rd.Sindian City
@@ -151738,6 +151756,18 @@ C86C20     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				151 Lorong Chuan
 				Singapore    556741
 				SG
+
+E8-F7-91   (hex)		Xiaomi Communications Co Ltd
+E8F791     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+DC-71-DD   (hex)		AX Technologies
+DC71DD     (base 16)		AX Technologies
+				1400 Broadway, 18th Floor
+				New York City  NY  10018
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -189572,10 +189602,10 @@ B8F0B9     (base 16)		zte corporation
 				Nanshan District, Shenzhen  PRC  518053
 				CN
 
-44-D3-AD   (hex)		Shenzhen TINNO Mobile Technology Corp.
-44D3AD     (base 16)		Shenzhen TINNO Mobile Technology Corp.
-				Building, No.33, Xiandong Rd, Xili
-				Nanshan District, Shenzhen  PRC  518053
+D4-43-0E   (hex)		Zhejiang Dahua Technology Co., Ltd.
+D4430E     (base 16)		Zhejiang Dahua Technology Co., Ltd.
+				No.1199,Waterfront Road 
+				Hangzhou  Zhejiang  310053
 				CN
 
 F8-5E-0B   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
@@ -189584,8 +189614,14 @@ F85E0B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Chongqing   China  401120
 				CN
 
-D4-43-0E   (hex)		Zhejiang Dahua Technology Co., Ltd.
-D4430E     (base 16)		Zhejiang Dahua Technology Co., Ltd.
-				No.1199,Waterfront Road 
-				Hangzhou  Zhejiang  310053
+44-D3-AD   (hex)		Shenzhen TINNO Mobile Technology Corp.
+44D3AD     (base 16)		Shenzhen TINNO Mobile Technology Corp.
+				Building, No.33, Xiandong Rd, Xili
+				Nanshan District, Shenzhen  PRC  518053
+				CN
+
+94-D3-31   (hex)		Xiaomi Communications Co Ltd
+94D331     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
 				CN
