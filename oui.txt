@@ -75170,12 +75170,6 @@ B42875     (base 16)		Futecho Solutions Private Limited
 				Reggio Emilia (RE)    42122
 				IT
 
-2C-07-F6   (hex)		Wear Future Technologies Co., Ltd.
-2C07F6     (base 16)		Wear Future Technologies Co., Ltd.
-				23A Floor,Building 3,Zhongke R&D Park,No.009,Gaoxin South 1st Road, High-tech Zone Community,Yuehai street, Nanshan District,Shenzhen City,Guangdong Province,P.R.China
-				Shen Zhen    518000
-				CN
-
 38-68-BE   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
 3868BE     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
@@ -75740,12 +75734,6 @@ B43939     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				Nanshan District, Shenzhen  PRC  518053
 				CN
 
-00-24-E4   (hex)		Withings
-0024E4     (base 16)		Withings
-				2 rue Maurice Hartmann
-				Issy-les-Moulineaux    92190
-				FR
-
 8C-98-06   (hex)		SHENZHEN SEI ROBOTICS CO.,LTD
 8C9806     (base 16)		SHENZHEN SEI ROBOTICS CO.,LTD
 				the 4th floor,Productivity Building D,#5 Hi-Tech Middle 2nd Road,Shenzhen Hi-Tech Industrial Park, Nanshan District,Shenzhen,China
@@ -75794,12 +75782,6 @@ A0F895     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				NEW DELHI  DELHI  110015
 				IN
 
-A4-7E-FA   (hex)		Withings
-A47EFA     (base 16)		Withings
-				2 rue Maurice Hartmann
-				Issy-les-Moulineaux    92190
-				FR
-
 70-AC-08   (hex)		Silicon Laboratories
 70AC08     (base 16)		Silicon Laboratories
 				400 West Cesar Chavez Street
@@ -75823,6 +75805,24 @@ E0806B     (base 16)		Xiaomi Communications Co Ltd
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+2C-07-F6   (hex)		SKG Health Technologies Co., Ltd. 
+2C07F6     (base 16)		SKG Health Technologies Co., Ltd. 
+				23A Floor,Building 3,Zhongke R&D Park,No.009,Gaoxin South 1st Road, High-tech Zone Community,Yuehai street, Nanshan District,Shenzhen City,Guangdong Province,P.R.China
+				Shenzhen    518000
+				CN
+
+00-24-E4   (hex)		Withings
+0024E4     (base 16)		Withings
+				2 rue Maurice Hartmann
+				Issy-les-Moulineaux    92130
+				FR
+
+A4-7E-FA   (hex)		Withings
+A47EFA     (base 16)		Withings
+				2 rue Maurice Hartmann
+				Issy-les-Moulineaux    92130
+				FR
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -113707,6 +113707,12 @@ AC83F0     (base 16)		Cobalt Digital Inc.
 				2506 Galen Drive
 				Champaign  IL  61821
 				US
+
+24-18-C0   (hex)		E. Wehrle GmbH
+2418C0     (base 16)		E. Wehrle GmbH
+				Obertalstraße 8
+				78120 Furtwangen  Baden-Württemberg  78120
+				DE
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -151715,16 +151721,10 @@ BC4434     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				Osaka-shi  Osaka-fu  532-0032
 				JP
 
-C0-C9-76   (hex)		Shenzhen TINNO Mobile Technology Corp.
-C0C976     (base 16)		Shenzhen TINNO Mobile Technology Corp.
-				Building, No.33, Xiandong Rd, Xili
-				Nanshan District, Shenzhen  PRC  518053
-				CN
-
-B4-C0-F5   (hex)		Shenzhen TINNO Mobile Technology Corp.
-B4C0F5     (base 16)		Shenzhen TINNO Mobile Technology Corp.
-				Building, No.33, Xiandong Rd, Xili
-				Nanshan District, Shenzhen  PRC  518053
+18-B1-85   (hex)		Qiao Information Technology (Zhengzhou) Co., Ltd.
+18B185     (base 16)		Qiao Information Technology (Zhengzhou) Co., Ltd.
+				Room 405-1, Area A, 4th Floor, Wisdom Island Building, No.6, Zhongdao East, Zhengdong New District,
+				Zhengzhou  Henan  450000
 				CN
 
 A0-B7-65   (hex)		Espressif Inc.
@@ -151745,17 +151745,17 @@ C86C20     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Chengdu  Sichuan  611330
 				CN
 
-0C-97-5F   (hex)		Aruba, a Hewlett Packard Enterprise Company
-0C975F     (base 16)		Aruba, a Hewlett Packard Enterprise Company
-				3333 Scott Blvd
-				Santa Clara  CA  95054
-				US
+C0-C9-76   (hex)		Shenzhen TINNO Mobile Technology Corp.
+C0C976     (base 16)		Shenzhen TINNO Mobile Technology Corp.
+				Building, No.33, Xiandong Rd, Xili
+				Nanshan District, Shenzhen  PRC  518053
+				CN
 
-54-A9-C8   (hex)		Home Control Singapore Pte Ltd
-54A9C8     (base 16)		Home Control Singapore Pte Ltd
-				151 Lorong Chuan
-				Singapore    556741
-				SG
+B4-C0-F5   (hex)		Shenzhen TINNO Mobile Technology Corp.
+B4C0F5     (base 16)		Shenzhen TINNO Mobile Technology Corp.
+				Building, No.33, Xiandong Rd, Xili
+				Nanshan District, Shenzhen  PRC  518053
+				CN
 
 E8-F7-91   (hex)		Xiaomi Communications Co Ltd
 E8F791     (base 16)		Xiaomi Communications Co Ltd
@@ -151763,11 +151763,23 @@ E8F791     (base 16)		Xiaomi Communications Co Ltd
 				Beijing  Haidian District  100085
 				CN
 
+0C-97-5F   (hex)		Aruba, a Hewlett Packard Enterprise Company
+0C975F     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
 DC-71-DD   (hex)		AX Technologies
 DC71DD     (base 16)		AX Technologies
 				1400 Broadway, 18th Floor
 				New York City  NY  10018
 				US
+
+54-A9-C8   (hex)		Home Control Singapore Pte Ltd
+54A9C8     (base 16)		Home Control Singapore Pte Ltd
+				151 Lorong Chuan
+				Singapore    556741
+				SG
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -189625,3 +189637,9 @@ F85E0B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
 				CN
+
+34-DD-04   (hex)		Minut AB
+34DD04     (base 16)		Minut AB
+				Baltzarsgatan 23
+				Malmö    21136
+				SE
