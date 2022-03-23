@@ -38111,17 +38111,23 @@ E06C4E     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				San Francisco  CA  94107
 				US
 
-04-69-8F   (hex)		Juniper Networks
-04698F     (base 16)		Juniper Networks
-				1133 Innovation Way
-				Sunnyvale  CA  94089
-				US
+10-B2-32   (hex)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+10B232     (base 16)		Qingdao Intelligent&Precise Electronics Co.,Ltd.
+				No.218 Qianwangang Road
+				Qingdao  Shangdong  266510
+				CN
 
-58-1D-D8   (hex)		Sagemcom Broadband SAS
-581DD8     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
+14-9B-F3   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+149BF3     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+10-07-1D   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+10071D     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
 
 F4-B3-B1   (hex)		Silicon Laboratories
 F4B3B1     (base 16)		Silicon Laboratories
@@ -38134,6 +38140,18 @@ B850D8     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
 				Beijing  Beijing  100085
 				CN
+
+58-1D-D8   (hex)		Sagemcom Broadband SAS
+581DD8     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+04-69-8F   (hex)		Juniper Networks
+04698F     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -75782,30 +75800,6 @@ A0F895     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				NEW DELHI  DELHI  110015
 				IN
 
-70-AC-08   (hex)		Silicon Laboratories
-70AC08     (base 16)		Silicon Laboratories
-				400 West Cesar Chavez Street
-				Austin  TX  78701
-				US
-
-E0-80-6B   (hex)		Xiaomi Communications Co Ltd
-E0806B     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
-00-13-B4   (hex)		Appear AS
-0013B4     (base 16)		Appear AS
-				P.O. Box 8 Lilleaker
-				Oslo    NO-0216
-				NO
-
-70-50-E7   (hex)		IEEE Registration Authority
-7050E7     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 2C-07-F6   (hex)		SKG Health Technologies Co., Ltd. 
 2C07F6     (base 16)		SKG Health Technologies Co., Ltd. 
 				23A Floor,Building 3,Zhongke R&D Park,No.009,Gaoxin South 1st Road, High-tech Zone Community,Yuehai street, Nanshan District,Shenzhen City,Guangdong Province,P.R.China
@@ -75823,6 +75817,36 @@ A47EFA     (base 16)		Withings
 				2 rue Maurice Hartmann
 				Issy-les-Moulineaux    92130
 				FR
+
+78-91-DE   (hex)		Guangdong ACIGA Science&Technology Co.,Ltd
+7891DE     (base 16)		Guangdong ACIGA Science&Technology Co.,Ltd
+				L203 Biguiyuan International Club, Beijiao Town, Shunde District
+				Fo Shan  Guangdong  528312
+				CN
+
+E0-80-6B   (hex)		Xiaomi Communications Co Ltd
+E0806B     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+70-AC-08   (hex)		Silicon Laboratories
+70AC08     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
+70-50-E7   (hex)		IEEE Registration Authority
+7050E7     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+00-13-B4   (hex)		Appear AS
+0013B4     (base 16)		Appear AS
+				P.O. Box 8 Lilleaker
+				Oslo    NO-0216
+				NO
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -113713,6 +113737,24 @@ AC83F0     (base 16)		Cobalt Digital Inc.
 				Obertalstraße 8
 				78120 Furtwangen  Baden-Württemberg  78120
 				DE
+
+C8-24-96   (hex)		Jiangsu Yinhe  Electronics Co.,Ltd.
+C82496     (base 16)		Jiangsu Yinhe  Electronics Co.,Ltd.
+				No.188 Nanhuan Road, TangQiao Town
+				Zhangjiagang   Jiangsu   215611
+				CN
+
+E0-F6-78   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+E0F678     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+28-F7-D6   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+28F7D6     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -151781,6 +151823,24 @@ DC71DD     (base 16)		AX Technologies
 				Singapore    556741
 				SG
 
+30-7F-10   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+307F10     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+A4-90-CE   (hex)		vivo Mobile Communication Co., Ltd.
+A490CE     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
+F8-B8-B4   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+F8B8B4     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -189643,3 +189703,15 @@ F85E0B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Baltzarsgatan 23
 				Malmö    21136
 				SE
+
+2C-9D-65   (hex)		vivo Mobile Communication Co., Ltd.
+2C9D65     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
+5C-8C-30   (hex)		Taicang T&W Electronics
+5C8C30     (base 16)		Taicang T&W Electronics
+				89# Jiang Nan RD
+				Suzhou  Jiangsu  215412
+				CN
