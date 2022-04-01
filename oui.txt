@@ -38165,22 +38165,16 @@ C09F51     (base 16)		SERNET (SUZHOU) TECHNOLOGIES CORPORATION
 				Piscataway  NJ  08554
 				US
 
-5C-53-C3   (hex)		Ubee Interactive Co., Limited
-5C53C3     (base 16)		Ubee Interactive Co., Limited
-				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
-				North Point    00000
-				HK
+A0-CD-F3   (hex)		Murata Manufacturing Co., Ltd.
+A0CDF3     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
 
-AC-5A-F0   (hex)		LG Electronics
-AC5AF0     (base 16)		LG Electronics
-				222 LG-ro, JINWI-MYEON
-				Pyeongtaek-si  Gyeonggi-do  451-713
-				KR
-
-EC-A6-2F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-ECA62F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+B4-8A-0A   (hex)		Espressif Inc.
+B48A0A     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
 C8-3A-1B   (hex)		Toshiba TEC Corporation Inc
@@ -38188,6 +38182,24 @@ C83A1B     (base 16)		Toshiba TEC Corporation Inc
 				Oval Court Ohsaki Mark East
 				Shinagawa-ku  Tokyo  141-8664
 				JP
+
+EC-A6-2F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+ECA62F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+AC-5A-F0   (hex)		LG Electronics
+AC5AF0     (base 16)		LG Electronics
+				222 LG-ro, JINWI-MYEON
+				Pyeongtaek-si  Gyeonggi-do  451-713
+				KR
+
+5C-53-C3   (hex)		Ubee Interactive Co., Limited
+5C53C3     (base 16)		Ubee Interactive Co., Limited
+				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
+				North Point    00000
+				HK
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -75902,12 +75914,6 @@ E0806B     (base 16)		Xiaomi Communications Co Ltd
 				Oslo    NO-0216
 				NO
 
-38-FD-F5   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
-38FDF5     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
-				Phase 3, Bayan Lepas FIZ
-				Bayan Lepas  Penang  11900
-				MY
-
 38-12-7B   (hex)		Crenet Labs Co., Ltd.
 38127B     (base 16)		Crenet Labs Co., Ltd.
 				Rm. 1, 10F., No. 181, Sec. 1, Datong Rd.
@@ -75919,12 +75925,6 @@ B0E45C     (base 16)		Samsung Electronics Co.,Ltd
 				129, Samsung-ro, Youngtongl-Gu
 				Suwon  Gyeonggi-Do  16677
 				KR
-
-DC-36-0C   (hex)		Hitron Technologies. Inc
-DC360C     (base 16)		Hitron Technologies. Inc
-				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
-				Hsin-chu  Taiwan  300
-				TW
 
 BC-4C-A0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 BC4CA0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -75944,11 +75944,29 @@ C412EC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+6C-C2-42   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+6CC242     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
 68-7F-F0   (hex)		TP-Link Corporation Limited
 687FF0     (base 16)		TP-Link Corporation Limited
 				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
 				 Tsim Sha Tsui  Kowloon  999077
 				HK
+
+DC-36-0C   (hex)		Hitron Technologies. Inc
+DC360C     (base 16)		Hitron Technologies. Inc
+				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
+				Hsin-chu  Taiwan  300
+				TW
+
+38-FD-F5   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
+38FDF5     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
+				Phase 3, Bayan Lepas FIZ
+				Bayan Lepas  Penang  11900
+				MY
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -113911,6 +113929,30 @@ D4E22F     (base 16)		Roku, Inc
 				1133 Innovation Way
 				Sunnyvale  CA  94089
 				US
+
+C4-3C-B0   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+C43CB0     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
+				CN
+
+3C-0B-4F   (hex)		Yandex Services AG
+3C0B4F     (base 16)		Yandex Services AG
+				Werftestrasse 4, 
+				Luzern    6005
+				CH
+
+4C-31-2D   (hex)		Sichuan AI-Link Technology Co., Ltd.
+4C312D     (base 16)		Sichuan AI-Link Technology Co., Ltd.
+				Anzhou, Industrial Park
+				Mianyang  Sichuan  622650
+				CN
+
+C0-4E-30   (hex)		Espressif Inc.
+C04E30     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -189978,4 +190020,16 @@ E8AC23     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 68EE88     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				Building, No.33, Xiandong Rd, Xili
 				Nanshan District, Shenzhen  PRC  518053
+				CN
+
+54-3D-92   (hex)		WIRELESS-TEK TECHNOLOGY LIMITED
+543D92     (base 16)		WIRELESS-TEK TECHNOLOGY LIMITED
+				Room 402 4F, BiaoFan Technology Building, Bao'An Avenue, FuYong Town, Bao'An district, ShenZhen,China
+				SHENZHEN    518000
+				CN
+
+98-26-AD   (hex)		Quectel Wireless Solutions Co.,Ltd.
+9826AD     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
 				CN
