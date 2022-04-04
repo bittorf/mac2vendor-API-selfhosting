@@ -38201,6 +38201,18 @@ AC5AF0     (base 16)		LG Electronics
 				North Point    00000
 				HK
 
+24-29-34   (hex)		Google, Inc.
+242934     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
+38-0A-4F   (hex)		PRACHI ENTERPRISES
+380A4F     (base 16)		PRACHI ENTERPRISES
+				B-141, 2nd FLOOR SECTOR-6 NOIDA
+				NOIDA  UTTARPRADESH  201301
+				IN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -113954,6 +113966,18 @@ C04E30     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
+D8-7E-6F   (hex)		CASCINATION AG
+D87E6F     (base 16)		CASCINATION AG
+				Steigerhubelstrasse 3
+				Bern  Bern  3008
+				CH
+
+04-4F-7A   (hex)		China Mobile Group Device Co.,Ltd.
+044F7A     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -152063,17 +152087,17 @@ E09C8D     (base 16)		Seakeeper, Inc.
 				Taipei City     114
 				TW
 
+34-3A-20   (hex)		Aruba, a Hewlett Packard Enterprise Company
+343A20     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
 30-3F-5D   (hex)		PT HAN SUNG ELECTORONICS INDONESIA
 303F5D     (base 16)		PT HAN SUNG ELECTORONICS INDONESIA
 				JL.PALEM 1 BLOK DS-6
 				KAWASAN INDUSTRI BATIK LIPPO CIKARANG, DESA CIBATU, KECAMATAN CIKARANG SELATAN  BEKASI JAWA BARAT  17550
 				ID
-
-F4-6A-DD   (hex)		Liteon Technology Corporation
-F46ADD     (base 16)		Liteon Technology Corporation
-				4F, 90, Chien 1 Road
-				New Taipei City  Taiwan  23585
-				TW
 
 18-E9-1D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 18E91D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -152087,11 +152111,17 @@ F46ADD     (base 16)		Liteon Technology Corporation
 				Dongguan    523808
 				CN
 
-34-3A-20   (hex)		Aruba, a Hewlett Packard Enterprise Company
-343A20     (base 16)		Aruba, a Hewlett Packard Enterprise Company
-				3333 Scott Blvd
-				Santa Clara  CA  95054
-				US
+F4-6A-DD   (hex)		Liteon Technology Corporation
+F46ADD     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
+
+7C-0C-92   (hex)		Suzhou Mobydata Smart System Co.,Ltd.
+7C0C92     (base 16)		Suzhou Mobydata Smart System Co.,Ltd.
+				3f,building E,Yida science Park,No.11 Jinpu Road,SIP,Suzhou,Jiangsu,China
+				Suzhou  Jingsu  215000
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -189974,24 +190004,6 @@ F85E0B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Malmö    21136
 				SE
 
-60-1E-98   (hex)		Axevast Technology
-601E98     (base 16)		Axevast Technology
-				5F., No. 20, Guanqian Road, Zhongzheng District
-				Taipei City    100007
-				TW
-
-A8-F7-D9   (hex)		Mist Systems, Inc.
-A8F7D9     (base 16)		Mist Systems, Inc.
-				1601 South De Anza Blvd, Suite 248
-				Cupertino  CA  95014
-				US
-
-2C-3B-70   (hex)		AzureWave Technology Inc.
-2C3B70     (base 16)		AzureWave Technology Inc.
-				8F., No. 94, Baozhong Rd.
-				New Taipei City  Taiwan  231
-				TW
-
 E8-AC-23   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 E8AC23     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -190032,4 +190044,34 @@ E8AC23     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 9826AD     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
 				Shanghai    200233
+				CN
+
+60-1E-98   (hex)		Axevast Technology
+601E98     (base 16)		Axevast Technology
+				5F., No. 20, Guanqian Road, Zhongzheng District
+				Taipei City    100007
+				TW
+
+A8-F7-D9   (hex)		Mist Systems, Inc.
+A8F7D9     (base 16)		Mist Systems, Inc.
+				1601 South De Anza Blvd, Suite 248
+				Cupertino  CA  95014
+				US
+
+2C-3B-70   (hex)		AzureWave Technology Inc.
+2C3B70     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+38-86-F7   (hex)		Google, Inc.
+3886F7     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
+F4-22-7A   (hex)		Guangdong Seneasy Intelligent Technology Co., Ltd.
+F4227A     (base 16)		Guangdong Seneasy Intelligent Technology Co., Ltd.
+				No. 63, Huitai Industrial Park,
+				Huizhou City,  Guangdong Province  516000
 				CN
