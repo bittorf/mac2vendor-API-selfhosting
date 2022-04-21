@@ -38261,52 +38261,10 @@ A4AE11     (base 16)		Hon Hai Precision Industry Co., Ltd.
 				ShenZhen  GuangDong  518109
 				CN
 
-EC-E6-A2   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-ECE6A2     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
-
-B8-FB-AF   (hex)		Xiamen IPRT Technology CO.,LTD
-B8FBAF     (base 16)		Xiamen IPRT Technology CO.,LTD
-				3~5Floor,No.101,Huili Industry Park,Meixi Road,Tongan District,Xiamen,China.
-				xiamen  fujian  361000
-				CN
-
-34-85-18   (hex)		Espressif Inc.
-348518     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-C4-3D-1A   (hex)		Intel Corporate
-C43D1A     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-04-E8-B9   (hex)		Intel Corporate
-04E8B9     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-E0-2E-0B   (hex)		Intel Corporate
-E02E0B     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-38-5C-FB   (hex)		Silicon Laboratories
-385CFB     (base 16)		Silicon Laboratories
-				400 West Cesar Chavez Street
-				Austin  TX  78701
-				US
-
-CC-29-BD   (hex)		zte corporation
-CC29BD     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen  guangdong  518057
+7C-DE-78   (hex)		New H3C Technologies Co., Ltd
+7CDE78     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
 				CN
 
 3C-E0-64   (hex)		Texas Instruments
@@ -38341,6 +38299,54 @@ AC198E     (base 16)		Intel Corporate
 
 C8-5E-A9   (hex)		Intel Corporate
 C85EA9     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+B8-FB-AF   (hex)		Xiamen IPRT Technology CO.,LTD
+B8FBAF     (base 16)		Xiamen IPRT Technology CO.,LTD
+				3~5Floor,No.101,Huili Industry Park,Meixi Road,Tongan District,Xiamen,China.
+				xiamen  fujian  361000
+				CN
+
+34-85-18   (hex)		Espressif Inc.
+348518     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+EC-E6-A2   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+ECE6A2     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+04-E8-B9   (hex)		Intel Corporate
+04E8B9     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+E0-2E-0B   (hex)		Intel Corporate
+E02E0B     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+CC-29-BD   (hex)		zte corporation
+CC29BD     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+38-5C-FB   (hex)		Silicon Laboratories
+385CFB     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
+C4-3D-1A   (hex)		Intel Corporate
+C43D1A     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
@@ -76249,6 +76255,24 @@ DCF31C     (base 16)		Texas Instruments
 				15 - 9th Ave S
 				Cranbrook  British Columbia  V1C 2L9
 				CA
+
+40-22-D8   (hex)		Espressif Inc.
+4022D8     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+E0-08-71   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+E00871     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
+				CN
+
+9C-95-6E   (hex)		Microchip Technology Inc.
+9C956E     (base 16)		Microchip Technology Inc.
+				2355 W. Chandler Blvd.
+				Chandler  AZ  85224
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -114430,6 +114454,12 @@ DC4628     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+68-65-B7   (hex)		Zhishang Chuanglian Technology Co., Ltd
+6865B7     (base 16)		Zhishang Chuanglian Technology Co., Ltd
+				2 / F, building F, hongfengtai Science Park, Jinyuan Road, Henggang street, Longgang District, 
+				Shenzhen    518000
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -152654,18 +152684,6 @@ F43BD8     (base 16)		Intel Corporate
 				Piscataway  NJ  08554
 				US
 
-C8-4B-D6   (hex)		Dell Inc.
-C84BD6     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
-B4-BA-9D   (hex)		SKY UK LIMITED
-B4BA9D     (base 16)		SKY UK LIMITED
-				130 Kings Road
-				Brentwood  Essex  08854
-				GB
-
 E0-86-14   (hex)		Novatel Wireless Solutions, Inc.
 E08614     (base 16)		Novatel Wireless Solutions, Inc.
 				9710 Scranton Rd., Suite 200
@@ -152678,11 +152696,17 @@ A8DE68     (base 16)		Beijing Wide Technology Co.,Ltd
 				Beijing  Beijing  100000
 				CN
 
-94-4E-5B   (hex)		Ubee Interactive Co., Limited
-944E5B     (base 16)		Ubee Interactive Co., Limited
-				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
-				North Point    00000
-				HK
+3C-4E-56   (hex)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+3C4E56     (base 16)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+				Unit East Block22-24/F,Skyworth semiconductor design  Bldg., Gaoxin Ave.4.S.,Nanshan District,Shenzhen,China
+				SHENZHEN  GUANGDONG  518057
+				CN
+
+C8-4B-D6   (hex)		Dell Inc.
+C84BD6     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
 
 6C-30-2A   (hex)		Texas Instruments
 6C302A     (base 16)		Texas Instruments
@@ -152695,6 +152719,24 @@ A8DE68     (base 16)		Beijing Wide Technology Co.,Ltd
 				12500 TI Blvd
 				Dallas  TX  75243
 				US
+
+08-B6-1F   (hex)		Espressif Inc.
+08B61F     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+94-4E-5B   (hex)		Ubee Interactive Co., Limited
+944E5B     (base 16)		Ubee Interactive Co., Limited
+				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
+				North Point    00000
+				HK
+
+B4-BA-9D   (hex)		SKY UK LIMITED
+B4BA9D     (base 16)		SKY UK LIMITED
+				130 Kings Road
+				Brentwood  Essex  08854
+				GB
 
 50-F2-61   (hex)		Photon Sail Technologies
 50F261     (base 16)		Photon Sail Technologies
@@ -190756,3 +190798,15 @@ F46D3F     (base 16)		Intel Corporate
 				Lux Building (5th floor),1-1-41 Kawamata
 				Higashiosaka City  Osaka  577-0063
 				JP
+
+58-B3-8F   (hex)		New H3C Technologies Co., Ltd
+58B38F     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+40-E1-71   (hex)		Jiangsu Huitong Group Co.,Ltd.
+40E171     (base 16)		Jiangsu Huitong Group Co.,Ltd.
+				No. 24, Block 2, Taohuawu New District
+				Zhenjiang  Jiangsu  212003
+				CN
