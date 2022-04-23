@@ -38363,6 +38363,12 @@ C8BF4C     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				Beijing  Beijing  100085
 				CN
 
+E8-CC-8C   (hex)		Chengdu Jia Rui Hua Lian Communication Technology Co.,Ltd.
+E8CC8C     (base 16)		Chengdu Jia Rui Hua Lian Communication Technology Co.,Ltd.
+				5th Floor, Building F, Huirong Plaza (Jinhua), No. 88, Section 3, Jinhua Road, Industrial Park, Jinjiang District, Chengdu, Sichuan Province
+				Chengdu  Sichuan  610000
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -76250,30 +76256,6 @@ B0DCEF     (base 16)		Intel Corporate
 				Espoo    02600
 				FI
 
-DC-F3-1C   (hex)		Texas Instruments
-DCF31C     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
-
-54-45-38   (hex)		Texas Instruments
-544538     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
-
-10-73-EB   (hex)		Infiniti Electro-Optics
-1073EB     (base 16)		Infiniti Electro-Optics
-				15 - 9th Ave S
-				Cranbrook  British Columbia  V1C 2L9
-				CA
-
-40-22-D8   (hex)		Espressif Inc.
-4022D8     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
 E0-08-71   (hex)		Dongguan Liesheng Electronic Co., Ltd.
 E00871     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
 				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
@@ -76286,17 +76268,65 @@ E00871     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
 				Chandler  AZ  85224
 				US
 
+DC-0B-09   (hex)		Cisco Systems, Inc
+DC0B09     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+08-F3-FB   (hex)		Cisco Systems, Inc
+08F3FB     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+DC-F3-1C   (hex)		Texas Instruments
+DCF31C     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+54-45-38   (hex)		Texas Instruments
+544538     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
 78-C2-13   (hex)		Sagemcom Broadband SAS
 78C213     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
 
+40-22-D8   (hex)		Espressif Inc.
+4022D8     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+A0-36-BC   (hex)		ASUSTek COMPUTER INC.
+A036BC     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
+10-73-EB   (hex)		Infiniti Electro-Optics
+1073EB     (base 16)		Infiniti Electro-Optics
+				15 - 9th Ave S
+				Cranbrook  British Columbia  V1C 2L9
+				CA
+
 84-0B-BB   (hex)		MitraStar Technology Corp.
 840BBB     (base 16)		MitraStar Technology Corp.
 				No. 6, Innovation Road II,
 				Hsinchu    300
 				TW
+
+88-0A-A3   (hex)		Juniper Networks
+880AA3     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -114502,6 +114532,12 @@ C4EB39     (base 16)		Sagemcom Broadband SAS
 				10F., No. 169, Sec. 4, Zhongxiao E. Rd., Da-an Dist.
 				Taipei City    10690
 				TW
+
+F0-C1-CE   (hex)		GoodWe Technologies CO., Ltd
+F0C1CE     (base 16)		GoodWe Technologies CO., Ltd
+				No.90 Zijin Rd.,New District,Suzhou,215011,China
+				Suzhou   JiangSu  215011
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -152786,6 +152822,30 @@ B4BA9D     (base 16)		SKY UK LIMITED
 				Singapore    048544
 				SG
 
+80-DA-C2   (hex)		Technicolor CH USA Inc.
+80DAC2     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville  GA  30044
+				US
+
+00-41-0E   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+00410E     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+FC-61-79   (hex)		IEEE Registration Authority
+FC6179     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+98-A2-C0   (hex)		Cisco Systems, Inc
+98A2C0     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -190857,4 +190917,10 @@ F46D3F     (base 16)		Intel Corporate
 8C255E     (base 16)		VoltServer
 				42 Ladd St STE 227
 				East Greenwich  RI  02818
+				US
+
+DC-05-39   (hex)		Cisco Systems, Inc
+DC0539     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
