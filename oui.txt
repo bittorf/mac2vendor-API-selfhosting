@@ -38387,6 +38387,18 @@ CC29BD     (base 16)		zte corporation
 				Hangzhou  Zhejiang  310052
 				CN
 
+5C-60-BA   (hex)		HP Inc.
+5C60BA     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+20-9C-B4   (hex)		Aruba, a Hewlett Packard Enterprise Company
+209CB4     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -76286,12 +76298,6 @@ DCF31C     (base 16)		Texas Instruments
 				Espoo    02600
 				FI
 
-10-73-EB   (hex)		Infiniti Electro-Optics
-1073EB     (base 16)		Infiniti Electro-Optics
-				15 - 9th Ave S
-				Cranbrook  British Columbia  V1C 2L9
-				CA
-
 40-22-D8   (hex)		Espressif Inc.
 4022D8     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -76304,29 +76310,17 @@ E00871     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
 				dongguan   guangdong  523000
 				CN
 
-9C-95-6E   (hex)		Microchip Technology Inc.
-9C956E     (base 16)		Microchip Technology Inc.
-				2355 W. Chandler Blvd.
-				Chandler  AZ  85224
-				US
+90-65-60   (hex)		EM Microelectronic
+906560     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
-78-C2-13   (hex)		Sagemcom Broadband SAS
-78C213     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
-
-84-0B-BB   (hex)		MitraStar Technology Corp.
-840BBB     (base 16)		MitraStar Technology Corp.
-				No. 6, Innovation Road II,
-				Hsinchu    300
-				TW
-
-A0-36-BC   (hex)		ASUSTek COMPUTER INC.
-A036BC     (base 16)		ASUSTek COMPUTER INC.
-				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
-				Taipei  Taiwan  112
-				TW
+A0-FB-83   (hex)		Honor Device Co., Ltd.
+A0FB83     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
 
 DC-0B-09   (hex)		Cisco Systems, Inc
 DC0B09     (base 16)		Cisco Systems, Inc
@@ -76346,17 +76340,41 @@ DC0B09     (base 16)		Cisco Systems, Inc
 				Sunnyvale  CA  94089
 				US
 
-90-65-60   (hex)		EM Microelectronic
-906560     (base 16)		EM Microelectronic
-				Rue des Sors 3
-				Marin-Epagnier  Neuchatel  2074
-				CH
-
-A0-FB-83   (hex)		Honor Device Co., Ltd.
-A0FB83     (base 16)		Honor Device Co., Ltd.
-				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
-				Shenzhen   Guangdong  518040
+04-D9-C8   (hex)		Hon Hai Precision Industry Co., Ltd.
+04D9C8     (base 16)		Hon Hai Precision Industry Co., Ltd.
+				GuangDongShenZhen
+				ShenZhen  GuangDong  518109
 				CN
+
+78-C2-13   (hex)		Sagemcom Broadband SAS
+78C213     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+A0-36-BC   (hex)		ASUSTek COMPUTER INC.
+A036BC     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
+10-73-EB   (hex)		Infiniti Electro-Optics
+1073EB     (base 16)		Infiniti Electro-Optics
+				15 - 9th Ave S
+				Cranbrook  British Columbia  V1C 2L9
+				CA
+
+9C-95-6E   (hex)		Microchip Technology Inc.
+9C956E     (base 16)		Microchip Technology Inc.
+				2355 W. Chandler Blvd.
+				Chandler  AZ  85224
+				US
+
+84-0B-BB   (hex)		MitraStar Technology Corp.
+840BBB     (base 16)		MitraStar Technology Corp.
+				No. 6, Innovation Road II,
+				Hsinchu    300
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -114591,6 +114609,12 @@ E46A35     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 2004F3     (base 16)		Honor Device Co., Ltd.
 				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
 				Shenzhen   Guangdong  518040
+				CN
+
+68-B9-C2   (hex)		Earda Technologies co Ltd
+68B9C2     (base 16)		Earda Technologies co Ltd
+				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
+				Guangzhou  Guangdong  511455
 				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -152894,6 +152918,12 @@ FC6179     (base 16)		IEEE Registration Authority
 				San Jose  CA  94568
 				US
 
+EC-74-D7   (hex)		Grandstream Networks Inc
+EC74D7     (base 16)		Grandstream Networks Inc
+				126 brookline avenue
+				boston  MA  02215
+				US
+
 4C-72-74   (hex)		Shenzhenshi Xinzhongxin Technology Co.Ltd
 4C7274     (base 16)		Shenzhenshi Xinzhongxin Technology Co.Ltd
 				Block 3, Dong Huan Industrial Park, Sha Jing Town, Bao’an District, Shenzhen City, Guangdong Province, China
@@ -152904,6 +152934,12 @@ FC6179     (base 16)		IEEE Registration Authority
 306371     (base 16)		Shenzhenshi Xinzhongxin Technology Co.Ltd
 				Block 3, Dong Huan Industrial Park, Sha Jing Town, Bao’an District, Shenzhen City, Guangdong Province, China
 				ShenZHEN  GuangDong  518104
+				CN
+
+88-12-AC   (hex)		HUNAN FN-LINK TECHNOLOGY LIMITED
+8812AC     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
+				No.8, Litong Road, Liuyan Economic & Tec
+				Changsha  HUNAN  410329
 				CN
 
 28-01-1C   (hex)		zte corporation
