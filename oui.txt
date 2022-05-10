@@ -1238,12 +1238,6 @@ A86D5F     (base 16)		Raisecom Technology CO., LTD
 				San Jose  CA  95134
 				US
 
-50-5F-B5   (hex)		Askey Computer Corp.
-505FB5     (base 16)		Askey Computer Corp.
-				10F, NO. 119, JIANKANG RD., ZHONGHE DIST.
-				NEW TAIPEI     235
-				TW
-
 C4-F0-EC   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 C4F0EC     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
@@ -1320,12 +1314,6 @@ D8-8D-C8   (hex)		Atil Technology Co., LTD
 D88DC8     (base 16)		Atil Technology Co., LTD
 				Rm. 3, 21F., No.93, Sec. 2, Roosevelt Rd.,
 				Da’an Dist., Taipei City    106
-				TW
-
-88-DE-7C   (hex)		Askey Computer Corp.
-88DE7C     (base 16)		Askey Computer Corp.
-				10F, No.119, JIANKANG RD.,ZHINGHE DIST,
-				NEW TAIPEI CITY    23585
 				TW
 
 A8-E2-C1   (hex)		Texas Instruments
@@ -38501,6 +38489,18 @@ B067B5     (base 16)		Apple, Inc.
 				San Mateo  CA  94402
 				US
 
+50-5F-B5   (hex)		ASKEY COMPUTER CORP
+505FB5     (base 16)		ASKEY COMPUTER CORP
+				10F, NO. 119, JIANKANG RD., ZHONGHE DIST.
+				NEW TAIPEI     235
+				TW
+
+88-DE-7C   (hex)		ASKEY COMPUTER CORP
+88DE7C     (base 16)		ASKEY COMPUTER CORP
+				10F, No.119, JIANKANG RD.,ZHINGHE DIST,
+				NEW TAIPEI CITY    23585
+				TW
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -40246,12 +40246,6 @@ A45046     (base 16)		Xiaomi Communications Co Ltd
 				The Rainbow City of China Resources
 				NO.68, Qinghe Middle Street  Haidian District, Beijing  100085
 				CN
-
-1C-24-CD   (hex)		Askey Computer Corp.
-1C24CD     (base 16)		Askey Computer Corp.
-				10F, No.119, JIANKANG RD.,ZHINGHE DIST,
-				NEW TAIPEI CITY    23585
-				TW
 
 00-7C-2D   (hex)		Samsung Electronics Co.,Ltd
 007C2D     (base 16)		Samsung Electronics Co.,Ltd
@@ -76519,6 +76513,12 @@ A8DC5A     (base 16)		Digital Watchdog
 				16220 Bloomfield Ave
 				Cerritos  CA  90703
 				US
+
+1C-24-CD   (hex)		ASKEY COMPUTER CORP
+1C24CD     (base 16)		ASKEY COMPUTER CORP
+				10F, No.119, JIANKANG RD.,ZHINGHE DIST,
+				NEW TAIPEI CITY    23585
+				TW
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -114796,6 +114796,18 @@ D8E844     (base 16)		zte corporation
 				Organize san
 				Manisa  Turket  45030
 				TR
+
+FC-12-63   (hex)		ASKEY COMPUTER CORP
+FC1263     (base 16)		ASKEY COMPUTER CORP
+				10F,No.119,JIANKANG RD,ZHONGHE DIST
+				NEW TAIPEI  TAIWAN  23585
+				TW
+
+58-30-5B   (hex)		Shanghai Junqian Sensing Technology Co.,LTD
+58305B     (base 16)		Shanghai Junqian Sensing Technology Co.,LTD
+				Room 602,Building 1,NO.760,Xinjunhuan Road, Caohejing High-Tech Park,Minhang District,
+				Shanghai  Shanghai  201114
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
