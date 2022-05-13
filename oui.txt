@@ -38471,17 +38471,11 @@ B067B5     (base 16)		Apple, Inc.
 				Round Rock  TX  78682
 				US
 
-48-1C-B9   (hex)		SZ DJI TECHNOLOGY CO.,LTD
-481CB9     (base 16)		SZ DJI TECHNOLOGY CO.,LTD
-				6/F,HKUST SZ IER Bldg,9 Yuexing 1st Rd
-				shenzhen  guangdong  518057
+08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 601,Block B ,Digital Building,Garden City
+				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
-
-04-57-47   (hex)		GoPro
-045747     (base 16)		GoPro
-				3000 Clearview Way
-				San Mateo  CA  94402
-				US
 
 50-5F-B5   (hex)		ASKEY COMPUTER CORP
 505FB5     (base 16)		ASKEY COMPUTER CORP
@@ -38495,16 +38489,22 @@ B067B5     (base 16)		Apple, Inc.
 				NEW TAIPEI CITY    23585
 				TW
 
-08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
+AC-31-84   (hex)		Huawei Device Co., Ltd.
+AC3184     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
 				CN
 
-80-64-6F   (hex)		Espressif Inc.
-80646F     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
+50-3F-50   (hex)		Huawei Device Co., Ltd.
+503F50     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+48-1C-B9   (hex)		SZ DJI TECHNOLOGY CO.,LTD
+481CB9     (base 16)		SZ DJI TECHNOLOGY CO.,LTD
+				6/F,HKUST SZ IER Bldg,9 Yuexing 1st Rd
+				shenzhen  guangdong  518057
 				CN
 
 B8-20-8E   (hex)		Panasonic Connect Co., Ltd.
@@ -38519,17 +38519,17 @@ B8208E     (base 16)		Panasonic Connect Co., Ltd.
 				shenzhen  guangdong  518057
 				CN
 
-AC-31-84   (hex)		Huawei Device Co., Ltd.
-AC3184     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
+80-64-6F   (hex)		Espressif Inc.
+80646F     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
-50-3F-50   (hex)		Huawei Device Co., Ltd.
-503F50     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+04-57-47   (hex)		GoPro
+045747     (base 16)		GoPro
+				3000 Clearview Way
+				San Mateo  CA  94402
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -76567,6 +76567,18 @@ A8DC5A     (base 16)		Digital Watchdog
 				10F, No.119, JIANKANG RD.,ZHINGHE DIST,
 				NEW TAIPEI CITY    23585
 				TW
+
+DC-AA-43   (hex)		Shenzhen Terca Information Technology Co., Ltd.
+DCAA43     (base 16)		Shenzhen Terca Information Technology Co., Ltd.
+				Room1401, Block A, Building 12 , Shenzhen Bay Technology and Eco-Park , No. 18 Keji South Road , Nanshan District , Shenzhen
+				SHENZHEN  GUANGDONG  518000
+				CN
+
+00-FB-F9   (hex)		Axiado Corporation
+00FBF9     (base 16)		Axiado Corporation
+				2610 Orchard Parkway, Suite 300
+				San Jose  CA  95134
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -153272,11 +153284,17 @@ C8848C     (base 16)		Ruckus Wireless
 				Sunnyvale  CA  94089
 				US
 
-1C-32-83   (hex)		COMTTI Intelligent Technology(Shenzhen) Co., Ltd.
-1C3283     (base 16)		COMTTI Intelligent Technology(Shenzhen) Co., Ltd.
-				Building 7/6 building 6 room 307, Area A, Baoan Internet Industrial Base, Mabu Community, Xixiang Street, Baoan District,
-				Shenzhen  Guangdong  518000
+B0-78-39   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+B07839     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
 				CN
+
+74-9E-75   (hex)		Aruba, a Hewlett Packard Enterprise Company
+749E75     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
 
 E0-5A-1B   (hex)		Espressif Inc.
 E05A1B     (base 16)		Espressif Inc.
@@ -153302,12 +153320,6 @@ CCBA6F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-70-11-0E   (hex)		zte corporation
-70110E     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen  guangdong  518057
-				CN
-
 98-81-8A   (hex)		Huawei Device Co., Ltd.
 98818A     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -153324,6 +153336,24 @@ B4-C2-F7   (hex)		Huawei Device Co., Ltd.
 B4C2F7     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+1C-32-83   (hex)		COMTTI Intelligent Technology(Shenzhen) Co., Ltd.
+1C3283     (base 16)		COMTTI Intelligent Technology(Shenzhen) Co., Ltd.
+				Building 7/6 building 6 room 307, Area A, Baoan Internet Industrial Base, Mabu Community, Xixiang Street, Baoan District,
+				Shenzhen  Guangdong  518000
+				CN
+
+F4-1C-71   (hex)		SHENZHEN SANMU COMMUNICATION TECHNOLOGY CO., LTD
+F41C71     (base 16)		SHENZHEN SANMU COMMUNICATION TECHNOLOGY CO., LTD
+				17/F,Block 1A,Software Industry Base, XueFu Road,Nanshan  District,
+				Shenzhen  GuangDong  518100
+				CN
+
+70-11-0E   (hex)		zte corporation
+70110E     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -191566,3 +191596,9 @@ DCDB27     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+CC-96-E5   (hex)		Dell Inc.
+CC96E5     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
