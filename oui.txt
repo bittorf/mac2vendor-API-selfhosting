@@ -31745,12 +31745,6 @@ FC1CA1     (base 16)		Nokia
 				Kanata  Ontario  K2K 2E6
 				CA
 
-D4-2D-C5   (hex)		Panasonic i-PRO Sensing Solutions Co., Ltd.
-D42DC5     (base 16)		Panasonic i-PRO Sensing Solutions Co., Ltd.
-				4-1-62 Minoshima, Hakata-ku
-				Fukuoka City     812-8531
-				JP
-
 E8-D0-3C   (hex)		Shenzhen Jingxun Software Telecommunication Technology Co.,Ltd
 E8D03C     (base 16)		Shenzhen Jingxun Software Telecommunication Technology Co.,Ltd
 				3/F,A5 Building Zhiyuan Community No.1001,Xueyuan Road Nanshan District
@@ -38545,6 +38539,24 @@ BCD767     (base 16)		BAE Systems Apllied Intelligence
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+E0-47-35   (hex)		Ericsson AB
+E04735     (base 16)		Ericsson AB
+				Torshamnsgatan 36
+				Stockholm    SE-164 80
+				SE
+
+E0-BA-AD   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+E0BAAD     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
+D4-2D-C5   (hex)		i-PRO Co., Ltd.
+D42DC5     (base 16)		i-PRO Co., Ltd.
+				4-1-62 Minoshima, Hakata-ku
+				Fukuoka City     812-8531
+				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -114968,6 +114980,12 @@ DCB7AC     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Santa Clara  CA  95054
 				US
 
+48-73-10   (hex)		Juniper Networks
+487310     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -153395,12 +153413,6 @@ B07839     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				Santa Clara  CA  95054
 				US
 
-08-CB-E5   (hex)		R3 Solutions GmbH
-08CBE5     (base 16)		R3 Solutions GmbH
-				Bismarckstrasse 10-12
-				Berlin  Berlin  10625
-				DE
-
 F4-1C-71   (hex)		SHENZHEN SANMU COMMUNICATION TECHNOLOGY CO., LTD
 F41C71     (base 16)		SHENZHEN SANMU COMMUNICATION TECHNOLOGY CO., LTD
 				17/F,Block 1A,Software Industry Base, XueFu Road,Nanshan  District,
@@ -153436,6 +153448,12 @@ C4EFDA     (base 16)		Honeywell
 				9680 Old Bailes Rd, Fort Mill, SC 29707
 				Fort Mill  SC  29707
 				US
+
+08-CB-E5   (hex)		R3 Solutions GmbH
+08CBE5     (base 16)		R3 Solutions GmbH
+				Kurfürstendamm 21
+				Berlin    10719
+				DE
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -191692,3 +191710,9 @@ CC96E5     (base 16)		Dell Inc.
 				3333 Scott Blvd
 				Santa Clara  CA  95054
 				US
+
+70-42-D3   (hex)		Ruijie Networks Co.,LTD
+7042D3     (base 16)		Ruijie Networks Co.,LTD
+				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
+				Fuzhou  Fujian  350002
+				CN
