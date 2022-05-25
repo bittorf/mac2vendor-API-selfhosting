@@ -76643,12 +76643,6 @@ DCAA43     (base 16)		Shenzhen Terca Information Technology Co., Ltd.
 				Saitama  Saitama  331-9624
 				JP
 
-30-27-CF   (hex)		Canopy Growth Corp
-3027CF     (base 16)		Canopy Growth Corp
-				350 Leggett Drive
-				Ottawa  Ontario  K2K 2W7
-				CA
-
 38-A8-9B   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 38A89B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
@@ -76661,10 +76655,40 @@ DCAA43     (base 16)		Shenzhen Terca Information Technology Co., Ltd.
 				CHIYODA-KU  TOKYO  101-0024
 				JP
 
+84-3C-4C   (hex)		Robert Bosch SRL
+843C4C     (base 16)		Robert Bosch SRL
+				Horia Macelariu 30-34
+				Bucharest    013937
+				RO
+
+6C-72-E2   (hex)		amitek
+6C72E2     (base 16)		amitek
+				#311, KETI, 226, Chemdangwari-ro, Buk-gu, Gwangju, 61011, Rep. of KOREA
+				Gwangju    61011
+				KR
+
+30-27-CF   (hex)		Canopy Growth Corp
+3027CF     (base 16)		Canopy Growth Corp
+				350 Leggett Drive
+				Ottawa  Ontario  K2K 2W7
+				CA
+
 90-CA-FA   (hex)		Google, Inc.
 90CAFA     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
+				US
+
+78-F1-C6   (hex)		Cisco Systems, Inc
+78F1C6     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+34-1B-2D   (hex)		Cisco Systems, Inc
+341B2D     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -77437,9 +77461,6 @@ E8E8B7     (base 16)		Murata Manufacturing Co., Ltd.
 				32 Xuanwumen West Street,Xicheng District
 				Beijing    100053
 				CN
-
-7C-50-DA   (hex)		Private
-7C50DA     (base 16)		Private
 
 64-CC-22   (hex)		Arcadyan Corporation
 64CC22     (base 16)		Arcadyan Corporation
@@ -115028,16 +115049,28 @@ DCE650     (base 16)		Extreme Networks, Inc.
 				Sunnyvale  CA  94089
 				US
 
+CC-5E-F8   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+CC5EF8     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+7C-50-DA   (hex)		E.J Ward
+7C50DA     (base 16)		E.J Ward
+				8620 N. New Braunfels, Ste. 200N
+				San Antonio  TX  78217
+				US
+
 7C-DC-CC   (hex)		Beijing Yixin Techology Co.,Ltd
 7CDCCC     (base 16)		Beijing Yixin Techology Co.,Ltd
 				Unit 907, Building 4, Building 2, No. 9 Fenghao East Road, Haidian District, Beijing 
 				Beijing    100000
 				CN
 
-CC-5E-F8   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-CC5EF8     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
-				Nanning  Guangxi  530007
+00-5C-C2   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+005CC2     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
+				Shenzhen  Guangdong  518057
 				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -116113,9 +116146,6 @@ D0EC35     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
-
-10-AE-60   (hex)		Private
-10AE60     (base 16)		Private
 
 BC-CF-4F   (hex)		Zyxel Communications Corporation
 BCCF4F     (base 16)		Zyxel Communications Corporation
@@ -153518,10 +153548,28 @@ D85482     (base 16)		Oxit, LLC
 				Shenzhen  Guangdong  518057
 				CN
 
-00-20-67   (hex)		IEEE Registration Authority
-002067     (base 16)		IEEE Registration Authority
+00-20-67   (hex)		Private
+002067     (base 16)		Private
 				445
 				sfgsg  NJ  12345
+				US
+
+10-AE-60   (hex)		Amazon Technologies Inc.
+10AE60     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102
+				Reno  NV  89507
+				US
+
+BC-5E-33   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+BC5E33     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
+1C-FC-17   (hex)		Cisco Systems, Inc
+1CFC17     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -191792,6 +191840,12 @@ CC96E5     (base 16)		Dell Inc.
 				Round Rock  TX  78682
 				US
 
+34-DF-20   (hex)		Shenzhen Comstar .Technology Co.,Ltd
+34DF20     (base 16)		Shenzhen Comstar .Technology Co.,Ltd
+				4th Floor,Block B,Building 6,Evergrande Fashion Valley, Dalang Street, Longhua District,Shenzhen
+				Shenzhen  Guangdong  518109
+				CN
+
 40-75-C3   (hex)		Technicolor CH USA Inc.
 4075C3     (base 16)		Technicolor CH USA Inc.
 				5030 Sugarloaf Parkway Bldg 6 
@@ -191804,17 +191858,23 @@ F41AB0     (base 16)		Shenzhen Xingguodu Technology Co., Ltd.
 				Shenzhen  Guangdong  518000
 				CN
 
+D8-83-32   (hex)		TaiXin Semiconductor Co., Ltd
+D88332     (base 16)		TaiXin Semiconductor Co., Ltd
+				3 Floor Building No 2, Guangwan Bay No.1 Tangjia Town, Zhuhai City
+				Zhuhai  Guangdong  519000
+				CN
+
+88-9C-AD   (hex)		Cisco Systems, Inc
+889CAD     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 74-24-9F   (hex)		TIBRO Corp.
 74249F     (base 16)		TIBRO Corp.
 				251 Little Falls Drive
 				Wilmington  DE  19808
 				US
-
-34-DF-20   (hex)		Shenzhen Comstar .Technology Co.,Ltd
-34DF20     (base 16)		Shenzhen Comstar .Technology Co.,Ltd
-				4th Floor,Block B,Building 6,Evergrande Fashion Valley, Dalang Street, Longhua District,Shenzhen
-				Shenzhen  Guangdong  518109
-				CN
 
 18-C3-F4   (hex)		IEEE Registration Authority
 18C3F4     (base 16)		IEEE Registration Authority
