@@ -716,9 +716,6 @@ EC5B73     (base 16)		Advanced & Wise Technology Corp.
 				Hsinchu City  Hsinchu  30075
 				TW
 
-E0-CB-1D   (hex)		Private
-E0CB1D     (base 16)		Private
-
 84-8B-CD   (hex)		IEEE Registration Authority
 848BCD     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -38623,6 +38620,18 @@ C404D8     (base 16)		Aviva Links Inc.
 				Organize san
 				Manisa  Turket  45030
 				TR
+
+E0-CB-1D   (hex)		Amazon Technologies Inc.
+E0CB1D     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+80-56-3C   (hex)		ZF
+80563C     (base 16)		ZF
+				Ehlersstraße 50
+				Friedrichshafen  BW  88046
+				DE
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -115151,6 +115160,18 @@ C8908A     (base 16)		Samsung Electronics Co.,Ltd
 				Sunnyvale  CA  94089
 				US
 
+4C-FC-22   (hex)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
+4CFC22     (base 16)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
+				XinJun Ring Road 777, Caohejing Pujiang Hi-Tech Park, Minhang District
+				Shanghai  Shanghai  201114
+				CN
+
+2C-F2-A5   (hex)		Sagemcom Broadband SAS
+2CF2A5     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -153662,6 +153683,12 @@ BC107B     (base 16)		Samsung Electronics Co.,Ltd
 				San Jose  CA  94568
 				US
 
+F4-05-95   (hex)		Sagemcom Broadband SAS
+F40595     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -154897,9 +154924,6 @@ D47B35     (base 16)		NEO Monitors AS
 				3333 Scott Blvd
 				Santa Clara  CA  95054
 				US
-
-14-07-08   (hex)		Private
-140708     (base 16)		Private
 
 78-A7-EB   (hex)		1MORE
 78A7EB     (base 16)		1MORE
@@ -191995,3 +192019,21 @@ F85B6E     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+44-8E-EC   (hex)		China Mobile Group Device Co.,Ltd.
+448EEC     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+F0-26-F8   (hex)		Worldcns Co.,Ltd.
+F026F8     (base 16)		Worldcns Co.,Ltd.
+				B-1813 67, Saebitgongwon-ro, Gwangmyeong-si, Gyeonggi-do, Republic of Korea
+				Gwangmyeong    14348
+				KR
+
+14-07-08   (hex)		CP PLUS GMBH & CO. KG
+140708     (base 16)		CP PLUS GMBH & CO. KG
+				Hans Henny Jahnn Weg 9
+				Hamburg    D22085
+				DE
