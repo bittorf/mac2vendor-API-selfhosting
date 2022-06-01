@@ -38591,17 +38591,23 @@ C404D8     (base 16)		Aviva Links Inc.
 				SAN JOSE  CA  95134
 				US
 
-80-39-8C   (hex)		Samsung Electronics Co.,Ltd
-80398C     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+E0-CA-3C   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+E0CA3C     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
 
-98-0D-6F   (hex)		Samsung Electronics Co.,Ltd
-980D6F     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+98-20-44   (hex)		New H3C Technologies Co., Ltd
+982044     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+D8-A0-E8   (hex)		zte corporation
+D8A0E8     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
 1C-90-FF   (hex)		Tuya Smart Inc.
 1C90FF     (base 16)		Tuya Smart Inc.
@@ -38615,6 +38621,36 @@ C404D8     (base 16)		Aviva Links Inc.
 				Fuzhou  Fujian  350002
 				CN
 
+80-56-3C   (hex)		ZF
+80563C     (base 16)		ZF
+				Ehlersstraße 50
+				Friedrichshafen  BW  88046
+				DE
+
+DC-6A-E7   (hex)		Xiaomi Communications Co Ltd
+DC6AE7     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+7C-A4-49   (hex)		Xiaomi Communications Co Ltd
+7CA449     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+80-39-8C   (hex)		Samsung Electronics Co.,Ltd
+80398C     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+98-0D-6F   (hex)		Samsung Electronics Co.,Ltd
+980D6F     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
 90-98-77   (hex)		Vestel Elektronik San ve Tic. A.S.
 909877     (base 16)		Vestel Elektronik San ve Tic. A.S.
 				Organize san
@@ -38626,12 +38662,6 @@ E0CB1D     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
 				US
-
-80-56-3C   (hex)		ZF
-80563C     (base 16)		ZF
-				Ehlersstraße 50
-				Friedrichshafen  BW  88046
-				DE
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -76718,24 +76748,6 @@ DCAA43     (base 16)		Shenzhen Terca Information Technology Co., Ltd.
 				Mountain View  CA  94043
 				US
 
-78-F1-C6   (hex)		Cisco Systems, Inc
-78F1C6     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-34-1B-2D   (hex)		Cisco Systems, Inc
-341B2D     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-64-B5-F2   (hex)		Samsung Electronics Co.,Ltd
-64B5F2     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
 44-16-FA   (hex)		Samsung Electronics Co.,Ltd
 4416FA     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -76748,11 +76760,35 @@ FC671F     (base 16)		Tuya Smart Inc.
 				Dover  DE  19904
 				US
 
+78-F1-C6   (hex)		Cisco Systems, Inc
+78F1C6     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+34-1B-2D   (hex)		Cisco Systems, Inc
+341B2D     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 78-C5-7D   (hex)		Zyxel Communications Corporation
 78C57D     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
 				Hsichu  Taiwan  300
 				TW
+
+64-B5-F2   (hex)		Samsung Electronics Co.,Ltd
+64B5F2     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+A4-0E-75   (hex)		Aruba, a Hewlett Packard Enterprise Company
+A40E75     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -115124,29 +115160,23 @@ CC5EF8     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				Beijing    100000
 				CN
 
-00-5C-C2   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-005CC2     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
-				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
-				Shenzhen  Guangdong  518057
+4C-FC-22   (hex)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
+4CFC22     (base 16)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
+				XinJun Ring Road 777, Caohejing Pujiang Hi-Tech Park, Minhang District
+				Shanghai  Shanghai  201114
 				CN
 
-78-3E-A1   (hex)		Nokia Shanghai Bell Co., Ltd.
-783EA1     (base 16)		Nokia Shanghai Bell Co., Ltd.
-				No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai
-				Shanghai     201206
-				CN
+40-1A-58   (hex)		Wistron Neweb Corporation
+401A58     (base 16)		Wistron Neweb Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
 
-E4-EC-E8   (hex)		Samsung Electronics Co.,Ltd
-E4ECE8     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-C8-90-8A   (hex)		Samsung Electronics Co.,Ltd
-C8908A     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+A4-1C-B4   (hex)		DFI Inc
+A41CB4     (base 16)		DFI Inc
+				No.157, Shanying Rd., Gueishan Dist., Taoyuan City 333424, Taiwan (R.O.C.)
+				Taoyuan City    333424
+				TW
 
 40-33-06   (hex)		Taicang T&W Electronics
 403306     (base 16)		Taicang T&W Electronics
@@ -115160,10 +115190,10 @@ C8908A     (base 16)		Samsung Electronics Co.,Ltd
 				Sunnyvale  CA  94089
 				US
 
-4C-FC-22   (hex)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
-4CFC22     (base 16)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
-				XinJun Ring Road 777, Caohejing Pujiang Hi-Tech Park, Minhang District
-				Shanghai  Shanghai  201114
+00-5C-C2   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+005CC2     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
+				3/F, Building R1-B, High-Tech Industrial Park, Nanshan District
+				Shenzhen  Guangdong  518057
 				CN
 
 2C-F2-A5   (hex)		Sagemcom Broadband SAS
@@ -115171,6 +115201,24 @@ C8908A     (base 16)		Samsung Electronics Co.,Ltd
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+E4-EC-E8   (hex)		Samsung Electronics Co.,Ltd
+E4ECE8     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+C8-90-8A   (hex)		Samsung Electronics Co.,Ltd
+C8908A     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+78-3E-A1   (hex)		Nokia Shanghai Bell Co., Ltd.
+783EA1     (base 16)		Nokia Shanghai Bell Co., Ltd.
+				No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai
+				Shanghai     201206
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -153689,6 +153737,24 @@ F40595     (base 16)		Sagemcom Broadband SAS
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
 
+78-C1-AE   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+78C1AE     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
+30-C6-D7   (hex)		New H3C Technologies Co., Ltd
+30C6D7     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+F8-24-E4   (hex)		Beyonics Technology Electronic (Changshu) Co., Ltd
+F824E4     (base 16)		Beyonics Technology Electronic (Changshu) Co., Ltd
+				18 Yinhuan Road, Changshu New & Hi-tech Industrial Development Zone of Jiangsu
+				Changshu  Jiangsu  215500
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -191996,11 +192062,23 @@ D88332     (base 16)		TaiXin Semiconductor Co., Ltd
 				Piscataway  NJ  08554
 				US
 
-A4-51-5E   (hex)		Juniper Networks
-A4515E     (base 16)		Juniper Networks
-				1133 Innovation Way
-				Sunnyvale  CA  94089
-				US
+44-8E-EC   (hex)		China Mobile Group Device Co.,Ltd.
+448EEC     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+F0-26-F8   (hex)		Worldcns Co.,Ltd.
+F026F8     (base 16)		Worldcns Co.,Ltd.
+				B-1813 67, Saebitgongwon-ro, Gwangmyeong-si, Gyeonggi-do, Republic of Korea
+				Gwangmyeong    14348
+				KR
+
+14-07-08   (hex)		CP PLUS GMBH & CO. KG
+140708     (base 16)		CP PLUS GMBH & CO. KG
+				Hans Henny Jahnn Weg 9
+				Hamburg    D22085
+				DE
 
 F8-5B-6E   (hex)		Samsung Electronics Co.,Ltd
 F85B6E     (base 16)		Samsung Electronics Co.,Ltd
@@ -192020,20 +192098,32 @@ F85B6E     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-44-8E-EC   (hex)		China Mobile Group Device Co.,Ltd.
-448EEC     (base 16)		China Mobile Group Device Co.,Ltd.
-				32 Xuanwumen West Street,Xicheng District
-				Beijing    100053
+68-27-5F   (hex)		zte corporation
+68275F     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
 				CN
 
-F0-26-F8   (hex)		Worldcns Co.,Ltd.
-F026F8     (base 16)		Worldcns Co.,Ltd.
-				B-1813 67, Saebitgongwon-ro, Gwangmyeong-si, Gyeonggi-do, Republic of Korea
-				Gwangmyeong    14348
-				KR
+44-41-F0   (hex)		zte corporation
+4441F0     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
 
-14-07-08   (hex)		CP PLUS GMBH & CO. KG
-140708     (base 16)		CP PLUS GMBH & CO. KG
-				Hans Henny Jahnn Weg 9
-				Hamburg    D22085
-				DE
+14-D4-24   (hex)		AzureWave Technology Inc.
+14D424     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+A4-51-5E   (hex)		Juniper Networks
+A4515E     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+14-49-D4   (hex)		Xiaomi Communications Co Ltd
+1449D4     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
