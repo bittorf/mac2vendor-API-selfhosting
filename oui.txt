@@ -38675,6 +38675,12 @@ D0066A     (base 16)		Cornelis Networks, Inc.
 				Wayne  PA  19087
 				US
 
+AC-96-5B   (hex)		Lucid Motors
+AC965B     (base 16)		Lucid Motors
+				7373 Gateway Blvd
+				Newark  CA  94560
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -115184,12 +115190,6 @@ CC5EF8     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				San Antonio  TX  78217
 				US
 
-7C-DC-CC   (hex)		Beijing Yixin Techology Co.,Ltd
-7CDCCC     (base 16)		Beijing Yixin Techology Co.,Ltd
-				Unit 907, Building 4, Building 2, No. 9 Fenghao East Road, Haidian District, Beijing 
-				Beijing    100000
-				CN
-
 4C-FC-22   (hex)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
 4CFC22     (base 16)		SHANGHAI HI-TECH CONTROL SYSTEM CO.,LTD.
 				XinJun Ring Road 777, Caohejing Pujiang Hi-Tech Park, Minhang District
@@ -115284,6 +115284,12 @@ B08101     (base 16)		Honor Device Co., Ltd.
 34479A     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
+				CN
+
+7C-DC-CC   (hex)		BEIJING STARBLAZE TECHNOLOGY CO.,LTD
+7CDCCC     (base 16)		BEIJING STARBLAZE TECHNOLOGY CO.,LTD
+				Unit 907, Building 4, Building 2, No. 9 Fenghao East Road, Haidian District, Beijing 
+				Beijing    100000
 				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -153797,11 +153803,23 @@ BC107B     (base 16)		Samsung Electronics Co.,Ltd
 				San Jose  CA  94568
 				US
 
-F4-05-95   (hex)		Sagemcom Broadband SAS
-F40595     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
+50-48-77   (hex)		Honor Device Co., Ltd.
+504877     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+F0-CC-E0   (hex)		Shenzhen All-Smartlink Technology Co.,Ltd.
+F0CCE0     (base 16)		Shenzhen All-Smartlink Technology Co.,Ltd.
+				502, Building B, Guangming Industry Park, Minzhi, Shenzhen, Guangdong, China
+				Shenzhen  Guangdong  518100
+				CN
+
+44-E2-F1   (hex)		NewRadio Technologies Co. , Ltd.
+44E2F1     (base 16)		NewRadio Technologies Co. , Ltd.
+				1408, Building 4, Tianan Yungu, Bantian
+				Shenzhen  Guangdong  518129
+				CN
 
 78-C1-AE   (hex)		Hangzhou Ezviz Software Co.,Ltd.
 78C1AE     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
@@ -153821,28 +153839,28 @@ F824E4     (base 16)		Beyonics Technology Electronic (Changshu) Co., Ltd
 				Changshu  Jiangsu  215500
 				CN
 
-50-48-77   (hex)		Honor Device Co., Ltd.
-504877     (base 16)		Honor Device Co., Ltd.
-				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
-				Shenzhen   Guangdong  518040
-				CN
-
 F8-5C-7E   (hex)		Shenzhen Honesty Electronics Co.,Ltd.
 F85C7E     (base 16)		Shenzhen Honesty Electronics Co.,Ltd.
 				5/F,Zone B,Chitat Industrial Park,West Longping Road, Longgang District,Shenzhen City
 				Shenzhen  Guangdong  518172
 				CN
 
-F0-CC-E0   (hex)		Shenzhen All-Smartlink Technology Co.,Ltd.
-F0CCE0     (base 16)		Shenzhen All-Smartlink Technology Co.,Ltd.
-				502, Building B, Guangming Industry Park, Minzhi, Shenzhen, Guangdong, China
-				Shenzhen  Guangdong  518100
+F4-05-95   (hex)		Sagemcom Broadband SAS
+F40595     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+FC-9F-FD   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+FC9FFD     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
 				CN
 
-44-E2-F1   (hex)		NewRadio Technologies Co. , Ltd.
-44E2F1     (base 16)		NewRadio Technologies Co. , Ltd.
-				1408, Building 4, Tianan Yungu, Bantian
-				Shenzhen  Guangdong  518129
+1C-B8-BA   (hex)		XIAMEN LEELEN TECHNOLOGY CO., LTD
+1CB8BA     (base 16)		XIAMEN LEELEN TECHNOLOGY CO., LTD
+				LEELEN building, No.780 TieShan Road, GuanKou Town , JiMei District 
+				Xiamen  Fujian  361021
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -192229,3 +192247,9 @@ A4515E     (base 16)		Juniper Networks
 				Room 05, 15th Floor, Yihua Financial Technology Building, 3939 Baishi Road, Binhai Community, Yuehai Street, Nanshan District, Shenzhen China
 				Shenzhen  Guangdong  518000
 				CN
+
+64-7C-E8   (hex)		Palo Alto Networks
+647CE8     (base 16)		Palo Alto Networks
+				3000 Tannery Way
+				Santa Clara  CA  95054
+				US
