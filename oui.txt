@@ -21098,12 +21098,6 @@ D4C766     (base 16)		Acentic GmbH
 				Xiamen  Fujian  361006
 				CN
 
-00-1A-0F   (hex)		Sistemas Avanzados de Control, S.A.
-001A0F     (base 16)		Sistemas Avanzados de Control, S.A.
-				calle Colquide 6
-				Las Rozas  Madrid  28230
-				ES
-
 00-1A-43   (hex)		Logical Link Communications
 001A43     (base 16)		Logical Link Communications
 				1909 Central Drive Suite 205
@@ -38687,17 +38681,23 @@ AC965B     (base 16)		Lucid Motors
 				Taoyuan    330
 				TW
 
-00-10-EC   (hex)		Embedded Planet
-0010EC     (base 16)		Embedded Planet
-				749 MINER ROAD
-				HIGHLAND HTS  OH  44143-2117
-				US
+E8-BF-DB   (hex)		Inodesign Group
+E8BFDB     (base 16)		Inodesign Group
+				155 Avenue Georges Hannart
+				CROIX    59170
+				FR
 
-74-58-89   (hex)		Multilaser Industrial S.A.
-745889     (base 16)		Multilaser Industrial S.A.
-				Rua Josefa Gomes de Souza, 382
-				Extrema  Minas Gerais  37640-000
-				BR
+28-7E-80   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
+287E80     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
+				No.2,Jin-da Road,Huinan Industrial Park
+				Hui Zhou  Guangdong  516025
+				CN
+
+0C-9F-71   (hex)		Dolphin Electronics (DongGuan) Co., Ltd.
+0C9F71     (base 16)		Dolphin Electronics (DongGuan) Co., Ltd.
+				Building 3,No.2 Baolong Road, Houjie Town,
+				Dongguan  Guangdong  523000
+				CN
 
 E8-FF-98   (hex)		Huawei Device Co., Ltd.
 E8FF98     (base 16)		Huawei Device Co., Ltd.
@@ -38716,6 +38716,48 @@ E8FF98     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+00-1A-0F   (hex)		ARTECHE GROUP
+001A0F     (base 16)		ARTECHE GROUP
+				Derio Bidea 28, Zabalondo Industrialdea
+				Mungia  Bizkaia  48100
+				ES
+
+B8-14-4D   (hex)		Apple, Inc.
+B8144D     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+74-58-89   (hex)		Multilaser Industrial S.A.
+745889     (base 16)		Multilaser Industrial S.A.
+				Rua Josefa Gomes de Souza, 382
+				Extrema  Minas Gerais  37640-000
+				BR
+
+EC-28-D3   (hex)		Apple, Inc.
+EC28D3     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+08-65-18   (hex)		Apple, Inc.
+086518     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+2C-57-CE   (hex)		Apple, Inc.
+2C57CE     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+00-10-EC   (hex)		Embedded Planet
+0010EC     (base 16)		Embedded Planet
+				31225 Bainbridge Road, Suite N
+				Solon  OH  44139
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -56254,12 +56296,6 @@ D4AAFF     (base 16)		MICRO WORLD
 				7F., No.101, Ruihu St.
 				Taipei    114
 				TW
-
-00-26-7F   (hex)		Zenterio AB
-00267F     (base 16)		Zenterio AB
-				Diskettgatan 11B
-				Linköping    58335
-				SE
 
 00-26-98   (hex)		Cisco Systems, Inc
 002698     (base 16)		Cisco Systems, Inc
@@ -76891,6 +76927,54 @@ A40E75     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Ebenaustrasse 10 
 				Horw  LU  6048
 				CH
+
+88-28-7D   (hex)		AltoBeam (China) Inc.
+88287D     (base 16)		AltoBeam (China) Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+D0-DA-D7   (hex)		Apple, Inc.
+D0DAD7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+C4-AC-AA   (hex)		Apple, Inc.
+C4ACAA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+2C-32-6A   (hex)		Apple, Inc.
+2C326A     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+6C-B1-33   (hex)		Apple, Inc.
+6CB133     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+28-E7-1D   (hex)		Arista Networks
+28E71D     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+C4-D4-96   (hex)		Shenzhen Excelsecu Data Technology Co.,Ltd
+C4D496     (base 16)		Shenzhen Excelsecu Data Technology Co.,Ltd
+				Unit 701-708,7/F,South Block,SDGI Building A,No.2,Kefeng Road,YueHai Street , Nanshan District,Shenzhen, China.
+				Shenzhen    518057
+				CN
+
+00-26-7F   (hex)		Oregan Networks Ltd.
+00267F     (base 16)		Oregan Networks Ltd.
+				Diskettgatan 11B
+				Linköping    58335
+				SE
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -115387,6 +115471,42 @@ B08101     (base 16)		Honor Device Co., Ltd.
 				169 Java Drive
 				Sunnyvale  CA  94089
 				US
+
+BC-89-A7   (hex)		Apple, Inc.
+BC89A7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+94-AD-23   (hex)		Apple, Inc.
+94AD23     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+20-A5-CB   (hex)		Apple, Inc.
+20A5CB     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F4-21-CA   (hex)		Apple, Inc.
+F421CA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+04-04-B8   (hex)		China Hualu Panasonic AVC Networks Co., LTD.
+0404B8     (base 16)		China Hualu Panasonic AVC Networks Co., LTD.
+				No.1 Hua Road,Qixianling,High Technology Zone,Dalian,Liaoning,China
+				Dalian  LiaoNing  116023
+				CN
+
+40-C2-BA   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
+40C2BA     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
+				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
+				KUNSHAN  SUZHOU  215300
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -153965,6 +154085,48 @@ D4F242     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+64-E2-20   (hex)		Qisda Corporation
+64E220     (base 16)		Qisda Corporation
+				No. 157, Shanying Rd., Gueishan Dist., Taoyuan City 33341, Taiwan
+				Taoyuan    33341
+				TW
+
+1C-6A-76   (hex)		Apple, Inc.
+1C6A76     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+6C-7E-67   (hex)		Apple, Inc.
+6C7E67     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+A4-C6-F0   (hex)		Apple, Inc.
+A4C6F0     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+A8-8F-D9   (hex)		Apple, Inc.
+A88FD9     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+08-95-42   (hex)		Apple, Inc.
+089542     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+E4-9C-67   (hex)		Apple, Inc.
+E49C67     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -192397,3 +192559,15 @@ F87907     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+2C-76-00   (hex)		Apple, Inc.
+2C7600     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F8-7D-76   (hex)		Apple, Inc.
+F87D76     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
