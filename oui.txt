@@ -22796,12 +22796,6 @@ D4C766     (base 16)		Acentic GmbH
 				HIGASHINARI-KU  OSAKA  537-0002
 				JP
 
-00-12-F3   (hex)		connectBlue AB
-0012F3     (base 16)		connectBlue AB
-				Norra Vallgatan 64
-				Malmoe    SE-211 22
-				SE
-
 00-13-37   (hex)		Orient Power Home Network Ltd.
 001337     (base 16)		Orient Power Home Network Ltd.
 				307 Harbour Centre, Tower 1,
@@ -34349,12 +34343,6 @@ A03B01     (base 16)		Kyung In Electronics
 				 Seoul    08501
 				KR
 
-18-18-8B   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-18188B     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-				Sanki Yamato Building, 7-10-1 Chuorinkan
-				Yamato  Kanagawa  242-8588
-				JP
-
 14-5E-69   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 145E69     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
@@ -38986,6 +38974,18 @@ FC1165     (base 16)		Cambium Networks Limited
 				Unit B2, Linhay Business Park,
 				Ashburton  Devon  TQ13 7UP
 				GB
+
+00-12-F3   (hex)		u-blox AG
+0012F3     (base 16)		u-blox AG
+				Norra Vallgatan 64
+				Malmoe    SE-211 22
+				SE
+
+18-18-8B   (hex)		FCNT LMITED
+18188B     (base 16)		FCNT LMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -77384,10 +77384,10 @@ E0DBD1     (base 16)		Technicolor CH USA Inc.
 				Sunnyvale  CA  94089
 				US
 
-80-FD-7B   (hex)		BLU Products Inc
-80FD7B     (base 16)		BLU Products Inc
-				10814 NW 33rd Street
-				Miami  FL  33172
+6C-5C-B1   (hex)		Silicon Laboratories
+6C5CB1     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Austin  TX  78735
 				US
 
 58-93-51   (hex)		Huawei Device Co., Ltd.
@@ -77402,18 +77402,6 @@ D0F4F7     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-6C-5C-B1   (hex)		Silicon Laboratories
-6C5CB1     (base 16)		Silicon Laboratories
-				7000 W. William Cannon Dr.
-				Austin  TX  78735
-				US
-
-E0-B6-68   (hex)		zte corporation
-E0B668     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen  guangdong  518057
-				CN
-
 F8-71-0C   (hex)		Xiaomi Communications Co Ltd
 F8710C     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
@@ -77425,6 +77413,24 @@ F8710C     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
 				CN
+
+38-BD-7A   (hex)		Aruba, a Hewlett Packard Enterprise Company
+38BD7A     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
+E0-B6-68   (hex)		zte corporation
+E0B668     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen  guangdong  518057
+				CN
+
+80-FD-7B   (hex)		BLU Products Inc
+80FD7B     (base 16)		BLU Products Inc
+				10814 NW 33rd Street
+				Miami  FL  33172
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -111521,12 +111527,6 @@ E42761     (base 16)		Honor Device Co., Ltd.
 				GUMI  GYEONG BUK  730-030
 				KR
 
-E4-D3-AA   (hex)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-E4D3AA     (base 16)		FUJITSU CONNECTED TECHNOLOGIES LIMITED
-				Sanki Yamato Building, 7-10-1 Chuorinkan
-				Yamato  Kanagawa  242-8588
-				JP
-
 C8-A4-0D   (hex)		Cooler Master Technology Inc
 C8A40D     (base 16)		Cooler Master Technology Inc
 				8F., No. 788-1, Zhongzheng Rd., Zhonghe Dist.
@@ -116155,6 +116155,12 @@ E48E10     (base 16)		CIG SHANGHAI CO LTD
 				5th Floor, Building 8 No 2388 Chenhang Road
 				SHANGHAI    201114
 				CN
+
+E4-D3-AA   (hex)		FCNT LMITED
+E4D3AA     (base 16)		FCNT LMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -154940,23 +154946,23 @@ E40D36     (base 16)		Intel Corporate
 				San Francisco    94158
 				US
 
-50-07-C3   (hex)		Amazon Technologies Inc.
-5007C3     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
+8C-84-42   (hex)		Cisco Systems, Inc
+8C8442     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
+
+94-78-06   (hex)		NINGBO SUNVOT TECHNOLOGY CO.,LTD
+947806     (base 16)		NINGBO SUNVOT TECHNOLOGY CO.,LTD
+				ROOM 305,NO.1,BUILDING 4,NO.79,XIAOGANG WEISAN ROAD,XIAOGANG STREET,BEILUN DISTRICT
+				NingBo  Zhejiang  315800
+				CN
 
 2C-08-B4   (hex)		Huawei Device Co., Ltd.
 2C08B4     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
-
-8C-84-42   (hex)		Cisco Systems, Inc
-8C8442     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
 
 84-F1-17   (hex)		Newseason
 84F117     (base 16)		Newseason
@@ -154968,6 +154974,18 @@ E40D36     (base 16)		Intel Corporate
 64DB38     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
+				CN
+
+50-07-C3   (hex)		Amazon Technologies Inc.
+5007C3     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+BC-45-8C   (hex)		Shenzhen Topwise Communication Co.,Ltd
+BC458C     (base 16)		Shenzhen Topwise Communication Co.,Ltd
+				5/F,Shengtang Building East Block,Tairan Road 9,Futian District,Shenzhen
+				Shenzhen    518042
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
