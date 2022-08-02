@@ -77606,6 +77606,18 @@ C45AB1     (base 16)		Dell Inc.
 				Taipei City     114
 				TW
 
+38-65-04   (hex)		Honor Device Co., Ltd.
+386504     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+90-F8-2E   (hex)		Amazon Technologies Inc.
+90F82E     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -78785,12 +78797,6 @@ D49CDD     (base 16)		AMPAK Technology,Inc.
 				Nanjing  Jiangsu  211111
 				CN
 
-A4-81-7A   (hex)		CIG SHANGHAI CO LTD
-A4817A     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
-
 90-58-51   (hex)		Technicolor CH USA Inc.
 905851     (base 16)		Technicolor CH USA Inc.
 				5030 Sugarloaf Parkway Bldg 6 
@@ -79696,12 +79702,6 @@ FC1D84     (base 16)		Autobase
 				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
 				Hong Kong  KOWLOON  999077
 				HK
-
-EC-84-B4   (hex)		CIG SHANGHAI CO LTD
-EC84B4     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
 
 00-D0-96   (hex)		3COM EUROPE LTD
 00D096     (base 16)		3COM EUROPE LTD
@@ -115229,12 +115229,6 @@ E0D738     (base 16)		WireStar Networks
 				San Jose  CA  94568
 				US
 
-04-B6-BE   (hex)		CIG SHANGHAI CO LTD
-04B6BE     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
-
 7C-EC-B1   (hex)		Apple, Inc.
 7CECB1     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -116327,12 +116321,6 @@ C4AAC4     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 				Sunnyvale  CA  94089
 				US
 
-E4-8E-10   (hex)		CIG SHANGHAI CO LTD
-E48E10     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
-
 54-10-2E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 54102E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -116393,11 +116381,65 @@ C091B9     (base 16)		Amazon Technologies Inc.
 				Veszprém    8200
 				HU
 
+14-61-A4   (hex)		Honor Device Co., Ltd.
+1461A4     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+EC-84-B4   (hex)		CIG SHANGHAI CO LTD
+EC84B4     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+A4-81-7A   (hex)		CIG SHANGHAI CO LTD
+A4817A     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+04-B6-BE   (hex)		CIG SHANGHAI CO LTD
+04B6BE     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+E4-8E-10   (hex)		CIG SHANGHAI CO LTD
+E48E10     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
 D0-96-86   (hex)		IEEE Registration Authority
 D09686     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+94-BE-09   (hex)		China Mobile Group Device Co.,Ltd.
+94BE09     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+E0-75-26   (hex)		China Dragon Technology Limited
+E07526     (base 16)		China Dragon Technology Limited
+				B4 Bldg.Haoshan 1st Industry Park,
+				Shenzhen  Guangdong  518104
+				CN
+
+78-6C-84   (hex)		Amazon Technologies Inc.
+786C84     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+E8-EF-22   (hex)		Siemens Numerical Control Ltd., Nanjing
+E8EF22     (base 16)		Siemens Numerical Control Ltd., Nanjing
+				18 Runhuai Road, Lishui Zone
+				Nanjing    211200
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -149714,12 +149756,6 @@ D41B81     (base 16)		CHONGQING FUGUI ELECTRONICS CO.,LTD.
 				Chongqing  Chongqing  401332
 				CN
 
-F4-0B-9F   (hex)		CIG SHANGHAI CO LTD
-F40B9F     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
-
 78-45-B3   (hex)		Huawei Device Co., Ltd.
 7845B3     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -155319,6 +155355,24 @@ B4-35-22   (hex)		Silicon Laboratories
 B43522     (base 16)		Silicon Laboratories
 				7000 W. William Cannon Dr.
 				Austin  TX  78735
+				US
+
+F4-0B-9F   (hex)		CIG SHANGHAI CO LTD
+F40B9F     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+60-57-47   (hex)		CIG SHANGHAI CO LTD
+605747     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road
+				SHANGHAI    201114
+				CN
+
+44-B7-D0   (hex)		Microchip Technologies Inc
+44B7D0     (base 16)		Microchip Technologies Inc
+				2355 W Chandler Blvd
+				Chandler  AZ  85224-6199
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -189731,12 +189785,6 @@ EC63D7     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-7C-9F-07   (hex)		CIG SHANGHAI CO LTD
-7C9F07     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road
-				SHANGHAI    201114
-				CN
-
 1C-87-E3   (hex)		TECNO MOBILE LIMITED
 1C87E3     (base 16)		TECNO MOBILE LIMITED
 				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
@@ -194059,3 +194107,15 @@ FC22F4     (base 16)		Zyxel Communications Corporation
 				10300 Energy Drive
 				Spring  TX  77389
 				US
+
+7C-9F-07   (hex)		CIG SHANGHAI CO LTD
+7C9F07     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+84-E6-57   (hex)		Sony Interactive Entertainment Inc.
+84E657     (base 16)		Sony Interactive Entertainment Inc.
+				1-7-1 Konan
+				Minato-ku  Tokyo  108-0075
+				JP
