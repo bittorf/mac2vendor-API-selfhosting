@@ -39077,6 +39077,12 @@ BC9EBB     (base 16)		Nintendo Co.,Ltd
 				KYOTO  KYOTO  601-8501
 				JP
 
+68-41-8F   (hex)		Telechips, Inc.
+68418F     (base 16)		Telechips, Inc.
+				19F~23F,Luther Bldg.42, Olympic-ro 35da-gil, Songpa-gu,
+				Seoul  Seoul  05510
+				KR
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -77600,24 +77606,6 @@ F856C3     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
-D8-4A-2B   (hex)		zte corporation
-D84A2B     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-D0-F9-9B   (hex)		zte corporation
-D0F99B     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-74-6F-88   (hex)		zte corporation
-746F88     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
 20-08-89   (hex)		zte corporation
 200889     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -77636,11 +77624,71 @@ E0B668     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
+D8-4A-2B   (hex)		zte corporation
+D84A2B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+D0-F9-9B   (hex)		zte corporation
+D0F99B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+74-6F-88   (hex)		zte corporation
+746F88     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+64-8C-BB   (hex)		Texas Instruments
+648CBB     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+74-B8-39   (hex)		Texas Instruments
+74B839     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+C4-D3-6A   (hex)		Texas Instruments
+C4D36A     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+98-89-24   (hex)		Texas Instruments
+988924     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+B0-8B-BE   (hex)		ABL GmbH
+B08BBE     (base 16)		ABL GmbH
+				Albert-Buettner-Str. 11
+				Lauf    91207
+				DE
+
 F8-34-5A   (hex)		Hitron Technologies. Inc
 F8345A     (base 16)		Hitron Technologies. Inc
 				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
 				Hsin-chu  Taiwan  300
 				TW
+
+C4-EB-42   (hex)		Sagemcom Broadband SAS
+C4EB42     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+34-15-93   (hex)		Ruckus Wireless
+341593     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -116499,6 +116547,24 @@ C0515C     (base 16)		zte corporation
 743E39     (base 16)		YUSUR Technology Co., Ltd.
 				Room 1401,building 4,yard 1, Beiqing Road No.81, Haidian District
 				Beijing  Beijing  100086
+				CN
+
+C4-EB-41   (hex)		Sagemcom Broadband SAS
+C4EB41     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+C4-EB-43   (hex)		Sagemcom Broadband SAS
+C4EB43     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+B8-D4-BC   (hex)		zte corporation
+B8D4BC     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
 				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -155399,36 +155465,6 @@ BCB923     (base 16)		Alta Networks
 				Sunnyvale    94086
 				US
 
-EC-DA-3B   (hex)		Espressif Inc.
-ECDA3B     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-F8-AA-B3   (hex)		DESSMANN (China) Machinery & Electronic  Co., Ltd
-F8AAB3     (base 16)		DESSMANN (China) Machinery & Electronic  Co., Ltd
-				1-3 Bld 1,NO.7 South Jianghui Rd,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
-D8-8C-73   (hex)		zte corporation
-D88C73     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-54-CE-82   (hex)		zte corporation
-54CE82     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-84-93-B2   (hex)		zte corporation
-8493B2     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
 28-01-1C   (hex)		zte corporation
 28011C     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -155453,11 +155489,71 @@ E466AB     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
+F8-AA-B3   (hex)		DESSMANN (China) Machinery & Electronic  Co., Ltd
+F8AAB3     (base 16)		DESSMANN (China) Machinery & Electronic  Co., Ltd
+				1-3 Bld 1,NO.7 South Jianghui Rd,Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
+D4-DA-21   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+D4DA21     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
+D8-8C-73   (hex)		zte corporation
+D88C73     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+54-CE-82   (hex)		zte corporation
+54CE82     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+C4-79-05   (hex)		Zhejiang Uniview Technologies Co.,Ltd.
+C47905     (base 16)		Zhejiang Uniview Technologies Co.,Ltd.
+				No.88,Jiangling Road
+				Hangzhou  Zhejiang,P.R.China  310051
+				CN
+
+84-93-B2   (hex)		zte corporation
+8493B2     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+EC-DA-3B   (hex)		Espressif Inc.
+ECDA3B     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 64-44-D5   (hex)		TD Tech
 6444D5     (base 16)		TD Tech
 				15F, building D, Yeqing building, No. 9, Wangjing North Road, Chaoyang District, Beijing
 				BeiJing    100102
 				CN
+
+B8-5E-71   (hex)		Technicolor CH USA Inc.
+B85E71     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville   GA  30044
+				US
+
+90-7B-C6   (hex)		Texas Instruments
+907BC6     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+90-48-46   (hex)		Texas Instruments
+904846     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -194227,3 +194323,21 @@ B8F0B9     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
+
+1C-63-49   (hex)		Texas Instruments
+1C6349     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+E4-52-1E   (hex)		Texas Instruments
+E4521E     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+18-2C-65   (hex)		Texas Instruments
+182C65     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
