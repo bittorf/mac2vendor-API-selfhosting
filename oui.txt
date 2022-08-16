@@ -39077,6 +39077,30 @@ BC9EBB     (base 16)		Nintendo Co.,Ltd
 				KYOTO  KYOTO  601-8501
 				JP
 
+F8-F0-C5   (hex)		Suzhou Kuhan Information Technologies Co.,Ltd.
+F8F0C5     (base 16)		Suzhou Kuhan Information Technologies Co.,Ltd.
+				4F?A5F, SISPARK Building 17, Industrial Park District, Suzhou
+				Suzhou  Jiangsu  215028
+				CN
+
+F8-DE-73   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F8DE73     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+EC-1A-02   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+EC1A02     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+FC-33-57   (hex)		KAGA FEI Co., Ltd.
+FC3357     (base 16)		KAGA FEI Co., Ltd.
+				100-45, Shinyokohama 2-Chome
+				Kohoku-Ku Yokohama-Shi  Kanagawa  222-8508
+				JP
+
 68-41-8F   (hex)		Telechips, Inc.
 68418F     (base 16)		Telechips, Inc.
 				19F~23F,Luther Bldg.42, Olympic-ro 35da-gil, Songpa-gu,
@@ -39088,12 +39112,6 @@ BC9EBB     (base 16)		Nintendo Co.,Ltd
 				8F., No. 94, Baozhong Rd., Xindian Dist.
 				New Taipei City    23144
 				TW
-
-FC-33-57   (hex)		KAGA FEI Co., Ltd.
-FC3357     (base 16)		KAGA FEI Co., Ltd.
-				100-45, Shinyokohama 2-Chome
-				Kohoku-Ku Yokohama-Shi  Kanagawa  222-8508
-				JP
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -40861,9 +40879,6 @@ F8501C     (base 16)		Tianjin Geneuo Technology Co.,Ltd
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
 				US
-
-F8-C2-49   (hex)		Private
-F8C249     (base 16)		Private
 
 B8-31-B5   (hex)		Microsoft Corporation
 B831B5     (base 16)		Microsoft Corporation
@@ -77714,6 +77729,30 @@ A017F1     (base 16)		Allwinner Technology Co., Ltd
 				wuhan  hubei  430050 
 				CN
 
+F8-C2-49   (hex)		AMPERE COMPUTING LLC
+F8C249     (base 16)		AMPERE COMPUTING LLC
+				4555 GREAT AMERICA PARKWAY
+				SANTA CLARA  CA  95054
+				US
+
+48-8F-4C   (hex)		shenzhen trolink  Technology Co.,Ltd
+488F4C     (base 16)		shenzhen trolink  Technology Co.,Ltd
+				F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao'an ,Shenzhen 
+				shenzhen  gangdong  518101
+				CN
+
+74-4D-6D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+744D6D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+30-19-84   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+301984     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -111941,12 +111980,6 @@ F0A225     (base 16)		Amazon Technologies Inc.
 				Reno  NV  89507
 				US
 
-F0-4F-7C   (hex)		Amazon Technologies Inc.
-F04F7C     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
 BC-9D-42   (hex)		SHENZHEN RF-LINK TECHNOLOGY CO.,LTD.
 BC9D42     (base 16)		SHENZHEN RF-LINK TECHNOLOGY CO.,LTD.
 				Bldg56A,6/F,Baotian Rd3,Xixiang Town,Baoan District,
@@ -116632,6 +116665,24 @@ E8AACB     (base 16)		Samsung Electronics Co.,Ltd
 				129, Samsung-ro, Youngtongl-Gu
 				Suwon  Gyeonggi-Do  16677
 				KR
+
+04-03-12   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+040312     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
+F0-4F-7C   (hex)		Private
+F04F7C     (base 16)		Private
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+D4-3A-2C   (hex)		Google, Inc.
+D43A2C     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -152387,9 +152438,6 @@ C89665     (base 16)		Microsoft Corporation
 				Madison  TN  37115
 				US
 
-6C-91-06   (hex)		Private
-6C9106     (base 16)		Private
-
 40-91-51   (hex)		Espressif Inc.
 409151     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -155597,29 +155645,17 @@ ECDA3B     (base 16)		Espressif Inc.
 				BeiJing    100102
 				CN
 
-B8-5E-71   (hex)		Technicolor CH USA Inc.
-B85E71     (base 16)		Technicolor CH USA Inc.
-				5030 Sugarloaf Parkway Bldg 6 
-				Lawrenceville   GA  30044
-				US
+C8-7F-54   (hex)		ASUSTek COMPUTER INC.
+C87F54     (base 16)		ASUSTek COMPUTER INC.
+				No.15,Lide Rd., Beitou, Dist.,Taipei 112,Taiwan
+				Taipei  Taiwan  112
+				TW
 
-90-7B-C6   (hex)		Texas Instruments
-907BC6     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
-
-90-48-46   (hex)		Texas Instruments
-904846     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
-
-44-B7-D0   (hex)		Microchip Technology Inc.
-44B7D0     (base 16)		Microchip Technology Inc.
-				2355 W Chandler Blvd
-				Chandler  AZ  85224-6199
-				US
+6C-70-CB   (hex)		Samsung Electronics Co.,Ltd
+6C70CB     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
 
 E8-8F-6F   (hex)		TCT mobile ltd
 E88F6F     (base 16)		TCT mobile ltd
@@ -155633,17 +155669,59 @@ E88F6F     (base 16)		TCT mobile ltd
 				Shanghai  Shanghai  201203
 				CN
 
-C8-7F-54   (hex)		ASUSTek COMPUTER INC.
-C87F54     (base 16)		ASUSTek COMPUTER INC.
-				No.15,Lide Rd., Beitou, Dist.,Taipei 112,Taiwan
-				Taipei  Taiwan  112
-				TW
+B8-5E-71   (hex)		Technicolor CH USA Inc.
+B85E71     (base 16)		Technicolor CH USA Inc.
+				5030 Sugarloaf Parkway Bldg 6 
+				Lawrenceville   GA  30044
+				US
 
-6C-70-CB   (hex)		Samsung Electronics Co.,Ltd
-6C70CB     (base 16)		Samsung Electronics Co.,Ltd
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
+90-7B-C6   (hex)		Texas Instruments
+907BC6     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+6C-91-06   (hex)		Katena Computing Technologies
+6C9106     (base 16)		Katena Computing Technologies
+				7244 Carrizo Drive
+				La Jolla  CA  92037
+				US
+
+44-B7-D0   (hex)		Microchip Technology Inc.
+44B7D0     (base 16)		Microchip Technology Inc.
+				2355 W Chandler Blvd
+				Chandler  AZ  85224-6199
+				US
+
+90-48-46   (hex)		Texas Instruments
+904846     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+10-BB-F3   (hex)		HUNAN FN-LINK TECHNOLOGY LIMITED
+10BBF3     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
+				No.8, Litong Road, Liuyan Economic & Tec
+				Changsha  HUNAN  410329
+				CN
+
+D0-4E-99   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D04E99     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+20-A7-66   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+20A766     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+3C-05-8E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3C058E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -194455,3 +194533,27 @@ A4E8A3     (base 16)		Fujian Newland Auto-ID Tech Co.,Ltd.
 				Newland Science&Technology Park,No.1,Rujiang West Rd,Mawei,Fuzhou,P.R.China
 				Fuzhou  Fujian  350015
 				CN
+
+CC-B7-C4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+CCB7C4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+50-14-C1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+5014C1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+60-A2-C6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+60A2C6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+AC-3E-B1   (hex)		Google, Inc.
+AC3EB1     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
