@@ -39113,6 +39113,18 @@ FC3357     (base 16)		KAGA FEI Co., Ltd.
 				New Taipei City    23144
 				TW
 
+D0-09-C8   (hex)		Cisco Systems, Inc
+D009C8     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+D0-39-57   (hex)		Liteon Technology Corporation
+D03957     (base 16)		Liteon Technology Corporation
+				4F, 90, Chien 1 Road
+				New Taipei City  Taiwan  23585
+				TW
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -75911,12 +75923,6 @@ D833B7     (base 16)		Sagemcom Broadband SAS
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
 
-44-0C-EE   (hex)		Robert Bosch Elektronika Kft
-440CEE     (base 16)		Robert Bosch Elektronika Kft
-				Robert Bosch u. 1.
-				Hatvan  Heves County  3000
-				HU
-
 D8-50-A1   (hex)		Hunan Danuo Technology Co.,LTD
 D850A1     (base 16)		Hunan Danuo Technology Co.,LTD
 				No. 89, Guoqing South Road, Beihu District, Chenzhou City, Hunan Province (in Xiangnan International Logistics Park)
@@ -77752,6 +77758,12 @@ F8C249     (base 16)		AMPERE COMPUTING LLC
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+44-0C-EE   (hex)		Robert Bosch Elektronikai Kft.
+440CEE     (base 16)		Robert Bosch Elektronikai Kft.
+				Robert Bosch u. 1.
+				Hatvan  Heves County  3000
+				HU
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -111533,9 +111545,6 @@ E0C377     (base 16)		Samsung Electronics Co.,Ltd
 				High Wycombe    HP12 3SL
 				GB
 
-84-60-82   (hex)		Private
-846082     (base 16)		Private
-
 64-03-7F   (hex)		Samsung Electronics Co.,Ltd
 64037F     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -116672,16 +116681,22 @@ E8AACB     (base 16)		Samsung Electronics Co.,Ltd
 				Hangzhou  Zhejiang  310052
 				CN
 
-F0-4F-7C   (hex)		Private
-F04F7C     (base 16)		Private
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
 D4-3A-2C   (hex)		Google, Inc.
 D43A2C     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
+				US
+
+F0-4F-7C   (hex)		Amazon Technologies Inc.
+F04F7C     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+84-60-82   (hex)		Hyperloop Technologies, Inc dba Virgin Hyperloop
+846082     (base 16)		Hyperloop Technologies, Inc dba Virgin Hyperloop
+				2159 Bay Street
+				LOS ANGELES  CA  90021
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -155723,6 +155738,18 @@ D04E99     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+A4-11-BB   (hex)		Cisco Systems, Inc
+A411BB     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+50-49-21   (hex)		Cisco Systems, Inc
+504921     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -194528,11 +194555,17 @@ C8E306     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
-A4-E8-A3   (hex)		Fujian Newland Auto-ID Tech Co.,Ltd.
-A4E8A3     (base 16)		Fujian Newland Auto-ID Tech Co.,Ltd.
-				Newland Science&Technology Park,No.1,Rujiang West Rd,Mawei,Fuzhou,P.R.China
-				Fuzhou  Fujian  350015
-				CN
+0C-AF-31   (hex)		Cisco Systems, Inc
+0CAF31     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+B8-D0-F0   (hex)		FCNT LMITED
+B8D0F0     (base 16)		FCNT LMITED
+				Sanki Yamato Building, 7-10-1 Chuorinkan
+				Yamato  Kanagawa  242-8588
+				JP
 
 CC-B7-C4   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 CCB7C4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -194551,6 +194584,18 @@ CCB7C4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+A4-E8-A3   (hex)		Fujian Newland Auto-ID Tech Co.,Ltd.
+A4E8A3     (base 16)		Fujian Newland Auto-ID Tech Co.,Ltd.
+				Newland Science&Technology Park,No.1,Rujiang West Rd,Mawei,Fuzhou,P.R.China
+				Fuzhou  Fujian  350015
+				CN
+
+88-28-FB   (hex)		Juniper Networks
+8828FB     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
 
 AC-3E-B1   (hex)		Google, Inc.
 AC3EB1     (base 16)		Google, Inc.
