@@ -39125,6 +39125,48 @@ D03957     (base 16)		Liteon Technology Corporation
 				New Taipei City  Taiwan  23585
 				TW
 
+10-2E-00   (hex)		Intel Corporate
+102E00     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+7C-29-6F   (hex)		Apple, Inc.
+7C296F     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+40-ED-CF   (hex)		Apple, Inc.
+40EDCF     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+8C-98-6B   (hex)		Apple, Inc.
+8C986B     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+1C-86-82   (hex)		Apple, Inc.
+1C8682     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+80-54-E3   (hex)		Apple, Inc.
+8054E3     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+80-38-D4   (hex)		Fibercentury Network Technology Co.,Ltd.
+8038D4     (base 16)		Fibercentury Network Technology Co.,Ltd.
+				No. 1515 and No. 1516, floor 15, unit 2, building 2, Section 1, Huayang Huafu Avenue, Tianfu new area
+				Chengdu  Sichuan  610000
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -77723,6 +77765,12 @@ C4EB42     (base 16)		Sagemcom Broadband SAS
 				Sunnyvale  CA  94089
 				US
 
+F8-C2-49   (hex)		AMPERE COMPUTING LLC
+F8C249     (base 16)		AMPERE COMPUTING LLC
+				4555 GREAT AMERICA PARKWAY
+				SANTA CLARA  CA  95054
+				US
+
 A0-17-F1   (hex)		Allwinner Technology Co., Ltd
 A017F1     (base 16)		Allwinner Technology Co., Ltd
 				No.9 Technology Road 2, High-Tech Zone
@@ -77735,17 +77783,17 @@ A017F1     (base 16)		Allwinner Technology Co., Ltd
 				wuhan  hubei  430050 
 				CN
 
-F8-C2-49   (hex)		AMPERE COMPUTING LLC
-F8C249     (base 16)		AMPERE COMPUTING LLC
-				4555 GREAT AMERICA PARKWAY
-				SANTA CLARA  CA  95054
-				US
-
 48-8F-4C   (hex)		shenzhen trolink  Technology Co.,Ltd
 488F4C     (base 16)		shenzhen trolink  Technology Co.,Ltd
 				F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao'an ,Shenzhen 
 				shenzhen  gangdong  518101
 				CN
+
+44-0C-EE   (hex)		Robert Bosch Elektronikai Kft.
+440CEE     (base 16)		Robert Bosch Elektronikai Kft.
+				Robert Bosch u. 1.
+				Hatvan  Heves County  3000
+				HU
 
 74-4D-6D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 744D6D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -77759,11 +77807,41 @@ F8C249     (base 16)		AMPERE COMPUTING LLC
 				Dongguan    523808
 				CN
 
-44-0C-EE   (hex)		Robert Bosch Elektronikai Kft.
-440CEE     (base 16)		Robert Bosch Elektronikai Kft.
-				Robert Bosch u. 1.
-				Hatvan  Heves County  3000
-				HU
+10-9F-4F   (hex)		New H3C Intelligence Terminal Co., Ltd.
+109F4F     (base 16)		New H3C Intelligence Terminal Co., Ltd.
+				Room 406-100, 1 Yichuang Street, China-Singapore Guangzhou Knowledge City, Huangpu District, Guangzhou.
+				Guangzhou   Guangdong  510030
+				CN
+
+A0-ED-6D   (hex)		Ubee Interactive Co., Limited
+A0ED6D     (base 16)		Ubee Interactive Co., Limited
+				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
+				North Point    00000
+				HK
+
+C4-35-D9   (hex)		Apple, Inc.
+C435D9     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+AC-C9-06   (hex)		Apple, Inc.
+ACC906     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+04-BC-6D   (hex)		Apple, Inc.
+04BC6D     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+80-DE-CC   (hex)		HYBE Co.,LTD
+80DECC     (base 16)		HYBE Co.,LTD
+				42, Hangang-daero
+				Yongsan-gu  Seoul  04389
+				KR
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -116669,22 +116747,28 @@ C4EB43     (base 16)		Sagemcom Broadband SAS
 				Piscataway  NJ  08554
 				US
 
-E8-AA-CB   (hex)		Samsung Electronics Co.,Ltd
-E8AACB     (base 16)		Samsung Electronics Co.,Ltd
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
-
 04-03-12   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 040312     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				No.555 Qianmo Road
 				Hangzhou  Zhejiang  310052
 				CN
 
-D4-3A-2C   (hex)		Google, Inc.
-D43A2C     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
+84-60-82   (hex)		Hyperloop Technologies, Inc dba Virgin Hyperloop
+846082     (base 16)		Hyperloop Technologies, Inc dba Virgin Hyperloop
+				2159 Bay Street
+				LOS ANGELES  CA  90021
+				US
+
+E8-AA-CB   (hex)		Samsung Electronics Co.,Ltd
+E8AACB     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+38-53-19   (hex)		34ED LLC DBA Centegix
+385319     (base 16)		34ED LLC DBA Centegix
+				2120 Powers Ferry Rd, Suite 110
+				Atlanta  GA  30339
 				US
 
 F0-4F-7C   (hex)		Amazon Technologies Inc.
@@ -116693,10 +116777,16 @@ F04F7C     (base 16)		Amazon Technologies Inc.
 				Reno  NV  89507
 				US
 
-84-60-82   (hex)		Hyperloop Technologies, Inc dba Virgin Hyperloop
-846082     (base 16)		Hyperloop Technologies, Inc dba Virgin Hyperloop
-				2159 Bay Street
-				LOS ANGELES  CA  90021
+D4-3A-2C   (hex)		Google, Inc.
+D43A2C     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
+70-AE-D5   (hex)		Apple, Inc.
+70AED5     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -155750,6 +155840,48 @@ A411BB     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+50-27-A9   (hex)		eero inc.
+5027A9     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
+58-B9-65   (hex)		Apple, Inc.
+58B965     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+74-31-74   (hex)		Apple, Inc.
+743174     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F0-C7-25   (hex)		Apple, Inc.
+F0C725     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+20-1A-94   (hex)		Apple, Inc.
+201A94     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+B0-E5-EF   (hex)		Apple, Inc.
+B0E5EF     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+28-8F-F6   (hex)		Apple, Inc.
+288FF6     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -194601,4 +194733,34 @@ AC-3E-B1   (hex)		Google, Inc.
 AC3EB1     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
+				US
+
+18-FA-B7   (hex)		Apple, Inc.
+18FAB7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+70-22-FE   (hex)		Apple, Inc.
+7022FE     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+88-1E-5A   (hex)		Apple, Inc.
+881E5A     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+00-C5-85   (hex)		Apple, Inc.
+00C585     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+A8-7C-F8   (hex)		Apple, Inc.
+A87CF8     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
