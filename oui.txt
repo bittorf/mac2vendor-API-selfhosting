@@ -39188,10 +39188,16 @@ D03957     (base 16)		Liteon Technology Corporation
 				Kulim  Kedah  09000
 				MY
 
-AC-AD-4B   (hex)		zte corporation
-ACAD4B     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
+FC-91-89   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+FC9189     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
+80-F7-A6   (hex)		Shenzhen C-Data Technology Co., Ltd.
+80F7A6     (base 16)		Shenzhen C-Data Technology Co., Ltd.
+				#601, Fl6, Bldg F, No.1008  Yangguang Community, Xili, Nanshan
+				Shenzhen  Guangdong  518055
 				CN
 
 A8-16-9D   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
@@ -39200,10 +39206,10 @@ A8169D     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
 				Hui Zhou  Guangdong  516025
 				CN
 
-FC-91-89   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
-FC9189     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
-				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
-				Chengdu  Sichuan  611330
+AC-AD-4B   (hex)		zte corporation
+ACAD4B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
 				CN
 
 44-49-88   (hex)		Intel Corporate
@@ -39211,6 +39217,12 @@ FC9189     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+74-05-7C   (hex)		Qorvo International Pte. Ltd.
+74057C     (base 16)		Qorvo International Pte. Ltd.
+				1 Changi Business Park Avenue 1
+				#04-01    486058
+				SG
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -116891,6 +116903,12 @@ E04B41     (base 16)		Hangzhou Beilian Low Carbon Technology Co., Ltd.
 				Sunnyvale  CA  94086
 				US
 
+C4-7B-80   (hex)		Protempis, LLC
+C47B80     (base 16)		Protempis, LLC
+				3333 Warrenville Road, Ste 200
+				Lisle  IL  60532-1999
+				US
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -173369,12 +173387,6 @@ EC2368     (base 16)		IntelliVoice Co.,Ltd.
 				Kawasaki  Kanagawa  211-8668
 				JP
 
-38-95-92   (hex)		Beijing Tendyron Corporation
-389592     (base 16)		Beijing Tendyron Corporation
-				1810,Tower B,Jin-ma,Building,17 East Qing Hua Road 
-				Beijing    100083
-				CN
-
 A4-21-8A   (hex)		Nortel Networks
 A4218A     (base 16)		Nortel Networks
 				CARRETERA BASE AEREA # 5850
@@ -194925,4 +194937,10 @@ B06BB3     (base 16)		GRT
 4C82A9     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
 				Nanning  Guangxi  530007
+				CN
+
+38-95-92   (hex)		Tendyron Corporation
+389592     (base 16)		Tendyron Corporation
+				1810,Tower B,Jin-ma,Building,17 East Qing Hua Road 
+				Beijing    100083
 				CN
