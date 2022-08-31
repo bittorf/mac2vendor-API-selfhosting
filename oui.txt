@@ -77927,6 +77927,12 @@ D46137     (base 16)		IEEE Registration Authority
 				Austin  TX  78735
 				US
 
+D0-CF-0E   (hex)		Sagemcom Broadband SAS
+D0CF0E     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -156002,6 +156008,12 @@ A411BB     (base 16)		Cisco Systems, Inc
 				Cupertino  CA  95014
 				US
 
+C8-F2-B4   (hex)		Guizhou Huaxin Information Technology Co., Ltd.
+C8F2B4     (base 16)		Guizhou Huaxin Information Technology Co., Ltd.
+				Building 1#, Electronic Information Industry Park of Machang Town, Guian New Area, Guizhou Province.
+				Gui'an New Area  Guizhou Province  550025
+				CN
+
 E0-A1-CE   (hex)		zte corporation
 E0A1CE     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -156020,10 +156032,16 @@ E0A1CE     (base 16)		zte corporation
 				Austin  TX  78735
 				US
 
-C8-F2-B4   (hex)		Guizhou Huaxin Information Technology Co., Ltd.
-C8F2B4     (base 16)		Guizhou Huaxin Information Technology Co., Ltd.
-				Building 1#, Electronic Information Industry Park of Machang Town, Guian New Area, Guizhou Province.
-				Gui'an New Area  Guizhou Province  550025
+2C-75-CB   (hex)		Novitec Co., Ltd.
+2C75CB     (base 16)		Novitec Co., Ltd.
+				30-18, Baekjegobun-ro 39-gil, Songpa-gu
+				Seoul    05609
+				KR
+
+0C-64-22   (hex)		Beijing Wiseasy Technology Co.,Ltd.
+0C6422     (base 16)		Beijing Wiseasy Technology Co.,Ltd.
+				Room 01 , 27th Floor, No. 1 Building , No. 36 Xiaoyun Road, Chaoyang District
+				Beijing    100027
 				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -194927,17 +194945,23 @@ A87CF8     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-B0-6B-B3   (hex)		GRT
-B06BB3     (base 16)		GRT
-				Unit 01, 10/F Carnival Comm BLDG 18 Java RD,North Point, Hong Kong
-				Hong Kong    100036
-				HK
-
 4C-82-A9   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 4C82A9     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
 				Nanning  Guangxi  530007
 				CN
+
+3C-58-5D   (hex)		Sagemcom Broadband SAS
+3C585D     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+B0-6B-B3   (hex)		GRT
+B06BB3     (base 16)		GRT
+				Unit 01, 10/F Carnival Comm BLDG 18 Java RD,North Point, Hong Kong
+				Hong Kong    100036
+				HK
 
 38-95-92   (hex)		Tendyron Corporation
 389592     (base 16)		Tendyron Corporation
