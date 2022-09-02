@@ -36740,9 +36740,6 @@ C47D9F     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-9C-54-40   (hex)		Private
-9C5440     (base 16)		Private
-
 3C-A9-16   (hex)		Huawei Device Co., Ltd.
 3CA916     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -39229,6 +39226,24 @@ ACAD4B     (base 16)		zte corporation
 				1-10-1, Higashikotari
 				Nagaokakyo-shi  Kyoto  617-8555
 				JP
+
+9C-54-40   (hex)		ChengDu TD Tech
+9C5440     (base 16)		ChengDu TD Tech
+				C3 floor, software park, No. 219, Tianhua Second Road
+				Chengdu  Tianfu Avenue, high tech Zone  610041
+				CN
+
+F0-22-1D   (hex)		IEEE Registration Authority
+F0221D     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+4C-BA-7D   (hex)		Gemtek Technology Co., Ltd.
+4CBA7D     (base 16)		Gemtek Technology Co., Ltd.
+				No.15-1 Zhonghua Road
+				Hukou  Hsinchu  30352
+				TW
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -77924,8 +77939,11 @@ D46137     (base 16)		IEEE Registration Authority
 				Cupertino  CA  95014
 				US
 
-10-5F-02   (hex)		Private
-105F02     (base 16)		Private
+08-08-5C   (hex)		Luna Products
+08085C     (base 16)		Luna Products
+				3145 Tiger Run Ct, Ste 110
+				Carlsbad  CA  92010
+				US
 
 5C-C7-C1   (hex)		Silicon Laboratories
 5CC7C1     (base 16)		Silicon Laboratories
@@ -77944,6 +77962,9 @@ D0CF0E     (base 16)		Sagemcom Broadband SAS
 				Flat/RM 1202, 12/F, AT Tower, 180 Electric Road
 				North Point    00000
 				HK
+
+10-5F-02   (hex)		Private
+105F02     (base 16)		Private
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -156056,6 +156077,42 @@ E0A1CE     (base 16)		zte corporation
 				Beijing    100027
 				CN
 
+E8-65-5F   (hex)		Dell Inc.
+E8655F     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock  TX  78682
+				US
+
+EC-83-B7   (hex)		PUWELL CLOUD TECH LIMITED
+EC83B7     (base 16)		PUWELL CLOUD TECH LIMITED
+				Room 1702, 17/F, Hong Kong Trade Centre, Nos. 161-167 Des Voeux Road Central, Hong Kong
+				Hong Kong    999077
+				HK
+
+74-93-DA   (hex)		ASKEY COMPUTER CORP
+7493DA     (base 16)		ASKEY COMPUTER CORP
+				10F,No.119,JIANKANG RD,ZHONGHE DIST
+				NEW TAIPEI  TAIWAN  23585
+				TW
+
+C8-4A-A0   (hex)		Sony Interactive Entertainment Inc.
+C84AA0     (base 16)		Sony Interactive Entertainment Inc.
+				1-7-1 Konan
+				Minato-ku  Tokyo  108-0075
+				JP
+
+4C-96-8A   (hex)		Wacom Co.,Ltd.
+4C968A     (base 16)		Wacom Co.,Ltd.
+				Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1
+				Nishi-shinjuku,Shinjuku-ku  Tokyo  160-6131
+				JP
+
+B0-EB-7F   (hex)		Juniper Networks
+B0EB7F     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -194980,3 +195037,9 @@ B06BB3     (base 16)		GRT
 				1810,Tower B,Jin-ma,Building,17 East Qing Hua Road 
 				Beijing    100083
 				CN
+
+3C-FA-06   (hex)		Microsoft Corporation
+3CFA06     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
