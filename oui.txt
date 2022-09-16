@@ -9173,12 +9173,6 @@ F87B7A     (base 16)		ARRIS Group, Inc.
 				San Jose    95134
 				US
 
-00-1A-EB   (hex)		Allied Telesis R&D Center K.K.
-001AEB     (base 16)		Allied Telesis R&D Center K.K.
-				No.2 TOC Bldg.
-				Shinagawa-ku  Tokyo  141-0031
-				JP
-
 70-3C-39   (hex)		SEAWING Kft
 703C39     (base 16)		SEAWING Kft
 				Palánkai utca 5.
@@ -39281,6 +39275,12 @@ F04A3D     (base 16)		Bosch Thermotechnik GmbH
 				Wetzlar    35576
 				DE
 
+B4-9D-FD   (hex)		Shenzhen SDMC Technology CO.,Ltd.
+B49DFD     (base 16)		Shenzhen SDMC Technology CO.,Ltd.
+				Room 1022, Floor 10, Building A, Customs Building, No. 2, Xin'an 3rd Road, Dalang Community, Xin'an Street, Bao'an District
+				Shenzhen  GUANGDONG  518101
+				CN
+
 80-76-C2   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 8076C2     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				Midea Global Innovation Center,Beijiao Town,Shunde
@@ -39293,11 +39293,11 @@ F8D2AC     (base 16)		Technicolor CH USA Inc.
 				Lawrenceville   GA  30044
 				US
 
-B4-9D-FD   (hex)		Shenzhen SDMC Technology CO.,Ltd.
-B49DFD     (base 16)		Shenzhen SDMC Technology CO.,Ltd.
-				Room 1022, Floor 10, Building A, Customs Building, No. 2, Xin'an 3rd Road, Dalang Community, Xin'an Street, Bao'an District
-				Shenzhen  GUANGDONG  518101
-				CN
+B0-BC-7A   (hex)		Harman/Becker Automotive Systems GmbH
+B0BC7A     (base 16)		Harman/Becker Automotive Systems GmbH
+				Becker-Göring-Straße 16
+				Karlsbad  Baden-Württemberg  76307
+				DE
 
 A0-A0-01   (hex)		Aruba, a Hewlett Packard Enterprise Company
 A0A001     (base 16)		Aruba, a Hewlett Packard Enterprise Company
@@ -39305,11 +39305,41 @@ A0A001     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Santa Clara  CA  95054
 				US
 
-B0-BC-7A   (hex)		Harman/Becker Automotive Systems GmbH
-B0BC7A     (base 16)		Harman/Becker Automotive Systems GmbH
-				Becker-Göring-Straße 16
-				Karlsbad  Baden-Württemberg  76307
-				DE
+DC-06-82   (hex)		Accessia Technology Ltd.
+DC0682     (base 16)		Accessia Technology Ltd.
+				Boundary House, Cricket Field Rd
+				Uxbridge    UB8 1QG
+				GB
+
+44-D2-67   (hex)		Snorble
+44D267     (base 16)		Snorble
+				PO Box 40
+				Skillman  NJ  08558
+				US
+
+78-49-46   (hex)		Cambridge Mobile Telematics, Inc.
+784946     (base 16)		Cambridge Mobile Telematics, Inc.
+				One Broadway, 14th Floor
+				Cambridge  MA  02142
+				US
+
+F4-1A-9C   (hex)		Xiaomi Communications Co Ltd
+F41A9C     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+00-1A-EB   (hex)		Allied Telesis K.K.
+001AEB     (base 16)		Allied Telesis K.K.
+				No.2 TOC Bldg.
+				Shinagawa-ku  Tokyo  141-0031
+				JP
+
+10-D6-80   (hex)		Tendyron Corporation
+10D680     (base 16)		Tendyron Corporation
+				Tendyron Building,Zhongguancun NO.1 Park,Beiqing Road,Haidian District,Beijing,China
+				Beijing    100000
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -55201,12 +55231,6 @@ C8208E     (base 16)		Storagedata
 				2F KAMA Bldg 1461-15 Secho-3dong Seocho-Gu
 				Seoul    137-720
 				KR
-
-28-E2-97   (hex)		Shanghai InfoTM Microelectronics Co.,Ltd.
-28E297     (base 16)		Shanghai InfoTM Microelectronics Co.,Ltd.
-				building 11,NO.115,lane 572,BiBo Road,
-				ShangHai    201203
-				CN
 
 34-B5-71   (hex)		PLDS
 34B571     (base 16)		PLDS
@@ -78049,6 +78073,24 @@ BCBD84     (base 16)		zte corporation
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+58-F8-5C   (hex)		LLC Proizvodstvennaya Kompania TransService
+58F85C     (base 16)		LLC Proizvodstvennaya Kompania TransService
+				Ulitsa Podolskih Kursantov,  build. 3, of. 133
+				Moscow  Moscow  117545
+				RU
+
+B8-F0-15   (hex)		Juniper Networks
+B8F015     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+28-E2-97   (hex)		Shanghai InfoTM Microelectronics Co.,Ltd
+28E297     (base 16)		Shanghai InfoTM Microelectronics Co.,Ltd
+				building 11,NO.115,lane 572,BiBo Road,
+				ShangHai    201203
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -156326,17 +156368,17 @@ B0EB7F     (base 16)		Juniper Networks
 				DONG GUAN  GUANG DONG  523860
 				CN
 
-E0-38-2D   (hex)		IEEE Registration Authority
-E0382D     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-B4-E2-65   (hex)		Shenzhen SDMC Technology CO.,Ltd.
-B4E265     (base 16)		Shenzhen SDMC Technology CO.,Ltd.
-				19/F, Changhong Science & Technology Mansion, No.18, Keji South 12th Road, High-tech Industrial Park, Nanshan District
-				Shenzhen  GUANGDONG  518027
+94-7B-AE   (hex)		Xiaomi Communications Co Ltd
+947BAE     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
 				CN
+
+00-C2-8F   (hex)		Allied Telesis K.K.
+00C28F     (base 16)		Allied Telesis K.K.
+				2nd. TOC Bldg. 7-21-11 Nishi-Gotanda, Shinagawa-ku, Tokyo
+				Tokyo    141-0031
+				JP
 
 D8-AD-49   (hex)		Honor Device Co., Ltd.
 D8AD49     (base 16)		Honor Device Co., Ltd.
@@ -156348,6 +156390,24 @@ D8AD49     (base 16)		Honor Device Co., Ltd.
 38F8F6     (base 16)		Adtran Inc
 				901 Explorer Blvd.
 				Huntsville  AL  35806-2807
+				US
+
+B4-E2-65   (hex)		Shenzhen SDMC Technology CO.,Ltd.
+B4E265     (base 16)		Shenzhen SDMC Technology CO.,Ltd.
+				19/F, Changhong Science & Technology Mansion, No.18, Keji South 12th Road, High-tech Industrial Park, Nanshan District
+				Shenzhen  GUANGDONG  518027
+				CN
+
+38-47-F2   (hex)		Recogni Inc
+3847F2     (base 16)		Recogni Inc
+				2590 N 1ST STSuite 320
+				San Jose  CA  95131
+				US
+
+E0-38-2D   (hex)		IEEE Registration Authority
+E0382D     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -165400,12 +165460,6 @@ A47AA4     (base 16)		ARRIS Group, Inc.
 				No.8 Li-shing Seventh Road,Science-based
 				Hsinchu    300
 				TW
-
-00-09-41   (hex)		Allied Telesis R&D Center K.K.
-000941     (base 16)		Allied Telesis R&D Center K.K.
-				Technical Center/No.2 TOC Bldg.
-				Shinagawa-ku    141-0031
-				US
 
 28-E3-47   (hex)		Liteon Technology Corporation
 28E347     (base 16)		Liteon Technology Corporation
@@ -195334,3 +195388,9 @@ D4925E     (base 16)		Technicolor Delivery Technologies Belgium NV
 				Prins Boudewijnlaan 47
 				Edegem - Belgium    B-2650
 				BE
+
+00-09-41   (hex)		Allied Telesis K.K.
+000941     (base 16)		Allied Telesis K.K.
+				Technical Center/No.2 TOC Bldg.
+				Shinagawa-ku    141-0031
+				US
