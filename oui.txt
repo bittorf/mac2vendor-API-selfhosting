@@ -39347,6 +39347,12 @@ A0A001     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Dongguan    523808
 				CN
 
+DC-07-F8   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+DC07F8     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -78126,6 +78132,12 @@ B8F015     (base 16)		Juniper Networks
 50D45C     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
+				US
+
+E4-DB-AE   (hex)		Extreme Networks, Inc.
+E4DBAE     (base 16)		Extreme Networks, Inc.
+				6480 Via Del Oro
+				San Jose  CA  95119
 				US
 
 84-80-94   (hex)		Meter, Inc.
@@ -156434,28 +156446,10 @@ E0382D     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-38-47-F2   (hex)		Recogni Inc
-3847F2     (base 16)		Recogni Inc
-				2590 N 1ST STSuite 320
-				San Jose  CA  95131
-				US
-
-94-7B-AE   (hex)		Xiaomi Communications Co Ltd
-947BAE     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
-00-C2-8F   (hex)		Allied Telesis K.K.
-00C28F     (base 16)		Allied Telesis K.K.
-				2nd. TOC Bldg. 7-21-11 Nishi-Gotanda, Shinagawa-ku, Tokyo
-				Tokyo    141-0031
-				JP
-
-DC-D2-FD   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-DCD2FD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+A8-72-7E   (hex)		WISDRI (wuhan) Automation Company Limited
+A8727E     (base 16)		WISDRI (wuhan) Automation Company Limited
+				No. 9, Fenghuangyuan 1st Road, Donghu New Technology Development Zone
+				Wuhan  Hubei  430000
 				CN
 
 58-73-D1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -156475,6 +156469,30 @@ DCD2FD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+94-7B-AE   (hex)		Xiaomi Communications Co Ltd
+947BAE     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+DC-D2-FD   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+DCD2FD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+00-C2-8F   (hex)		Allied Telesis K.K.
+00C28F     (base 16)		Allied Telesis K.K.
+				2nd. TOC Bldg. 7-21-11 Nishi-Gotanda, Shinagawa-ku, Tokyo
+				Tokyo    141-0031
+				JP
+
+38-47-F2   (hex)		Recogni Inc
+3847F2     (base 16)		Recogni Inc
+				2590 N 1ST STSuite 320
+				San Jose  CA  95131
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
