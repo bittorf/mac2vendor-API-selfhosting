@@ -39299,12 +39299,6 @@ DC0682     (base 16)		Accessia Technology Ltd.
 				Uxbridge    UB8 1QG
 				GB
 
-44-D2-67   (hex)		Snorble
-44D267     (base 16)		Snorble
-				PO Box 40
-				Skillman  NJ  08558
-				US
-
 78-49-46   (hex)		Cambridge Mobile Telematics, Inc.
 784946     (base 16)		Cambridge Mobile Telematics, Inc.
 				One Broadway, 14th Floor
@@ -39323,6 +39317,24 @@ F41A9C     (base 16)		Xiaomi Communications Co Ltd
 				Shinagawa-ku  Tokyo  141-0031
 				JP
 
+DC-07-F8   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+DC07F8     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
+
+34-87-3D   (hex)		Quectel Wireless Solutions Co.,Ltd.
+34873D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				RM501,Building 13,No.99 TianZhou Road,Xuhui District,Shanghai,China
+				Shanghai  Shanghai  200233
+				CN
+
+C4-41-37   (hex)		Quectel Wireless Solutions Co.,Ltd.
+C44137     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
 10-D6-80   (hex)		Tendyron Corporation
 10D680     (base 16)		Tendyron Corporation
 				Tendyron Building,Zhongguancun NO.1 Park,Beiqing Road,Haidian District,Beijing,China
@@ -39335,28 +39347,28 @@ F41A9C     (base 16)		Xiaomi Communications Co Ltd
 				Dongguan    523808
 				CN
 
-DC-07-F8   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
-DC07F8     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
-				No.555 Qianmo Road
-				Hangzhou  Zhejiang  310052
-				CN
-
 00-3E-73   (hex)		Mist Systems, Inc.
 003E73     (base 16)		Mist Systems, Inc.
 				1601 South De Anza Blvd, Suite 248
 				Cupertino  CA  95014
 				US
 
-34-87-3D   (hex)		Quectel Wireless Solutions Co.,Ltd.
-34873D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
-				RM501,Building 13,No.99 TianZhou Road,Xuhui District,Shanghai,China
-				Shanghai  Shanghai  200233
-				CN
+44-D2-67   (hex)		Snorble
+44D267     (base 16)		Snorble
+				PO Box 40
+				Skillman  NJ  08558
+				US
 
-C4-41-37   (hex)		Quectel Wireless Solutions Co.,Ltd.
-C44137     (base 16)		Quectel Wireless Solutions Co.,Ltd.
-				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
-				Shanghai    200233
+B0-FC-88   (hex)		Sagemcom Broadband SAS
+B0FC88     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+30-31-80   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+303180     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
 				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
@@ -78145,6 +78157,18 @@ E4DBAE     (base 16)		Extreme Networks, Inc.
 				6480 Via Del Oro
 				San Jose  CA  95119
 				US
+
+08-7B-12   (hex)		Sagemcom Broadband SAS
+087B12     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+EC-C3-B0   (hex)		zte corporation
+ECC3B0     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -156470,6 +156494,18 @@ E0382D     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
+9C-53-22   (hex)		TP-Link Corporation Limited
+9C5322     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
+48-22-54   (hex)		TP-Link Corporation Limited
+482254     (base 16)		TP-Link Corporation Limited
+				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
+				 Tsim Sha Tsui  Kowloon  999077
+				HK
+
 DC-D2-FD   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 DCD2FD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -156488,35 +156524,41 @@ DCD2FD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-88-B4-BE   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-88B4BE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 A8-72-7E   (hex)		WISDRI (wuhan) Automation Company Limited
 A8727E     (base 16)		WISDRI (wuhan) Automation Company Limited
 				No. 9, Fenghuangyuan 1st Road, Donghu New Technology Development Zone
 				Wuhan  Hubei  430000
 				CN
 
-9C-53-22   (hex)		TP-Link Corporation Limited
-9C5322     (base 16)		TP-Link Corporation Limited
-				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
-				 Tsim Sha Tsui  Kowloon  999077
-				HK
-
-48-22-54   (hex)		TP-Link Corporation Limited
-482254     (base 16)		TP-Link Corporation Limited
-				Room 901,9/F.New East Ocean Centre, 9 Science Museum Road
-				 Tsim Sha Tsui  Kowloon  999077
-				HK
+88-B4-BE   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+88B4BE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 C8-29-C8   (hex)		Palo Alto Networks
 C829C8     (base 16)		Palo Alto Networks
 				3000 Tannery Way
 				Santa Clara  CA  95054
 				US
+
+7C-57-58   (hex)		HP Inc.
+7C5758     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+F4-2D-06   (hex)		zte corporation
+F42D06     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+1C-67-4A   (hex)		zte corporation
+1C674A     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
