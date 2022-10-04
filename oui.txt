@@ -78224,12 +78224,6 @@ E4DBAE     (base 16)		Extreme Networks, Inc.
 				  Hamburg  20097
 				DE
 
-1C-C3-16   (hex)		Xiamen Milesight IoT Co., Ltd.
-1CC316     (base 16)		Xiamen Milesight IoT Co., Ltd.
-				202-2,No.21 Wanghai Road, 2nd Software Park
-				Xiamen  Fujian  361006
-				CN
-
 3C-6A-48   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
 3C6A48     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
@@ -78289,6 +78283,24 @@ E4233C     (base 16)		Juniper Networks
 				1133 Innovation Way
 				Sunnyvale  CA  94089
 				US
+
+78-24-59   (hex)		Alcatel-Lucent Enterprise
+782459     (base 16)		Alcatel-Lucent Enterprise
+				26801 West Agoura Rd
+				Calabasas  CA  91301
+				US
+
+FC-B0-DE   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+FCB0DE     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+1C-C3-16   (hex)		Xiamen Milesight IoT Co., Ltd.
+1CC316     (base 16)		Xiamen Milesight IoT Co., Ltd.
+				Building C09, Software Park Phase III 
+				Xiamen  Fujian  361024
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -117395,6 +117407,12 @@ E426D5     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Hong Kong    070
 				CN
 
+DC-B3-47   (hex)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
+DCB347     (base 16)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
+				Room 202,Building No.5,Section 30,No.2 of Kefa Road,Nanshan District,Shenzhen,P.R.China
+				Shenzhen  Guangdong  518057
+				CN
+
 60-56-99   (hex)		Marelli Morocco LLC SARL
 605699     (base 16)		Marelli Morocco LLC SARL
 				LOT N°146, ZONE FRANCHE TANGER AUTOMOTIVE CITY
@@ -117405,6 +117423,12 @@ E426D5     (base 16)		Motorola Mobility LLC, a Lenovo Company
 60292B     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan
 				Shenzhen  Guangdong  518057
+				CN
+
+60-6E-41   (hex)		Barrot Technology Co.,LTD
+606E41     (base 16)		Barrot Technology Co.,LTD
+				A1009, Block A, Jia Hua Building, No.9 Shangdisanjie St, Haidian District, 
+				beijing  beijing  100000
 				CN
 
 5C-64-F3   (hex)		sywinkey HongKong Co,. Limited?
@@ -117419,11 +117443,11 @@ E426D5     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Schwendi    88475
 				DE
 
-DC-B3-47   (hex)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
-DCB347     (base 16)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
-				Room 202,Building No.5,Section 30,No.2 of Kefa Road,Nanshan District,Shenzhen,P.R.China
-				Shenzhen  Guangdong  518057
-				CN
+D4-9A-F6   (hex)		AzureWave Technologies, Inc.
+D49AF6     (base 16)		AzureWave Technologies, Inc.
+				8F., No.94, Baozhong Rd., Xindian
+				Taipei    231
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -156791,6 +156815,18 @@ E8B265     (base 16)		Dell Inc.
 				Round Rock  TX  78682
 				US
 
+98-BF-F4   (hex)		MARKIN co., Ltd.
+98BFF4     (base 16)		MARKIN co., Ltd.
+				101 DONG 1303 HO 36, Bucheon 198beon-gil
+				Bucheon-si  Gyeonggi-do  14557
+				KR
+
+84-B3-86   (hex)		IEEE Registration Authority
+84B386     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -195752,12 +195788,6 @@ F85B9B     (base 16)		iMercury
 				Dongguan    523808
 				CN
 
-24-E1-24   (hex)		Xiamen Milesight IoT Co., Ltd.
-24E124     (base 16)		Xiamen Milesight IoT Co., Ltd.
-				Building C09, Software Park Phase III
-				Xiamen  Fujian  361024
-				CN
-
 D4-92-5E   (hex)		Technicolor Delivery Technologies Belgium NV
 D4925E     (base 16)		Technicolor Delivery Technologies Belgium NV
 				Prins Boudewijnlaan 47
@@ -195847,3 +195877,27 @@ D4925E     (base 16)		Technicolor Delivery Technologies Belgium NV
 				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
 				Hsinchu  Hsinchu,Taiwan R.O.C.  30352
 				TW
+
+A4-3F-51   (hex)		Shenzhen Benew Technology  Co.,Ltd.
+A43F51     (base 16)		Shenzhen Benew Technology  Co.,Ltd.
+				No.2001, Building 2, Sunmax Technology Park, Kehua Road No.8, Nanshan District
+				Shenzhen    518057
+				CN
+
+24-E1-24   (hex)		Xiamen Milesight IoT Co., Ltd.
+24E124     (base 16)		Xiamen Milesight IoT Co., Ltd.
+				Building C09, Software Park Phase III 
+				Xiamen  Fujian  361024
+				CN
+
+A4-18-94   (hex)		Bosch Security Systems B.V.
+A41894     (base 16)		Bosch Security Systems B.V.
+				Torenalle 49
+				Eindhoven    5617 BA
+				NL
+
+74-3F-C2   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+743FC2     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road
+				Hangzhou  Zhejiang  310052
+				CN
