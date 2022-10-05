@@ -98252,12 +98252,6 @@ D8D67E     (base 16)		GSK CNC EQUIPMENT CO.,LTD
 				Vilnius    LT - 09105
 				LT
 
-00-1E-43   (hex)		AISIN AW CO.,LTD.
-001E43     (base 16)		AISIN AW CO.,LTD.
-				6-18 HARAYAMA
-				OKAZAKI  AICHI  444-8564
-				JP
-
 00-1E-08   (hex)		Centec Networks Inc
 001E08     (base 16)		Centec Networks Inc
 				 Suite 4F-13/16, Building B, No.5 Xing Han Street
@@ -117448,6 +117442,18 @@ D49AF6     (base 16)		AzureWave Technologies, Inc.
 				8F., No.94, Baozhong Rd., Xindian
 				Taipei    231
 				US
+
+00-1E-43   (hex)		AISIN CORPORATION
+001E43     (base 16)		AISIN CORPORATION
+				6-18, Harayama, Oka-cho
+				Okazaki  Aichi  444-8564
+				JP
+
+E4-9D-73   (hex)		Edgecore Networks Corporation
+E49D73     (base 16)		Edgecore Networks Corporation
+				1 Creation RD 3.
+				Hsinchu    30077
+				TW
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -195901,3 +195907,9 @@ A41894     (base 16)		Bosch Security Systems B.V.
 				No.555 Qianmo Road
 				Hangzhou  Zhejiang  310052
 				CN
+
+D0-4F-58   (hex)		Ruckus Wireless
+D04F58     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
