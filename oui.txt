@@ -16367,12 +16367,6 @@ D0131E     (base 16)		Sunrex Technology Corp
 				Taichung    428
 				TW
 
-00-FC-70   (hex)		Intrepid Control Systems, Inc.
-00FC70     (base 16)		Intrepid Control Systems, Inc.
-				31601 Research Park Dr.
-				Madison Heights  MI  48071
-				US
-
 70-3A-D8   (hex)		Shenzhen Afoundry Electronic Co., Ltd
 703AD8     (base 16)		Shenzhen Afoundry Electronic Co., Ltd
 				201, A Building, Bole Industrial Zone, Bantian, Longgang District
@@ -39413,17 +39407,29 @@ B0FC88     (base 16)		Sagemcom Broadband SAS
 				Piscataway  NJ  08554
 				US
 
+48-77-06   (hex)		NXP Semiconductor (Tianjin) LTD.
+487706     (base 16)		NXP Semiconductor (Tianjin) LTD.
+				No.15 Xinghua Avenue, Xiqing Economic Development Area
+				Tianjin    300385
+				CN
+
+E8-80-88   (hex)		LCFC(Hefei) Electronics Technology Co., Ltd
+E88088     (base 16)		LCFC(Hefei) Electronics Technology Co., Ltd
+				No.3188-1,YunGu Road(Comprehensive Bonded Zone),Hefei Economic and Technological Development Area
+				HEFEI  ANHUI  230601
+				CN
+
 BC-E8-FA   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 BCE8FA     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
 				CN
 
-48-77-06   (hex)		NXP Semiconductor (Tianjin) LTD.
-487706     (base 16)		NXP Semiconductor (Tianjin) LTD.
-				No.15 Xinghua Avenue, Xiqing Economic Development Area
-				Tianjin    300385
-				CN
+00-FC-70   (hex)		Intrepid Control Systems, Inc.
+00FC70     (base 16)		Intrepid Control Systems, Inc.
+				1850 Research Drive
+				Troy  MI  48083
+				US
 
 08-F1-B3   (hex)		Cisco Meraki
 08F1B3     (base 16)		Cisco Meraki
@@ -78307,6 +78313,12 @@ FCB0DE     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
 				KYOTO  KYOTO  601-8501
 				JP
+
+0C-35-26   (hex)		Microsoft Corporation
+0C3526     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -156851,6 +156863,18 @@ B484D5     (base 16)		GooWi Wireless Technology Co., Limited
 				NAGOYA    4678561
 				JP
 
+44-4A-D6   (hex)		Shenzhen Rinocloud Technology Co.,Ltd.
+444AD6     (base 16)		Shenzhen Rinocloud Technology Co.,Ltd.
+				Qianhai Complex A201, Qianwan Road 1, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen,P.R.China
+				shenzhen  guangdong  440300
+				CN
+
+18-9E-AD   (hex)		Shenzhen Chengqian Information Technology Co., Ltd
+189EAD     (base 16)		Shenzhen Chengqian Information Technology Co., Ltd
+				A730-731, Huafeng Internet Creative Park, No. 107 Gonghe Industrial Road, Xixiang Street, Bao'an District
+				Shenzhen  Guangdong  518100
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -195931,3 +195955,21 @@ D04F58     (base 16)		Ruckus Wireless
 				350 West Java Drive
 				Sunnyvale  CA  94089
 				US
+
+6C-23-16   (hex)		TATUNG Technology Inc.,
+6C2316     (base 16)		TATUNG Technology Inc.,
+				Room 1000,10F., No.288, Sec. 6, Civic Blvd.,Xinyi Dist.,
+				Taipei City  TAIWAN  11087
+				TW
+
+C8-ED-FC   (hex)		Shenzhen Ideaform Industrial Product Design Co., Ltd
+C8EDFC     (base 16)		Shenzhen Ideaform Industrial Product Design Co., Ltd
+				Room 206, Building A2, Hangcheng Park, Xixiang Street, Bao'an District
+				Shenzhen  Guangdong  518100
+				CN
+
+F8-22-29   (hex)		Nokia Shanghai Bell Co., Ltd.
+F82229     (base 16)		Nokia Shanghai Bell Co., Ltd.
+				No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai
+				Shanghai     201206
+				CN
