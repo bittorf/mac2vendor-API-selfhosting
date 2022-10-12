@@ -39437,6 +39437,12 @@ BCE8FA     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				San Francisco    94158
 				US
 
+D4-63-52   (hex)		Vutility Inc.
+D46352     (base 16)		Vutility Inc.
+				126 W Sego Lily Ste 150
+				Sandy  UT  84070
+				US
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -78284,12 +78290,6 @@ E4233C     (base 16)		Juniper Networks
 				Gwangju    62466
 				KR
 
-78-24-59   (hex)		Alcatel-Lucent Enterprise
-782459     (base 16)		Alcatel-Lucent Enterprise
-				26801 West Agoura Rd
-				Calabasas  CA  91301
-				US
-
 FC-B0-DE   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 FCB0DE     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
@@ -78302,11 +78302,11 @@ FCB0DE     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				Xiamen  Fujian  361024
 				CN
 
-00-24-BF   (hex)		Carrier Culoz SA
-0024BF     (base 16)		Carrier Culoz SA
-				30, Avenue Jean Falconnier
-				Culoz    01350
-				FR
+78-24-59   (hex)		Alcatel-Lucent Enterprise
+782459     (base 16)		Alcatel-Lucent Enterprise
+				26801 West Agoura Rd
+				Calabasas  CA  91301
+				US
 
 28-CF-51   (hex)		Nintendo Co.,Ltd
 28CF51     (base 16)		Nintendo Co.,Ltd
@@ -78319,6 +78319,24 @@ FCB0DE     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				One Microsoft Way
 				REDMOND  WA  98052
 				US
+
+00-24-BF   (hex)		Carrier Culoz SA
+0024BF     (base 16)		Carrier Culoz SA
+				30, Avenue Jean Falconnier
+				Culoz    01350
+				FR
+
+64-C6-D2   (hex)		Seiko Epson Corporation
+64C6D2     (base 16)		Seiko Epson Corporation
+				2070 Kotobuki Koaka
+				Matsumoto-shi  Nagano-ken  399-8702
+				JP
+
+48-1F-66   (hex)		China Mobile Group Device Co.,Ltd.
+481F66     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -195973,3 +195991,9 @@ F82229     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai
 				Shanghai     201206
 				CN
+
+78-D6-D6   (hex)		eero inc.
+78D6D6     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
