@@ -78686,6 +78686,18 @@ B4CBB8     (base 16)		Universal Electronics, Inc.
 				SANTA ANA  CA  927075778
 				US
 
+F8-D7-58   (hex)		Veratron AG
+F8D758     (base 16)		Veratron AG
+				Industriestrasse 18
+				Rüthi  St.Gallen  9464
+				CH
+
+24-FE-9A   (hex)		CyberTAN Technology Inc.
+24FE9A     (base 16)		CyberTAN Technology Inc.
+				99 Park Ave III, Hsinchu Science Park
+				Hsinchu    308
+				TW
+
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
 				148 Townsend St
@@ -118012,6 +118024,12 @@ CCF826     (base 16)		Samsung Electronics Co.,Ltd
 				400 Liberty Park Court
 				Flowood    39232
 				US
+
+38-6F-6B   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+386F6B     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -196796,29 +196814,17 @@ D43F32     (base 16)		eero inc.
 				Kanata  Ontario  K2K 2E6
 				CA
 
-B4-AC-9D   (hex)		Texas Instruments
-B4AC9D     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
+A8-80-55   (hex)		Tuya Smart Inc.
+A88055     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
 				US
 
-6C-AC-C2   (hex)		Samsung Electronics Co.,Ltd
-6CACC2     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-BC-F7-30   (hex)		Samsung Electronics Co.,Ltd
-BCF730     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-BC-93-07   (hex)		Samsung Electronics Co.,Ltd
-BC9307     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
+50-8B-B9   (hex)		Tuya Smart Inc.
+508BB9     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
+				US
 
 00-1B-1F   (hex)		FORCE Technology
 001B1F     (base 16)		FORCE Technology
@@ -196838,18 +196844,6 @@ AC51EE     (base 16)		Adtran, Inc
 				Cambridge  Cambridgeshire  CB3 0AX
 				GB
 
-A8-80-55   (hex)		Tuya Smart Inc.
-A88055     (base 16)		Tuya Smart Inc.
-				160 Greentree Drive, Suite 101
-				Dover  DE  19904
-				US
-
-50-8B-B9   (hex)		Tuya Smart Inc.
-508BB9     (base 16)		Tuya Smart Inc.
-				160 Greentree Drive, Suite 101
-				Dover  DE  19904
-				US
-
 FC-6A-1C   (hex)		Mellanox Technologies, Inc.
 FC6A1C     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100 
@@ -196860,4 +196854,34 @@ A0-88-C2   (hex)		Mellanox Technologies, Inc.
 A088C2     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100 
 				Sunnyvale  CA  94085
+				US
+
+6C-AC-C2   (hex)		Samsung Electronics Co.,Ltd
+6CACC2     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+BC-F7-30   (hex)		Samsung Electronics Co.,Ltd
+BCF730     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+48-29-D6   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+4829D6     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+BC-93-07   (hex)		Samsung Electronics Co.,Ltd
+BC9307     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+B4-AC-9D   (hex)		Texas Instruments
+B4AC9D     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
 				US
