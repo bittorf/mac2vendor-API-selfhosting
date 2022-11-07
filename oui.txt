@@ -39593,6 +39593,18 @@ B85CEE     (base 16)		Baidu Online Network Technology (Beijing) Co., Ltd
 				 Beijing    100085
 				CN
 
+5C-76-D5   (hex)		Nokia
+5C76D5     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+8C-7A-00   (hex)		Nokia
+8C7A00     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -78703,6 +78715,12 @@ F8D758     (base 16)		Veratron AG
 				99 Park Ave III, Hsinchu Science Park
 				Hsinchu    308
 				TW
+
+EC-8A-48   (hex)		Arista Networks
+EC8A48     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -157577,17 +157595,17 @@ D0A9D3     (base 16)		EM Microelectronic
 				Dallas  TX  75243
 				US
 
-20-5F-3D   (hex)		Adtran, Inc
-205F3D     (base 16)		Adtran, Inc
-				Victory House, Vision Park, Chivers Way, Histon
-				Cambridge    CB24 9ZR
-				GB
-
 04-F7-78   (hex)		Sony Interactive Entertainment Inc.
 04F778     (base 16)		Sony Interactive Entertainment Inc.
 				1-7-1 Konan
 				Minato-ku  Tokyo  108-0075
 				JP
+
+20-5F-3D   (hex)		Adtran Inc
+205F3D     (base 16)		Adtran Inc
+				Victory House, Vision Park, Chivers Way, Histon
+				Cambridge    CB24 9ZR
+				GB
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -196832,18 +196850,6 @@ A88055     (base 16)		Tuya Smart Inc.
 				Horsholm    2970
 				DK
 
-28-D0-CB   (hex)		Adtran, Inc
-28D0CB     (base 16)		Adtran, Inc
-				Victory House, Vision Park, Chivers Way, Histon
-				Cambridge    CB24 9ZR
-				GB
-
-AC-51-EE   (hex)		Adtran, Inc
-AC51EE     (base 16)		Adtran, Inc
-				Sheraton House
-				Cambridge  Cambridgeshire  CB3 0AX
-				GB
-
 FC-6A-1C   (hex)		Mellanox Technologies, Inc.
 FC6A1C     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100 
@@ -196903,3 +196909,21 @@ C4FC22     (base 16)		YEALINK(XIAMEN) NETWORK TECHNOLOGY CO.,LTD.
 				309, 3th Floor, No.16, Yun Ding North Road, Huli District
 				xiamen  Fujian  361015
 				CN
+
+AC-51-EE   (hex)		Adtran Inc
+AC51EE     (base 16)		Adtran Inc
+				Sheraton House
+				Cambridge  Cambridgeshire  CB3 0AX
+				GB
+
+28-D0-CB   (hex)		Adtran Inc
+28D0CB     (base 16)		Adtran Inc
+				Victory House, Vision Park, Chivers Way, Histon
+				Cambridge    CB24 9ZR
+				GB
+
+B8-37-B2   (hex)		Aruba, a Hewlett Packard Enterprise Company
+B837B2     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
