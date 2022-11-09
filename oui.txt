@@ -176,12 +176,6 @@ D82918     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-D0-D0-03   (hex)		Samsung Electronics Co.,LTD
-D0D003     (base 16)		Samsung Electronics Co.,LTD
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
-
 64-B2-1D   (hex)		Chengdu Phycom Tech Co., Ltd.
 64B21D     (base 16)		Chengdu Phycom Tech Co., Ltd.
 				No.216 beisen road
@@ -39569,12 +39563,6 @@ D83ADD     (base 16)		Raspberry Pi Trading Ltd
 				REDMOND  WA  98052
 				US
 
-F4-A1-7F   (hex)		Marquardt Electronics Technology (Shanghai) Co.Ltd
-F4A17F     (base 16)		Marquardt Electronics Technology (Shanghai) Co.Ltd
-				No. 650 Qingda Road, Heqing Industrial Zone, Shanghai
-				Shanghai    201201
-				CN
-
 F4-24-62   (hex)		Selcom Electronics (Shanghai) Co., Ltd
 F42462     (base 16)		Selcom Electronics (Shanghai) Co., Ltd
 				A7/A24 No.5399, Waiqingsong Road, Qing Pu
@@ -39593,6 +39581,18 @@ B85CEE     (base 16)		Baidu Online Network Technology (Beijing) Co., Ltd
 				 Beijing    100085
 				CN
 
+F4-A1-7F   (hex)		Marquardt Electronics Technology (Shanghai) Co.Ltd
+F4A17F     (base 16)		Marquardt Electronics Technology (Shanghai) Co.Ltd
+				No. 650 Qingda Road, Heqing Industrial Zone, Shanghai
+				Shanghai    201201
+				CN
+
+D0-D0-03   (hex)		Samsung Electronics Co.,Ltd
+D0D003     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
 5C-76-D5   (hex)		Nokia
 5C76D5     (base 16)		Nokia
 				600 March Road
@@ -39604,6 +39604,12 @@ B85CEE     (base 16)		Baidu Online Network Technology (Beijing) Co., Ltd
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+8C-79-09   (hex)		Aruba, a Hewlett Packard Enterprise Company
+8C7909     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -78719,6 +78725,12 @@ F8D758     (base 16)		Veratron AG
 EC-8A-48   (hex)		Arista Networks
 EC8A48     (base 16)		Arista Networks
 				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+E8-10-98   (hex)		Aruba, a Hewlett Packard Enterprise Company
+E81098     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
 				Santa Clara  CA  95054
 				US
 
@@ -157607,6 +157619,12 @@ D0A9D3     (base 16)		EM Microelectronic
 				Cambridge    CB24 9ZR
 				GB
 
+00-92-A5   (hex)		LG Innotek
+0092A5     (base 16)		LG Innotek
+				26, Hanamsandan 5beon-ro
+				Gwangju  Gwangsan-gu  506-731
+				KR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -188975,12 +188993,6 @@ C0D2DD     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-AC-1E-92   (hex)		Samsung Electronics Co.,LTD
-AC1E92     (base 16)		Samsung Electronics Co.,LTD
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon    16677
-				KR
-
 00-68-EB   (hex)		HP Inc.
 0068EB     (base 16)		HP Inc.
 				10300 Energy Dr
@@ -189100,12 +189112,6 @@ E0CCF8     (base 16)		Xiaomi Communications Co Ltd
 				5030 Sugarloaf Parkway Bldg 6 
 				Lawrenceville  GA  30044
 				US
-
-38-68-A4   (hex)		Samsung Electronics Co.,LTD
-3868A4     (base 16)		Samsung Electronics Co.,LTD
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
 
 B4-A5-AC   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 B4A5AC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -196927,3 +196933,15 @@ B837B2     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
 				Santa Clara  CA  95054
 				US
+
+38-68-A4   (hex)		Samsung Electronics Co.,Ltd
+3868A4     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+AC-1E-92   (hex)		Samsung Electronics Co.,Ltd
+AC1E92     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon    16677
+				KR
