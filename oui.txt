@@ -27980,12 +27980,6 @@ D4C766     (base 16)		Acentic GmbH
 				Fremont  CA  94555
 				US
 
-00-30-2B   (hex)		INALP NETWORKS, INC.
-00302B     (base 16)		INALP NETWORKS, INC.
-				MERIEDWEG 7
-				    
-				CH
-
 00-30-01   (hex)		SMP
 003001     (base 16)		SMP
 				22, RUE DES COSMONAUTES
@@ -39629,6 +39623,12 @@ B4EDD5     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				Nagaokakyo-shi  Kyoto  617-8555
 				JP
 
+F0-74-8D   (hex)		Ruijie Networks Co.,LTD
+F0748D     (base 16)		Ruijie Networks Co.,LTD
+				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
+				Fuzhou  Fujian  350002
+				CN
+
 08-42-18   (hex)		Asyril SA
 084218     (base 16)		Asyril SA
 				Z.I. du Vivier 22
@@ -39641,24 +39641,6 @@ D85B22     (base 16)		Shenzhen Hohunet Technology Co., Ltd
 				Shenzhen  Gongdong  518000
 				CN
 
-84-39-8F   (hex)		Fortinet, Inc.
-84398F     (base 16)		Fortinet, Inc.
-				899 Kifer Road
-				Sunnyvale    94086
-				US
-
-98-0C-33   (hex)		Silicon Laboratories
-980C33     (base 16)		Silicon Laboratories
-				7000 W. William Cannon Dr.
-				Austin  TX  78735
-				US
-
-70-58-46   (hex)		Trig Avionics Limited
-705846     (base 16)		Trig Avionics Limited
-				Heriot Watt Research Park
-				Edinburgh    EH14 4AP
-				GB
-
 08-91-A3   (hex)		Amazon Technologies Inc.
 0891A3     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
@@ -39670,12 +39652,6 @@ D85B22     (base 16)		Shenzhen Hohunet Technology Co., Ltd
 				Room 5-301-A02, No. 3000,  Longdong Road
 				Pudong  Shanghai  201203
 				CN
-
-CC-08-FA   (hex)		Apple, Inc.
-CC08FA     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
 
 90-9B-6F   (hex)		Apple, Inc.
 909B6F     (base 16)		Apple, Inc.
@@ -39700,6 +39676,36 @@ A81AF1     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+98-0C-33   (hex)		Silicon Laboratories
+980C33     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Austin  TX  78735
+				US
+
+CC-08-FA   (hex)		Apple, Inc.
+CC08FA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+70-58-46   (hex)		Trig Avionics Limited
+705846     (base 16)		Trig Avionics Limited
+				Heriot Watt Research Park
+				Edinburgh    EH14 4AP
+				GB
+
+84-39-8F   (hex)		Fortinet, Inc.
+84398F     (base 16)		Fortinet, Inc.
+				899 Kifer Road
+				Sunnyvale    94086
+				US
+
+00-30-2B   (hex)		Inalp Solutions AG
+00302B     (base 16)		Inalp Solutions AG
+				Badenerstrasse 13
+				Brugg    5200
+				CH
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -118253,6 +118259,12 @@ FC9CA7     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+2C-00-2A   (hex)		Shenzhen TINNO Mobile Technology Corp.
+2C002A     (base 16)		Shenzhen TINNO Mobile Technology Corp.
+				Building, No.33, Xiandong Rd, Xili
+				Nanshan District, Shenzhen  PRC  518053
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -157823,18 +157835,6 @@ D8638C     (base 16)		Shenzhen Dttek Technology Co., Ltd.
 				Cambridge    CB24 9ZR
 				GB
 
-24-D3-37   (hex)		Xiaomi Communications Co Ltd
-24D337     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
-B4-63-6F   (hex)		Nokia Solutions and Networks GmbH & Co. KG
-B4636F     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
-				Werinherstrasse 91
-				München  Bavaria  D-81541
-				DE
-
 34-7D-E4   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 347DE4     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 				NO.268? Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
@@ -157847,17 +157847,29 @@ CCCF83     (base 16)		CIG SHANGHAI CO LTD
 				SHANGHAI    201114
 				CN
 
-1C-CA-41   (hex)		AO 
-1CCA41     (base 16)		AO 
-				Verhnyaya Krasnoselskaya, 11A, building 3, fl. 3, cab. 8.
-				Moscow    107140
-				RU
+24-D3-37   (hex)		Xiaomi Communications Co Ltd
+24D337     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+B4-63-6F   (hex)		Nokia Solutions and Networks GmbH & Co. KG
+B4636F     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
+				Werinherstrasse 91
+				München  Bavaria  D-81541
+				DE
 
 10-CF-0F   (hex)		Apple, Inc.
 10CF0F     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+1C-CA-41   (hex)		AO 
+1CCA41     (base 16)		AO 
+				Verhnyaya Krasnoselskaya, 11A, building 3, fl. 3, cab. 8.
+				Moscow    107140
+				RU
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -197281,3 +197293,9 @@ B4AEC1     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+80-AC-C8   (hex)		Phyplus Microelectronics Limited
+80ACC8     (base 16)		Phyplus Microelectronics Limited
+				304 Building 1 No.608 Sheng Xia Road
+				Shanghai    200000
+				CN
