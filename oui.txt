@@ -14159,12 +14159,6 @@ C8F386     (base 16)		Shenzhen Xiaoniao Technology Co.,Ltd
 				Futian District, Shenzhen  Guangdong  518040
 				CN
 
-E0-DC-A0   (hex)		Siemens Industrial Automation Products Ltd Chengdu
-E0DCA0     (base 16)		Siemens Industrial Automation Products Ltd Chengdu
-				Tianyuan Road 99
-				Cheng Du  Si Chuan  611731
-				CN
-
 84-2F-75   (hex)		Innokas Group
 842F75     (base 16)		Innokas Group
 				Tarjusojantie 12
@@ -39760,6 +39754,12 @@ E8D775     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Bertel Jungin aukio 9
 				Espoo    02600
 				FI
+
+E0-DC-A0   (hex)		Siemens Industrial Automation Products Ltd., Chengdu
+E0DCA0     (base 16)		Siemens Industrial Automation Products Ltd., Chengdu
+				Tianyuan Road 99
+				Cheng Du  Si Chuan  611731
+				CN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -78973,6 +78973,12 @@ B4B9E6     (base 16)		eero inc.
 				660 3rd Street
 				San Francisco  CA  94107
 				US
+
+88-62-5D   (hex)		BITNETWORKS CO.,LTD
+88625D     (base 16)		BITNETWORKS CO.,LTD
+				No.606, 83, Samwon-ro, Deogyang-gu, Goyang-si, Gyeonggi-do,Korea
+				Goyang-si    10550
+				KR
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -158099,6 +158105,18 @@ A4C23E     (base 16)		Huizhou Speed Wireless Technology Co.,Ltd
 				Dongjiang Hi tech Industrial Park, Shuikou  Huizhou, Guangdong  516000
 				CN
 
+AC-17-54   (hex)		tiko Energy Solutions AG
+AC1754     (base 16)		tiko Energy Solutions AG
+				Pflanzschulstrasse 7
+				Zürich  Zürich  8004
+				CH
+
+AC-E0-D6   (hex)		koreabts
+ACE0D6     (base 16)		koreabts
+				362-11, Jongga-ro, Jung-gu, Ulsan, Republic of Korea
+				Ulsan    44428
+				KR
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -197581,3 +197599,15 @@ D8031A     (base 16)		Laird Connectivity
 				3F.-1, No.145, Xianzheng 9th Rd.,
 				Zhubei    30251
 				TW
+
+0C-95-05   (hex)		The Chamberlain Group, Inc
+0C9505     (base 16)		The Chamberlain Group, Inc
+				300 Windsor Drive
+				Oak Brook  IL  60523
+				US
+
+08-E6-C9   (hex)		Business-intelligence of Oriental Nations Corporation Ltd.
+08E6C9     (base 16)		Business-intelligence of Oriental Nations Corporation Ltd.
+				101, Floor 7, Building 1, Yard 1, Chuangda Third Road, Chaoyang District, Beijing
+				Beijing    100102
+				CN
