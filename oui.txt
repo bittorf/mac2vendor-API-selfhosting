@@ -39917,6 +39917,18 @@ A87116     (base 16)		Earda Technologies co Ltd
 				Hsinchu    300
 				TW
 
+D8-58-C6   (hex)		Katch Asset Tracking Pty Limited 
+D858C6     (base 16)		Katch Asset Tracking Pty Limited 
+				98 Riley St
+				Darlinghurst   NSW  2010
+				AU
+
+2C-C6-A0   (hex)		Lumacron Technology Ltd.
+2CC6A0     (base 16)		Lumacron Technology Ltd.
+				4 Pitreavie Court, Pitreavie Business Park
+				Dunfermline  Fife  KY11 8UU
+				GB
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -79214,35 +79226,17 @@ AC8BA9     (base 16)		Ubiquiti Inc
 				Kanata  Ontario  K2K 2E6
 				CA
 
-D8-0A-E6   (hex)		zte corporation
-D80AE6     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
+08-15-AE   (hex)		China Mobile Group Device Co.,Ltd.
+0815AE     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
 				CN
 
-48-9E-9D   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
-489E9D     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
-				No.2,Jin-da Road,Huinan Industrial Park
-				Hui Zhou  Guangdong  516025
-				CN
-
-9C-54-16   (hex)		Cisco Systems, Inc
-9C5416     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-9C-65-EE   (hex)		DZS Inc.
-9C65EE     (base 16)		DZS Inc.
-				DASAN Tower 8F, 49 Daewangpangyo-ro644beon-gil Bundang-gu
-				Seongnam-si  Gyeonggi-do  13493
-				KR
-
-20-BA-36   (hex)		u-blox AG
-20BA36     (base 16)		u-blox AG
-				Zuercherstrasse, 68
-				Thalwil  Switzerland  CH-8800
-				CH
+04-B4-FE   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+04B4FE     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+				Alt-Moabit 95
+				Berlin  Berlin  10559
+				DE
 
 18-F4-6B   (hex)		Telenor Connexion AB
 18F46B     (base 16)		Telenor Connexion AB
@@ -79267,6 +79261,36 @@ CCA174     (base 16)		Meta Platforms Technologies, LLC
 				1601 Willow Rd
 				Menlo Park  CA  94025
 				US
+
+48-9E-9D   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
+489E9D     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
+				No.2,Jin-da Road,Huinan Industrial Park
+				Hui Zhou  Guangdong  516025
+				CN
+
+D8-0A-E6   (hex)		zte corporation
+D80AE6     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+9C-65-EE   (hex)		DZS Inc.
+9C65EE     (base 16)		DZS Inc.
+				DASAN Tower 8F, 49 Daewangpangyo-ro644beon-gil Bundang-gu
+				Seongnam-si  Gyeonggi-do  13493
+				KR
+
+9C-54-16   (hex)		Cisco Systems, Inc
+9C5416     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+20-BA-36   (hex)		u-blox AG
+20BA36     (base 16)		u-blox AG
+				Zuercherstrasse, 68
+				Thalwil  Switzerland  CH-8800
+				CH
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -118930,6 +118954,12 @@ E01FFC     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., 
 				3F., No. 246, Bo'ai St., Shulin Dist.,
 				New Taipei    23805
 				TW
+
+6C-8F-4E   (hex)		Chongqing Yipingfang Technology Co., Ltd.
+6C8F4E     (base 16)		Chongqing Yipingfang Technology Co., Ltd.
+				No. 1-10, Tieshan Road, Biquan Street, Bishan District, Chongqing
+				ChongQing    402760
+				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -198439,3 +198469,21 @@ CCACFE     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 				No. 1500 Zuchongzhi Rd, Building #3
 				Shanghai    201203
 				CN
+
+4C-23-1A   (hex)		Extreme Networks, Inc.
+4C231A     (base 16)		Extreme Networks, Inc.
+				6480 Via Del Oro
+				San Jose  CA  95119
+				US
+
+F4-00-46   (hex)		ON Semiconductor
+F40046     (base 16)		ON Semiconductor
+				5005 East McDowell Road
+				Phoenix    85008
+				US
+
+08-BF-B8   (hex)		ASUSTek COMPUTER INC.
+08BFB8     (base 16)		ASUSTek COMPUTER INC.
+				No.15,Lide Rd., Beitou, Dist.,Taipei 112,Taiwan
+				Taipei  Taiwan  112
+				TW
