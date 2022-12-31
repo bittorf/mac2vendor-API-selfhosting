@@ -39953,6 +39953,18 @@ FCD749     (base 16)		Amazon Technologies Inc.
 				Hsinchu    300
 				TW
 
+14-84-77   (hex)		New H3C Technologies Co., Ltd
+148477     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
+14-96-2D   (hex)		New H3C Technologies Co., Ltd
+14962D     (base 16)		New H3C Technologies Co., Ltd
+				466 Changhe Road, Binjiang District
+				Hangzhou  Zhejiang  310052
+				CN
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -79316,16 +79328,16 @@ D80AE6     (base 16)		zte corporation
 				Thalwil  Switzerland  CH-8800
 				CH
 
+A4-6D-D4   (hex)		Silicon Laboratories
+A46DD4     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Austin  TX  78735
+				US
+
 8C-C5-8C   (hex)		ShenZhen Elsky Technology Co.,LTD
 8CC58C     (base 16)		ShenZhen Elsky Technology Co.,LTD
 				401, building A, wanguocheng, No. 9, Pingji Avenue, Shanglilang community, Nanwan street, Longgang District, Shenzhen
 				ShenZhen  GuangDong  518000
-				CN
-
-E0-1F-6A   (hex)		Huawei Device Co., Ltd.
-E01F6A     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
 				CN
 
 00-56-6D   (hex)		Huawei Device Co., Ltd.
@@ -79340,17 +79352,23 @@ E01F6A     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+64-52-34   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+645234     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
+E0-1F-6A   (hex)		Huawei Device Co., Ltd.
+E01F6A     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 2C-70-4F   (hex)		zte corporation
 2C704F     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
-
-A4-6D-D4   (hex)		Silicon Laboratories
-A46DD4     (base 16)		Silicon Laboratories
-				7000 W. William Cannon Dr.
-				Austin  TX  78735
-				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -119027,36 +119045,6 @@ E01FFC     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., 
 				New Taipei    23805
 				TW
 
-DC-9E-AB   (hex)		Chongqing Yipingfang Technology Co., Ltd.
-DC9EAB     (base 16)		Chongqing Yipingfang Technology Co., Ltd.
-				No. 1-10, Tieshan Road, Biquan Street, Bishan District, Chongqing
-				ChongQing    402760
-				CN
-
-74-D6-E5   (hex)		Huawei Device Co., Ltd.
-74D6E5     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-34-AF-A3   (hex)		Recogni Inc
-34AFA3     (base 16)		Recogni Inc
-				2590 N 1ST STSuite 320
-				San Jose  CA  95131
-				US
-
-0C-01-4B   (hex)		zte corporation
-0C014B     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-D8-7A-3B   (hex)		Silicon Laboratories
-D87A3B     (base 16)		Silicon Laboratories
-				7000 W. William Cannon Dr.
-				Austin  TX  78735
-				US
-
 A8-C5-6F   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 A8C56F     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
@@ -119073,6 +119061,42 @@ AC7A94     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 04DA28     (base 16)		Chongqing Zhouhai Intelligent Technology Co., Ltd
 				3rd Floor, Building A, ICC Industrial Park, Kaicheng Second Road, Hangcheng Street, Baoan District, Shenzhen City
 				shenzhen    518110
+				CN
+
+0C-01-4B   (hex)		zte corporation
+0C014B     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+34-AF-A3   (hex)		Recogni Inc
+34AFA3     (base 16)		Recogni Inc
+				2590 N 1ST STSuite 320
+				San Jose  CA  95131
+				US
+
+D8-7A-3B   (hex)		Silicon Laboratories
+D87A3B     (base 16)		Silicon Laboratories
+				7000 W. William Cannon Dr.
+				Austin  TX  78735
+				US
+
+98-8C-B3   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+988CB3     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
+DC-9E-AB   (hex)		Chongqing Yipingfang Technology Co., Ltd.
+DC9EAB     (base 16)		Chongqing Yipingfang Technology Co., Ltd.
+				No. 1-10, Tieshan Road, Biquan Street, Bishan District, Chongqing
+				ChongQing    402760
+				CN
+
+74-D6-E5   (hex)		Huawei Device Co., Ltd.
+74D6E5     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
 				CN
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -198661,3 +198685,9 @@ D824EC     (base 16)		Plenom A/S
 				Pi 2, Soften
 				Hinnerup  Favrskov  8382
 				DK
+
+D0-16-F0   (hex)		IEEE Registration Authority
+D016F0     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
