@@ -36722,12 +36722,6 @@ EC50AA     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Santa Clara  CA  95054
 				US
 
-B4-45-06   (hex)		Dell Inc.
-B44506     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 CC-A3-BD   (hex)		ITEL MOBILE LIMITED
 CCA3BD     (base 16)		ITEL MOBILE LIMITED
 				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
@@ -38230,12 +38224,6 @@ B067B5     (base 16)		Apple, Inc.
 				Organize san
 				Manisa  Turket  45030
 				TR
-
-04-BF-1B   (hex)		Dell Inc.
-04BF1B     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
 
 08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
 081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
@@ -39989,12 +39977,6 @@ E03C1C     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-58-10-31   (hex)		Hon Hai Precision IND.CO.,LTD
-581031     (base 16)		Hon Hai Precision IND.CO.,LTD
-				No. 66 Chung Shan Road TU-Cheng Industrial district TAIPEI TAIWAN 
-				TAIPEI  TAIWAN  33859
-				CN
-
 AC-91-9B   (hex)		Wistron Neweb Corporation
 AC919B     (base 16)		Wistron Neweb Corporation
 				No.20,Park Avenue II,Hsinchu Science Park
@@ -40007,17 +39989,65 @@ CCF3C8     (base 16)		Technicolor CH USA Inc.
 				Lawrenceville   GA  30044
 				US
 
-44-20-63   (hex)		Continental Automotive Technologies GmbH
-442063     (base 16)		Continental Automotive Technologies GmbH
-				Siemensstr. 12
-				Regensburg    93055
-				DE
+58-10-31   (hex)		Hon Hai Precision IND.CO.,LTD
+581031     (base 16)		Hon Hai Precision IND.CO.,LTD
+				No. 66 Chung Shan Road TU-Cheng Industrial district TAIPEI TAIWAN 
+				TAIPEI  TAIWAN  33859
+				CN
 
 F8-0D-A9   (hex)		Zyxel Communications Corporation
 F80DA9     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
 				Hsichu  Taiwan  300
 				TW
+
+44-20-63   (hex)		Continental Automotive Technologies GmbH
+442063     (base 16)		Continental Automotive Technologies GmbH
+				Siemensstr. 12
+				Regensburg    93055
+				DE
+
+48-5A-0D   (hex)		Juniper Networks
+485A0D     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+B4-45-06   (hex)		Dell Inc.
+B44506     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+04-BF-1B   (hex)		Dell Inc.
+04BF1B     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+F0-A0-B1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+F0A0B1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+40-4F-42   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+404F42     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+30-86-F1   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+3086F1     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+04-36-B8   (hex)		I&C Technology
+0436B8     (base 16)		I&C Technology
+				I&C Building, 24, Pangyo-ro 255beon-gil, Bundang-gu
+				Seongnam-si  Gyeonggi-do  13486
+				KR
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -78275,12 +78305,6 @@ F89A25     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-6C-3C-8C   (hex)		Dell Inc.
-6C3C8C     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 F8-71-0C   (hex)		Xiaomi Communications Co Ltd
 F8710C     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
@@ -78381,12 +78405,6 @@ A8F1B2     (base 16)		Allwinner Technology Co., Ltd
 90F82E     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
-				US
-
-C4-5A-B1   (hex)		Dell Inc.
-C45AB1     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
 				US
 
 94-98-69   (hex)		zte corporation
@@ -79483,6 +79501,60 @@ A8BD3A     (base 16)		UNION MAN TECHNOLOGY CO.,LTD
 				K. Baršausko st. 66, Kaunas
 				Kaunas    LT-51436
 				LT
+
+A8-B0-28   (hex)		CubePilot Pty Ltd
+A8B028     (base 16)		CubePilot Pty Ltd
+				153 Mercer Street
+				Geelong  Victoria  3220
+				AU
+
+40-7F-5F   (hex)		Juniper Networks
+407F5F     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+6C-3C-8C   (hex)		Dell Inc.
+6C3C8C     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+C4-5A-B1   (hex)		Dell Inc.
+C45AB1     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+54-EF-43   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+54EF43     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+D8-1B-B5   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D81BB5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+84-64-DD   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+8464DD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+68-A4-6A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+68A46A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+54-08-3B   (hex)		IEEE Registration Authority
+54083B     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -115799,12 +115871,6 @@ F8B132     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Anyang-si  Gyeonggi-do  14118
 				KR
 
-E8-B5-D0   (hex)		Dell Inc.
-E8B5D0     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 E8-CB-ED   (hex)		 Chipsea Technologies(Shenzhen) Corp.
 E8CBED     (base 16)		 Chipsea Technologies(Shenzhen) Corp.
 				9F,Block A,Garden City Digital Building,No.1079 Nanhai Road,Nanshan District,Shenzhen
@@ -116266,12 +116332,6 @@ A8587C     (base 16)		Shoogee GmbH & Co. KG
 				9F,Block A,Garden City Digital Building,No.1079 Nanhai Road,Nanshan District,Shenzhen
 				Shenzhen    518000
 				CN
-
-08-92-04   (hex)		Dell Inc.
-089204     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
 
 40-67-9B   (hex)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
 40679B     (base 16)		Shenzhen Skyworth  Digital  Technology  CO., Ltd
@@ -119320,6 +119380,60 @@ F8EDAE     (base 16)		MOBIWIRE MOBILES(NINGBO) CO.,LTD
 				884-3, Seongnam-daero, Bundang-gu
 				Seongnam-si  Gyeonggi-do  13517
 				KR
+
+94-98-8F   (hex)		Sagemcom Broadband SAS
+94988F     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+F0-7B-65   (hex)		Sagemcom Broadband SAS
+F07B65     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+E8-B5-D0   (hex)		Dell Inc.
+E8B5D0     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+08-92-04   (hex)		Dell Inc.
+089204     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+B0-21-6F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B0216F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+94-DF-34   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+94DF34     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+74-30-AF   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+7430AF     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+28-BE-F3   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+28BEF3     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
+				CN
+
+E0-CB-19   (hex)		Nokia
+E0CB19     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -155015,12 +155129,6 @@ CC3F8A     (base 16)		KOMATSU LTD.
 				Kusatsu City  Shiga  525-8555
 				JP
 
-F4-EE-08   (hex)		Dell Inc.
-F4EE08     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 10-00-20   (hex)		Apple, Inc.
 100020     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -155254,12 +155362,6 @@ D48FA2     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
-
-90-8D-6E   (hex)		Dell Inc.
-908D6E     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
 
 3C-38-F4   (hex)		Sony Corporation
 3C38F4     (base 16)		Sony Corporation
@@ -155739,12 +155841,6 @@ FC0296     (base 16)		Xiaomi Communications Co Ltd
 60E85B     (base 16)		Texas Instruments
 				12500 TI Blvd
 				Dallas  TX  75243
-				US
-
-EC-2A-72   (hex)		Dell Inc.
-EC2A72     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
 				US
 
 B4-BA-02   (hex)		Agatel Ltd
@@ -156407,12 +156503,6 @@ D83DCC     (base 16)		shenzhen UDD Technologies,co.,Ltd
 				ShenZhen  GuangZhou  518055
 				CN
 
-00-BE-43   (hex)		Dell Inc.
-00BE43     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 CC-60-C8   (hex)		Microsoft Corporation
 CC60C8     (base 16)		Microsoft Corporation
 				One Microsoft Way
@@ -157043,12 +157133,6 @@ BC4434     (base 16)		Shenzhen TINNO Mobile Technology Corp.
 				Minato-ku  Tokyo  108-0075
 				JP
 
-60-5B-30   (hex)		Dell Inc.
-605B30     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 34-AC-11   (hex)		China Mobile Group Device Co.,Ltd.
 34AC11     (base 16)		China Mobile Group Device Co.,Ltd.
 				32 Xuanwumen West Street,Xicheng District
@@ -157348,12 +157432,6 @@ A8DE68     (base 16)		Beijing Wide Technology Co.,Ltd
 				Unit East Block22-24/F,Skyworth semiconductor design  Bldg., Gaoxin Ave.4.S.,Nanshan District,Shenzhen,China
 				SHENZHEN  GUANGDONG  518057
 				CN
-
-C8-4B-D6   (hex)		Dell Inc.
-C84BD6     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
 
 6C-30-2A   (hex)		Texas Instruments
 6C302A     (base 16)		Texas Instruments
@@ -158357,12 +158435,6 @@ A03975     (base 16)		Leo Bodnar Electronics Ltd
 				Silverstone    NN12 8UP
 				GB
 
-E8-65-5F   (hex)		Dell Inc.
-E8655F     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 EC-83-B7   (hex)		PUWELL CLOUD TECH LIMITED
 EC83B7     (base 16)		PUWELL CLOUD TECH LIMITED
 				Room 1702, 17/F, Hong Kong Trade Centre, Nos. 161-167 Des Voeux Road Central, Hong Kong
@@ -158543,12 +158615,6 @@ C45379     (base 16)		Micronview Limited Liability Company
 				AUSTIN    787015
 				US
 
-E8-B2-65   (hex)		Dell Inc.
-E8B265     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 80-4A-F2   (hex)		Sonos, Inc.
 804AF2     (base 16)		Sonos, Inc.
 				614 Chapala St
@@ -158661,12 +158727,6 @@ FC315D     (base 16)		Apple, Inc.
 4C421E     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
-				US
-
-C4-CB-E1   (hex)		Dell Inc.
-C4CBE1     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
 				US
 
 40-8E-F6   (hex)		Infinix mobility limited
@@ -159215,6 +159275,48 @@ A83A79     (base 16)		Mist Systems, Inc.
 				Cupertino  CA  95014
 				US
 
+EC-2A-72   (hex)		Dell Inc.
+EC2A72     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+00-BE-43   (hex)		Dell Inc.
+00BE43     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+60-5B-30   (hex)		Dell Inc.
+605B30     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+C8-4B-D6   (hex)		Dell Inc.
+C84BD6     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+E8-65-5F   (hex)		Dell Inc.
+E8655F     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+E8-B2-65   (hex)		Dell Inc.
+E8B265     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+AC-91-A1   (hex)		Dell Inc.
+AC91A1     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
 A8-52-D4   (hex)		Aruba, a Hewlett Packard Enterprise Company
 A852D4     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				3333 Scott Blvd
@@ -159227,11 +159329,53 @@ A852D4     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				Shang hai    200040
 				CN
 
+F4-EE-08   (hex)		Dell Inc.
+F4EE08     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+90-8D-6E   (hex)		Dell Inc.
+908D6E     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
 F4-D5-80   (hex)		YAMAHA CORPORATION
 F4D580     (base 16)		YAMAHA CORPORATION
 				10-1 Nakazawa-cho, Naka-ku
 				Hamamatsu  Shizuoka  430-8650
 				JP
+
+C4-CB-E1   (hex)		Dell Inc.
+C4CBE1     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+98-4B-06   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+984B06     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+AC-FF-6B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+ACFF6B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+84-4D-BE   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+844DBE     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+80-B9-46   (hex)		Nokia
+80B946     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -173481,12 +173625,6 @@ F8FEA8     (base 16)		Technico Japan Corporation
 102831     (base 16)		Morion Inc.
 				Shosse Kosmonavtov, 111
 				Perm  Permsky Krai  614990
-				US
-
-EC-2C-49   (hex)		University of Tokyo
-EC2C49     (base 16)		University of Tokyo
-				4-6-1 Komaba
-				Meguro-ku  Tokyo  153-8904
 				US
 
 D8-29-16   (hex)		Ascent Communication Technology
@@ -195344,12 +195482,6 @@ C0F9D2     (base 16)		arkona technologies GmbH
 				Iwaki  Fukushima  970-1192
 				JP
 
-A0-29-19   (hex)		Dell Inc.
-A02919     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 24-12-81   (hex)		China Mobile Group Device Co.,Ltd.
 241281     (base 16)		China Mobile Group Device Co.,Ltd.
 				32 Xuanwumen West Street,Xicheng District
@@ -197228,12 +197360,6 @@ B43A31     (base 16)		Silicon Laboratories
 				Austin  TX  78701
 				US
 
-CC-96-E5   (hex)		Dell Inc.
-CC96E5     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock  TX  78682
-				US
-
 74-24-9F   (hex)		TIBRO Corp.
 74249F     (base 16)		TIBRO Corp.
 				251 Little Falls Drive
@@ -199027,3 +199153,27 @@ ECED73     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
 				US
+
+3C-46-A1   (hex)		Ruckus Wireless
+3C46A1     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
+
+A0-29-19   (hex)		Dell Inc.
+A02919     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+CC-96-E5   (hex)		Dell Inc.
+CC96E5     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
+EC-2C-49   (hex)		NakaoLab, The University of Tokyo
+EC2C49     (base 16)		NakaoLab, The University of Tokyo
+				Engineering Building 3, Room 445, 7-3-1 Hongo
+				Tokyo  Bunkyoku  113-0033
+				JP
