@@ -17552,12 +17552,6 @@ E86CDA     (base 16)		Supercomputers and Neurocomputers Research Center
 				Sunnyvale  CA  94089
 				US
 
-24-A4-2C   (hex)		KOUKAAM a.s.
-24A42C     (base 16)		KOUKAAM a.s.
-				U vinnych sklepu 7
-				Prague    190 00
-				CZ
-
 4C-30-89   (hex)		Thales Transportation Systems GmbH
 4C3089     (base 16)		Thales Transportation Systems GmbH
 				Bierweg 2
@@ -40007,17 +40001,17 @@ F80DA9     (base 16)		Zyxel Communications Corporation
 				Sunnyvale  CA  94089
 				US
 
-B4-45-06   (hex)		Dell Inc.
-B44506     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock   TX  78682
-				US
+30-86-F1   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+3086F1     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
 
-04-BF-1B   (hex)		Dell Inc.
-04BF1B     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock   TX  78682
-				US
+04-36-B8   (hex)		I&C Technology
+0436B8     (base 16)		I&C Technology
+				I&C Building, 24, Pangyo-ro 255beon-gil, Bundang-gu
+				Seongnam-si  Gyeonggi-do  13486
+				KR
 
 F0-A0-B1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 F0A0B1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -40031,23 +40025,35 @@ F0A0B1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-30-86-F1   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-3086F1     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
+B4-45-06   (hex)		Dell Inc.
+B44506     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
 
-04-36-B8   (hex)		I&C Technology
-0436B8     (base 16)		I&C Technology
-				I&C Building, 24, Pangyo-ro 255beon-gil, Bundang-gu
-				Seongnam-si  Gyeonggi-do  13486
-				KR
+04-BF-1B   (hex)		Dell Inc.
+04BF1B     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
 
 38-A8-51   (hex)		Quickset Defense Technologies, LLC
 38A851     (base 16)		Quickset Defense Technologies, LLC
 				3650 Woodhead Drive
 				Northbrook   IL  60062
 				US
+
+24-A4-2C   (hex)		NETIO products a.s.
+24A42C     (base 16)		NETIO products a.s.
+				U Pily 3
+				Prague    143 00
+				CZ
+
+A8-88-1F   (hex)		SERVERCOM (INDIA) PRIVATE LIMITED
+A8881F     (base 16)		SERVERCOM (INDIA) PRIVATE LIMITED
+				E-43/1 OKHLA INDUSTRIAL AREA PHASE-II NEW DELHI SOUTH DELHI
+				NEW DELHI    NA
+				IN
 
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
@@ -79555,6 +79561,12 @@ A8B028     (base 16)		CubePilot Pty Ltd
 				Otto-Hahn-Ring 6
 				Munich    81739
 				DE
+
+E0-73-E7   (hex)		HP Inc.
+E073E7     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -119447,6 +119459,12 @@ E8B5D0     (base 16)		Dell Inc.
 				DONG GUAN  GUANG DONG  523860
 				CN
 
+B4-56-FA   (hex)		IOPSYS Software Solutions
+B456FA     (base 16)		IOPSYS Software Solutions
+				Krukmakargatan 21
+				Stockholm  Stockholm  118 51
+				SE
+
 68-F6-3B   (hex)		Amazon Technologies Inc.
 68F63B     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
@@ -119458,12 +119476,6 @@ E8B5D0     (base 16)		Dell Inc.
 				Carl-Benz-Strasse 28
 				Burbach    57299
 				DE
-
-B4-56-FA   (hex)		IOPSYS Software Solutions
-B456FA     (base 16)		IOPSYS Software Solutions
-				Krukmakargatan 21
-				Stockholm  Stockholm  118 51
-				SE
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -159413,6 +159425,12 @@ ACFF6B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				MONTAUBAN    82000
 				FR
 
+38-AB-16   (hex)		NPO RTT LLC
+38AB16     (base 16)		NPO RTT LLC
+				Goncharnaya st,  30, bld 1, B529
+				Moscow  Select State  115172
+				RU
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -199249,3 +199267,9 @@ E84C4A     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
 				US
+
+E8-8F-C4   (hex)		MOBIWIRE MOBILES(NINGBO) CO.,LTD
+E88FC4     (base 16)		MOBIWIRE MOBILES(NINGBO) CO.,LTD
+				Buliding B,Bird Indusrtial Park No.999 Dacheng Road,Fenghua Zhejiang,China
+				NingBo  ZheJiang  315500
+				CN
