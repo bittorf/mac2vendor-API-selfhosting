@@ -79610,12 +79610,6 @@ E073E7     (base 16)		HP Inc.
 				Spring  TX  77389
 				US
 
-C8-13-8B   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-C8138B     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
 34-AA-31   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 34AA31     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				4F,Block A, Skyworth?Building,
@@ -79624,6 +79618,24 @@ C8138B     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 
 A0-4C-0C   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 A04C0C     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+C8-98-28   (hex)		zte corporation
+C89828     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+DC-36-42   (hex)		zte corporation
+DC3642     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+C8-13-8B   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+C8138B     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				4F,Block A, Skyworth?Building,
 				Shenzhen  Guangdong  518057
 				CN
@@ -79640,16 +79652,16 @@ A04C0C     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				Shenzhen  Guangdong  518104
 				CN
 
-C8-98-28   (hex)		zte corporation
-C89828     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
+20-E4-6F   (hex)		vivo Mobile Communication Co., Ltd.
+20E46F     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
 				CN
 
-DC-36-42   (hex)		zte corporation
-DC3642     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
+60-DC-81   (hex)		AltoBeam Inc.
+60DC81     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -119619,6 +119631,18 @@ C068CC     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 2CC253     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
+				US
+
+90-3C-1D   (hex)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+903C1D     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+				Qianwangang Road 218
+				Qingdao  Shandong  266510
+				CN
+
+BC-F4-99   (hex)		Rockwell Automation
+BCF499     (base 16)		Rockwell Automation
+				1 Allen-Bradley Dr.
+				Mayfield Heights  OH  44124-6118
 				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
@@ -159653,6 +159677,18 @@ D88ED4     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
+B8-60-61   (hex)		China Mobile Group Device Co.,Ltd.
+B86061     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
+
+8C-DF-2C   (hex)		vivo Mobile Communication Co., Ltd.
+8CDF2C     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -199511,6 +199547,12 @@ BC3340     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
+8C-02-CD   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+8C02CD     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
+				CN
+
 94-7F-D8   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 947FD8     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				4F,Block A, Skyworth?Building,
@@ -199523,11 +199565,11 @@ BC3340     (base 16)		Cisco Meraki
 				Shenzhen  Guangdong  518057
 				CN
 
-18-AA-1E   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-18AA1E     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
+48-45-CF   (hex)		LLC Proizvodstvennaya Kompania TransService
+4845CF     (base 16)		LLC Proizvodstvennaya Kompania TransService
+				Ulitsa Podolskih Kursantov,  build. 3, of. 133
+				Moscow  Moscow  117545
+				RU
 
 FC-7A-58   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 FC7A58     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
@@ -199535,17 +199577,23 @@ FC7A58     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				Shenzhen  Guangdong  518057
 				CN
 
-48-45-CF   (hex)		LLC Proizvodstvennaya Kompania TransService
-4845CF     (base 16)		LLC Proizvodstvennaya Kompania TransService
-				Ulitsa Podolskih Kursantov,  build. 3, of. 133
-				Moscow  Moscow  117545
-				RU
-
-8C-02-CD   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-8C02CD     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-				19-22# Building, Star-net Science Plaza, Juyuanzhou,
-				FUZHOU  FUJIAN  350002
+18-AA-1E   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+18AA1E     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
 				CN
+
+50-E5-38   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+50E538     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
+				No.555 Qianmo Road 
+				Hangzhou  Zhejiang  310052
+				CN
+
+E4-8E-BB   (hex)		Rockwell Automation
+E48EBB     (base 16)		Rockwell Automation
+				1 Allen-Bradley Dr.
+				Mayfield Heights  OH  44124-6118
+				US
 
 54-F8-F0   (hex)		Tesla Inc
 54F8F0     (base 16)		Tesla Inc
