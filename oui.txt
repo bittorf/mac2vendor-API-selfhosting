@@ -40103,6 +40103,24 @@ FC84A7     (base 16)		Murata Manufacturing Co., Ltd.
 				BUCHEONSI  KYEONGGIDO  14502
 				KR
 
+4C-EC-0F   (hex)		Cisco Systems, Inc
+4CEC0F     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+D4-BA-FA   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+D4BAFA     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+5C-E6-88   (hex)		VECOS Europe B.V.
+5CE688     (base 16)		VECOS Europe B.V.
+				ESP 237
+				Eindhoven  Noord-Brabant  5633 AD
+				NL
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -79698,6 +79716,12 @@ F82E0C     (base 16)		Texas Instruments
 84F175     (base 16)		Jiangxi Xunte Intelligent Terminal Co., Ltd
 				16 # 1-3/F, Zhongxing Nanchang Software Industrial Park, No. 688, Aixihu North Road, Nanchang High-tech Industrial Development Zone, Nanchang, Jiangxi Province
 				Nanchang  Jiangxi  330000
+				CN
+
+E4-38-19   (hex)		Shenzhen Hi-Link Electronic CO.,Ltd.
+E43819     (base 16)		Shenzhen Hi-Link Electronic CO.,Ltd.
+				Room 1705, 1706, 1709A, 17th Floor, Building E, Xinghe WORLD, Minle Community, Minzhi Street, Longhua District
+				Shenzhen  Guangdong  518000
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -119704,6 +119728,30 @@ D4E95E     (base 16)		Texas Instruments
 				Room 313-2511, 3rd Floor, Shanshui Building, No. 3, Gulou East Street, Miyun District
 				Beijing    101500
 				CN
+
+24-6C-84   (hex)		Cisco Systems, Inc
+246C84     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+90-EB-50   (hex)		Cisco Systems, Inc
+90EB50     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+3C-2E-F5   (hex)		Silicon Laboratories
+3C2EF5     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
+60-95-32   (hex)		Zebra Technologies Inc.
+609532     (base 16)		Zebra Technologies Inc.
+				ONE ZEBRA PLAZA
+				HOLTSVILLE  NY  11742
+				US
 
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
@@ -159773,6 +159821,18 @@ D88ED4     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
+48-31-B7   (hex)		Espressif Inc.
+4831B7     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+54-32-04   (hex)		Espressif Inc.
+543204     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -199682,11 +199742,17 @@ E48EBB     (base 16)		Rockwell Automation
 				Austin  TX  78725
 				US
 
-24-BF-74   (hex)		Hamamatsu Photonics K.K.
-24BF74     (base 16)		Hamamatsu Photonics K.K.
-				1126-1, Ichino-cho, Higashi-ku
-				Hamamatsu-City  Shizuoka-ken  435-8558
-				JP
+14-2D-41   (hex)		Silicon Laboratories
+142D41     (base 16)		Silicon Laboratories
+				400 West Cesar Chavez Street
+				Austin  TX  78701
+				US
+
+A8-2A-D6   (hex)		Arthrex Inc.
+A82AD6     (base 16)		Arthrex Inc.
+				1370 Creekside Boulevard
+				Naples  FL  34108
+				US
 
 FC-48-C9   (hex)		Yobiiq Intelligence B.V.
 FC48C9     (base 16)		Yobiiq Intelligence B.V.
@@ -199694,11 +199760,23 @@ FC48C9     (base 16)		Yobiiq Intelligence B.V.
 				Geleen  Limburg  6163CZ
 				NL
 
-A0-66-36   (hex)		Intracom SA Telecom Solutions
-A06636     (base 16)		Intracom SA Telecom Solutions
-				19.7 klm Marcopoulo Ave
-				PEANIA  ATTIKI  19001
-				GR
+F4-AA-D0   (hex)		OHSUNG
+F4AAD0     (base 16)		OHSUNG
+				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
+				GUMI  GYEONG BUK  730-030
+				KR
+
+58-56-9F   (hex)		Cisco Systems, Inc
+58569F     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+24-BF-74   (hex)		Hamamatsu Photonics K.K.
+24BF74     (base 16)		Hamamatsu Photonics K.K.
+				1126-1, Ichino-cho, Higashi-ku
+				Hamamatsu-City  Shizuoka-ken  435-8558
+				JP
 
 64-1C-10   (hex)		Texas Instruments
 641C10     (base 16)		Texas Instruments
@@ -199706,8 +199784,20 @@ A06636     (base 16)		Intracom SA Telecom Solutions
 				Dallas  TX  75243
 				US
 
-F4-AA-D0   (hex)		OHSUNG
-F4AAD0     (base 16)		OHSUNG
-				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
-				GUMI  GYEONG BUK  730-030
-				KR
+A0-66-36   (hex)		Intracom SA Telecom Solutions
+A06636     (base 16)		Intracom SA Telecom Solutions
+				19.7 klm Marcopoulo Ave
+				PEANIA  ATTIKI  19002
+				GR
+
+58-43-AB   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+5843AB     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+14-18-44   (hex)		Xenon Smart Teknoloji Ltd.
+141844     (base 16)		Xenon Smart Teknoloji Ltd.
+				Tatlisu Mh. Akdag Cd. No:3-5
+				Umraniye  Istanbul  34774
+				TR
