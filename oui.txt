@@ -40085,42 +40085,6 @@ E028B1     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 				Chongqing  Chongqing  401331
 				CN
 
-FC-84-A7   (hex)		Murata Manufacturing Co., Ltd.
-FC84A7     (base 16)		Murata Manufacturing Co., Ltd.
-				1-10-1, Higashikotari
-				Nagaokakyo-shi  Kyoto  617-8555
-				JP
-
-88-3F-37   (hex)		UHTEK CO., LTD.
-883F37     (base 16)		UHTEK CO., LTD.
-				403DONG 503HO, 655 PYEONGCHEON-RO
-				BUCHEONSI  KYEONGGIDO  14502
-				KR
-
-4C-EC-0F   (hex)		Cisco Systems, Inc
-4CEC0F     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-D4-BA-FA   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-D4BAFA     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
-5C-E6-88   (hex)		VECOS Europe B.V.
-5CE688     (base 16)		VECOS Europe B.V.
-				ESP 237
-				Eindhoven  Noord-Brabant  5633 AD
-				NL
-
-48-93-DC   (hex)		UNIWAY INFOCOM PVT LTD
-4893DC     (base 16)		UNIWAY INFOCOM PVT LTD
-				BLOCK C 9 4 WAZIRPUR INDUSTRIAL AREA
-				NEW DELHI  DELHI  110052
-				IN
-
 28-73-F6   (hex)		Amazon Technologies Inc.
 2873F6     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
@@ -40132,6 +40096,42 @@ C4EBFF     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
+
+88-3F-37   (hex)		UHTEK CO., LTD.
+883F37     (base 16)		UHTEK CO., LTD.
+				403DONG 503HO, 655 PYEONGCHEON-RO
+				BUCHEONSI  KYEONGGIDO  14502
+				KR
+
+5C-E6-88   (hex)		VECOS Europe B.V.
+5CE688     (base 16)		VECOS Europe B.V.
+				ESP 237
+				Eindhoven  Noord-Brabant  5633 AD
+				NL
+
+D4-BA-FA   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+D4BAFA     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+FC-84-A7   (hex)		Murata Manufacturing Co., Ltd.
+FC84A7     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
+48-93-DC   (hex)		UNIWAY INFOCOM PVT LTD
+4893DC     (base 16)		UNIWAY INFOCOM PVT LTD
+				BLOCK C 9 4 WAZIRPUR INDUSTRIAL AREA
+				NEW DELHI  DELHI  110052
+				IN
+
+4C-EC-0F   (hex)		Cisco Systems, Inc
+4CEC0F     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 00-80-B8   (hex)		DMG MORI Digital Co., LTD
 0080B8     (base 16)		DMG MORI Digital Co., LTD
@@ -79759,6 +79759,24 @@ E82404     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+3C-EF-42   (hex)		TCT mobile ltd
+3CEF42     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
+				CN
+
+B0-A3-F2   (hex)		Huaqin Technology Co. LTD
+B0A3F2     (base 16)		Huaqin Technology Co. LTD
+				11th Floor, Unit, No.399 Keyuan Road
+				Pudong  Shanghai  201203
+				CN
+
+F8-66-91   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+F86691     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
 
 84-80-94   (hex)		Meter, Inc.
 848094     (base 16)		Meter, Inc.
@@ -119825,6 +119843,18 @@ C04943     (base 16)		zte corporation
 				Nanning  Guangxi  530007
 				CN
 
+68-1A-7C   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+681A7C     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
+
+D4-B6-80   (hex)		Shanghai Linkyum Microeletronics Co.,Ltd
+D4B680     (base 16)		Shanghai Linkyum Microeletronics Co.,Ltd
+				Building 1, No.5500, Yuanjiang Road, Minhang District
+				Shanghai  Shanghai  201101
+				CN
+
 F8-D0-27   (hex)		Seiko Epson Corporation
 F8D027     (base 16)		Seiko Epson Corporation
 				2070 Kotobuki Koaka
@@ -159887,6 +159917,24 @@ D88ED4     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
+10-18-49   (hex)		WEIFANG GOERTEK ELECTRONICS CO.,LTD
+101849     (base 16)		WEIFANG GOERTEK ELECTRONICS CO.,LTD
+				Gaoxin 2 Road, Free Trade Zone,Weifang,Shandong,261205,P.R.China
+				Weifang  Shandong  261205
+				CN
+
+E4-FA-C4   (hex)		Big Field Global PTE. Ltd.
+E4FAC4     (base 16)		Big Field Global PTE. Ltd.
+				No. 12 Kallang Avenue #03-30, Aperia
+				Singapore    339511
+				SG
+
+08-F9-E0   (hex)		Espressif Inc.
+08F9E0     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 48-31-B7   (hex)		Espressif Inc.
 4831B7     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -159899,12 +159947,6 @@ D88ED4     (base 16)		eero inc.
 				Shanghai  Shanghai  201203
 				CN
 
-80-80-2C   (hex)		Fortinet, Inc.
-80802C     (base 16)		Fortinet, Inc.
-				899 Kifer Road
-				Sunnyvale    94086
-				US
-
 44-05-3F   (hex)		Sagemcom Broadband SAS
 44053F     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
@@ -159916,6 +159958,12 @@ B03893     (base 16)		Onda TLC Italia S.r.l.
 				Via Antonio Chinotto 1
 				Roma    00195
 				IT
+
+80-80-2C   (hex)		Fortinet, Inc.
+80802C     (base 16)		Fortinet, Inc.
+				899 Kifer Road
+				Sunnyvale    94086
+				US
 
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
@@ -199868,6 +199916,18 @@ F4AAD0     (base 16)		OHSUNG
 				Dallas  TX  75243
 				US
 
+24-DC-C3   (hex)		Espressif Inc.
+24DCC3     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+74-54-6B   (hex)		hangzhou zhiyi communication co., ltd
+74546B     (base 16)		hangzhou zhiyi communication co., ltd
+				706-707, baiyun building-2,No. 190 tiancheng road
+				hangzhou  zhejiang  310007
+				CN
+
 A0-66-36   (hex)		Intracom SA Telecom Solutions
 A06636     (base 16)		Intracom SA Telecom Solutions
 				19.7 klm Marcopoulo Ave
@@ -199897,6 +199957,18 @@ A06636     (base 16)		Intracom SA Telecom Solutions
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+90-6D-62   (hex)		Cambium Networks Limited
+906D62     (base 16)		Cambium Networks Limited
+				Unit B2, Linhay Business Park,
+				Ashburton  Devon  TQ13 7UP
+				GB
+
+30-B2-9F   (hex)		EVIDENT CORPORATION
+30B29F     (base 16)		EVIDENT CORPORATION
+				Shinjuku Monolith, 3-1 Nishi-Shinjuku 2-chome
+				Shinjuku-ku  Tokyo  163-0910
+				JP
 
 08-33-ED   (hex)		ASKEY COMPUTER CORP
 0833ED     (base 16)		ASKEY COMPUTER CORP
