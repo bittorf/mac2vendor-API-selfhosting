@@ -40145,6 +40145,18 @@ FC84A7     (base 16)		Murata Manufacturing Co., Ltd.
 				Hui Zhou  Guangdong  516025
 				CN
 
+40-D4-F6   (hex)		Honor Device Co., Ltd.
+40D4F6     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+7C-31-80   (hex)		SMK corporation
+7C3180     (base 16)		SMK corporation
+				6-5-5 Togoshi
+				Shinagawa    1428511
+				JP
+
 9C-FF-C2   (hex)		AVI Systems GmbH
 9CFFC2     (base 16)		AVI Systems GmbH
 				Dr. Franz Wilhelmstraße 2A
@@ -79766,11 +79778,17 @@ E82404     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				Dallas  TX  75243
 				US
 
-3C-EF-42   (hex)		TCT mobile ltd
-3CEF42     (base 16)		TCT mobile ltd
-				No.86 hechang 7th road, zhongkai, Hi-Tech District
-				Hui Zhou  Guang Dong  516006
-				CN
+E4-1A-1D   (hex)		NOVEA ENERGIES
+E41A1D     (base 16)		NOVEA ENERGIES
+				3rue Joseph Fourier
+				BEAUCOUZE  Pays de la Loire  49070
+				FR
+
+F4-CA-E7   (hex)		Arcadyan Corporation
+F4CAE7     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
 
 B0-A3-F2   (hex)		Huaqin Technology Co. LTD
 B0A3F2     (base 16)		Huaqin Technology Co. LTD
@@ -79784,22 +79802,16 @@ F86691     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Chengdu  Sichuan  611330
 				CN
 
-E4-1A-1D   (hex)		NOVEA ENERGIES
-E41A1D     (base 16)		NOVEA ENERGIES
-				3rue Joseph Fourier
-				BEAUCOUZE  Pays de la Loire  49070
-				FR
-
-F4-CA-E7   (hex)		Arcadyan Corporation
-F4CAE7     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
-
 4C-D2-FB   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
 4CD2FB     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
 				Huizhou  Guangdong  516025
+				CN
+
+3C-EF-42   (hex)		TCT mobile ltd
+3CEF42     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
 				CN
 
 84-80-94   (hex)		Meter, Inc.
@@ -160013,6 +160025,18 @@ B03893     (base 16)		Onda TLC Italia S.r.l.
 				Hangzhou  Zhejiang  310052
 				CN
 
+68-F0-B5   (hex)		Honor Device Co., Ltd.
+68F0B5     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+00-36-D7   (hex)		Keltron IOT Corp.
+0036D7     (base 16)		Keltron IOT Corp.
+				1110 Beaumont Rd
+				Roanoke  VA  24019
+				US
+
 7C-8A-E1   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 7C8AE1     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE 
@@ -200018,24 +200042,6 @@ D8D45D     (base 16)		Orbic North America
 				Hauppauge  NY  11788
 				US
 
-30-B2-9F   (hex)		EVIDENT CORPORATION
-30B29F     (base 16)		EVIDENT CORPORATION
-				Shinjuku Monolith, 3-1 Nishi-Shinjuku 2-chome
-				Shinjuku-ku  Tokyo  163-0910
-				JP
-
-90-6D-62   (hex)		Cambium Networks Limited
-906D62     (base 16)		Cambium Networks Limited
-				Unit B2, Linhay Business Park,
-				Ashburton  Devon  TQ13 7UP
-				GB
-
-AC-D8-A7   (hex)		BELLDESIGN Inc.
-ACD8A7     (base 16)		BELLDESIGN Inc.
-				5-6-1, Negishi, Minami-Ku
-				Saitama-shi  Saitama  336-0024
-				JP
-
 74-49-D2   (hex)		New H3C Technologies Co., Ltd
 7449D2     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -200047,3 +200053,33 @@ DCD26A     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				No.555 Qianmo Road 
 				Hangzhou  Zhejiang  310052
 				CN
+
+78-2A-F8   (hex)		IETHCOM INFORMATION TECHNOLOGY CO., LTD.
+782AF8     (base 16)		IETHCOM INFORMATION TECHNOLOGY CO., LTD.
+				Room 201, Building 39, Liando U Valley, 328 Heng Yong Road, Jiading District.
+				Shanghai    201806
+				CN
+
+90-6D-62   (hex)		Cambium Networks Limited
+906D62     (base 16)		Cambium Networks Limited
+				Unit B2, Linhay Business Park,
+				Ashburton  Devon  TQ13 7UP
+				GB
+
+30-B2-9F   (hex)		EVIDENT CORPORATION
+30B29F     (base 16)		EVIDENT CORPORATION
+				Shinjuku Monolith, 3-1 Nishi-Shinjuku 2-chome
+				Shinjuku-ku  Tokyo  163-0910
+				JP
+
+AC-D8-A7   (hex)		BELLDESIGN Inc.
+ACD8A7     (base 16)		BELLDESIGN Inc.
+				5-6-1, Negishi, Minami-Ku
+				Saitama-shi  Saitama  336-0024
+				JP
+
+B4-4D-43   (hex)		IEEE Registration Authority
+B44D43     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
