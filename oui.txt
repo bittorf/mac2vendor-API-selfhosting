@@ -40454,6 +40454,12 @@ F43A7B     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
+C8-70-23   (hex)		Altice Labs S.A.
+C87023     (base 16)		Altice Labs S.A.
+				NIF 504705610, Rua Eng. José Ferreira Pinto Basto
+				Aveiro    3810-106
+				PT
+
 34-EC-B6   (hex)		Phyplus Microelectronics Limited
 34ECB6     (base 16)		Phyplus Microelectronics Limited
 				304 Building 1 No.608 Sheng Xia Road
@@ -80351,30 +80357,6 @@ FCB9DF     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Austin  TX  78759
 				US
 
-70-93-C1   (hex)		eero inc.
-7093C1     (base 16)		eero inc.
-				660 3rd Street
-				San Francisco  CA  94107
-				US
-
-00-11-A9   (hex)		Nurivoice Co., Ltd
-0011A9     (base 16)		Nurivoice Co., Ltd
-				NURI Bld, 16 Sapyeong-daero
-				Seoul  Seocho-gu  137-900
-				KR
-
-EC-A2-A0   (hex)		Taicang T&W Electronics
-ECA2A0     (base 16)		Taicang T&W Electronics
-				89# Jiang Nan RD
-				Suzhou  Jiangsu  215412
-				CN
-
-0C-70-43   (hex)		Sony Interactive Entertainment Inc.
-0C7043     (base 16)		Sony Interactive Entertainment Inc.
-				1-7-1 Konan
-				Minato-ku  Tokyo  108-0075
-				JP
-
 18-F9-35   (hex)		Cisco Systems, Inc
 18F935     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -80393,11 +80375,35 @@ BC3198     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
+EC-A2-A0   (hex)		Taicang T&W Electronics
+ECA2A0     (base 16)		Taicang T&W Electronics
+				89# Jiang Nan RD
+				Suzhou  Jiangsu  215412
+				CN
+
+0C-70-43   (hex)		Sony Interactive Entertainment Inc.
+0C7043     (base 16)		Sony Interactive Entertainment Inc.
+				1-7-1 Konan
+				Minato-ku  Tokyo  108-0075
+				JP
+
 DC-23-3B   (hex)		Extreme Networks, Inc.
 DC233B     (base 16)		Extreme Networks, Inc.
 				6480 Via Del Oro
 				San Jose  CA  95119
 				US
+
+70-93-C1   (hex)		eero inc.
+7093C1     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
+00-11-A9   (hex)		Nurivoice Co., Ltd
+0011A9     (base 16)		Nurivoice Co., Ltd
+				NURI Bld, 16 Sapyeong-daero
+				Seoul  Seocho-gu  06552
+				KR
 
 30-1D-49   (hex)		Firmus Technologies Pty Ltd
 301D49     (base 16)		Firmus Technologies Pty Ltd
@@ -120674,12 +120680,6 @@ A8FB40     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 				Chiyodaku  Tokyo  101-8532
 				JP
 
-A8-E5-39   (hex)		Nurivoice Co., Ltd
-A8E539     (base 16)		Nurivoice Co., Ltd
-				NURI Bld, 16 Sapyeong-daero
-				Seoul  Seocho-gu  137-900
-				KR
-
 D0-F9-28   (hex)		zte corporation
 D0F928     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -120692,10 +120692,16 @@ D0F928     (base 16)		zte corporation
 				Chengdu  CN  610041
 				CN
 
+A8-E5-39   (hex)		Nurivoice Co., Ltd
+A8E539     (base 16)		Nurivoice Co., Ltd
+				NURI Bld, 16 Sapyeong-daero
+				Seoul  Seocho-gu  06552
+				KR
+
 A8-58-4E   (hex)		PK VEGA
 A8584E     (base 16)		PK VEGA
-				4/2 Kamchatskaya, office VIII/1
-				Moscow    107065
+				2 Stroitelny lane, office 20
+				Moscow  Electrostal  144001
 				RU
 
 2C-3E-BF   (hex)		HOSIN Global Electronics Co., Ltd.
@@ -161114,6 +161120,12 @@ B0FF72     (base 16)		IEEE Registration Authority
 				HEFEI  ANHUI  230601
 				CN
 
+30-2F-1E   (hex)		SIEMENS AG
+302F1E     (base 16)		SIEMENS AG
+				Oestliche Rheinbrückenstraße 50
+				Karlsruhe  Baden-Württemberg  76181
+				DE
+
 0C-87-72   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 0C8772     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 				19-22# Building, Star-net Science Plaza, Juyuanzhou,
@@ -201364,3 +201376,15 @@ CC5763     (base 16)		Panasonic Automotive Systems Co.,Ltd
 				4F,Block A, Skyworth?Building,
 				Shenzhen  Guangdong  518057
 				CN
+
+18-44-CF   (hex)		B+L Industrial Measurements GmbH
+1844CF     (base 16)		B+L Industrial Measurements GmbH
+				Hans-Bunte-Strasse 10
+				Heidelberg    69123
+				DE
+
+44-59-25   (hex)		Square Inc.
+445925     (base 16)		Square Inc.
+				1455 Market St.
+				San Francisco  CA  94103
+				US
