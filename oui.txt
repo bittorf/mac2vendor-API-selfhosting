@@ -40781,6 +40781,24 @@ DC5193     (base 16)		zte corporation
 				New Taipei City  Taiwan  231
 				TW
 
+60-1A-C7   (hex)		Nintendo Co.,Ltd
+601AC7     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
+A8-81-FE   (hex)		Luxul Tech Co., Ltd
+A881FE     (base 16)		Luxul Tech Co., Ltd
+				9/F, Yihua Commercial Building, No. 16, Jiuyi Road, Licheng District, Quanzhou, Fujian 
+				Quanzhou  Fujian  362000
+				CN
+
+64-9A-08   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
+649A08     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
+				Layer 13,Haosheng Business Center,Dongbin Road,Nanshan District
+				Shenzhen  guangdong  518052
+				CN
+
 B4-DF-91   (hex)		Cisco Meraki
 B4DF91     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
@@ -40793,29 +40811,17 @@ B4DF91     (base 16)		Cisco Meraki
 				Marin-Epagnier  Neuchatel  2074
 				CH
 
-60-1A-C7   (hex)		Nintendo Co.,Ltd
-601AC7     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
-
 48-D4-75   (hex)		Lampuga GmbH
 48D475     (base 16)		Lampuga GmbH
 				Werkstr. 11
 				Rastatt    76437
 				DE
 
-64-9A-08   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
-649A08     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
-				Layer 13,Haosheng Business Center,Dongbin Road,Nanshan District
-				Shenzhen  guangdong  518052
-				CN
-
-A8-81-FE   (hex)		Luxul Tech Co., Ltd
-A881FE     (base 16)		Luxul Tech Co., Ltd
-				9/F, Yihua Commercial Building, No. 16, Jiuyi Road, Licheng District, Quanzhou, Fujian 
-				Quanzhou  Fujian  362000
-				CN
+48-DA-35   (hex)		IEEE Registration Authority
+48DA35     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 34-EC-B6   (hex)		Phyplus Microelectronics Limited
 34ECB6     (base 16)		Phyplus Microelectronics Limited
@@ -162617,30 +162623,6 @@ D422CD     (base 16)		Movella Technologies B.V.
 				Colchester    CO4 9WN
 				GB
 
-68-55-D4   (hex)		Seiko Epson Corporation
-6855D4     (base 16)		Seiko Epson Corporation
-				2070 Kotobuki Koaka
-				Matsumoto-shi  Nagano-ken  399-8702
-				JP
-
-98-ED-CA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-98EDCA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
-
-EC-B0-D2   (hex)		EM Microelectronic
-ECB0D2     (base 16)		EM Microelectronic
-				Rue des Sors 3
-				Marin-Epagnier  Neuchatel  2074
-				CH
-
-4C-EB-76   (hex)		Murrelektronik GmbH
-4CEB76     (base 16)		Murrelektronik GmbH
-				Falkenstraße 3
-				Oppenweiler  Baden-Württemberg  71570
-				DE
-
 A8-B4-83   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
 A8B483     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
 				1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city
@@ -162682,6 +162664,30 @@ E86BEA     (base 16)		Espressif Inc.
 				Carrer Fuster 54
 				Valls  Tarragona  43800
 				ES
+
+EC-B0-D2   (hex)		EM Microelectronic
+ECB0D2     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+4C-EB-76   (hex)		Murrelektronik GmbH
+4CEB76     (base 16)		Murrelektronik GmbH
+				Falkenstraße 3
+				Oppenweiler  Baden-Württemberg  71570
+				DE
+
+98-ED-CA   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+98EDCA     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+68-55-D4   (hex)		Seiko Epson Corporation
+6855D4     (base 16)		Seiko Epson Corporation
+				2070 Kotobuki Koaka
+				Matsumoto-shi  Nagano-ken  399-8702
+				JP
 
 4C-A0-D4   (hex)		Telink Semiconductor (Shanghai) Co., Ltd.
 4CA0D4     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
@@ -203257,3 +203263,9 @@ DC6555     (base 16)		New H3C Intelligence Terminal Co., Ltd.
 				Room 406-100, 1 Yichuang Street, China-Singapore Guangzhou Knowledge City, Huangpu District, Guangzhou.
 				Guangzhou   Guangdong  510030
 				CN
+
+58-07-F8   (hex)		Nokia Solutions and Networks GmbH & Co. KG
+5807F8     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
+				Werinherstrasse 91
+				München  Bavaria  D-81541
+				DE
