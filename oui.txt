@@ -122261,6 +122261,12 @@ E04C05     (base 16)		EverCharge
 				Hong Kong  KOWLOON  999077
 				HK
 
+10-E8-3A   (hex)		FIBERX DISTRIBUIDORA DE PRODUTOS DE TELECOMUNICACAO LTDA
+10E83A     (base 16)		FIBERX DISTRIBUIDORA DE PRODUTOS DE TELECOMUNICACAO LTDA
+				RUA JOSE NEOLI CRUZ, 5000
+				PORTO BELO  SANTA CATARINA  88210000
+				BR
+
 2C-3E-BF   (hex)		HOSIN Global Electronics Co., Ltd.
 2C3EBF     (base 16)		HOSIN Global Electronics Co., Ltd.
 				Room 25,Block 2, Shenzhen New Generation Industrial Park, no.136 ZhongKang Road, Meidu community, Meilin Street, Futian District
@@ -203732,24 +203738,6 @@ B01886     (base 16)		SmarDTV Corporation
 				ZI Athelia IV  La Ciotat  13600
 				CH
 
-A8-43-A4   (hex)		China Dragon Technology Limited
-A843A4     (base 16)		China Dragon Technology Limited
-				B4 Bldg.Haoshan 1st Industry Park,
-				Shenzhen  Guangdong  518104
-				CN
-
-D8-09-4E   (hex)		Active Brains
-D8094E     (base 16)		Active Brains
-				Yokohama Mitsui Bldg.12F, 1-1-2 Takashima, Nishi-ku
-				Yokohama  Kanagawa  220-0011
-				JP
-
-54-33-C6   (hex)		Mist Systems, Inc.
-5433C6     (base 16)		Mist Systems, Inc.
-				1601 South De Anza Blvd, Suite 248
-				Cupertino  CA  95014
-				US
-
 6C-22-1A   (hex)		AltoBeam Inc.
 6C221A     (base 16)		AltoBeam Inc.
 				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
@@ -203767,6 +203755,24 @@ D843AE     (base 16)		Micro-Star INTL CO., LTD.
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
+
+54-33-C6   (hex)		Mist Systems, Inc.
+5433C6     (base 16)		Mist Systems, Inc.
+				1601 South De Anza Blvd, Suite 248
+				Cupertino  CA  95014
+				US
+
+A8-43-A4   (hex)		China Dragon Technology Limited
+A843A4     (base 16)		China Dragon Technology Limited
+				B4 Bldg.Haoshan 1st Industry Park,
+				Shenzhen  Guangdong  518104
+				CN
+
+D8-09-4E   (hex)		Active Brains
+D8094E     (base 16)		Active Brains
+				Yokohama Mitsui Bldg.12F, 1-1-2 Takashima, Nishi-ku
+				Yokohama  Kanagawa  220-0011
+				JP
 
 BC-0E-AB   (hex)		Samsung Electronics Co.,Ltd
 BC0EAB     (base 16)		Samsung Electronics Co.,Ltd
@@ -203804,12 +203810,6 @@ CCECB7     (base 16)		ShenZhen Linked-Z Intelligent Display Co., Ltd
 				Shenzhen  Guangdong  518128
 				CN
 
-DC-65-55   (hex)		New H3C Intelligence Terminal Co., Ltd.
-DC6555     (base 16)		New H3C Intelligence Terminal Co., Ltd.
-				Room 406-100, 1 Yichuang Street, China-Singapore Guangzhou Knowledge City, Huangpu District, Guangzhou.
-				Guangzhou   Guangdong  510030
-				CN
-
 A8-0B-FB   (hex)		Ruckus Wireless
 A80BFB     (base 16)		Ruckus Wireless
 				350 West Java Drive
@@ -203827,6 +203827,12 @@ A80BFB     (base 16)		Ruckus Wireless
 				Werinherstrasse 91
 				München  Bavaria  D-81541
 				DE
+
+DC-65-55   (hex)		New H3C Intelligence Terminal Co., Ltd.
+DC6555     (base 16)		New H3C Intelligence Terminal Co., Ltd.
+				Room 406-100, 1 Yichuang Street, China-Singapore Guangzhou Knowledge City, Huangpu District, Guangzhou.
+				Guangzhou   Guangdong  510030
+				CN
 
 A8-B8-E0   (hex)		Changwang Technology inc.
 A8B8E0     (base 16)		Changwang Technology inc.
@@ -203858,18 +203864,6 @@ DCDA0C     (base 16)		Espressif Inc.
 				San Jose  CA  94568
 				US
 
-00-02-63   (hex)		RPS S.p.A.
-000263     (base 16)		RPS S.p.A.
-				Viale Europa 7
-				Legnago    37045
-				IT
-
-C8-78-67   (hex)		Mist Systems, Inc.
-C87867     (base 16)		Mist Systems, Inc.
-				1601 South De Anza Blvd, Suite 248
-				Cupertino  CA  95014
-				US
-
 64-85-05   (hex)		zte corporation
 648505     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -203888,23 +203882,29 @@ F4E84F     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
-E8-22-B8   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-E822B8     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
 C8-9F-0C   (hex)		Motorola Mobility LLC, a Lenovo Company
 C89F0C     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
 				US
 
-B8-10-D4   (hex)		Masimo Corporation
-B810D4     (base 16)		Masimo Corporation
-				52 Discovery
-				Irvine  CA  92618
+C8-78-67   (hex)		Mist Systems, Inc.
+C87867     (base 16)		Mist Systems, Inc.
+				1601 South De Anza Blvd, Suite 248
+				Cupertino  CA  95014
 				US
+
+00-02-63   (hex)		RPS S.p.A.
+000263     (base 16)		RPS S.p.A.
+				Viale Europa 7
+				Legnago    37045
+				IT
+
+28-E6-A9   (hex)		Samsung Electronics Co.,Ltd
+28E6A9     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
 
 DC-2D-04   (hex)		vivo Mobile Communication Co., Ltd.
 DC2D04     (base 16)		vivo Mobile Communication Co., Ltd.
@@ -203918,11 +203918,11 @@ A43CD7     (base 16)		NTX Electronics YangZhou co.,LTD
 				Yangzhou  Jiangsu  225009
 				CN
 
-28-E6-A9   (hex)		Samsung Electronics Co.,Ltd
-28E6A9     (base 16)		Samsung Electronics Co.,Ltd
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
+E8-22-B8   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+E822B8     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
 
 74-4D-BD   (hex)		Espressif Inc.
 744DBD     (base 16)		Espressif Inc.
@@ -203953,6 +203953,12 @@ D4A923     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+B8-10-D4   (hex)		Masimo Corporation
+B810D4     (base 16)		Masimo Corporation
+				52 Discovery
+				Irvine  CA  92618
+				US
 
 00-0A-D7   (hex)		Origin Co., Ltd.
 000AD7     (base 16)		Origin Co., Ltd.
