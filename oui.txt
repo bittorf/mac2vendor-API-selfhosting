@@ -40997,6 +40997,12 @@ B84C87     (base 16)		IEEE Registration Authority
 				Santa Clara  CA  95054
 				US
 
+0C-9B-78   (hex)		Extreme Networks, Inc.
+0C9B78     (base 16)		Extreme Networks, Inc.
+				6480 Via Del Oro
+				San Jose  CA  95119
+				US
+
 34-EC-B6   (hex)		Phyplus Microelectronics Limited
 34ECB6     (base 16)		Phyplus Microelectronics Limited
 				304 Building 1 No.608 Sheng Xia Road
@@ -122273,12 +122279,6 @@ E8C829     (base 16)		Intel Corporate
 				Irvine  CA  92618
 				US
 
-E0-4C-05   (hex)		EverCharge
-E04C05     (base 16)		EverCharge
-				548 Market Street, 31647
-				San Francisco  CA  94104
-				US
-
 54-13-CA   (hex)		ITEL MOBILE LIMITED
 5413CA     (base 16)		ITEL MOBILE LIMITED
 				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
@@ -122291,10 +122291,10 @@ E04C05     (base 16)		EverCharge
 				PORTO BELO  SANTA CATARINA  88210000
 				BR
 
-D0-DC-2C   (hex)		Cisco Systems, Inc
-D0DC2C     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
+48-00-20   (hex)		Aruba, a Hewlett Packard Enterprise Company
+480020     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
 				US
 
 0C-EF-F6   (hex)		Silicon Laboratories
@@ -122303,10 +122303,16 @@ D0DC2C     (base 16)		Cisco Systems, Inc
 				Austin  TX  78701
 				US
 
-48-00-20   (hex)		Aruba, a Hewlett Packard Enterprise Company
-480020     (base 16)		Aruba, a Hewlett Packard Enterprise Company
-				3333 Scott Blvd
-				Santa Clara  CA  95054
+E0-4C-05   (hex)		EverCharge
+E04C05     (base 16)		EverCharge
+				548 Market Street, 31647
+				San Francisco  CA  94104
+				US
+
+D0-DC-2C   (hex)		Cisco Systems, Inc
+D0DC2C     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
 				US
 
 2C-3E-BF   (hex)		HOSIN Global Electronics Co., Ltd.
@@ -204043,3 +204049,6 @@ F8C650     (base 16)		Cisco Systems, Inc
 				3-3-27 Sakawa Sakura-ku
 				Saitama-shi  Saitama  338-0823
 				JP
+
+4C-E1-36   (hex)		Private
+4CE136     (base 16)		Private
