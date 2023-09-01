@@ -123095,8 +123095,17 @@ F41A79     (base 16)		IEEE Registration Authority
 				Berlin    13407
 				DE
 
-8C-07-34   (hex)		Private
-8C0734     (base 16)		Private
+5C-A4-7D   (hex)		Aruba, a Hewlett Packard Enterprise Company
+5CA47D     (base 16)		Aruba, a Hewlett Packard Enterprise Company
+				3333 Scott Blvd
+				Santa Clara  CA  95054
+				US
+
+74-B0-59   (hex)		Motorola Mobility LLC, a Lenovo Company
+74B059     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
 
 E4-84-29   (hex)		New H3C Technologies Co., Ltd
 E48429     (base 16)		New H3C Technologies Co., Ltd
@@ -123104,11 +123113,8 @@ E48429     (base 16)		New H3C Technologies Co., Ltd
 				Hangzhou  Zhejiang  310052
 				CN
 
-74-B0-59   (hex)		Motorola Mobility LLC, a Lenovo Company
-74B059     (base 16)		Motorola Mobility LLC, a Lenovo Company
-				222 West Merchandise Mart Plaza
-				Chicago  IL  60654
-				US
+8C-07-34   (hex)		Private
+8C0734     (base 16)		Private
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -205477,3 +205483,9 @@ CC1B5A     (base 16)		Ruckus Wireless
 				Loongson Industrial Park, building 2 , Zhongguancun Environmental protection park, Haidian District
 				Beijing    100095
 				CN
+
+70-48-B5   (hex)		CTS System Co., LTD.
+7048B5     (base 16)		CTS System Co., LTD.
+				345, Bucheon-ro
+				Bucheon-si  Kyeonggi-do  14521
+				KR
