@@ -41633,6 +41633,12 @@ BC37D3     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+04-79-FD   (hex)		Ciena Corporation
+0479FD     (base 16)		Ciena Corporation
+				900 International Drive 
+				Linthicum  MD  21090-2200
+				US
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -82757,18 +82763,6 @@ E82587     (base 16)		Shenzhen Chilink IoT Technology Co., Ltd.
 				Taito-ku  Tokyo  110-0016
 				JP
 
-8C-55-70   (hex)		IEEE Registration Authority
-8C5570     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-A0-E0-25   (hex)		Provision-ISR
-A0E025     (base 16)		Provision-ISR
-				Atir Yeda 11
-				Kfar Saba    4464310
-				IL
-
 F4-FE-3E   (hex)		Apple, Inc.
 F4FE3E     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -82787,6 +82781,12 @@ F4FE3E     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+14-55-B9   (hex)		Nokia Solutions and Networks GmbH & Co. KG
+1455B9     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
+				Werinherstrasse 91
+				München  Bavaria  D-81541
+				DE
+
 F4-39-A6   (hex)		Apple, Inc.
 F439A6     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -82799,11 +82799,29 @@ FC5557     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-14-55-B9   (hex)		Nokia Solutions and Networks GmbH & Co. KG
-1455B9     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
-				Werinherstrasse 91
-				München  Bavaria  D-81541
-				DE
+8C-55-70   (hex)		IEEE Registration Authority
+8C5570     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+A0-E0-25   (hex)		Provision-ISR
+A0E025     (base 16)		Provision-ISR
+				Atir Yeda 11
+				Kfar Saba    4464310
+				IL
+
+9C-24-72   (hex)		Sagemcom Broadband SAS
+9C2472     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+80-85-44   (hex)		Intelbras
+808544     (base 16)		Intelbras
+				BR 101, km 210, S/N°
+				São José  Santa Catarina  88104800
+				BR
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -110015,12 +110033,6 @@ D4823E     (base 16)		Argosy Technologies, Ltd.
 				Kiel  Schleswig-Holstein  24251
 				DE
 
-6C-6F-18   (hex)		Stereotaxis, Inc.
-6C6F18     (base 16)		Stereotaxis, Inc.
-				4320 Forest Park Ave
-				St. Louis  MO  63108
-				US
-
 38-9F-83   (hex)		OTN Systems N.V.
 389F83     (base 16)		OTN Systems N.V.
 				Industrielaan 17b
@@ -124210,6 +124222,48 @@ A8BB56     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+30-D9-59   (hex)		Shanghai Longcheer Technology Co., Ltd.
+30D959     (base 16)		Shanghai Longcheer Technology Co., Ltd.
+				Bldg 1,No.401,Caobao RD,Xuhui Dist
+				Shanghai    200233
+				CN
+
+00-78-39   (hex)		Nokia
+007839     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+10-8A-7B   (hex)		Nokia
+108A7B     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+5C-07-A4   (hex)		Ciena Corporation
+5C07A4     (base 16)		Ciena Corporation
+				900 International Drive 
+				Linthicum  MD  21090-2200
+				US
+
+6C-6F-18   (hex)		Stereotaxis, Inc.
+6C6F18     (base 16)		Stereotaxis, Inc.
+				710 N. Tucker Blvd, Suite 110
+				St. Louis  MO  63101
+				US
+
+F0-86-6F   (hex)		EM Microelectronic
+F0866F     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+5C-B2-60   (hex)		EM Microelectronic
+5CB260     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -148778,12 +148832,6 @@ F0D14F     (base 16)		LINEAR LLC
 				Carlsbad  CA  92010
 				US
 
-0C-A1-38   (hex)		Blinq Wireless Inc.
-0CA138     (base 16)		Blinq Wireless Inc.
-				400 MARCH RD UNIT 240
-				KANATA  ON  K2K3H4
-				CA
-
 00-43-FF   (hex)		KETRON S.R.L.
 0043FF     (base 16)		KETRON S.R.L.
 				Via Giuseppe Taliercio n. 7
@@ -165803,6 +165851,30 @@ C8FE0F     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 				    
 				
 
+E4-E6-6C   (hex)		Tiandy Technologies Co.,LTD
+E4E66C     (base 16)		Tiandy Technologies Co.,LTD
+				NO.8,haitai huake rd2 (outside ring road),huayuan new technology industrial park
+				Tianjin  Tianjin  300384
+				CN
+
+84-3E-03   (hex)		Sagemcom Broadband SAS
+843E03     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+54-9A-8F   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+549A8F     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+A8-EF-5F   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+A8EF5F     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
 BC-E0-01   (hex)		Netis Technology Co., Ltd.
 BCE001     (base 16)		Netis Technology Co., Ltd.
 				8 Floor, Bd B, information port, Langshan RD, Nanshan district, 
@@ -165820,6 +165892,18 @@ D03E07     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+C8-10-72   (hex)		BBPOS Limited
+C81072     (base 16)		BBPOS Limited
+				15/F., Tower 2, Nina Tower, 8 Yeung Uk Road, Tsuen Wan, NT
+				Hong Kong    00000
+				HK
+
+0C-A1-38   (hex)		BLiNQ Networks Inc.
+0CA138     (base 16)		BLiNQ Networks Inc.
+				200-140 Renfrew Drive
+				Markham  Ontario  L3R 6B3
+				CA
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -207349,3 +207433,9 @@ F84288     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+FC-34-E2   (hex)		Shenzhen YOUHUA Technology Co., Ltd
+FC34E2     (base 16)		Shenzhen YOUHUA Technology Co., Ltd
+				Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District
+				Shenzhen  Guangdong  518055
+				CN
