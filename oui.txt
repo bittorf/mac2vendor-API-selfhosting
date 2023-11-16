@@ -33692,12 +33692,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				Ichon-si  Kyoung ki-do  467-701
 				KR
 
-00-0C-EF   (hex)		Open Networks Engineering Ltd
-000CEF     (base 16)		Open Networks Engineering Ltd
-				Classic House
-				Bishop's Stortford  Hertfordshire  CM23 5PD
-				GB
-
 00-0C-EB   (hex)		CNMP Networks, Inc.
 000CEB     (base 16)		CNMP Networks, Inc.
 				1245 S. Winchester Blvd.
@@ -41680,6 +41674,12 @@ BCEA9C     (base 16)		ITEL MOBILE LIMITED
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+00-0C-EF   (hex)		 ONE Investment Group Limited
+000CEF     (base 16)		 ONE Investment Group Limited
+				Unit 6 Chelmsford Road Industrial Estate, Chelmsford Road, Great Dunmow
+				Essex    CM6 1HD
+				GB
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -80150,12 +80150,6 @@ CC0080     (base 16)		BETTINI SRL
 				EMERYVILLE  CA  94608-2117
 				US
 
-00-60-05   (hex)		FEEDBACK DATA LTD.
-006005     (base 16)		FEEDBACK DATA LTD.
-				PARK ROAD
-				EAST SUSSEX, TN6 2QR    
-				GB
-
 00-60-2E   (hex)		CYCLADES CORPORATION
 00602E     (base 16)		CYCLADES CORPORATION
 				41934 CHRISTY STREET
@@ -82894,6 +82888,12 @@ A46DD4     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+00-60-05   (hex)		Touchstar ATC Limited
+006005     (base 16)		Touchstar ATC Limited
+				 7 Commerce Way, Stretford
+				Manchester    M17 1HW
+				GB
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -124331,30 +124331,6 @@ BC744B     (base 16)		Nintendo Co.,Ltd
 				KYOTO  KYOTO  601-8501
 				JP
 
-A4-9E-69   (hex)		Silicon Laboratories
-A49E69     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-F0-82-C0   (hex)		Silicon Laboratories
-F082C0     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-90-AB-96   (hex)		Silicon Laboratories
-90AB96     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-60-EF-AB   (hex)		Silicon Laboratories
-60EFAB     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
 D8-7A-3B   (hex)		Silicon Laboratories
 D87A3B     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
@@ -124373,6 +124349,18 @@ D87A3B     (base 16)		Silicon Laboratories
 				Austin  TX  78701
 				US
 
+A4-9E-69   (hex)		Silicon Laboratories
+A49E69     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+F0-82-C0   (hex)		Silicon Laboratories
+F082C0     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
 0C-EF-F6   (hex)		Silicon Laboratories
 0CEFF6     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
@@ -124381,6 +124369,18 @@ D87A3B     (base 16)		Silicon Laboratories
 
 EC-F6-4C   (hex)		Silicon Laboratories
 ECF64C     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+90-AB-96   (hex)		Silicon Laboratories
+90AB96     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+60-EF-AB   (hex)		Silicon Laboratories
+60EFAB     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
@@ -166090,6 +166090,12 @@ E41226     (base 16)		Continental Automotive Romania SLR
 				Str Siemens no.1, 300701 Timisoara, Romania
 				Timisoara    300701
 				RO
+
+F4-ED-37   (hex)		Qingdao Yuze lntelligent Technology Co.,Ltd
+F4ED37     (base 16)		Qingdao Yuze lntelligent Technology Co.,Ltd
+				Room 5410-448, Building1, No. 31 Longcheng Road, Shibei District, Qingdao
+				Qingdao    266000
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
