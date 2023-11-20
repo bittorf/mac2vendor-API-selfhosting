@@ -41639,6 +41639,12 @@ BCEA9C     (base 16)		ITEL MOBILE LIMITED
 				Hilliard  OH  43026
 				US
 
+00-0C-EF   (hex)		 ONE Investment Group Limited
+000CEF     (base 16)		 ONE Investment Group Limited
+				Unit 6 Chelmsford Road Industrial Estate, Chelmsford Road, Great Dunmow
+				Essex    CM6 1HD
+				GB
+
 50-3A-A0   (hex)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 503AA0     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 				6th Floor, South Section, Building 23, Keyuan West, NO.1 Kezhi West Road, Science and Technology Community, Yuehai Street, Nanshan District
@@ -41650,18 +41656,6 @@ BCEA9C     (base 16)		ITEL MOBILE LIMITED
 				6th Floor, South Section, Building 23, Keyuan West, NO.1 Kezhi West Road, Science and Technology Community, Yuehai Street, Nanshan District
 				Shenzhen  Guangdong  518057
 				CN
-
-98-0C-33   (hex)		Silicon Laboratories
-980C33     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-38-39-8F   (hex)		Silicon Laboratories
-38398F     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
 
 84-27-12   (hex)		Silicon Laboratories
 842712     (base 16)		Silicon Laboratories
@@ -41675,11 +41669,29 @@ BCEA9C     (base 16)		ITEL MOBILE LIMITED
 				Austin  TX  78701
 				US
 
-00-0C-EF   (hex)		 ONE Investment Group Limited
-000CEF     (base 16)		 ONE Investment Group Limited
-				Unit 6 Chelmsford Road Industrial Estate, Chelmsford Road, Great Dunmow
-				Essex    CM6 1HD
-				GB
+98-0C-33   (hex)		Silicon Laboratories
+980C33     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+38-39-8F   (hex)		Silicon Laboratories
+38398F     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+50-5E-5C   (hex)		SUNITEC TECHNOLOGY CO.,LIMITED
+505E5C     (base 16)		SUNITEC TECHNOLOGY CO.,LIMITED
+				Floor 1-4, building C, Weixlangtal industrial park, no, 725, Dasan Village、Xingfu community, Fucheng Street, Longhua district
+				Shenzhen    518110
+				CN
+
+38-02-E3   (hex)		YICHEN (SHENZHEN) TECHNOLOGY CO.,LTD
+3802E3     (base 16)		YICHEN (SHENZHEN) TECHNOLOGY CO.,LTD
+				23rd Floor C1 Block,Nanshan iPark?NO.1001 Xueyuan Road, Nanshan District, Shenzhen,Guangdong Province,PRC
+				ShenZhen City  GuangDong Province  518000
+				CN
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -82906,6 +82918,12 @@ BC0FB7     (base 16)		sywinkey HongKong Co,. Limited?
 				6th Floor, South Section, Building 23, Keyuan West, NO.1 Kezhi West Road, Science and Technology Community, Yuehai Street, Nanshan District
 				Shenzhen  Guangdong  518057
 				CN
+
+9C-F1-D4   (hex)		Roku, Inc
+9CF1D4     (base 16)		Roku, Inc
+				1155 Coleman Ave
+				San Jose  CA  95110
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -166061,6 +166079,12 @@ D8EE42     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Suwon  Gyeonggi-Do  16677
 				KR
 
+F4-ED-37   (hex)		Qingdao Yuze lntelligent Technology Co.,Ltd
+F4ED37     (base 16)		Qingdao Yuze lntelligent Technology Co.,Ltd
+				Room 5410-448, Building1, No. 31 Longcheng Road, Shibei District, Qingdao
+				Qingdao    266000
+				CN
+
 BC-02-6E   (hex)		Silicon Laboratories
 BC026E     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
@@ -166108,12 +166132,6 @@ E41226     (base 16)		Continental Automotive Romania SLR
 				Str Siemens no.1, 300701 Timisoara, Romania
 				Timisoara    300701
 				RO
-
-F4-ED-37   (hex)		Qingdao Yuze lntelligent Technology Co.,Ltd
-F4ED37     (base 16)		Qingdao Yuze lntelligent Technology Co.,Ltd
-				Room 5410-448, Building1, No. 31 Longcheng Road, Shibei District, Qingdao
-				Qingdao    266000
-				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -207721,3 +207739,9 @@ D487CC     (base 16)		Sivantos GmbH
 				Henri-Dunant-Strasse 100
 				Erlangen  Bavaria  91058
 				DE
+
+00-33-58   (hex)		Ruckus Wireless
+003358     (base 16)		Ruckus Wireless
+				350 West Java Drive
+				Sunnyvale  CA  94089
+				US
