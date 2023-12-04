@@ -83057,6 +83057,12 @@ A86A86     (base 16)		Xiaomi Communications Co Ltd
 				Beijing  Haidian District  100085
 				CN
 
+3C-45-0B   (hex)		Sentry Equipment Corp.
+3C450B     (base 16)		Sentry Equipment Corp.
+				966 Blue Ribbon Cir N
+				Oconomowoc  WI  53066
+				US
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -124625,34 +124631,16 @@ B8876E     (base 16)		Intertech Services AG
 				Luzern    6005
 				CH
 
-B8-3B-AB   (hex)		Arcadyan Corporation
-B83BAB     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
-
-60-54-64   (hex)		Eyedro Green Solutions Inc.
-605464     (base 16)		Eyedro Green Solutions Inc.
-				606 Colby Dr, Unit E
-				Waterloo  Ontario  N2V1A2
-				CA
-
-C8-A2-3B   (hex)		Shenzhen Sundray Technologies Company Limited
-C8A23B     (base 16)		Shenzhen Sundray Technologies Company Limited
-				5th Floor, Block A4, Nanshan ipark,NO.1001 Xue Yuan Road, Nanshan District, Shenzhen 518055, P.R. China
-				Shenzhen  Guangdong  518057
-				CN
-
 6C-62-FE   (hex)		Juniper Networks
 6C62FE     (base 16)		Juniper Networks
 				1133 Innovation Way
 				Sunnyvale  CA  94089
 				US
 
-CC-E5-36   (hex)		ittim
-CCE536     (base 16)		ittim
-				1202, No.6, Zhongguancun South Street, Haidian District,
-				beijing    100080
+C8-A2-3B   (hex)		Shenzhen Sundray Technologies Company Limited
+C8A23B     (base 16)		Shenzhen Sundray Technologies Company Limited
+				5th Floor, Block A4, Nanshan ipark,NO.1001 Xue Yuan Road, Nanshan District, Shenzhen 518055, P.R. China
+				Shenzhen  Guangdong  518057
 				CN
 
 9C-9E-D5   (hex)		Xiaomi Communications Co Ltd
@@ -124667,11 +124655,29 @@ CCE536     (base 16)		ittim
 				Beijing  Haidian District  100085
 				CN
 
+B8-3B-AB   (hex)		Arcadyan Corporation
+B83BAB     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
 40-A6-3D   (hex)		SignalFire Telemetry
 40A63D     (base 16)		SignalFire Telemetry
 				140 Locke Dr. Suite B
 				Marlborough  MA  01752
 				US
+
+60-54-64   (hex)		Eyedro Green Solutions Inc.
+605464     (base 16)		Eyedro Green Solutions Inc.
+				606 Colby Dr, Unit E
+				Waterloo  Ontario  N2V1A2
+				CA
+
+CC-E5-36   (hex)		ittim
+CCE536     (base 16)		ittim
+				1202, No.6, Zhongguancun South Street, Haidian District,
+				beijing    100080
+				CN
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
