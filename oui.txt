@@ -53750,12 +53750,6 @@ DCDA80     (base 16)		New H3C Technologies Co., Ltd
 				Hangzhou  Zhejiang  310052
 				CN
 
-B4-77-48   (hex)		Shenzhen Neoway Technology Co.,Ltd.
-B47748     (base 16)		Shenzhen Neoway Technology Co.,Ltd.
-				4F-2#,Lian Jian Science & Industry Park,Huarong Road,Dalang Street,Longhua District
-				Shenzhen  Guangdong  518000
-				CN
-
 F8-50-1C   (hex)		Tianjin Geneuo Technology Co.,Ltd
 F8501C     (base 16)		Tianjin Geneuo Technology Co.,Ltd
 				Technology Avenue South JingHai Economic Development Area,Tianjin China
@@ -83345,6 +83339,12 @@ D8F760     (base 16)		EM Microelectronic
 				Osaka    569-1146
 				JP
 
+B4-77-48   (hex)		Shenzhen Neoway Technology Co.,Ltd.
+B47748     (base 16)		Shenzhen Neoway Technology Co.,Ltd.
+				Room 4401, Building 1, Huide Tower, Beizhan Community, Minzhi Sub-district, Longhua District
+				Shenzhen  Guangdong  518000
+				CN
+
 C4-3E-AB   (hex)		Huawei Device Co., Ltd.
 C43EAB     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -83357,22 +83357,16 @@ CC4460     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-F4-31-49   (hex)		Pixel FX
-F43149     (base 16)		Pixel FX
-				8001 Moore Road
-				Indianapolis  IN  46278
-				US
+24-50-6F   (hex)		THINKCAR TECH CO.,LTD.
+24506F     (base 16)		THINKCAR TECH CO.,LTD.
+				2606,Building 4, Phase ll, Tianan Yungu, Gangtou community, Bantian Longgang District
+				Shenzhen  Guangdong  518000
+				CN
 
 34-EA-10   (hex)		Orbic North America
 34EA10     (base 16)		Orbic North America
 				555 Wireless Blvd.
 				Hauppauge  NY  11788
-				US
-
-78-E9-96   (hex)		IEEE Registration Authority
-78E996     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
 				US
 
 6C-92-CF   (hex)		Broadcom Limited
@@ -83381,10 +83375,22 @@ F43149     (base 16)		Pixel FX
 				Irvine  CA  92618
 				US
 
-24-50-6F   (hex)		THINKCAR TECH CO.,LTD.
-24506F     (base 16)		THINKCAR TECH CO.,LTD.
-				2606,Building 4, Phase ll, Tianan Yungu, Gangtou community, Bantian Longgang District
-				Shenzhen  Guangdong  518000
+F4-31-49   (hex)		Pixel FX
+F43149     (base 16)		Pixel FX
+				8001 Moore Road
+				Indianapolis  IN  46278
+				US
+
+78-E9-96   (hex)		IEEE Registration Authority
+78E996     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+F4-20-15   (hex)		Guangzhou Shiyuan Electronic Technology Company Limited
+F42015     (base 16)		Guangzhou Shiyuan Electronic Technology Company Limited
+				No.6, 4th Yunpu Road, Yunpu industry District
+				Guangzhou  Guangdong  510530
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -208958,30 +208964,6 @@ ECB878     (base 16)		Huawei Device Co., Ltd.
 				Singapore    038987
 				SG
 
-94-BB-43   (hex)		AzureWave Technology Inc.
-94BB43     (base 16)		AzureWave Technology Inc.
-				8F., No. 94, Baozhong Rd.
-				New Taipei City  Taiwan  231
-				TW
-
-E0-DA-D7   (hex)		zte corporation
-E0DAD7     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-B8-E2-8C   (hex)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
-B8E28C     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
-				INNOPLEX, NO. 2A, MEDAN BAYAN LEPAS, BAYAN LEPAS TECHNOPLEX
-				BAYAN LEPAS  PENANG  11900
-				MY
-
-18-8B-0E   (hex)		Espressif Inc.
-188B0E     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
 78-F5-05   (hex)		Murata Manufacturing Co., Ltd.
 78F505     (base 16)		Murata Manufacturing Co., Ltd.
 				1-10-1, Higashikotari
@@ -208994,8 +208976,32 @@ B8E28C     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
 				Shanghai    200336
 				CN
 
+B8-E2-8C   (hex)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
+B8E28C     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
+				INNOPLEX, NO. 2A, MEDAN BAYAN LEPAS, BAYAN LEPAS TECHNOPLEX
+				BAYAN LEPAS  PENANG  11900
+				MY
+
+E0-DA-D7   (hex)		zte corporation
+E0DAD7     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
 94-BE-50   (hex)		REMOTESOLUTION
 94BE50     (base 16)		REMOTESOLUTION
 				71, Gunpo, cheom dan, san eop 2-roGunpo-si Gyeonggi-do, Korea
 				Gunpo-si  Gyeonggi-do  15880
 				KR
+
+94-BB-43   (hex)		AzureWave Technology Inc.
+94BB43     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+18-8B-0E   (hex)		Espressif Inc.
+188B0E     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
