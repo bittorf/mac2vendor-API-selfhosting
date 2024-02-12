@@ -42137,12 +42137,6 @@ E8BFB8     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-10-83-B4   (hex)		Sidora Srl
-1083B4     (base 16)		Sidora Srl
-				Via Giacomo Boni, 15
-				Roma  Rm  00162
-				IT
-
 B0-92-4A   (hex)		Sagemcom Broadband SAS
 B0924A     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
@@ -42166,6 +42160,12 @@ E85497     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+10-83-B4   (hex)		Sidora Srl
+1083B4     (base 16)		Sidora Srl
+				Via Giacomo Boni, 15
+				Roma  Rm  00162
+				IT
 
 14-E0-1D   (hex)		Samsung Electronics Co.,Ltd
 14E01D     (base 16)		Samsung Electronics Co.,Ltd
@@ -61273,12 +61273,6 @@ DCC0EB     (base 16)		ASSA ABLOY CÔTE PICARDE
 				15559 Union Ave, Suite 300
 				Los Gatos  CA  95032
 				US
-
-B4-36-A9   (hex)		Fibocom Wireless Inc. 
-B436A9     (base 16)		Fibocom Wireless Inc. 
-				 5/F,Tower A,Technology Building II,1057# Nanhai Blvd
-				Shenzhen  GuangDong  518000
-				CN
 
 70-CA-4D   (hex)		Shenzhen lnovance Technology Co.,Ltd.
 70CA4D     (base 16)		Shenzhen lnovance Technology Co.,Ltd.
@@ -83929,6 +83923,18 @@ ECFCC6     (base 16)		Aruba, a Hewlett Packard Enterprise Company
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+B4-36-A9   (hex)		Fibocom Wireless Inc.
+B436A9     (base 16)		Fibocom Wireless Inc.
+				 5/F,Tower A,Technology Building II,1057# Nanhai Blvd
+				Shenzhen  GuangDong  518000
+				CN
+
+80-E9-4A   (hex)		LEAPS s.r.o.
+80E94A     (base 16)		LEAPS s.r.o.
+				Hodoninska 1
+				Prague    14100
+				CZ
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -125995,6 +126001,12 @@ D89563     (base 16)		Taiwan Digital Streaming Co.
 				No. 50-15, Ln. 60, Jianping 9th St., Anping Dist.
 				Tainan City    70848
 				TW
+
+E8-A8-48   (hex)		Wacom Co.,Ltd.
+E8A848     (base 16)		Wacom Co.,Ltd.
+				Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1
+				Nishi-shinjuku,Shinjuku-ku  Tokyo  160-6131
+				JP
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -168211,6 +168223,12 @@ D47F35     (base 16)		Cisco Systems, Inc
 				Khemka Square, A-12, Sector-4,
 				Noida  Uttar Pradesh  201301
 				IN
+
+D0-09-F5   (hex)		Hosiden Corporation
+D009F5     (base 16)		Hosiden Corporation
+				4-33, Kitakyuhoji 1-chome
+				Yao  Osaka  5810071
+				JP
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
