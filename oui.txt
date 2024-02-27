@@ -2207,9 +2207,6 @@ F4A17F     (base 16)		Marquardt Electronics Technology (Shanghai) Co.Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
-90-B4-DD   (hex)		Private
-90B4DD     (base 16)		Private
-
 B8-38-EF   (hex)		ADVA Optical Networking Ltd.
 B838EF     (base 16)		ADVA Optical Networking Ltd.
 				ADVAntage House
@@ -42250,6 +42247,12 @@ A0FAC8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+90-B4-DD   (hex)		ZPT R&D
+90B4DD     (base 16)		ZPT R&D
+				Hovås Snöbärsväg 2, lgh 201
+				Hovås    43654
+				SE
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -83978,36 +83981,6 @@ AC1EA9     (base 16)		Intelbras
 				Sunnyvale  CA  94089
 				US
 
-5C-ED-8C   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
-5CED8C     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
-				8000 Foothills Blvd.
-				Roseville  CA  95747
-				US
-
-5C-BA-2C   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
-5CBA2C     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
-				8000 Foothills Blvd.
-				Roseville  CA  95747
-				US
-
-00-4E-35   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
-004E35     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
-				8000 Foothills Blvd.
-				Roseville  CA  95747
-				US
-
-80-30-E0   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
-8030E0     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
-				8000 Foothills Blvd.
-				Roseville  CA  95747
-				US
-
-B0-B8-67   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
-B0B867     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
-				8000 Foothills Blvd.
-				Roseville  CA  95747
-				US
-
 08-97-34   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
 089734     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
 				8000 Foothills Blvd.
@@ -84044,10 +84017,34 @@ C8B5AD     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
 				Roseville  CA  95747
 				US
 
-28-17-CB   (hex)		Software Freedom Conservancy
-2817CB     (base 16)		Software Freedom Conservancy
-				137 MONTAGUE ST STE 380
-				Brooklyn  NY  11201
+00-4E-35   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
+004E35     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
+				8000 Foothills Blvd.
+				Roseville  CA  95747
+				US
+
+80-30-E0   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
+8030E0     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
+				8000 Foothills Blvd.
+				Roseville  CA  95747
+				US
+
+B0-B8-67   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
+B0B867     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
+				8000 Foothills Blvd.
+				Roseville  CA  95747
+				US
+
+5C-ED-8C   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
+5CED8C     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
+				8000 Foothills Blvd.
+				Roseville  CA  95747
+				US
+
+5C-BA-2C   (hex)		Hewlett Packard Enterprise – WW Corporate Headquarters
+5CBA2C     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
+				8000 Foothills Blvd.
+				Roseville  CA  95747
 				US
 
 7C-0C-FA   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -84061,6 +84058,18 @@ C8B5AD     (base 16)		Hewlett Packard Enterprise – WW Corporate Headquarters
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+C4-08-26   (hex)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+C40826     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
+				Qianwangang Road 218
+				Qingdao  Shandong  266510
+				CN
+
+28-17-CB   (hex)		Software Freedom Conservancy
+2817CB     (base 16)		Software Freedom Conservancy
+				137 MONTAGUE ST STE 380
+				Brooklyn  NY  11201
+				US
 
 7C-5E-98   (hex)		eero inc.
 7C5E98     (base 16)		eero inc.
