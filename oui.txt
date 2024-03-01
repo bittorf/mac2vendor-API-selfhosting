@@ -29372,12 +29372,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				Rotterdam  Zuid-Holland  3068 AW
 				NL
 
-00-1F-23   (hex)		Interacoustics
-001F23     (base 16)		Interacoustics
-				Drejervaenget 8
-				Assens  DK  5610
-				DK
-
 00-1F-17   (hex)		IDX Company, Ltd.
 001F17     (base 16)		IDX Company, Ltd.
 				6-28-11 Shukugawara, Tana-ku
@@ -42295,6 +42289,24 @@ C4E7AE     (base 16)		Chengdu Meross Technology Co., Ltd.
 				No. 25, Yizhou Avenue, Gaoxin
 				Chengdu  Sichuan  610000
 				CN
+
+94-E6-BA   (hex)		Samsung Electronics Co.,Ltd
+94E6BA     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+74-6D-FA   (hex)		Samsung Electronics Co.,Ltd
+746DFA     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
+00-1F-23   (hex)		Interacoustics
+001F23     (base 16)		Interacoustics
+				Audiometer Allé 1
+				Middelfart  DK  5500
+				DK
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -126281,6 +126293,18 @@ C0AB2B     (base 16)		Huawei Device Co., Ltd.
 				BHOPAL  Madhya Pradesh  462026
 				IN
 
+C4-CB-BE   (hex)		Great Talent Technology Limited
+C4CBBE     (base 16)		Great Talent Technology Limited
+				35F, HBC HuiLong Center Building-II Minzhi Street, Longhua
+				Shenzhen  Guangdong  518110
+				CN
+
+E8-B5-27   (hex)		Phyplus Technology (Shanghai) Co., Ltd
+E8B527     (base 16)		Phyplus Technology (Shanghai) Co., Ltd
+				3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai
+				Shanghai  Shanghai  201204
+				CN
+
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -168557,18 +168581,6 @@ A4403D     (base 16)		Shenzhen Baseus Technology Co., Ltd.
 				 Heyuan City  Guangdong Province  518100
 				CN
 
-48-35-84   (hex)		Huawei Device Co., Ltd.
-483584     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-88-F6-DC   (hex)		Huawei Device Co., Ltd.
-88F6DC     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 48-49-82   (hex)		Huawei Device Co., Ltd.
 484982     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
@@ -168593,11 +168605,29 @@ A8B0D1     (base 16)		EFUN Display Technology (Shenzhen) Co., Ltd.
 				Shenzhen  Guangdong  518107
 				CN
 
+48-35-84   (hex)		Huawei Device Co., Ltd.
+483584     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+88-F6-DC   (hex)		Huawei Device Co., Ltd.
+88F6DC     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 70-EB-74   (hex)		Ningbo Goneo Electric Appliance Co., Ltd.
 70EB74     (base 16)		Ningbo Goneo Electric Appliance Co., Ltd.
 				No.88 Rixian Road
 				Cixi City, Ningbo City  Zhejiang  315311
 				CN
+
+60-D5-1B   (hex)		Fujitsu Limited
+60D51B     (base 16)		Fujitsu Limited
+				4-1-1 Kamikodanaka, Nakahara-ku
+				Kawasaki-shi  Kanagawa  211-8588
+				JP
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -210697,3 +210727,9 @@ CC8C17     (base 16)		ITEL MOBILE LIMITED
 				Srednjaci 10
 				Zagreb    10000
 				HR
+
+00-D6-CB   (hex)		Quectel Wireless Solutions Co.,Ltd.
+00D6CB     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
