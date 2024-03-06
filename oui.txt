@@ -84173,6 +84173,12 @@ C40826     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
 				Qingdao  Shandong  266510
 				CN
 
+C8-58-6A   (hex)		Beijing Winner Microelectronics Co.,Ltd. 
+C8586A     (base 16)		Beijing Winner Microelectronics Co.,Ltd. 
+				Floor 18, YinDu Building, No.67 FuCheng Road, HaiDian District
+				Beijing    100142
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -210704,17 +210710,11 @@ E0AD9B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				shanghai     201203
 				CN
 
-08-A6-F7   (hex)		Espressif Inc.
-08A6F7     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
+B8-3B-8F   (hex)		Hangzhou Hylin IoT Techonology Co.,Ltd.
+B83B8F     (base 16)		Hangzhou Hylin IoT Techonology Co.,Ltd.
+				No.80 Pingshui WestRoad xihu District Hangzhou China
+				Hangzhou    310012
 				CN
-
-CC-8C-17   (hex)		ITEL MOBILE LIMITED
-CC8C17     (base 16)		ITEL MOBILE LIMITED
-				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
-				Hong Kong  KOWLOON  999077
-				HK
 
 34-C6-DD   (hex)		Hangzhou Ezviz Software Co.,Ltd.
 34C6DD     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
@@ -210728,10 +210728,22 @@ CC8C17     (base 16)		ITEL MOBILE LIMITED
 				Zagreb    10000
 				HR
 
+CC-8C-17   (hex)		ITEL MOBILE LIMITED
+CC8C17     (base 16)		ITEL MOBILE LIMITED
+				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
+				Hong Kong  KOWLOON  999077
+				HK
+
 00-D6-CB   (hex)		Quectel Wireless Solutions Co.,Ltd.
 00D6CB     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
 				Shanghai    200233
+				CN
+
+08-A6-F7   (hex)		Espressif Inc.
+08A6F7     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
 88-3E-0D   (hex)		HD Hyundai Electric
