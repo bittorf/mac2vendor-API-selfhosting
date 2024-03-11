@@ -42308,18 +42308,6 @@ AC1518     (base 16)		Espressif Inc.
 				Singapore    038987
 				SG
 
-38-AC-DD   (hex)		Valenco GmbH
-38ACDD     (base 16)		Valenco GmbH
-				Challerenweg 1
-				Kaiseraugst  Aargau  4303
-				CH
-
-C4-CC-37   (hex)		IEEE Registration Authority
-C4CC37     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 04-41-A5   (hex)		Apple, Inc.
 0441A5     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -42336,6 +42324,18 @@ B0-8B-A8   (hex)		Amazon Technologies Inc.
 B08BA8     (base 16)		Amazon Technologies Inc.
 				P.O Box 8102 
 				Reno  NV  89507
+				US
+
+38-AC-DD   (hex)		Valenco GmbH
+38ACDD     (base 16)		Valenco GmbH
+				Challerenweg 1
+				Kaiseraugst  Aargau  4303
+				CH
+
+C4-CC-37   (hex)		IEEE Registration Authority
+C4CC37     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
@@ -84243,6 +84243,12 @@ F45293     (base 16)		Apple, Inc.
 7CC025     (base 16)		Palo Alto Networks
 				3000 Tannery Way
 				Santa Clara  CA  95054
+				US
+
+B4-17-4D   (hex)		PROJECT MONITOR INC
+B4174D     (base 16)		PROJECT MONITOR INC
+				4516 Lovers LaneSTE 392
+				DALLAS  TX  75225
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
