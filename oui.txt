@@ -17477,12 +17477,6 @@ B8BBAF     (base 16)		Samsung Electronics Co.,Ltd
 				Dongguan    523808
 				CN
 
-88-50-DD   (hex)		Infiniband Trade Association 
-8850DD     (base 16)		Infiniband Trade Association 
-				3855 SW 153rd Drive
-				Beaverton  OR  97003
-				US
-
 00-25-50   (hex)		Riverbed Technology, Inc.
 002550     (base 16)		Riverbed Technology, Inc.
 				680 Folsom St
@@ -42355,6 +42349,18 @@ C40898     (base 16)		Dropbeats Technology Co., Ltd.
 				Room 304, Building 4?Juli Road ? Pudong New District
 				Shanghai  Shanghai  201203
 				CN
+
+88-50-DD   (hex)		Infiniband Trade Association
+8850DD     (base 16)		Infiniband Trade Association
+				3855 SW 153rd Drive
+				Beaverton  OR  97003
+				US
+
+5C-35-FC   (hex)		Actiontec Electronics Inc.
+5C35FC     (base 16)		Actiontec Electronics Inc.
+				2445 Augustine Dr #501
+				Santa Clara   CA  95054
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -168851,6 +168857,12 @@ D0E581     (base 16)		Apple, Inc.
 				Sandnes    4313
 				NO
 
+24-EC-4A   (hex)		Espressif Inc.
+24EC4A     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -211046,6 +211058,12 @@ CC817D     (base 16)		Apple, Inc.
 				Reno  NV  89507
 				US
 
+1C-69-20   (hex)		Espressif Inc.
+1C6920     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 A8-C2-46   (hex)		Gemtek Technology Co., Ltd.
 A8C246     (base 16)		Gemtek Technology Co., Ltd.
 				No.15-1 Zhonghua Road
@@ -211057,12 +211075,6 @@ E4B063     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
-
-84-57-F7   (hex)		Meta Platforms Technologies, LLC
-8457F7     (base 16)		Meta Platforms Technologies, LLC
-				1601 Willow Rd
-				Menlo Park  CA  94025
-				US
 
 20-F0-94   (hex)		Google, Inc.
 20F094     (base 16)		Google, Inc.
@@ -211081,3 +211093,9 @@ E4B063     (base 16)		Espressif Inc.
 				4F, 90, Chien 1 Road
 				New Taipei City  Taiwan  23585
 				TW
+
+84-57-F7   (hex)		Meta Platforms Technologies, LLC
+8457F7     (base 16)		Meta Platforms Technologies, LLC
+				1601 Willow Rd
+				Menlo Park  CA  94025
+				US
