@@ -42368,6 +42368,18 @@ B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
 				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
 
+38-F1-95   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+38F195     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+AC-EA-EA   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+ACEAEA     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -84293,11 +84305,17 @@ C4AB4D     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-74-C1-7E   (hex)		LG Electronics
-74C17E     (base 16)		LG Electronics
-				222 LG-ro, JINWI-MYEON
-				Pyeongtaek-si  Gyeonggi-do  451-713
-				KR
+FC-91-5D   (hex)		Google, Inc.
+FC915D     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
+CC-B7-77   (hex)		zte corporation
+CCB777     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 9C-9E-6E   (hex)		Espressif Inc.
 9C9E6E     (base 16)		Espressif Inc.
@@ -84305,23 +84323,35 @@ C4AB4D     (base 16)		Cisco Systems, Inc
 				Shanghai  Shanghai  201203
 				CN
 
-10-98-19   (hex)		Dell Inc.
-109819     (base 16)		Dell Inc.
-				One Dell Way
-				Round Rock   TX  78682
-				US
+30-89-A6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3089A6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
-FC-91-5D   (hex)		Google, Inc.
-FC915D     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
+74-C1-7E   (hex)		LG Electronics
+74C17E     (base 16)		LG Electronics
+				222 LG-ro, JINWI-MYEON
+				Pyeongtaek-si  Gyeonggi-do  451-713
+				KR
 
 F8-4D-8B   (hex)		ecamtek
 F84D8B     (base 16)		ecamtek
 				Sagimakgol-ro 62beon-gil,
 				Jungwon-gu, Seongnam-si,   Gyeonggi-do,  13211
 				KR
+
+1C-E8-9E   (hex)		SJIT
+1CE89E     (base 16)		SJIT
+				54-33 Dongtanhana 1-gil
+				Hwaseong-si  Gyeonggi-do  18423
+				KR
+
+10-98-19   (hex)		Dell Inc.
+109819     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -126503,17 +126533,35 @@ F47470     (base 16)		Cisco Systems, Inc
 				Cupertino  CA  95014
 				US
 
-60-A4-34   (hex)		IEEE Registration Authority
-60A434     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 38-7B-01   (hex)		Shenzhen MiaoMing Intelligent Technology Co.,Ltd
 387B01     (base 16)		Shenzhen MiaoMing Intelligent Technology Co.,Ltd
 				3F, Building 2, No. 1310, Kukeng Sightseeing Road, Kukeng Community, Guanlan Street, Longhua District
 				Shenzhen  Guangdong  518110
 				CN
+
+2C-36-F2   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+2C36F2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+E4-99-5F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+E4995F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+A8-F0-59   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+A8F059     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+60-A4-34   (hex)		IEEE Registration Authority
+60A434     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -168881,6 +168929,24 @@ D0E581     (base 16)		Apple, Inc.
 				Shanghai  Shanghai  201203
 				CN
 
+E4-5B-B3   (hex)		zte corporation
+E45BB3     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+C4-B1-D9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+C4B1D9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+70-70-13   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+707013     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -211129,3 +211195,21 @@ BCF212     (base 16)		Telink Micro LLC
 				2975 Scott Blvd #120
 				Santa Clara    95054
 				US
+
+74-23-8D   (hex)		zte corporation
+74238D     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+D0-69-C1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D069C1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+54-2F-2B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+542F2B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
