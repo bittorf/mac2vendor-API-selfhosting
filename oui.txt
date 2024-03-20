@@ -42344,6 +42344,12 @@ B08BA8     (base 16)		Amazon Technologies Inc.
 				San Francisco  CA  94107
 				US
 
+B8-CC-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room 601,Block B ,Digital Building,Garden City
+				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
+				CN
+
 C4-08-98   (hex)		Dropbeats Technology Co., Ltd.
 C40898     (base 16)		Dropbeats Technology Co., Ltd.
 				Room 304, Building 4?Juli Road ? Pudong New District
@@ -42362,20 +42368,14 @@ C40898     (base 16)		Dropbeats Technology Co., Ltd.
 				Santa Clara   CA  95054
 				US
 
-B8-CC-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
-38-F1-95   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-38F195     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+AC-EA-EA   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+ACEAEA     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
 
-AC-EA-EA   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-ACEAEA     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+38-F1-95   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+38F195     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
@@ -84352,6 +84352,18 @@ F84D8B     (base 16)		ecamtek
 				One Dell Way
 				Round Rock   TX  78682
 				US
+
+DC-92-72   (hex)		Sagemcom Broadband SAS
+DC9272     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+18-0C-7A   (hex)		Sagemcom Broadband SAS
+180C7A     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -126562,6 +126574,18 @@ A8F059     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+88-BC-AC   (hex)		Zebra Technologies Inc.
+88BCAC     (base 16)		Zebra Technologies Inc.
+				ONE ZEBRA PLAZA
+				HOLTSVILLE  NY  11742
+				US
+
+C8-8D-D4   (hex)		Markone technology Co., Ltd.
+C88DD4     (base 16)		Markone technology Co., Ltd.
+				A-2401,2402,2403,2404, 606, Seobusaet-gil, Geumcheon-gu
+				Seoul    08504
+				KR
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -168917,18 +168941,6 @@ D0E581     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-98-1D-AC   (hex)		Cyviz AS
-981DAC     (base 16)		Cyviz AS
-				Grenseveien 21
-				Sandnes    4313
-				NO
-
-24-EC-4A   (hex)		Espressif Inc.
-24EC4A     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
 E4-5B-B3   (hex)		zte corporation
 E45BB3     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -168952,6 +168964,18 @@ A4A459     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				No.555 Qianmo Road 
 				Hangzhou  Zhejiang  310052
 				CN
+
+24-EC-4A   (hex)		Espressif Inc.
+24EC4A     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+98-1D-AC   (hex)		Cyviz AS
+981DAC     (base 16)		Cyviz AS
+				Grenseveien 21
+				Sandnes    4313
+				NO
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
