@@ -127073,6 +127073,24 @@ F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
 				Singapore    038987
 				SG
 
+54-FA-89   (hex)		Medtronic CRM
+54FA89     (base 16)		Medtronic CRM
+				8200 Coral Sea Street NEMVN22
+				Mounds View  MN  55112
+				US
+
+24-16-51   (hex)		Chipsea Technologies (Shenzhen) Corp.
+241651     (base 16)		Chipsea Technologies (Shenzhen) Corp.
+				3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen
+				Shenzhen  Guangdong  518000
+				CN
+
+58-76-9C   (hex)		Palo Alto Networks
+58769C     (base 16)		Palo Alto Networks
+				3000 Tannery Way
+				Santa Clara  CA  95054
+				US
+
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -212036,11 +212054,17 @@ A0AD62     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				CZOSNOW    05152
 				PL
 
-9C-CE-88   (hex)		Ruijie Networks Co.,LTD
-9CCE88     (base 16)		Ruijie Networks Co.,LTD
-				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
-				Fuzhou    35000
-				CN
+8C-C5-D0   (hex)		Samsung Electronics Co.,Ltd
+8CC5D0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+28-B5-91   (hex)		Cisco Systems, Inc
+28B591     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
 
 08-02-3C   (hex)		Samsung Electronics Co.,Ltd
 08023C     (base 16)		Samsung Electronics Co.,Ltd
@@ -212054,14 +212078,8 @@ A0AD62     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Gumi  Gyeongbuk  730-350
 				KR
 
-8C-C5-D0   (hex)		Samsung Electronics Co.,Ltd
-8CC5D0     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-28-B5-91   (hex)		Cisco Systems, Inc
-28B591     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
+9C-CE-88   (hex)		Ruijie Networks Co.,LTD
+9CCE88     (base 16)		Ruijie Networks Co.,LTD
+				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
+				Fuzhou    35000
+				CN
