@@ -84761,6 +84761,12 @@ F87A39     (base 16)		IEEE Registration Authority
 				Shenzhen   Guangdong  518040
 				CN
 
+78-EE-4C   (hex)		Espressif Inc.
+78EE4C     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -127115,16 +127121,28 @@ E49282     (base 16)		Samsung Electronics Co.,Ltd
 				Saskatoon    SK S7N 3R1
 				CA
 
-F0-09-0D   (hex)		TP-LINK CORPORATION PTE. LTD.
-F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
-				7 Temasek Boulevard #29-03 Suntec Tower One
-				Singapore    038987
-				SG
+38-7A-CC   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+387ACC     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
+				CN
 
-54-FA-89   (hex)		Medtronic CRM
-54FA89     (base 16)		Medtronic CRM
-				8200 Coral Sea Street NEMVN22
-				Mounds View  MN  55112
+B4-C5-56   (hex)		Shanghai Kenmyond Industrial Network Equipment Co., Ltd
+B4C556     (base 16)		Shanghai Kenmyond Industrial Network Equipment Co., Ltd
+				5th floor,Building3,NO69,yuanfeng Road,Baoshan
+				Shanghai  Shanghai  021-56561181
+				CN
+
+08-84-FB   (hex)		Honor Device Co., Ltd.
+0884FB     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
+04-94-E9   (hex)		FAXedge Technologies, LLC
+0494E9     (base 16)		FAXedge Technologies, LLC
+				400 Liberty Park Court
+				Flowood  MS  39232
 				US
 
 24-16-51   (hex)		Chipsea Technologies (Shenzhen) Corp.
@@ -127139,23 +127157,17 @@ F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
 				Santa Clara  CA  95054
 				US
 
-B4-C5-56   (hex)		Shanghai Kenmyond Industrial Network Equipment Co., Ltd
-B4C556     (base 16)		Shanghai Kenmyond Industrial Network Equipment Co., Ltd
-				5th floor,Building3,NO69,yuanfeng Road,Baoshan
-				Shanghai  Shanghai  021-56561181
-				CN
+F0-09-0D   (hex)		TP-LINK CORPORATION PTE. LTD.
+F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
+				7 Temasek Boulevard #29-03 Suntec Tower One
+				Singapore    038987
+				SG
 
-38-7A-CC   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-387ACC     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
-				shenzhen  guangdong  518000
-				CN
-
-08-84-FB   (hex)		Honor Device Co., Ltd.
-0884FB     (base 16)		Honor Device Co., Ltd.
-				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
-				Shenzhen   Guangdong  518040
-				CN
+54-FA-89   (hex)		Medtronic CRM
+54FA89     (base 16)		Medtronic CRM
+				8200 Coral Sea Street NEMVN22
+				Mounds View  MN  55112
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -169733,22 +169745,16 @@ BC41A0     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
-14-6C-27   (hex)		Dongguan Liesheng Electronic Co., Ltd.
-146C27     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
-				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
-				dongguan   guangdong  523000
-				CN
-
-44-27-45   (hex)		LG Innotek
-442745     (base 16)		LG Innotek
-				26, HANAMSANDAN 5BEON-RO
-				Gwangju  Gwangsan-gu  506-731
-				KR
-
 DC-EB-4D   (hex)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
 DCEB4D     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
 				No.19, Gaoxin 4th Road, Wuhan East Lake High-tech Zone, Wuhan
 				Wuhan  Hubei  430000
+				CN
+
+14-6C-27   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+146C27     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
 				CN
 
 3C-A8-0A   (hex)		vivo Mobile Communication Co., Ltd.
@@ -169757,17 +169763,29 @@ DCEB4D     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., 
 				Dongguan  Guangdong  523860
 				CN
 
+B0-65-3A   (hex)		Murata Manufacturing Co., Ltd.
+B0653A     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
 00-A4-1C   (hex)		Tonly Technology Co. Ltd 
 00A41C     (base 16)		Tonly Technology Co. Ltd 
 				Section 37, Zhongkai Hi-Tech Development Zone
 				Huizhou  Guangdong  516006
 				CN
 
-B0-65-3A   (hex)		Murata Manufacturing Co., Ltd.
-B0653A     (base 16)		Murata Manufacturing Co., Ltd.
-				1-10-1, Higashikotari
-				Nagaokakyo-shi  Kyoto  617-8555
-				JP
+90-15-06   (hex)		Espressif Inc.
+901506     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+44-27-45   (hex)		LG Innotek
+442745     (base 16)		LG Innotek
+				26, HANAMSANDAN 5BEON-RO
+				Gwangju  Gwangsan-gu  506-731
+				KR
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
