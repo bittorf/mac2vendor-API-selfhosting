@@ -4709,12 +4709,6 @@ CCA3BD     (base 16)		ITEL MOBILE LIMITED
 				Hong Kong  KOWLOON  999077
 				HK
 
-6C-3A-36   (hex)		Glowforge Inc
-6C3A36     (base 16)		Glowforge Inc
-				2200 1st Ave S
-				Seattle  WA  98134
-				US
-
 BC-AF-87   (hex)		smartAC.com, Inc.
 BCAF87     (base 16)		smartAC.com, Inc.
 				5302 Egbert St, SmartACcom
@@ -42666,6 +42660,24 @@ C8-EE-D7   (hex)		Lightspeed Technologies Inc.
 C8EED7     (base 16)		Lightspeed Technologies Inc.
 				11509 SW Herman Rd
 				Tualatin  OR  97062
+				US
+
+58-D1-5A   (hex)		Texas Instruments
+58D15A     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+EC-09-C9   (hex)		Texas Instruments
+EC09C9     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+6C-3A-36   (hex)		Glowforge Inc
+6C3A36     (base 16)		Glowforge Inc
+				1938 Occidental Ave S, Suite C,
+				Seattle  WA   98134
 				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
@@ -84803,24 +84815,6 @@ F87A39     (base 16)		IEEE Registration Authority
 				Shenzhen   Guangdong  518040
 				CN
 
-78-EE-4C   (hex)		Espressif Inc.
-78EE4C     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-F4-9E-CE   (hex)		Sena Technologies Co., Ltd.
-F49ECE     (base 16)		Sena Technologies Co., Ltd.
-				19 Heolleung-ro 569-gil, Gangnam-gu
-				Seoul    06376
-				KR
-
-F0-D6-35   (hex)		Apple, Inc.
-F0D635     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 04-13-7A   (hex)		Apple, Inc.
 04137A     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -84839,11 +84833,47 @@ F0D635     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+04-47-07   (hex)		Texas Instruments
+044707     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+94-50-44   (hex)		Texas Instruments
+945044     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
 C8-84-4E   (hex)		Flextronics International Kft
 C8844E     (base 16)		Flextronics International Kft
 				38. Zrinyi Str.
 				Zalaegerszeg  Zala  8900
 				HU
+
+78-EE-4C   (hex)		Espressif Inc.
+78EE4C     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+F4-9E-CE   (hex)		Sena Technologies Co., Ltd.
+F49ECE     (base 16)		Sena Technologies Co., Ltd.
+				19 Heolleung-ro 569-gil, Gangnam-gu
+				Seoul    06376
+				KR
+
+34-10-5D   (hex)		Texas Instruments
+34105D     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+F0-D6-35   (hex)		Apple, Inc.
+F0D635     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -127263,6 +127293,24 @@ F8-F5-8C   (hex)		Apple, Inc.
 F8F58C     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
+				US
+
+7C-72-E7   (hex)		Texas Instruments
+7C72E7     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+30-30-D0   (hex)		Texas Instruments
+3030D0     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+54-FE-EB   (hex)		Texas Instruments
+54FEEB     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
 				US
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
@@ -169929,6 +169977,12 @@ B0653A     (base 16)		Murata Manufacturing Co., Ltd.
 60F549     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
+				US
+
+74-02-E1   (hex)		Texas Instruments
+7402E1     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
 				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
