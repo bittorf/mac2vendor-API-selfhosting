@@ -127259,41 +127259,17 @@ F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
 				Saskatoon    SK S7N 3R1
 				CA
 
-38-7A-CC   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-387ACC     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
-				shenzhen  guangdong  518000
-				CN
-
-08-84-FB   (hex)		Honor Device Co., Ltd.
-0884FB     (base 16)		Honor Device Co., Ltd.
-				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
-				Shenzhen   Guangdong  518040
-				CN
-
 04-94-E9   (hex)		FAXedge Technologies, LLC
 0494E9     (base 16)		FAXedge Technologies, LLC
 				400 Liberty Park Court
 				Flowood  MS  39232
 				US
 
-0C-85-E1   (hex)		Apple, Inc.
-0C85E1     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-90-5F-7A   (hex)		Apple, Inc.
-905F7A     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-F8-F5-8C   (hex)		Apple, Inc.
-F8F58C     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+38-7A-CC   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+387ACC     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
+				CN
 
 7C-72-E7   (hex)		Texas Instruments
 7C72E7     (base 16)		Texas Instruments
@@ -127313,11 +127289,41 @@ F8F58C     (base 16)		Apple, Inc.
 				Dallas  TX  75243
 				US
 
+08-84-FB   (hex)		Honor Device Co., Ltd.
+0884FB     (base 16)		Honor Device Co., Ltd.
+				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
+				Shenzhen   Guangdong  518040
+				CN
+
 14-BE-FC   (hex)		Nanjing Jiahao Technology Co., Ltd.
 14BEFC     (base 16)		Nanjing Jiahao Technology Co., Ltd.
 				Moling Industrial Park, Development Zone, Jiangning, Nanjing
 				Nanjing  Jiangsu  211111
 				CN
+
+90-5F-7A   (hex)		Apple, Inc.
+905F7A     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F8-F5-8C   (hex)		Apple, Inc.
+F8F58C     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+0C-85-E1   (hex)		Apple, Inc.
+0C85E1     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+E0-1C-A7   (hex)		Arista Networks, Inc.
+E01CA7     (base 16)		Arista Networks, Inc.
+				5453 Great America Parkway
+				Santa Clara    95054
+				US
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -212402,11 +212408,17 @@ A0AD62     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Fuzhou    35000
 				CN
 
-90-9F-22   (hex)		Zyxel Communications Corporation
-909F22     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
+90-54-B7   (hex)		Eltex Enterprise LTD
+9054B7     (base 16)		Eltex Enterprise LTD
+				Timiryazeva street, 17
+				Almaty    050040
+				KZ
+
+BC-94-24   (hex)		TCT mobile ltd
+BC9424     (base 16)		TCT mobile ltd
+				No.86 hechang 7th road, zhongkai, Hi-Tech District
+				Hui Zhou  Guang Dong  516006
+				CN
 
 84-9E-56   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 849E56     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
@@ -212420,17 +212432,17 @@ A0AD62     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Beijing  Beijing  100085
 				CN
 
-90-54-B7   (hex)		Eltex Enterprise LTD
-9054B7     (base 16)		Eltex Enterprise LTD
-				Timiryazeva street, 17
-				Almaty    050040
-				KZ
-
-BC-94-24   (hex)		TCT mobile ltd
-BC9424     (base 16)		TCT mobile ltd
-				No.86 hechang 7th road, zhongkai, Hi-Tech District
-				Hui Zhou  Guang Dong  516006
+5C-8A-AE   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
+5C8AAE     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
+				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
+				ShenZhen    518100
 				CN
+
+90-9F-22   (hex)		Zyxel Communications Corporation
+909F22     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
 
 2C-CA-16   (hex)		Apple, Inc.
 2CCA16     (base 16)		Apple, Inc.
@@ -212443,9 +212455,3 @@ BC9424     (base 16)		TCT mobile ltd
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
-
-5C-8A-AE   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
-5C8AAE     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
-				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
-				ShenZhen    518100
-				CN
