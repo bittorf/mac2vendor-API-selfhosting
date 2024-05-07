@@ -22601,12 +22601,6 @@ D09C30     (base 16)		Foster Electric Company, Limited
 				Shenzhen  GuangDong  518057
 				CN
 
-E8-17-FC   (hex)		Fujitsu Cloud Technologies Limited
-E817FC     (base 16)		Fujitsu Cloud Technologies Limited
-				JR Kawasaki Tower, 1-5, Omiyacho, Saiwai-ku
-				Kawasaki-shi  Kanagawa-ken,   212-0014
-				JP
-
 78-FE-E2   (hex)		Shanghai Diveo Technology Co., Ltd
 78FEE2     (base 16)		Shanghai Diveo Technology Co., Ltd
 				No.8,Lane 777,LongWu Rd
@@ -42656,17 +42650,17 @@ BC2978     (base 16)		Prama Hikvision India Private Limited
 				Rueil Malmaison    92500
 				FR
 
-C8-EE-D7   (hex)		Lightspeed Technologies Inc.
-C8EED7     (base 16)		Lightspeed Technologies Inc.
-				11509 SW Herman Rd
-				Tualatin  OR  97062
-				US
+0C-07-DF   (hex)		Xiaomi Communications Co Ltd
+0C07DF     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
 
-58-D1-5A   (hex)		Texas Instruments
-58D15A     (base 16)		Texas Instruments
-				12500 TI Blvd
-				Dallas  TX  75243
-				US
+20-3B-34   (hex)		Xiaomi Communications Co Ltd
+203B34     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
 
 EC-09-C9   (hex)		Texas Instruments
 EC09C9     (base 16)		Texas Instruments
@@ -42680,23 +42674,35 @@ EC09C9     (base 16)		Texas Instruments
 				Seattle  WA   98134
 				US
 
+C8-EE-D7   (hex)		Lightspeed Technologies Inc.
+C8EED7     (base 16)		Lightspeed Technologies Inc.
+				11509 SW Herman Rd
+				Tualatin  OR  97062
+				US
+
 60-31-92   (hex)		OVT India pvt Ltd 
 603192     (base 16)		OVT India pvt Ltd 
 				C-45, Sector 57 Rd, Rajat Vihar, Block C, Sector 57, Noida, Uttar Pradesh 201301
 				Noida    201301
 				IN
 
-0C-07-DF   (hex)		Xiaomi Communications Co Ltd
-0C07DF     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
+0C-EA-14   (hex)		Ubiquiti Inc
+0CEA14     (base 16)		Ubiquiti Inc
+				685 Third Avenue, 27th Floor
+				New York  NY  New York NY 10017
+				US
 
-20-3B-34   (hex)		Xiaomi Communications Co Ltd
-203B34     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
+58-D1-5A   (hex)		Texas Instruments
+58D15A     (base 16)		Texas Instruments
+				12500 TI Blvd
+				Dallas  TX  75243
+				US
+
+E8-17-FC   (hex)		Fujitsu Limited
+E817FC     (base 16)		Fujitsu Limited
+				Fujitsu Technology Park, 4-1-1 Kamikodanaka Nakahara-ku
+				Kawasaki  Kanagawa  211-8588
+				JP
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -84887,17 +84893,23 @@ F87A39     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-EC-5B-CD   (hex)		IEEE Registration Authority
-EC5BCD     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 9C-DB-CB   (hex)		Funshion Online Technologies Co.,Ltd
 9CDBCB     (base 16)		Funshion Online Technologies Co.,Ltd
 				5th Floor,Financial Port Building A9,No.77 Optical Valley Avenue, East Lake High-Tech Development Zone, Wuhan
 				Wuhan  CN/Hubei  430000
 				CN
+
+38-2C-E5   (hex)		Tuya Smart Inc.
+382CE5     (base 16)		Tuya Smart Inc.
+				FLAT/RM 806 BLK ? 8/F CHEUNG SHA WAN PLAZA 833 CHEUNG SHA WAN ROAD KL
+				hongkong  Hong Kong  999077
+				CN
+
+84-78-48   (hex)		Ubiquiti Inc
+847848     (base 16)		Ubiquiti Inc
+				685 Third Avenue, 27th Floor
+				New York  NY  New York NY 10017
+				US
 
 C4-18-FC   (hex)		Cisco Systems, Inc
 C418FC     (base 16)		Cisco Systems, Inc
@@ -84905,11 +84917,11 @@ C418FC     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-38-2C-E5   (hex)		Tuya Smart Inc.
-382CE5     (base 16)		Tuya Smart Inc.
-				FLAT/RM 806 BLK ? 8/F CHEUNG SHA WAN PLAZA 833 CHEUNG SHA WAN ROAD KL
-				hongkong  Hong Kong  999077
-				CN
+EC-5B-CD   (hex)		IEEE Registration Authority
+EC5BCD     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -212574,4 +212586,16 @@ C8-60-8F   (hex)		Cisco Systems, Inc
 C8608F     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+98-87-4C   (hex)		SERVERCOM (INDIA) PRIVATE LIMITED
+98874C     (base 16)		SERVERCOM (INDIA) PRIVATE LIMITED
+				E-43/1 OKHLA INDUSTRIAL AREA PHASE-II NEW DELHI SOUTH DELHI
+				NEW DELHI    NA
+				IN
+
+1C-6A-1B   (hex)		Ubiquiti Inc
+1C6A1B     (base 16)		Ubiquiti Inc
+				685 Third Avenue, 27th Floor
+				New York  NY  New York NY 10017
 				US
