@@ -42686,6 +42686,18 @@ EC09C9     (base 16)		Texas Instruments
 				Noida    201301
 				IN
 
+0C-07-DF   (hex)		Xiaomi Communications Co Ltd
+0C07DF     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+20-3B-34   (hex)		Xiaomi Communications Co Ltd
+203B34     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -127289,23 +127301,17 @@ F0090D     (base 16)		TP-LINK CORPORATION PTE. LTD.
 				Mounds View  MN  55112
 				US
 
-0C-85-E1   (hex)		Apple, Inc.
-0C85E1     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+28-2E-89   (hex)		Wistron Neweb Corporation
+282E89     (base 16)		Wistron Neweb Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
 
-90-5F-7A   (hex)		Apple, Inc.
-905F7A     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-F8-F5-8C   (hex)		Apple, Inc.
-F8F58C     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+90-FB-5D   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+90FB5D     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
 
 7C-72-E7   (hex)		Texas Instruments
 7C72E7     (base 16)		Texas Instruments
@@ -127325,11 +127331,29 @@ F8F58C     (base 16)		Apple, Inc.
 				Dallas  TX  75243
 				US
 
+44-16-90   (hex)		Wuxi Ranke Technology Co., Ltd.
+441690     (base 16)		Wuxi Ranke Technology Co., Ltd.
+				110-268, 1st Floor, Building A10, No,777 Jianzhu West Road, Livuan Street Binhy District
+				Wuxi  Jiangsu  214062
+				CN
+
 14-BE-FC   (hex)		Nanjing Jiahao Technology Co., Ltd.
 14BEFC     (base 16)		Nanjing Jiahao Technology Co., Ltd.
 				Moling Industrial Park, Development Zone, Jiangning, Nanjing
 				Nanjing  Jiangsu  211111
 				CN
+
+90-5F-7A   (hex)		Apple, Inc.
+905F7A     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F8-F5-8C   (hex)		Apple, Inc.
+F8F58C     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 E0-1C-A7   (hex)		Arista Networks, Inc.
 E01CA7     (base 16)		Arista Networks, Inc.
@@ -127337,11 +127361,11 @@ E01CA7     (base 16)		Arista Networks, Inc.
 				Santa Clara    95054
 				US
 
-44-16-90   (hex)		Wuxi Ranke Technology Co., Ltd.
-441690     (base 16)		Wuxi Ranke Technology Co., Ltd.
-				110-268, 1st Floor, Building A10, No,777 Jianzhu West Road, Livuan Street Binhy District
-				Wuxi  Jiangsu  214062
-				CN
+0C-85-E1   (hex)		Apple, Inc.
+0C85E1     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -170027,6 +170051,12 @@ E84A78     (base 16)		Apple, Inc.
 				Beijing    100029
 				CN
 
+D0-AE-05   (hex)		Xiaomi Communications Co Ltd
+D0AE05     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -212509,3 +212539,9 @@ DC69B5     (base 16)		eero inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+C0-8A-60   (hex)		AltoBeam Inc.
+C08A60     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
