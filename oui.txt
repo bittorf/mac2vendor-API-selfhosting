@@ -42941,17 +42941,23 @@ E86A64     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
 				Chesapeake  VA  23320
 				US
 
+40-85-56   (hex)		Continental Automotive Romania SLR
+408556     (base 16)		Continental Automotive Romania SLR
+				Str Siemens no.1, 300701 Timisoara, Romania
+				Timisoara    300701
+				RO
+
 9C-69-ED   (hex)		Arista Networks
 9C69ED     (base 16)		Arista Networks
 				5453 Great America Parkway
 				Santa Clara  CA  95054
 				US
 
-40-85-56   (hex)		Continental Automotive Romania SLR
-408556     (base 16)		Continental Automotive Romania SLR
-				Str Siemens no.1, 300701 Timisoara, Romania
-				Timisoara    300701
-				RO
+C8-A9-13   (hex)		Lontium Semiconductor Corporation
+C8A913     (base 16)		Lontium Semiconductor Corporation
+				Bldg B3,Intelligent Equipment Technology Park, 3963 Susong Rd, Economic&Technology Development Zone, Hefei, Anhui, 230601, China
+				Hefei  Anhui  230601
+				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -85358,24 +85364,6 @@ EC4654     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-FC-5C-EE   (hex)		LCFC(Hefei) Electronics Technology co., ltd
-FC5CEE     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
-				No.3188-1,YunGu Road(Comprehensive Bonded Zone),Hefei Economic and Technological Development Area
-				HEFEI    230601
-				CN
-
-40-F4-C9   (hex)		FN-LINK TECHNOLOGY Ltd.
-40F4C9     (base 16)		FN-LINK TECHNOLOGY Ltd.
-				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
-				Changsha  Hunan  410329
-				CN
-
-54-5B-86   (hex)		Panasonic Automotive Systems Co.,Ltd
-545B86     (base 16)		Panasonic Automotive Systems Co.,Ltd
-				5652
-				Matsumoto City  Nagano  399-8730
-				JP
-
 C4-EF-BB   (hex)		LCFC(Hefei) Electronics Technology co., ltd
 C4EFBB     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
 				No. 3188-1 Yungu Road (Comprehensive Bonded Zone), Hefei Economic & Technological Development Area，Anhui
@@ -85393,6 +85381,30 @@ F8172D     (base 16)		Tuya Smart Inc.
 				160 Greentree Drive, Suite 101
 				Dover  DE  19904
 				US
+
+FC-5C-EE   (hex)		LCFC(Hefei) Electronics Technology co., ltd
+FC5CEE     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
+				No.3188-1,YunGu Road(Comprehensive Bonded Zone),Hefei Economic and Technological Development Area
+				HEFEI    230601
+				CN
+
+40-F4-C9   (hex)		FN-LINK TECHNOLOGY Ltd.
+40F4C9     (base 16)		FN-LINK TECHNOLOGY Ltd.
+				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
+				Changsha  Hunan  410329
+				CN
+
+98-75-96   (hex)		EM Microelectronic
+987596     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+54-5B-86   (hex)		Panasonic Automotive Systems Co.,Ltd
+545B86     (base 16)		Panasonic Automotive Systems Co.,Ltd
+				5652
+				Matsumoto City  Nagano  399-8730
+				JP
 
 8C-5C-20   (hex)		Vantiva USA LLC
 8C5C20     (base 16)		Vantiva USA LLC
@@ -171158,6 +171170,18 @@ C0A39E     (base 16)		EarthCam, Inc.
 				Upper Saddle River  NJ  07458
 				US
 
+7C-8D-9C   (hex)		Edgecore Americas Networking Corporation
+7C8D9C     (base 16)		Edgecore Americas Networking Corporation
+				20 Mason
+				Irvine  CA  92618
+				US
+
+F4-FB-F5   (hex)		EM Microelectronic
+F4FBF5     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -213908,12 +213932,6 @@ F04B8A     (base 16)		Vantiva USA LLC
 				Augsburg    86159
 				DE
 
-24-96-D5   (hex)		NEXCON Technology Co.,ltd.
-2496D5     (base 16)		NEXCON Technology Co.,ltd.
-				95 Seokmun-gil, Seonggeo-eup, Seobuk-gu,Cheonan-si, Chungcheongnam-do 31053 Korea
-				Cheonan-si  Chungcheongnam-do  31053
-				KR
-
 DC-62-79   (hex)		TP-LINK CORPORATION PTE. LTD.
 DC6279     (base 16)		TP-LINK CORPORATION PTE. LTD.
 				7 Temasek Boulevard #29-03 Suntec Tower One
@@ -213926,8 +213944,20 @@ ACA613     (base 16)		Aivres SYSTEMS INC
 				MILPITAS  CA  95035
 				US
 
+24-96-D5   (hex)		NEXCON Technology Co.,ltd.
+2496D5     (base 16)		NEXCON Technology Co.,ltd.
+				95 Seokmun-gil, Seonggeo-eup, Seobuk-gu,Cheonan-si, Chungcheongnam-do 31053 Korea
+				Cheonan-si  Chungcheongnam-do  31053
+				KR
+
 CC-38-D0   (hex)		Palo Alto Networks
 CC38D0     (base 16)		Palo Alto Networks
 				3000 Tannery Way
 				Santa Clara  CA  95054
+				US
+
+F4-9E-A4   (hex)		Epiq Solutions
+F49EA4     (base 16)		Epiq Solutions
+				3740 Industrial Ave
+				Rolling Meadows  IL  60008
 				US
