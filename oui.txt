@@ -119432,12 +119432,6 @@ F0BCC8     (base 16)		MaxID (Pty) Ltd
 				  Grassau  D-83224
 				DE
 
-00-0A-F6   (hex)		Emerson Climate Technologies Retail Solutions, Inc.
-000AF6     (base 16)		Emerson Climate Technologies Retail Solutions, Inc.
-				1640 Airport Rd
-				Kennesaw  GA  30144-7038
-				US
-
 00-0A-EA   (hex)		ADAM ELEKTRONIK LTD. ŞTI
 000AEA     (base 16)		ADAM ELEKTRONIK LTD. ŞTI
 				UZUNAYNA CAD. CELENK SOK. NO:1 Çakmak
@@ -128132,6 +128126,18 @@ FC1A46     (base 16)		Samsung Electronics Co.,Ltd
 				Gumi  Gyeongbuk  730-350
 				KR
 
+24-E3-A4   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+24E3A4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
+30-00-FC   (hex)		Nokia
+3000FC     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
 28-59-23   (hex)		Xiaomi Communications Co Ltd
 285923     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
@@ -128150,17 +128156,17 @@ D0CEC0     (base 16)		Xiaomi Communications Co Ltd
 				Wuhan  Hubei  430074
 				CN
 
-24-E3-A4   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-24E3A4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
+EC-66-52   (hex)		Info Fiber Solutions Pvt Ltd
+EC6652     (base 16)		Info Fiber Solutions Pvt Ltd
+				Basement B 64, Sector 65, Noida
+				Gautam Buddha Nagar  UP  201301
+				IN
 
-30-00-FC   (hex)		Nokia
-3000FC     (base 16)		Nokia
-				600 March Road
-				Kanata  Ontario  K2K 2E6
-				CA
+CC-76-3A   (hex)		zte corporation
+CC763A     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 30-04-75   (hex)		QBIC COMMUNICATIONS DMCC
 300475     (base 16)		QBIC COMMUNICATIONS DMCC
@@ -128168,11 +128174,11 @@ D0CEC0     (base 16)		Xiaomi Communications Co Ltd
 				Dubai    393518
 				AE
 
-CC-76-3A   (hex)		zte corporation
-CC763A     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
+00-0A-F6   (hex)		Copeland LP
+000AF6     (base 16)		Copeland LP
+				1640 Airport Rd
+				Kennesaw  GA  30144-7038
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -184193,12 +184199,6 @@ D4A33D     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-E4-30-22   (hex)		Hanwha Techwin Security Vietnam
-E43022     (base 16)		Hanwha Techwin Security Vietnam
-				Plot O-2, Que Vo industrial park (Expanded area), 
-				Nam Son Commune, Bac Ninh City  Bac Ninh Province  000
-				VN
-
 04-4F-17   (hex)		HUMAX Co., Ltd.
 044F17     (base 16)		HUMAX Co., Ltd.
 				HUMAX Village, 216, Hwangsaeul-ro, Bu
@@ -214057,3 +214057,9 @@ C096A4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
+
+E4-30-22   (hex)		Hanwha Vision VietNam
+E43022     (base 16)		Hanwha Vision VietNam
+				Plot O-2, Que Vo industrial park (Expanded area), 
+				Nam Son Commune, Bac Ninh City  Bac Ninh Province  000
+				VN
