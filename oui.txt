@@ -2897,12 +2897,6 @@ B4DB91     (base 16)		CELESTICA INC.
 				Toronto  Ontario  M2N 6L7
 				CA
 
-84-07-C4   (hex)		Carrier Corporation
-8407C4     (base 16)		Carrier Corporation
-				13995 Pasteur Boulevard
-				Palm Beach Gardens  FL  33418
-				US
-
 44-64-3C   (hex)		Cisco Systems, Inc
 44643C     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -42953,29 +42947,17 @@ E86A64     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
 				Santa Clara  CA  95054
 				US
 
-C8-A9-13   (hex)		Lontium Semiconductor Corporation
-C8A913     (base 16)		Lontium Semiconductor Corporation
-				Bldg B3,Intelligent Equipment Technology Park, 3963 Susong Rd, Economic&Technology Development Zone, Hefei, Anhui, 230601, China
-				Hefei  Anhui  230601
-				CN
-
 10-1A-92   (hex)		AKEBONO BRAKE INDUSTRY CO.,LTD.
 101A92     (base 16)		AKEBONO BRAKE INDUSTRY CO.,LTD.
 				5-4-71 Higashi
 				Hanyu  Saitama  3480052
 				JP
 
-78-1F-7C   (hex)		Nokia
-781F7C     (base 16)		Nokia
-				600 March Road
-				Kanata  Ontario  K2K 2E6
-				CA
-
-D8-23-E0   (hex)		SPEEDTECH CORP.
-D823E0     (base 16)		SPEEDTECH CORP.
-				No. 568, Sec. 1, Minsheng N. Rd., Guishan Dist., Taoyuan City 338, Taiwan
-				Taoyuan    338
-				TW
+C8-A9-13   (hex)		Lontium Semiconductor Corporation
+C8A913     (base 16)		Lontium Semiconductor Corporation
+				Bldg B3,Intelligent Equipment Technology Park, 3963 Susong Rd, Economic&Technology Development Zone, Hefei, Anhui, 230601, China
+				Hefei  Anhui  230601
+				CN
 
 EC-FC-2F   (hex)		Sagemcom Broadband SAS
 ECFC2F     (base 16)		Sagemcom Broadband SAS
@@ -42988,6 +42970,30 @@ ECFC2F     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+48-5C-2C   (hex)		Earda Technologies co Ltd
+485C2C     (base 16)		Earda Technologies co Ltd
+				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
+				Guangzhou  Guangdong  511455
+				CN
+
+84-07-C4   (hex)		Walter Kidde Portable Equipment, Inc.
+8407C4     (base 16)		Walter Kidde Portable Equipment, Inc.
+				1016 Corporate Park Rd
+				Mebane  NC  27302
+				US
+
+D8-23-E0   (hex)		SPEEDTECH CORP.
+D823E0     (base 16)		SPEEDTECH CORP.
+				No. 568, Sec. 1, Minsheng N. Rd., Guishan Dist., Taoyuan City 338, Taiwan
+				Taoyuan    338
+				TW
+
+78-1F-7C   (hex)		Nokia
+781F7C     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -45556,9 +45562,6 @@ D0CF0E     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
-
-10-5F-02   (hex)		Private
-105F02     (base 16)		Private
 
 80-DE-CC   (hex)		HYBE Co.,LTD
 80DECC     (base 16)		HYBE Co.,LTD
@@ -85458,6 +85461,12 @@ C41375     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 4C22C9     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
+				CN
+
+10-5F-02   (hex)		Ruijie Networks Co.,LTD
+105F02     (base 16)		Ruijie Networks Co.,LTD
+				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
+				Fuzhou    35000
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
