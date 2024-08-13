@@ -21464,12 +21464,6 @@ BCF811     (base 16)		Xiamen DNAKE Technology Co.,Ltd
 				Xiamen  Fujian  361006
 				CN
 
-D0-C0-BF   (hex)		Actions Microelectronics Co., Ltd
-D0C0BF     (base 16)		Actions Microelectronics Co., Ltd
-				201, No 9 Building, Software Park,Kejizhonger Rd.,
-				Shenzhen  Gangdong  518057
-				CN
-
 FC-8F-90   (hex)		Samsung Electronics Co.,Ltd
 FC8F90     (base 16)		Samsung Electronics Co.,Ltd
 				129, Samsung-ro, Youngtongl-Gu
@@ -43313,6 +43307,12 @@ DC2FFA     (base 16)		GE Lighting
 				East Cleveland  OH  44112
 				US
 
+D0-C0-BF   (hex)		Actions Microelectronics
+D0C0BF     (base 16)		Actions Microelectronics
+				201, No 9 Building, Software Park,Kejizhonger Rd.,
+				Shenzhen  Gangdong  518057
+				CN
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -50938,12 +50938,6 @@ D810CB     (base 16)		Andrea Informatique
 				30 Rue Jules Guesde
 				Paris    75014
 				FR
-
-FC-19-28   (hex)		Actions Microelectronics Co., Ltd
-FC1928     (base 16)		Actions Microelectronics Co., Ltd
-				201, No 9 Building, Software Park,Kejizhonger Rd.,
-				Shenzhen  Gangdong  518057
-				CN
 
 E0-91-3C   (hex)		Kyeungin CNS Co., Ltd.
 E0913C     (base 16)		Kyeungin CNS Co., Ltd.
@@ -86037,6 +86031,18 @@ E0C29E     (base 16)		zte corporation
 0C1BCC     (base 16)		IFLYTEK CO.,LTD.
 				National Intelligent Speech High-tech Industrialization Base, No. 666, Wangjiang Road West,
 				Hefei  An hui  230088
+				CN
+
+30-68-93   (hex)		TP-Link Systems Inc.
+306893     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+FC-19-28   (hex)		Actions Microelectronics
+FC1928     (base 16)		Actions Microelectronics
+				201, No 9 Building, Software Park,Kejizhonger Rd.,
+				Shenzhen  Gangdong  518057
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -215530,3 +215536,21 @@ C4F7C1     (base 16)		Apple, Inc.
 				No. 211, Wenhua 2nd Rd., Guishan Dist.
 				Taoyuan City  Taiwan  33377
 				TW
+
+3C-8A-1F   (hex)		Espressif Inc.
+3C8A1F     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+20-43-A8   (hex)		Espressif Inc.
+2043A8     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+D4-DD-0B   (hex)		WAVETEL TECHNOLOGY LIMITED
+D4DD0B     (base 16)		WAVETEL TECHNOLOGY LIMITED
+				FLAT 1503,15/F, CARNIVAL COMMERCIAL BUILDING,  18 JAVA ROAD, NORTH POINT
+				Hong Kong  Hongkong  999077
+				HK
