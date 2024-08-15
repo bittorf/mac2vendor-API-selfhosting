@@ -43295,11 +43295,11 @@ E8F0A4     (base 16)		Antonios A. Chariton
 				Chongqing   China  401120
 				CN
 
-F4-3A-FA   (hex)		IEEE Registration Authority
-F43AFA     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
+D0-C0-BF   (hex)		Actions Microelectronics
+D0C0BF     (base 16)		Actions Microelectronics
+				201, No 9 Building, Software Park,Kejizhonger Rd.,
+				Shenzhen  Gangdong  518057
+				CN
 
 DC-2F-FA   (hex)		GE Lighting
 DC2FFA     (base 16)		GE Lighting
@@ -43307,10 +43307,16 @@ DC2FFA     (base 16)		GE Lighting
 				East Cleveland  OH  44112
 				US
 
-D0-C0-BF   (hex)		Actions Microelectronics
-D0C0BF     (base 16)		Actions Microelectronics
-				201, No 9 Building, Software Park,Kejizhonger Rd.,
-				Shenzhen  Gangdong  518057
+F4-3A-FA   (hex)		IEEE Registration Authority
+F43AFA     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+CC-26-14   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+CC2614     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
 				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -62613,12 +62619,6 @@ E4-22-A5   (hex)		PLANTRONICS, INC.
 E422A5     (base 16)		PLANTRONICS, INC.
 				345 ENCINAL STREET
 				SANTA CRUZ  CA  95060
-				US
-
-D4-C9-B2   (hex)		Quanergy Systems Inc
-D4C9B2     (base 16)		Quanergy Systems Inc
-				482 Mercury Drive
-				Sunnyvale  California  94085
 				US
 
 60-21-C0   (hex)		Murata Manufacturing Co., Ltd.
@@ -86009,16 +86009,22 @@ C463C4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				New Taipei City    235
 				TW
 
+0C-1B-CC   (hex)		IFLYTEK CO.,LTD.
+0C1BCC     (base 16)		IFLYTEK CO.,LTD.
+				National Intelligent Speech High-tech Industrialization Base, No. 666, Wangjiang Road West,
+				Hefei  An hui  230088
+				CN
+
 FC-D9-6B   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 FCD96B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
 				Chongqing   China  401120
 				CN
 
-60-B0-2B   (hex)		Qingdao Haier Technology Co.,Ltd
-60B02B     (base 16)		Qingdao Haier Technology Co.,Ltd
-				Building C01,Haier Information Park,No.1 Haier Road
-				Qingdao    266101
+FC-19-28   (hex)		Actions Microelectronics
+FC1928     (base 16)		Actions Microelectronics
+				201, No 9 Building, Software Park,Kejizhonger Rd.,
+				Shenzhen  Gangdong  518057
 				CN
 
 E0-C2-9E   (hex)		zte corporation
@@ -86027,10 +86033,10 @@ E0C29E     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
-0C-1B-CC   (hex)		IFLYTEK CO.,LTD.
-0C1BCC     (base 16)		IFLYTEK CO.,LTD.
-				National Intelligent Speech High-tech Industrialization Base, No. 666, Wangjiang Road West,
-				Hefei  An hui  230088
+60-B0-2B   (hex)		Qingdao Haier Technology Co.,Ltd
+60B02B     (base 16)		Qingdao Haier Technology Co.,Ltd
+				Building C01,Haier Information Park,No.1 Haier Road
+				Qingdao    266101
 				CN
 
 30-68-93   (hex)		TP-Link Systems Inc.
@@ -86039,11 +86045,11 @@ E0C29E     (base 16)		zte corporation
 				 Irvine  CA  92618
 				US
 
-FC-19-28   (hex)		Actions Microelectronics
-FC1928     (base 16)		Actions Microelectronics
-				201, No 9 Building, Software Park,Kejizhonger Rd.,
-				Shenzhen  Gangdong  518057
-				CN
+D4-C9-B2   (hex)		Quanergy Solutions Inc
+D4C9B2     (base 16)		Quanergy Solutions Inc
+				128 Baytech Dr
+				San Jose    95134
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -129076,6 +129082,12 @@ E8E7C3     (base 16)		zte corporation
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+F8-E3-5F   (hex)		Sichuan Tianyi Comheart Telecom Co.,LTD
+F8E35F     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
+				No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County
+				Chengdu  Sichuan  611330
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -187631,12 +187643,6 @@ A0E0AF     (base 16)		Cisco Systems, Inc
 				San Diego  CA  92121
 				US
 
-00-75-32   (hex)		INID BV
-007532     (base 16)		INID BV
-				Mariettahof 27
-				Haarlem  NH  2033WS
-				NL
-
 64-73-E2   (hex)		Arbiter Systems, Inc.
 6473E2     (base 16)		Arbiter Systems, Inc.
 				1324 Vendels Circle
@@ -215554,3 +215560,9 @@ D4DD0B     (base 16)		WAVETEL TECHNOLOGY LIMITED
 				FLAT 1503,15/F, CARNIVAL COMMERCIAL BUILDING,  18 JAVA ROAD, NORTH POINT
 				Hong Kong  Hongkong  999077
 				HK
+
+00-75-32   (hex)		Integrated Engineering BV
+007532     (base 16)		Integrated Engineering BV
+				Mariettahof 27
+				Haarlem  NH  2033WS
+				NL
