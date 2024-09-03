@@ -43403,6 +43403,12 @@ DC7E1D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				KYOTO  KYOTO  601-8501
 				JP
 
+34-90-EA   (hex)		Murata Manufacturing Co., Ltd.
+3490EA     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -137189,12 +137195,6 @@ D05509     (base 16)		Nintendo Co.,Ltd
 				KUNSHAN  SUZHOU  215300
 				CN
 
-9C-BF-0D   (hex)		Framework Computer LLC
-9CBF0D     (base 16)		Framework Computer LLC
-				1870 Ogden Dr
-				Burlingame  CA  94010
-				US
-
 D0-21-AC   (hex)		Yohana
 D021AC     (base 16)		Yohana
 				3460 Hillview Ave.
@@ -159032,12 +159032,6 @@ A07332     (base 16)		Cashmaster International Limited
 				Chung Ho  Taipei Hsien  235
 				TW
 
-00-1C-F3   (hex)		EVS BROADCAST EQUIPMENT
-001CF3     (base 16)		EVS BROADCAST EQUIPMENT
-				Liege Science Park
-				Ougree  Liege  4102
-				BE
-
 00-1C-F4   (hex)		Media Technology Systems Inc
 001CF4     (base 16)		Media Technology Systems Inc
 				766 Lakefield Road
@@ -172859,11 +172853,23 @@ CCBF0C     (base 16)		SHENZHEN FENDA TECHNOLOGY CO., LTD
 				Suwon  Gyeonggi-Do  16677
 				KR
 
+00-1C-F3   (hex)		EVS Broadcast Equipment
+001CF3     (base 16)		EVS Broadcast Equipment
+				Liege Science Park
+				Ougree  Liege  4102
+				BE
+
 00-03-41   (hex)		EVS Broadcast Equipment
 000341     (base 16)		EVS Broadcast Equipment
 				Liege Science Park Rue Bois Saint Jean 13
-				Ougrée    B-4102
+				Ougrée  Liege  B-4102
 				BE
+
+9C-BF-0D   (hex)		Framework Computer Inc.
+9CBF0D     (base 16)		Framework Computer Inc.
+				447 Sutter St PMB 135
+				San Francisco  CA  94108-4618
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -215999,6 +216005,24 @@ C0482F     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
+7C-51-84   (hex)		Unis Flash Memory Technology(Chengdu)Co.,Ltd.
+7C5184     (base 16)		Unis Flash Memory Technology(Chengdu)Co.,Ltd.
+				No. 2110, 21st Floor, Unit 1, Building 1, No. 505, West Section of Fucheng Avenue, High Tech. Zone, Chengdu City, Sichuan Province, China.
+				Chengdu  Sichuan  610000
+				CN
+
+E8-06-EB   (hex)		ShieldSOS LLC
+E806EB     (base 16)		ShieldSOS LLC
+				3700 Kyle Crossing, Suite 500
+				KYLE  TX  78640
+				US
+
+78-20-2E   (hex)		Skychers Creations ShenZhen Limited
+78202E     (base 16)		Skychers Creations ShenZhen Limited
+				Room 907A, 9/F, Block T2, FongDa City, Longjing Village, Longzhu Avenue, Nanshan District
+				Shenzhen  Guangdong  518073
+				CN
+
 C8-E5-E0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 C8E5E0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -216010,21 +216034,3 @@ C8E5E0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				P.O Box 8102 
 				Reno  NV  89507
 				US
-
-E8-06-EB   (hex)		ShieldSOS LLC
-E806EB     (base 16)		ShieldSOS LLC
-				3700 Kyle Crossing, Suite 500
-				KYLE  TX  78640
-				US
-
-7C-51-84   (hex)		Unis Flash Memory Technology(Chengdu)Co.,Ltd.
-7C5184     (base 16)		Unis Flash Memory Technology(Chengdu)Co.,Ltd.
-				No. 2110, 21st Floor, Unit 1, Building 1, No. 505, West Section of Fucheng Avenue, High Tech. Zone, Chengdu City, Sichuan Province, China.
-				Chengdu  Sichuan  610000
-				CN
-
-78-20-2E   (hex)		Skychers Creations ShenZhen Limited
-78202E     (base 16)		Skychers Creations ShenZhen Limited
-				Room 907A, 9/F, Block T2, FongDa City, Longjing Village, Longzhu Avenue, Nanshan District
-				Shenzhen  Guangdong  518073
-				CN
