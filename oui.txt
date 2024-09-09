@@ -803,12 +803,6 @@ ACC048     (base 16)		OnePlus Technology (Shenzhen) Co., Ltd
 				Chandler  AZ  85224
 				US
 
-88-B5-FF   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-88B5FF     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 44-D5-C1   (hex)		EM Microelectronic
 44D5C1     (base 16)		EM Microelectronic
 				Rue des Sors 3
@@ -3431,12 +3425,6 @@ EC1D9E     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				Shanghai    200233
 				CN
 
-08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 80-64-6F   (hex)		Espressif Inc.
 80646F     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -4527,12 +4515,6 @@ A41752     (base 16)		Hifocus Electronics India Private Limited
 40FE95     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
 				Hangzhou  Zhejiang  310052
-				CN
-
-2C-DD-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-2CDD5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
 
 A0-53-94   (hex)		Shenzhen zediel co., Ltd.
@@ -6196,12 +6178,6 @@ D047C1     (base 16)		Elma Electronic AG
 				Hofstrasse 93
 				Wetzikon  Zuerich  8620
 				CH
-
-30-8E-7A   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-308E7A     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
 
 B8-A3-77   (hex)		Cisco Systems, Inc
 B8A377     (base 16)		Cisco Systems, Inc
@@ -15608,18 +15584,6 @@ C8662C     (base 16)		Beijing Haitai Fangyuan High Technology Co,.Ltd.
 				Chongqing  Chongqing  401332
 				CN
 
-00-0B-4F   (hex)		Verifone
-000B4F     (base 16)		Verifone
-				2099 Gateway Place
-				San Jose    95110
-				US
-
-60-C7-98   (hex)		Verifone
-60C798     (base 16)		Verifone
-				2455 Augustine Drive
-				Santa Clara  California  95054
-				
-
 D0-58-A8   (hex)		zte corporation
 D058A8     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -15957,12 +15921,6 @@ C8028F     (base 16)		Nova Electronics (Shanghai) Co., Ltd.
 000B14     (base 16)		ViewSonic Corporation
 				381 Brea Canyon Road
 				Walnut  California  91789
-				US
-
-A4-60-11   (hex)		Verifone
-A46011     (base 16)		Verifone
-				2099 Gateway Place
-				San Jose  CA  95110
 				US
 
 24-0D-65   (hex)		Shenzhen Vsun Communication Technology Co., Ltd.
@@ -28496,12 +28454,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				Burnaby  British Columbia  V5C 6P9
 				CA
 
-00-22-C8   (hex)		Applied Instruments B.V.
-0022C8     (base 16)		Applied Instruments B.V.
-				Dynamoweg 3
-				Vlissingen  Zeeland  NL-4382WZ
-				NL
-
 00-22-C0   (hex)		Shenzhen Forcelink Electronic Co, Ltd
 0022C0     (base 16)		Shenzhen Forcelink Electronic Co, Ltd
 				2nd and 3rd floor, Hasse manufacture building, Hasee industrial park
@@ -38522,12 +38474,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				SUNNYVALE  CA  94086
 				US
 
-00-60-D5   (hex)		AMADA MIYACHI Co., Ltd
-0060D5     (base 16)		AMADA MIYACHI Co., Ltd
-				95-3, FUTASUZUKA NODA
-				CHIBA    278-0016
-				JP
-
 00-60-3F   (hex)		PATAPSCO DESIGNS
 00603F     (base 16)		PATAPSCO DESIGNS
 				5350 PARTNERS COURT
@@ -41000,12 +40946,6 @@ CC115A     (base 16)		Apple, Inc.
 				Amaro  Udine  33020
 				GB
 
-EC-41-F9   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-EC41F9     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 78-53-33   (hex)		Beijing Xiaomi Electronics Co.,Ltd
 785333     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
 				Xiaomi Campus
@@ -42079,12 +42019,6 @@ C40898     (base 16)		Dropbeats Technology Co., Ltd.
 				viale Aldo Borletti, 61/63
 				Corbetta  MILANO  20011
 				IT
-
-B8-CC-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
 
 88-50-DD   (hex)		Infiniband Trade Association
 8850DD     (base 16)		Infiniband Trade Association
@@ -43456,6 +43390,78 @@ BCFCE7     (base 16)		ASUSTek COMPUTER INC.
 				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
 				Taipei  Taiwan  112
 				TW
+
+00-60-D5   (hex)		AMADA CO., LTD
+0060D5     (base 16)		AMADA CO., LTD
+				200 Ishida, Isehara-shi,
+				Kanagawa    278-0016
+				JP
+
+00-22-C8   (hex)		ModuVision Technologies
+0022C8     (base 16)		ModuVision Technologies
+				Dynamoweg 3
+				Vlissingen  Zeeland  NL-4382WZ
+				NL
+
+30-8E-7A   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+308E7A     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+2C-DD-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+2CDD5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+88-B5-FF   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+88B5FF     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+EC-41-F9   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+EC41F9     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+B8-CC-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+A4-60-11   (hex)		Verifone, Inc.
+A46011     (base 16)		Verifone, Inc.
+				2099 Gateway Place
+				San Jose  CA  95110
+				US
+
+60-C7-98   (hex)		Verifone, Inc.
+60C798     (base 16)		Verifone, Inc.
+				2455 Augustine Drive
+				Santa Clara  California  95054
+				
+
+00-0B-4F   (hex)		Verifone, Inc.
+000B4F     (base 16)		Verifone, Inc.
+				2099 Gateway Place
+				San Jose    95110
+				US
+
+88-BF-35   (hex)		Verifone, Inc.
+88BF35     (base 16)		Verifone, Inc.
+				2744 North University Drive
+				Coral Springs  FL  33065
+				US
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -45598,12 +45604,6 @@ CC4D74     (base 16)		Fujian Newland Payment Technology Co., Ltd.
 				2F-1 No.36, Park St., Nangang District
 				Taipei    11560
 				TW
-
-60-DE-F4   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-60DEF4     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
 
 84-D3-52   (hex)		Tonly Technology Co. Ltd 
 84D352     (base 16)		Tonly Technology Co. Ltd 
@@ -49132,12 +49132,6 @@ B04692     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				39, Chemin du Champ-des-Filles
 				 Geneva, Plan-les-Quates    1228
 				CH
-
-90-B5-7F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-90B57F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
 
 E4-2A-AC   (hex)		Microsoft Corporation
 E42AAC     (base 16)		Microsoft Corporation
@@ -85775,12 +85769,6 @@ F024F9     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-F8-16-0C   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-F8160C     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 68-CC-BA   (hex)		Dense Air Networks US LLC
 68CCBA     (base 16)		Dense Air Networks US LLC
 				825 S. Waukegan Rd, A8 #223
@@ -85936,12 +85924,6 @@ CC6C52     (base 16)		DZS Inc.
 				5700 Tennyson Parkway, Suite 400
 				Plano  TX  75024
 				US
-
-34-17-36   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-341736     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
 
 1C-62-7E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 1C627E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -86332,6 +86314,30 @@ C0A3C7     (base 16)		Telink Micro LLC
 				27, Geumto-ro 80beon-gil, Sujeong-gu,
 				Seongnam-si,  Gyeonggi-do  13453
 				KR
+
+90-B5-7F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+90B57F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+60-DE-F4   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+60DEF4     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+F8-16-0C   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+F8160C     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+34-17-36   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+341736     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -87999,12 +88005,6 @@ ACCB51     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 4881D4     (base 16)		Ruijie Networks Co.,LTD
 				No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city
 				Fuzhou  Fujian  350002
-				CN
-
-9C-84-B6   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-9C84B6     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
 
 34-CA-81   (hex)		New H3C Intelligence Terminal Co., Ltd.
@@ -90137,12 +90137,6 @@ C0EDE5     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				Shenzhen  Guangdong   518116
 				CN
 
-D4-A3-EB   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-D4A3EB     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 FC-B9-7E   (hex)		GE Appliances
 FCB97E     (base 16)		GE Appliances
 				4000 Buechel Bank Road
@@ -91505,12 +91499,6 @@ F03575     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
 				Hui Zhou  Guangdong  516006
 				CN
 
-20-67-E0   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-2067E0     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 504A,Block B,Digital Building,Gargen City,No.1079,Nanhai Road,Nanshan District,Shenzhen.
-				Shenzhen    518067
-				CN
-
 F8-B5-4D   (hex)		Intel Corporate
 F8B54D     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
@@ -92284,12 +92272,6 @@ A0D722     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
-
-E8-05-DC   (hex)		Verifone Inc.
-E805DC     (base 16)		Verifone Inc.
-				2560 North First Street, Suite 220
-				San Jose  CA  95131
-				US
 
 00-0C-DF   (hex)		JAI Manufacturing
 000CDF     (base 16)		JAI Manufacturing
@@ -129443,22 +129425,28 @@ CC22DF     (base 16)		EM Microelectronic
 				Reno  NV  89507
 				US
 
-50-04-01   (hex)		TelHi Corporation
-500401     (base 16)		TelHi Corporation
-				1-32-2, Kosuge
-				Katsushika-ku  Tokyo  1240001
-				JP
-
 E8-C6-E6   (hex)		CHANGHONG (HONGKONG) TRADING LIMITED
 E8C6E6     (base 16)		CHANGHONG (HONGKONG) TRADING LIMITED
 				Unit 1412, 14/F., West Tower, Shun Tak Centre, 168-200 Connaught Road Central, HongKong
 				HONG KONG  HONG KONG   999077
 				HK
 
-0C-97-9B   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-0C979B     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-				19-22# Building, Star-net Science Plaza, Juyuanzhou,
-				FUZHOU  FUJIAN  350002
+D4-A3-EB   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+D4A3EB     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+9C-84-B6   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+9C84B6     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+20-67-E0   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+2067E0     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
 				CN
 
 E4-D5-8B   (hex)		Hangzhou Hikvision Digital Technology Co.,Ltd.
@@ -129467,10 +129455,28 @@ E4D58B     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				Hangzhou  Zhejiang  310052
 				CN
 
+0C-97-9B   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+0C979B     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
+				CN
+
+50-04-01   (hex)		TelHi Corporation
+500401     (base 16)		TelHi Corporation
+				1-32-2, Kosuge
+				Katsushika-ku  Tokyo  1240001
+				JP
+
 08-F4-F0   (hex)		Cisco Systems, Inc
 08F4F0     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+E8-05-DC   (hex)		Verifone, Inc.
+E805DC     (base 16)		Verifone, Inc.
+				2560 North First Street, Suite 220
+				San Jose  CA  95131
 				US
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
@@ -135359,12 +135365,6 @@ F0B13F     (base 16)		Huawei Device Co., Ltd.
 				Hui Zhou  Guangdong  516006
 				CN
 
-E0-CB-56   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-E0CB56     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 40-E1-E4   (hex)		Nokia Solutions and Networks GmbH & Co. KG
 40E1E4     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 				Werinherstrasse 91
@@ -136847,12 +136847,6 @@ FC0C45     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
 				Shenzhen  GuangDong  518000
 				CN
 
-14-B2-E5   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-14B2E5     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 A8-F7-66   (hex)		ITE Tech Inc
 A8F766     (base 16)		ITE Tech Inc
 				3F, No.13, Chuangsin 1st Rd., Hsinchu Science Park
@@ -137379,18 +137373,6 @@ C4-40-F6   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 C440F6     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
-				CN
-
-84-EA-97   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-84EA97     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
-A4-7D-9F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-A47D9F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
 
 38-CA-73   (hex)		Shenzhen MiaoMing  Intelligent Technology Co.,Ltd
@@ -170192,12 +170174,6 @@ F87D3F     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-D0-A0-BB   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-D0A0BB     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 90-9E-24   (hex)		ekey biometric systems gmbh
 909E24     (base 16)		ekey biometric systems gmbh
 				Lunzerstrsasse 89
@@ -172751,12 +172727,6 @@ C4D8D4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Shenzhen  Guangdong  518000
 				CN
 
-A0-AC-78   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-A0AC78     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 E4-7F-3C   (hex)		zte corporation
 E47F3C     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -173013,6 +172983,57 @@ A0-89-66   (hex)		CIG SHANGHAI CO LTD
 A08966     (base 16)		CIG SHANGHAI CO LTD
 				5th Floor, Building 8 No 2388 Chenhang Road 
 				SHANGHAI    201114
+				CN
+
+74-6A-B3   (hex)		MICIUS Laboratory
+746AB3     (base 16)		MICIUS Laboratory
+				Room 429, Henan Academy of Sciences,No.228 Chongshili, Zhengdong New District
+				Zhengzhou City  Henan Province  450046
+				CN
+
+D4-0E-60   (hex)		Nanjing phx-gctech Information Technology Co., Ltd
+D40E60     (base 16)		Nanjing phx-gctech Information Technology Co., Ltd
+				Building 6, No. 1009, Tianyuan East Road, Jiangning District, Nanjing
+				NanJing  JiangSu  21000
+				CN
+
+98-17-3C   (hex)		Private
+98173C     (base 16)		Private
+
+A4-7D-9F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+A47D9F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+84-EA-97   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+84EA97     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+14-B2-E5   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+14B2E5     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+E0-CB-56   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+E0CB56     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+D0-A0-BB   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+D0A0BB     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+A0-AC-78   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+A0AC78     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
@@ -180726,12 +180747,6 @@ C4-DD-57   (hex)		Espressif Inc.
 C4DD57     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
-				CN
-
-98-C9-7C   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-98C97C     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
 				CN
 
 00-C3-43   (hex)		E-T-A Circuit Breakers Ltd
@@ -213926,12 +213941,6 @@ BC09EB     (base 16)		TECNO MOBILE LIMITED
 				Shanghai  Shanghai  201102
 				CN
 
-84-B4-D2   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-84B4D2     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room 601,Block B ,Digital Building,Garden City
-				Shenzhen  No.1079 Nanhai Road,Nanshan District  518067
-				CN
-
 38-A7-46   (hex)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 38A746     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 				 NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZON
@@ -216213,4 +216222,16 @@ E8-5C-5F   (hex)		FN-LINK TECHNOLOGY Ltd.
 E85C5F     (base 16)		FN-LINK TECHNOLOGY Ltd.
 				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
 				Changsha  Hunan  410329
+				CN
+
+98-C9-7C   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+98C97C     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+84-B4-D2   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+84B4D2     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
 				CN
