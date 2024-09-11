@@ -43373,24 +43373,6 @@ DC0675     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-90-56-71   (hex)		Cisco Systems, Inc
-905671     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-70-BD-96   (hex)		Cisco Systems, Inc
-70BD96     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
-BC-FC-E7   (hex)		ASUSTek COMPUTER INC.
-BCFCE7     (base 16)		ASUSTek COMPUTER INC.
-				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
-				Taipei  Taiwan  112
-				TW
-
 00-60-D5   (hex)		AMADA CO., LTD
 0060D5     (base 16)		AMADA CO., LTD
 				200 Ishida, Isehara-shi,
@@ -43402,30 +43384,6 @@ BCFCE7     (base 16)		ASUSTek COMPUTER INC.
 				Dynamoweg 3
 				Vlissingen  Zeeland  NL-4382WZ
 				NL
-
-30-8E-7A   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-308E7A     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
-				Shenzhen  Guangdong  518067
-				CN
-
-2C-DD-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-2CDD5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
-				Shenzhen  Guangdong  518067
-				CN
-
-08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
-				Shenzhen  Guangdong  518067
-				CN
-
-88-B5-FF   (hex)		Shenzhen iComm Semiconductor CO.,LTD
-88B5FF     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
-				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
-				Shenzhen  Guangdong  518067
-				CN
 
 EC-41-F9   (hex)		Shenzhen iComm Semiconductor CO.,LTD
 EC41F9     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
@@ -43463,11 +43421,59 @@ A46011     (base 16)		Verifone, Inc.
 				Coral Springs  FL  33065
 				US
 
+30-8E-7A   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+308E7A     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+2C-DD-5F   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+2CDD5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+08-1A-1E   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+081A1E     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+88-B5-FF   (hex)		Shenzhen iComm Semiconductor CO.,LTD
+88B5FF     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+				Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District
+				Shenzhen  Guangdong  518067
+				CN
+
+4C-A3-8F   (hex)		shenzhen trolink  Technology Co.,Ltd
+4CA38F     (base 16)		shenzhen trolink  Technology Co.,Ltd
+				F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao'an ,Shenzhen 
+				shenzhen  gangdong  518101
+				CN
+
 94-EC-13   (hex)		Hangzhou Ezviz Software Co.,Ltd.
 94EC13     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
 				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
 				Hangzhou  Zhejiang  310051
 				CN
+
+90-56-71   (hex)		Cisco Systems, Inc
+905671     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+70-BD-96   (hex)		Cisco Systems, Inc
+70BD96     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+BC-FC-E7   (hex)		ASUSTek COMPUTER INC.
+BCFCE7     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -129514,6 +129520,12 @@ D450EE     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				Midea Global Innovation Center,Beijiao Town,Shunde
 				Foshan  Guangdong  528311
 				CN
+
+A0-FB-68   (hex)		Miba Battery Systems GmbH
+A0FB68     (base 16)		Miba Battery Systems GmbH
+				Maximilianstrasse 4
+				Bad Leonfelden    4190
+				AT
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -216319,3 +216331,9 @@ E85C5F     (base 16)		FN-LINK TECHNOLOGY Ltd.
 				Building 1, No.3 Fengxiu Middle Road, Haidian District
 				Beijing    100000
 				CN
+
+88-67-46   (hex)		eero inc.
+886746     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
