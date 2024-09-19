@@ -43511,6 +43511,18 @@ ECD909     (base 16)		ALPSALPINE CO,.LTD
 				Kakuda-City  Miyagi-Pref  981-1595
 				JP
 
+40-5B-7F   (hex)		Broadcom Limited
+405B7F     (base 16)		Broadcom Limited
+				15191 Alton Parkway
+				Irvine  CA  92618
+				US
+
+28-40-DD   (hex)		Sony Interactive Entertainment Inc.
+2840DD     (base 16)		Sony Interactive Entertainment Inc.
+				1-7-1 Konan
+				Minato-ku  Tokyo  108-0075
+				JP
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -86441,6 +86453,12 @@ FC4D6A     (base 16)		Silicon Laboratories
 				Morrisville    27560
 				US
 
+54-08-D3   (hex)		Tianyi Telecom Terminals Company Limited
+5408D3     (base 16)		Tianyi Telecom Terminals Company Limited
+				12-19 floors inside 101, Floor 4-33, Building 1, Yard 1, Fenghuang Zui Street, Fengtai District, Beijing
+				Beijing    100073
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -111749,12 +111767,6 @@ B820E7     (base 16)		Guangzhou Horizontal Information & Network Integration Co.
 				Guangzhou  Guangdong Province  510630
 				CN
 
-00-CD-90   (hex)		MAS Elektronik AG
-00CD90     (base 16)		MAS Elektronik AG
-				Pollhornbogen 19
-				Hamburg    21107
-				DE
-
 7C-6B-52   (hex)		Tigaro Wireless
 7C6B52     (base 16)		Tigaro Wireless
 				Shen A'ari 7
@@ -129641,11 +129653,23 @@ A0FB68     (base 16)		Miba Battery Systems GmbH
 				Bad Leonfelden    4190
 				AT
 
+28-6B-B4   (hex)		SJIT Co., Ltd.
+286BB4     (base 16)		SJIT Co., Ltd.
+				54-33 Dongtanhana 1-gil
+				Hwaseong-si  Gyeonggi-do  18423
+				KR
+
 98-C9-BE   (hex)		Shenzhen SDMC Technology CO., LTD
 98C9BE     (base 16)		Shenzhen SDMC Technology CO., LTD
 				Xin'an 3rd Road, Dalang Community, Xin'an Street
 				Shenzhen  Guangdong  518000
 				CN
+
+6C-83-75   (hex)		Broadcom Limited
+6C8375     (base 16)		Broadcom Limited
+				15191 Alton Parkway
+				Irvine  CA  92618
+				US
 
 D4-BE-DC   (hex)		Roku, Inc
 D4BEDC     (base 16)		Roku, Inc
@@ -129653,11 +129677,11 @@ D4BEDC     (base 16)		Roku, Inc
 				San Jose  CA  95110
 				US
 
-28-6B-B4   (hex)		SJIT Co., Ltd.
-286BB4     (base 16)		SJIT Co., Ltd.
-				54-33 Dongtanhana 1-gil
-				Hwaseong-si  Gyeonggi-do  18423
-				KR
+00-CD-90   (hex)		MAS Elektronik AG
+00CD90     (base 16)		MAS Elektronik AG
+				Carl-Zeiss-Straße 31
+				Buxtehude    21614
+				DE
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -173240,17 +173264,17 @@ A8E291     (base 16)		AzureWave Technology Inc.
 				New Taipei City  Taiwan  231
 				TW
 
-14-8F-34   (hex)		TECNO MOBILE LIMITED
-148F34     (base 16)		TECNO MOBILE LIMITED
-				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
-				Hong Kong  Hong Kong  999077
-				HK
+90-E4-B0   (hex)		SHARP Corporation
+90E4B0     (base 16)		SHARP Corporation
+				1 Takumi-cho, Sakai-ku
+				Sakai City  Osaka  590-8522
+				JP
 
-40-D5-21   (hex)		LG Innotek
-40D521     (base 16)		LG Innotek
-				26, HANAMSANDAN 5BEON-RO
-				Gwangju  Gwangsan-gu  506-731
-				KR
+3C-C5-DD   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
+3CC5DD     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
+				No.2,Jin-da Road,Huinan Industrial Park
+				Hui Zhou  Guangdong  516025
+				CN
 
 44-85-DA   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 4485DA     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
@@ -173264,14 +173288,32 @@ A8E291     (base 16)		AzureWave Technology Inc.
 				shenzhen   guangdong  518057
 				CN
 
-60-B0-E8   (hex)		Huawei Device Co., Ltd.
-60B0E8     (base 16)		Huawei Device Co., Ltd.
+40-D5-21   (hex)		LG Innotek
+40D521     (base 16)		LG Innotek
+				26, HANAMSANDAN 5BEON-RO
+				Gwangju  Gwangsan-gu  506-731
+				KR
+
+48-62-64   (hex)		Arlo Technology
+486264     (base 16)		Arlo Technology
+				480 North McCarthy Blvd, Suite 200
+				Milpitas  CA  95035
+				US
+
+14-8F-34   (hex)		TECNO MOBILE LIMITED
+148F34     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
+
+B8-3C-20   (hex)		Huawei Device Co., Ltd.
+B83C20     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
 
-B8-3C-20   (hex)		Huawei Device Co., Ltd.
-B83C20     (base 16)		Huawei Device Co., Ltd.
+60-B0-E8   (hex)		Huawei Device Co., Ltd.
+60B0E8     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
@@ -173282,23 +173324,11 @@ B83C20     (base 16)		Huawei Device Co., Ltd.
 				Austin  TX  78701
 				US
 
-90-E4-B0   (hex)		SHARP Corporation
-90E4B0     (base 16)		SHARP Corporation
-				1 Takumi-cho, Sakai-ku
-				Sakai City  Osaka  590-8522
-				JP
-
-3C-C5-DD   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
-3CC5DD     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
-				No.2,Jin-da Road,Huinan Industrial Park
-				Hui Zhou  Guangdong  516025
+74-22-0D   (hex)		CHENGDU XUGUANG TECHNOLOGY CO,LTD
+74220D     (base 16)		CHENGDU XUGUANG TECHNOLOGY CO,LTD
+				2ND SECTION,PARK ROAD
+				CHENGDU  SICHUAN  610100 
 				CN
-
-48-62-64   (hex)		Arlo Technology
-486264     (base 16)		Arlo Technology
-				480 North McCarthy Blvd, Suite 200
-				Milpitas  CA  95035
-				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -216583,3 +216613,9 @@ B4E025     (base 16)		ITLook
 				Karla Marksa st. 3b
 				Ufa    450008
 				RU
+
+48-26-4C   (hex)		BSH Electrical Appliances (Jiangsu) Co., Ltd.
+48264C     (base 16)		BSH Electrical Appliances (Jiangsu) Co., Ltd.
+				Yaoxin Road No.208210046 NanjingJiangsu CN
+				NANJING  Jiangsu  210046
+				CN
