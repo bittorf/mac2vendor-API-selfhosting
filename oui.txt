@@ -43493,12 +43493,6 @@ A809B1     (base 16)		Huawei Device Co., Ltd.
 				Kgs Lyngby  Copenhagen  2800
 				DK
 
-B4-6E-10   (hex)		vivo Mobile Communication Co., Ltd.
-B46E10     (base 16)		vivo Mobile Communication Co., Ltd.
-				No.1, vivo Road, Chang'an
-				Dongguan  Guangdong  523860
-				CN
-
 EC-D9-09   (hex)		ALPSALPINE CO,.LTD
 ECD909     (base 16)		ALPSALPINE CO,.LTD
 				nishida  6-1 
@@ -43510,18 +43504,6 @@ ECD909     (base 16)		ALPSALPINE CO,.LTD
 				No 271,innovation Avenue, Jinggangshan economic and Technological Development Zone
 				Ji'an  Jiangxi  343100
 				CN
-
-40-5B-7F   (hex)		Broadcom Limited
-405B7F     (base 16)		Broadcom Limited
-				15191 Alton Parkway
-				Irvine  CA  92618
-				US
-
-28-40-DD   (hex)		Sony Interactive Entertainment Inc.
-2840DD     (base 16)		Sony Interactive Entertainment Inc.
-				1-7-1 Konan
-				Minato-ku  Tokyo  108-0075
-				JP
 
 18-50-73   (hex)		Tianjin HuaLai Technology CO., Ltd.
 185073     (base 16)		Tianjin HuaLai Technology CO., Ltd.
@@ -43535,11 +43517,35 @@ AC69CF     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
-FC-94-2E   (hex)		Cisco Meraki
-FC942E     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
+C0-D6-D5   (hex)		Microsoft Corporation
+C0D6D5     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
 				US
+
+40-5B-7F   (hex)		Broadcom Limited
+405B7F     (base 16)		Broadcom Limited
+				15191 Alton Parkway
+				Irvine  CA  92618
+				US
+
+28-40-DD   (hex)		Sony Interactive Entertainment Inc.
+2840DD     (base 16)		Sony Interactive Entertainment Inc.
+				1-7-1 Konan
+				Minato-ku  Tokyo  108-0075
+				JP
+
+5C-19-23   (hex)		Hangzhou Lanly Technology Co., Ltd.
+5C1923     (base 16)		Hangzhou Lanly Technology Co., Ltd.
+				Room A2035-2A, floor 2, building 2, No. 148, Wuchang Avenue, Wuchang Street, Yuhang District, Hangzhou
+				Hangzhou  Zhejiang  310000
+				CN
+
+B4-6E-10   (hex)		vivo Mobile Communication Co., Ltd.
+B46E10     (base 16)		vivo Mobile Communication Co., Ltd.
+				No.1, vivo Road, Chang'an
+				Dongguan  Guangdong  523860
+				CN
 
 B8-A1-B8   (hex)		Arista Networks
 B8A1B8     (base 16)		Arista Networks
@@ -43547,16 +43553,22 @@ B8A1B8     (base 16)		Arista Networks
 				Santa Clara  CA  95054
 				US
 
-C0-D6-D5   (hex)		Microsoft Corporation
-C0D6D5     (base 16)		Microsoft Corporation
-				One Microsoft Way
-				REDMOND  WA  98052
+14-06-A7   (hex)		CRESYN
+1406A7     (base 16)		CRESYN
+				8-22,Jamwon-dong
+				Seoul  Seocho-Gu  #137-902
+				KR
+
+FC-94-2E   (hex)		Cisco Meraki
+FC942E     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
 				US
 
-5C-19-23   (hex)		Hangzhou Lanly Technology Co., Ltd.
-5C1923     (base 16)		Hangzhou Lanly Technology Co., Ltd.
-				Room A2035-2A, floor 2, building 2, No. 148, Wuchang Avenue, Wuchang Street, Yuhang District, Hangzhou
-				Hangzhou  Zhejiang  310000
+D8-20-A2   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D820A2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -86523,6 +86535,18 @@ A4-6D-33   (hex)		Phyplus Technology (Shanghai) Co., Ltd
 A46D33     (base 16)		Phyplus Technology (Shanghai) Co., Ltd
 				3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai
 				Shanghai  Shanghai  201204
+				CN
+
+BC-A0-B9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+BCA0B9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+3C-59-C0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3C59C0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -129772,6 +129796,18 @@ E8F494     (base 16)		AltoBeam Inc.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+48-CF-A9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+48CFA9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+DC-86-8D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+DC868D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -173432,6 +173468,24 @@ E8AC7E     (base 16)		TERAHOP PTE.LTD.
 				Singapore    609916
 				SG
 
+B8-1E-9E   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B81E9E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+9C-97-93   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+9C9793     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+24-DE-EB   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+24DEEB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -216744,4 +216798,34 @@ E4E608     (base 16)		Kiwibit Inc.
 8C902D     (base 16)		TP-Link Systems Inc.
 				10 Mauchly
 				 Irvine  CA  92618
+				US
+
+74-88-A8   (hex)		Bouffalo Lab (Nanjing) Co., Ltd.
+7488A8     (base 16)		Bouffalo Lab (Nanjing) Co., Ltd.
+				5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China
+				Nanjing  Jiangsu  211800
+				CN
+
+10-E1-8E   (hex)		Universal Global Scientific Industrial., Ltd
+10E18E     (base 16)		Universal Global Scientific Industrial., Ltd
+				141, Lane 351, Taiping Road, Sec.1, Tsao Tuen
+				Nan-Tou  Taiwan  54261
+				TW
+
+B0-7A-DF   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B07ADF     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+34-FF-F3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+34FFF3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+CC-54-FE   (hex)		Mimosa Networks
+CC54FE     (base 16)		Mimosa Networks
+				3150 Coronado Dr
+				Santa Clara  CA  95054
 				US
