@@ -86555,22 +86555,16 @@ E81CA5     (base 16)		Hewlett Packard Enterprise
 				Morrisville    27560
 				US
 
-A4-6D-33   (hex)		Phyplus Technology (Shanghai) Co., Ltd
-A46D33     (base 16)		Phyplus Technology (Shanghai) Co., Ltd
-				3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai
-				Shanghai  Shanghai  201204
+4C-92-D2   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+4C92D2     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
 				CN
 
-BC-A0-B9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-BCA0B9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-3C-59-C0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-3C59C0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
+2C-B6-C2   (hex)		zte corporation
+2CB6C2     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
 				CN
 
 10-98-5F   (hex)		Inventus Power Eletronica do Brasil LTDA
@@ -86585,23 +86579,35 @@ BCA0B9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Shenzhen  Guangdong  518000
 				CN
 
+A4-6D-33   (hex)		Phyplus Technology (Shanghai) Co., Ltd
+A46D33     (base 16)		Phyplus Technology (Shanghai) Co., Ltd
+				3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai
+				Shanghai  Shanghai  201204
+				CN
+
+64-05-52   (hex)		China Post Communication Equipment Co.,
+640552     (base 16)		China Post Communication Equipment Co.,
+				Building 9, No. 11, Lane 450, Zhenda Roa
+				Shanghai    200436
+				CN
+
+BC-A0-B9   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+BCA0B9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+3C-59-C0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+3C59C0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 8C-13-E2   (hex)		NETLINK ICT 
 8C13E2     (base 16)		NETLINK ICT 
 				Jupitor Jn,Near Time kids Koothattukulam - Piravom Rd
 				Ernakulam  KL  686662
 				IN
-
-4C-92-D2   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-4C92D2     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
-2C-B6-C2   (hex)		zte corporation
-2CB6C2     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -129904,6 +129910,12 @@ E44E12     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
 				CN
+
+F4-85-AE   (hex)		Senbiosys SA
+F485AE     (base 16)		Senbiosys SA
+				rue de la Pierre-à-Mazel 39, c/o Microcity
+				Neuchâtel    2000
+				CH
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -173594,6 +173606,24 @@ E8AC7E     (base 16)		TERAHOP PTE.LTD.
 				New Taipei City  Taiwan  231
 				TW
 
+D0-6C-37   (hex)		ikeja wireless (pty) ltd
+D06C37     (base 16)		ikeja wireless (pty) ltd
+				218 Roan Crescent, Corporate Park North
+				Midrand  Gauteng  1685
+				ZA
+
+A4-C3-BE   (hex)		Xiaomi Communications Co Ltd
+A4C3BE     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+FC-43-45   (hex)		Xiaomi Communications Co Ltd
+FC4345     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -216960,4 +216990,10 @@ E4E608     (base 16)		Kiwibit Inc.
 30EDA0     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
+				CN
+
+5C-40-71   (hex)		Xiaomi Communications Co Ltd
+5C4071     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
 				CN
