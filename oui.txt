@@ -42092,12 +42092,6 @@ B8977A     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 				6280 America Center Dr  CA  95002
 				US
 
-D8-C7-C8   (hex)		Hewlett Packard Enterprise
-D8C7C8     (base 16)		Hewlett Packard Enterprise
-				3333 Scott Blvd
-				Santa Clara  CA  95054
-				US
-
 60-26-EF   (hex)		Hewlett Packard Enterprise
 6026EF     (base 16)		Hewlett Packard Enterprise
 				3333 Scott Blvd
@@ -43624,6 +43618,18 @@ C0B22F     (base 16)		Apple, Inc.
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+D8-C7-C8   (hex)		Hewlett Packard Enterprise
+D8C7C8     (base 16)		Hewlett Packard Enterprise
+				3333 Scott Blvd
+				6280 America Center Dr  CA  95002
+				US
+
+00-9D-85   (hex)		Sigmastar Technology Ltd.
+009D85     (base 16)		Sigmastar Technology Ltd.
+				No. 1, HoZan Road, Tong'an District
+				X iamen  Fujian Province  361100
+				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -173738,12 +173744,6 @@ E8AC7E     (base 16)		TERAHOP PTE.LTD.
 				Singapore    609916
 				SG
 
-58-02-05   (hex)		AzureWave Technology Inc.
-580205     (base 16)		AzureWave Technology Inc.
-				8F., No. 94, Baozhong Rd.
-				New Taipei City  Taiwan  231
-				TW
-
 D0-6C-37   (hex)		ikeja wireless (pty) ltd
 D06C37     (base 16)		ikeja wireless (pty) ltd
 				218 Roan Crescent, Corporate Park North
@@ -173762,16 +173762,16 @@ FC4345     (base 16)		Xiaomi Communications Co Ltd
 				Beijing  Haidian District  100085
 				CN
 
-7C-D2-DA   (hex)		Apple, Inc.
-7CD2DA     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+58-02-05   (hex)		AzureWave Technology Inc.
+580205     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
 
-80-AF-19   (hex)		Apple, Inc.
-80AF19     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
+D4-5E-89   (hex)		Motorola Mobility LLC, a Lenovo Company
+D45E89     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
 				US
 
 A4-F9-21   (hex)		Apple, Inc.
@@ -173786,10 +173786,16 @@ FCA5C8     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-D4-5E-89   (hex)		Motorola Mobility LLC, a Lenovo Company
-D45E89     (base 16)		Motorola Mobility LLC, a Lenovo Company
-				222 West Merchandise Mart Plaza
-				Chicago  IL  60654
+7C-D2-DA   (hex)		Apple, Inc.
+7CD2DA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+80-AF-19   (hex)		Apple, Inc.
+80AF19     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
