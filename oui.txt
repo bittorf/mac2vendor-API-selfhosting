@@ -43679,6 +43679,18 @@ DC9009     (base 16)		Intel Corporate
 				Søndersø    5471
 				DK
 
+08-B8-D0   (hex)		Chipsea Technologies (Shenzhen) Corp.
+08B8D0     (base 16)		Chipsea Technologies (Shenzhen) Corp.
+				3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen
+				Shenzhen  Guangdong  518000
+				CN
+
+48-96-D9   (hex)		zte corporation
+4896D9     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -86797,6 +86809,12 @@ B0D1D6     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				30-2 Shimomaruko 3-chome,
 				Ohta-ku  Tokyo  146-8501
 				JP
+
+E8-6E-AD   (hex)		Guangzhou Gizwits loT Technology Co.,Ltd
+E86EAD     (base 16)		Guangzhou Gizwits loT Technology Co.,Ltd
+				8F, Zhong Chuang Space, No.5, Tao Zhuang Road, Tian He District, Guangzhou,
+				Guangzhou    510630
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -130195,6 +130213,24 @@ EC8E12     (base 16)		Nokia
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+C0-84-FF   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+C084FF     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
+10-00-3B   (hex)		Espressif Inc.
+10003B     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+F8-73-1A   (hex)		zte corporation
+F8731A     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -173933,10 +173969,22 @@ FCA5C8     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-B0-AC-82   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
-B0AC82     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
-				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
-				ShenZhen    518100
+AC-10-07   (hex)		Arcadyan Corporation
+AC1007     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
+60-1A-4F   (hex)		Beijing China Electronics Intelligent Acoustics Technology Co.,Ltd
+601A4F     (base 16)		Beijing China Electronics Intelligent Acoustics Technology Co.,Ltd
+				No.7B, Jiuxianqiao North Road, Chaoyang District, Beijing
+				Beijing  Beijing  100010
+				CN
+
+90-EF-4A   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+90EF4A     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
 				CN
 
 54-0A-8A   (hex)		 Jlztlink Industry(ShenZhen)Co.,Ltd. 
@@ -173945,10 +173993,10 @@ B0AC82     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
 				Shenzhen  Guangdong  518102
 				CN
 
-60-1A-4F   (hex)		Beijing China Electronics Intelligent Acoustics Technology Co.,Ltd
-601A4F     (base 16)		Beijing China Electronics Intelligent Acoustics Technology Co.,Ltd
-				No.7B, Jiuxianqiao North Road, Chaoyang District, Beijing
-				Beijing  Beijing  100010
+B0-AC-82   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
+B0AC82     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
+				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
+				ShenZhen    518100
 				CN
 
 AC-16-DE   (hex)		Intel Corporate
@@ -173963,23 +174011,47 @@ D0577E     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-AC-10-07   (hex)		Arcadyan Corporation
-AC1007     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
-
-90-EF-4A   (hex)		Dongguan Liesheng Electronic Co., Ltd.
-90EF4A     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
-				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
-				dongguan   guangdong  523000
-				CN
+10-36-AA   (hex)		Vantiva - Connected Home
+1036AA     (base 16)		Vantiva - Connected Home
+				4855 Peachtree Industrial Blvd, Suite 200
+				Norcross  GA  30902
+				US
 
 00-BE-44   (hex)		Silicon Laboratories
 00BE44     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+78-93-C3   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
+7893C3     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
+				No.2,Jin-da Road,Huinan Industrial Park
+				Hui Zhou  Guangdong  516025
+				CN
+
+0C-2C-7C   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+0C2C7C     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+40-31-1B   (hex)		Genbyte Technology Inc.
+40311B     (base 16)		Genbyte Technology Inc.
+				Building 4, 1st to 6th Floor, Huahongxintong Industrial Park, Intersection of Genyu Road and Nanming Road, Yutang Street, Guangming New District, Shenzhen City.
+				Shenzhen  Guangdong  518107
+				CN
+
+94-A9-90   (hex)		Espressif Inc.
+94A990     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+D4-5F-2C   (hex)		zte corporation
+D45F2C     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -217420,3 +217492,21 @@ B40E06     (base 16)		Third Reality, Inc
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+54-2B-1C   (hex)		Amazon Technologies Inc.
+542B1C     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+A4-02-B7   (hex)		Amazon Technologies Inc.
+A402B7     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+B4-89-70   (hex)		IGEN Tech Co., Ltd.
+B48970     (base 16)		IGEN Tech Co., Ltd.
+				Building H4, China IoT International Innovation Park, No. 6, Jingxian Road, Wuxi, Jiangsu, P. R. China
+				Wuxi  Jiangsu  214000
+				CN
