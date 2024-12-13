@@ -87539,6 +87539,12 @@ B4107A     (base 16)		Amazon Technologies Inc.
 				San Francisco    94158
 				US
 
+54-3A-DF   (hex)		Qualfiber Technology Co.,Ltd
+543ADF     (base 16)		Qualfiber Technology Co.,Ltd
+				No. 55 building,Zhangkeng Industrial Park,Minzhi,Longhua District,Shenzhen,Guangdong Province,China
+				shenzhen  Guangdong  518000
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -131306,12 +131312,6 @@ E01CA7     (base 16)		Arista Networks
 				Santa Clara    95054
 				US
 
-54-0B-B6   (hex)		Variscite LTD
-540BB6     (base 16)		Variscite LTD
-				15 Ismargad St
-				Kiryat Gat    8202041
-				IL
-
 A8-D3-C8   (hex)		Wachendorff Automation GmbH & CO.KG
 A8D3C8     (base 16)		Wachendorff Automation GmbH & CO.KG
 				Industriestraße 7
@@ -131324,22 +131324,10 @@ E4CDA7     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
-24-FB-E3   (hex)		HP Inc.
-24FBE3     (base 16)		HP Inc.
-				10300 Energy Dr
-				Spring  TX  77389
-				US
-
 48-8C-78   (hex)		Alpha Networks Inc.
 488C78     (base 16)		Alpha Networks Inc.
 				No. 8, Li-Hsin 7th Rd., Hsinchu Science Park, 
 				Hsinchu  Taiwan  300094
-				TW
-
-50-0B-88   (hex)		Moxa.Inc
-500B88     (base 16)		Moxa.Inc
-				13F, No. 3, Sec. 4, New Taipei Blvd. Xinzhuang Dist.  
-				New Taipei City    242032
 				TW
 
 90-95-07   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -131353,6 +131341,24 @@ E4CDA7     (base 16)		zte corporation
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+50-0B-88   (hex)		Moxa.Inc
+500B88     (base 16)		Moxa.Inc
+				13F, No. 3, Sec. 4, New Taipei Blvd. Xinzhuang Dist.  
+				New Taipei City    242032
+				TW
+
+24-FB-E3   (hex)		HP Inc.
+24FBE3     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+54-0B-B6   (hex)		Variscite LTD
+540BB6     (base 16)		Variscite LTD
+				15 Ismargad St
+				Kiryat Gat    8202041
+				IL
 
 98-9F-1A   (hex)		Private
 989F1A     (base 16)		Private
