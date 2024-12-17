@@ -44090,6 +44090,30 @@ C890A8     (base 16)		Bouffalo Lab (Nanjing) Co., Ltd.
 				Nanjing  Jiangsu  211800
 				CN
 
+30-34-DB   (hex)		LG Innotek
+3034DB     (base 16)		LG Innotek
+				26, HANAMSANDAN 5BEON-RO
+				Gwangju  Gwangsan-gu  506-731
+				KR
+
+FC-01-2C   (hex)		Espressif Inc.
+FC012C     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+C8-A4-CD   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+C8A4CD     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+48-EE-E2   (hex)		ROAMWIFI TECHNOLOGY(HK) LIMITED
+48EEE2     (base 16)		ROAMWIFI TECHNOLOGY(HK) LIMITED
+				ROOM 1003 10/F TOWER 1 LIPPOCENTRE 89 QUEENSWAY ADMIRALTY HK
+				Hong Kong  QUEENSWAY ADMIRALTY  999077
+				HK
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -87524,6 +87548,36 @@ A0C7D2     (base 16)		Cisco Systems, Inc
 60-3D-61   (hex)		Private
 603D61     (base 16)		Private
 
+54-3A-DF   (hex)		Qualfiber Technology Co.,Ltd
+543ADF     (base 16)		Qualfiber Technology Co.,Ltd
+				No. 55 building,Zhangkeng Industrial Park,Minzhi,Longhua District,Shenzhen,Guangdong Province,China
+				shenzhen  Guangdong  518000
+				CN
+
+98-03-8E   (hex)		TP-Link Systems Inc.
+98038E     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+8C-93-8B   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+8C938B     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
+
+C8-AC-35   (hex)		PiLink Co., Ltd.
+C8AC35     (base 16)		PiLink Co., Ltd.
+				VORT Shin-Yokohama 9F. 3-2-6 Shin-Yokohama
+				Kohoku-ku, Yokohama-shi  Kanagawa  222-0033
+				JP
+
+B4-10-7A   (hex)		Amazon Technologies Inc.
+B4107A     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 7C-DC-73   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 7CDC73     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -87542,29 +87596,23 @@ A0C7D2     (base 16)		Cisco Systems, Inc
 				Dongguan    523808
 				CN
 
-B4-10-7A   (hex)		Amazon Technologies Inc.
-B4107A     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
 5C-06-10   (hex)		Cisco Meraki
 5C0610     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
 				San Francisco    94158
 				US
 
-54-3A-DF   (hex)		Qualfiber Technology Co.,Ltd
-543ADF     (base 16)		Qualfiber Technology Co.,Ltd
-				No. 55 building,Zhangkeng Industrial Park,Minzhi,Longhua District,Shenzhen,Guangdong Province,China
-				shenzhen  Guangdong  518000
+70-68-71   (hex)		FN-LINK TECHNOLOGY Ltd.
+706871     (base 16)		FN-LINK TECHNOLOGY Ltd.
+				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
+				Changsha  Hunan  410329
 				CN
 
-C8-AC-35   (hex)		PiLink Co., Ltd.
-C8AC35     (base 16)		PiLink Co., Ltd.
-				VORT Shin-Yokohama 9F. 3-2-6 Shin-Yokohama
-				Kohoku-ku, Yokohama-shi  Kanagawa  222-0033
-				JP
+04-3D-6E   (hex)		Nokia
+043D6E     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -89935,12 +89983,6 @@ A8F8C9     (base 16)		NXP Semiconductor (Tianjin) LTD.
 				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
 				Shenzhen   Guangdong  518040
 				CN
-
-88-94-8E   (hex)		Max Weishaupt GmbH
-88948E     (base 16)		Max Weishaupt GmbH
-				Max-Weishaupt-Str. 14
-				Schwendi    88475
-				DE
 
 DC-B3-47   (hex)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
 DCB347     (base 16)		SHENZHEN FAST TECHNOLOGIES CO.,LTD
@@ -131389,6 +131431,12 @@ E4CDA7     (base 16)		zte corporation
 				32-77, Deulseong-ro 9-gil, Goa-eup
 				Gumi-si  Gyeongsangbuk-do  39146
 				KR
+
+88-94-8E   (hex)		Max Weishaupt SE
+88948E     (base 16)		Max Weishaupt SE
+				Max-Weishaupt-Str. 14
+				Schwendi    88475
+				DE
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -175577,6 +175625,24 @@ A47F1B     (base 16)		Juniper Networks
 				Sunnyvale  CA  94089
 				US
 
+50-13-65   (hex)		Vola Networks Inc.
+501365     (base 16)		Vola Networks Inc.
+				683 Quinn Ave, San Jose, CA 95112
+				San Jose    95112
+				US
+
+3C-6A-D2   (hex)		TP-Link Systems Inc.
+3C6AD2     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+EC-E3-34   (hex)		Espressif Inc.
+ECE334     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -219400,3 +219466,9 @@ D4E4C3     (base 16)		Ciena Corporation
 				900 International Drive 
 				Linthicum  MD  21090-2200
 				US
+
+3C-1A-65   (hex)		Nokia
+3C1A65     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
