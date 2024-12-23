@@ -44144,6 +44144,18 @@ ECDD24     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+30-BE-29   (hex)		AltoBeam Inc.
+30BE29     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+84-49-EE   (hex)		Demant Enterprise A/S
+8449EE     (base 16)		Demant Enterprise A/S
+				Kongebakken 9
+				Smorum    2765
+				DK
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -131474,18 +131486,6 @@ F0DB2A     (base 16)		LANNER ELECTRONICS, INC.
 98-9F-1A   (hex)		Private
 989F1A     (base 16)		Private
 
-00-52-45   (hex)		GANATECHWIN
-005245     (base 16)		GANATECHWIN
-				32-77, Deulseong-ro 9-gil, Goa-eup
-				Gumi-si  Gyeongsangbuk-do  39146
-				KR
-
-88-94-8E   (hex)		Max Weishaupt SE
-88948E     (base 16)		Max Weishaupt SE
-				Max-Weishaupt-Str. 14
-				Schwendi    88475
-				DE
-
 94-0E-2A   (hex)		NXP Semiconductors Taiwan Ltd.
 940E2A     (base 16)		NXP Semiconductors Taiwan Ltd.
 				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
@@ -131498,23 +131498,41 @@ F074BF     (base 16)		Silicon Laboratories
 				Austin  TX  78701
 				US
 
-5C-8E-10   (hex)		TimeWatch Infocom Pvt. Ltd. 
-5C8E10     (base 16)		TimeWatch Infocom Pvt. Ltd. 
-				D-162, Okhla Indl. Area Phase -1 
-				New Delhi   Delhi   110020
-				IN
-
 F8-97-B0   (hex)		Goki Pty Ltd
 F897B0     (base 16)		Goki Pty Ltd
 				17 Terrace Road
 				Dulwich Hill  NSW  2203
 				AU
 
+0C-79-55   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
+0C7955     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
+				No.2,Jin-da Road,Huinan Industrial Park
+				Hui Zhou  Guangdong  516025
+				CN
+
+5C-8E-10   (hex)		TimeWatch Infocom Pvt. Ltd. 
+5C8E10     (base 16)		TimeWatch Infocom Pvt. Ltd. 
+				D-162, Okhla Indl. Area Phase -1 
+				New Delhi   Delhi   110020
+				IN
+
+00-52-45   (hex)		GANATECHWIN
+005245     (base 16)		GANATECHWIN
+				32-77, Deulseong-ro 9-gil, Goa-eup
+				Gumi-si  Gyeongsangbuk-do  39146
+				KR
+
 44-C2-0C   (hex)		Cisco Systems, Inc
 44C20C     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+88-94-8E   (hex)		Max Weishaupt SE
+88948E     (base 16)		Max Weishaupt SE
+				Max-Weishaupt-Str. 14
+				Schwendi    88475
+				DE
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -175769,6 +175787,12 @@ F003BC     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+80-CA-52   (hex)		Wistron InfoComm(Chongqing)Co.,Ltd.
+80CA52     (base 16)		Wistron InfoComm(Chongqing)Co.,Ltd.
+				No.18-9 Baohong Avenue, Wangjia Street, Yubei District, Chongqing 
+				Chongqing  Yubei  4001120
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -219616,3 +219640,15 @@ D4E4C3     (base 16)		Ciena Corporation
 				660 3rd Street
 				San Francisco  CA  94107
 				US
+
+94-22-4C   (hex)		Qingdao Haier Technology Co.,Ltd
+94224C     (base 16)		Qingdao Haier Technology Co.,Ltd
+				Building C01,Haier Information Park,No.1 Haier Road
+				Qingdao    266101
+				CN
+
+54-26-3D   (hex)		Sony Corporation
+54263D     (base 16)		Sony Corporation
+				1-7-1 Konan Minato-ku
+				Tokyo    108-0075
+				JP
