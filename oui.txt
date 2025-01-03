@@ -44198,6 +44198,12 @@ C400B5     (base 16)		HongKong Tenry Technology Co., Ltd.
 				Sunnyvale  CA  94089
 				US
 
+A4-99-A8   (hex)		eero inc.
+A499A8     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -145952,12 +145958,6 @@ C4571F     (base 16)		June Life Inc
 				Shinagawa-ku  Tokyo  141-8610
 				JP
 
-00-0C-AB   (hex)		Commend International GmbH
-000CAB     (base 16)		Commend International GmbH
-				Hoelzlstrasse 561
-				Wals  Salzburg  A-5071
-				AT
-
 00-A3-D1   (hex)		Cisco Systems, Inc
 00A3D1     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -175966,6 +175966,18 @@ D45B51     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Kielsevest 35
 				Antwerpen  Antwerpen  2018
 				BE
+
+00-0C-AB   (hex)		Commend International GmbH
+000CAB     (base 16)		Commend International GmbH
+				Saalachstraße 51
+				Wals  Salzburg  A-5020
+				AT
+
+80-05-1F   (hex)		Vizio, Inc
+80051F     (base 16)		Vizio, Inc
+				39 Tesla
+				Irvine  CA  92618
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -214496,12 +214508,6 @@ E80B13     (base 16)		Akib Systems Taiwan, INC
 				    
 				FI
 
-00-C0-29   (hex)		Nexans Deutschland GmbH - ANS
-00C029     (base 16)		Nexans Deutschland GmbH - ANS
-				Bonnenbroicher Str. 100
-				    
-				DE
-
 00-C0-FA   (hex)		CANARY COMMUNICATIONS, INC.
 00C0FA     (base 16)		CANARY COMMUNICATIONS, INC.
 				1851 ZANKER ROAD
@@ -219853,3 +219859,9 @@ F8388D     (base 16)		New H3C Technologies Co., Ltd
 
 F0-F0-69   (hex)		Private
 F0F069     (base 16)		Private
+
+00-C0-29   (hex)		Aginode Germany GmbH
+00C029     (base 16)		Aginode Germany GmbH
+				Am Hockeypark 10
+				Mönchengladbach    41179 
+				DE
