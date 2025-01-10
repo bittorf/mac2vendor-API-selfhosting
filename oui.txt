@@ -4685,12 +4685,6 @@ C02B31     (base 16)		Phytium Technology Co.,Ltd.
 				Piscataway  NJ  08554
 				US
 
-4C-C4-49   (hex)		Icotera A/S
-4CC449     (base 16)		Icotera A/S
-				Vibeholms Allé 16
-				Brøndby    2605
-				DK
-
 BC-45-5B   (hex)		Samsung Electronics Co.,Ltd
 BC455B     (base 16)		Samsung Electronics Co.,Ltd
 				129, Samsung-ro, Youngtongl-Gu
@@ -44251,6 +44245,18 @@ F810A0     (base 16)		Xtreme Testek Inc.
 				2F. No8, Aly. 29, Ln. 335, Chenggong Rd.
 				Hukou Township  Hsinchu  303119
 				TW
+
+4C-C4-49   (hex)		Icotera A/S
+4CC449     (base 16)		Icotera A/S
+				Vibeholms Allé 12
+				Brøndby    2605
+				DK
+
+BC-86-A5   (hex)		Cambridge Mobile Telematics, Inc.
+BC86A5     (base 16)		Cambridge Mobile Telematics, Inc.
+				314 Main Street Suite 1200
+				Cambridge  MA  02142
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -131828,6 +131834,12 @@ BCDFE1     (base 16)		IEEE Registration Authority
 				Pyeongtaek-si  Gyeonggi-do  451-713
 				KR
 
+C4-D6-D3   (hex)		Dell Inc.
+C4D6D3     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -143941,12 +143953,6 @@ A89A93     (base 16)		Sagemcom Broadband SAS
 				Science Park Eindhoven 5051
 				Son  Noord Brabant  NL-5692 EB
 				NL
-
-00-0C-43   (hex)		Ralink Technology, Corp.
-000C43     (base 16)		Ralink Technology, Corp.
-				4F, No.2, Technology 5th Road,
-				Hsin-Chu    200
-				TW
 
 48-98-CA   (hex)		Sichuan AI-Link Technology Co., Ltd.
 4898CA     (base 16)		Sichuan AI-Link Technology Co., Ltd.
@@ -176213,6 +176219,12 @@ E0D362     (base 16)		TP-Link Systems Inc.
 				 Irvine  CA  92618
 				US
 
+00-0C-43   (hex)		MediaTek Inc
+000C43     (base 16)		MediaTek Inc
+				No. 1, Dusing 1st Rd. , Hsinchu Science Park
+				Hsin-Chu Science Park  Hsin-chu City   200
+				TW
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -188083,12 +188095,6 @@ DC3979     (base 16)		Cisco Systems, Inc
 				280 Hope Street
 				Mountain View  CA  94041
 				US
-
-00-1E-80   (hex)		Icotera A/S
-001E80     (base 16)		Icotera A/S
-				Vibeholms Allé 16
-				Brøndby    2605
-				DK
 
 48-88-1E   (hex)		EthoSwitch LLC
 48881E     (base 16)		EthoSwitch LLC
@@ -208466,12 +208472,6 @@ E80B13     (base 16)		Akib Systems Taiwan, INC
 				Chengdu  Sichuan  610041
 				CN
 
-00-0F-15   (hex)		Icotera A/S
-000F15     (base 16)		Icotera A/S
-				Vibeholms Allé 16
-				Brøndby    2605
-				DK
-
 00-0E-A5   (hex)		BLIP Systems
 000EA5     (base 16)		BLIP Systems
 				Haekken 2
@@ -220159,3 +220159,15 @@ FC23CD     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
 				shenzhen  guangdong  518000
 				CN
+
+00-0F-15   (hex)		Icotera A/S
+000F15     (base 16)		Icotera A/S
+				Vibeholms Allé 12
+				Brøndby    2605
+				DK
+
+00-1E-80   (hex)		Icotera A/S
+001E80     (base 16)		Icotera A/S
+				Vibeholms Allé 12
+				Brøndby    2605
+				DK
