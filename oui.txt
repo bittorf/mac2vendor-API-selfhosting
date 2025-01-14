@@ -35525,12 +35525,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				    R2J 4B3
 				CA
 
-00-03-46   (hex)		Hitachi Kokusai Electric, Inc.
-000346     (base 16)		Hitachi Kokusai Electric, Inc.
-				1-6-10 Uchikanda
-				    
-				JP
-
 00-03-44   (hex)		Tietech.Co., Ltd.
 000344     (base 16)		Tietech.Co., Ltd.
 				2-13-1 Chikamatoori Minamiku
@@ -44299,6 +44293,18 @@ E845EB     (base 16)		Kohler Ventures, Inc.
 				917 Alma St
 				Palo Alto  CA  94301
 				US
+
+00-03-46   (hex)		 Hitachi Kokusai
+000346     (base 16)		 Hitachi Kokusai
+				32 Miyuki-cho
+				Kodaira-shi  Tokyo  00000
+				JP
+
+14-80-1F   (hex)		Sunnovo International Limited
+14801F     (base 16)		Sunnovo International Limited
+				Unit 805, 8/F, (MF2032), Harbour Crystal Centre, 100 Granville Road, Tsimshatsui East, Kowloon,  HK.
+				Kowloon    MF2032
+				HK
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -175805,12 +175811,6 @@ D4E3C5     (base 16)		zte corporation
 				Shanghai  Shanghai  201203
 				CN
 
-00-40-31   (hex)		Hitachi Kokusai Electric, Inc.
-004031     (base 16)		Hitachi Kokusai Electric, Inc.
-				2-1 YASUUCHI
-				TOYAMA  939-23  
-				JP
-
 1C-0B-8B   (hex)		Ubiquiti Inc
 1C0B8B     (base 16)		Ubiquiti Inc
 				685 Third Avenue, 27th Floor
@@ -176309,18 +176309,6 @@ E0D362     (base 16)		TP-Link Systems Inc.
 				Hanover  MD  21076
 				US
 
-00-0C-43   (hex)		MediaTek Inc
-000C43     (base 16)		MediaTek Inc
-				No. 1, Dusing 1st Rd. , Hsinchu Science Park
-				Hsin-Chu Science Park  Hsin-chu City   200
-				TW
-
-24-CB-E1   (hex)		Ericsson AB
-24CBE1     (base 16)		Ericsson AB
-				Torshamnsgatan 36
-				Stockholm    SE-164 80
-				SE
-
 7C-BF-77   (hex)		SPEEDTECH CORP.
 7CBF77     (base 16)		SPEEDTECH CORP.
 				No. 568, Sec. 1, Minsheng N. Rd., Guishan Dist., Taoyuan City 338, Taiwan
@@ -176338,18 +176326,6 @@ E0D362     (base 16)		TP-Link Systems Inc.
 				501 Fengxin Road, Yuhang Street, Yuhang District
 				Hangzhou  Zhejiang  310024
 				CN
-
-F8-3D-C6   (hex)		AzureWave Technology Inc.
-F83DC6     (base 16)		AzureWave Technology Inc.
-				8F., No. 94, Baozhong Rd.
-				New Taipei City  Taiwan  231
-				TW
-
-98-3C-8C   (hex)		Apple, Inc.
-983C8C     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
 
 A4-09-87   (hex)		Apple, Inc.
 A40987     (base 16)		Apple, Inc.
@@ -176374,6 +176350,36 @@ C0C7DB     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+F8-3D-C6   (hex)		AzureWave Technology Inc.
+F83DC6     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+98-3C-8C   (hex)		Apple, Inc.
+983C8C     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+00-0C-43   (hex)		MediaTek Inc
+000C43     (base 16)		MediaTek Inc
+				No. 1, Dusing 1st Rd. , Hsinchu Science Park
+				Hsin-Chu Science Park  Hsin-chu City   200
+				TW
+
+24-CB-E1   (hex)		Ericsson AB
+24CBE1     (base 16)		Ericsson AB
+				Torshamnsgatan 36
+				Stockholm    SE-164 80
+				SE
+
+00-40-31   (hex)		 Hitachi Kokusai
+004031     (base 16)		 Hitachi Kokusai
+				32 Miyuki-cho
+				Kodaira-shi  Tokyo  00000
+				JP
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
