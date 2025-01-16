@@ -44294,12 +44294,6 @@ A09D22     (base 16)		Apple, Inc.
 				Brøndby    2605
 				DK
 
-00-03-46   (hex)		 Hitachi Kokusai
-000346     (base 16)		 Hitachi Kokusai
-				32 Miyuki-cho
-				Kodaira-shi  Tokyo  00000
-				JP
-
 14-80-1F   (hex)		Sunnovo International Limited
 14801F     (base 16)		Sunnovo International Limited
 				Unit 805, 8/F, (MF2032), Harbour Crystal Centre, 100 Granville Road, Tsimshatsui East, Kowloon,  HK.
@@ -44317,6 +44311,12 @@ C4D7DC     (base 16)		Zhejiang Weilai Jingling Artificial Intelligence Technolog
 				B2, 6th Floor (6-7 section), Xixi Campus, Ai Cheng Street, Wuchang Sub-district, Yuhang District, Hangzhou, Zhejiang Province, China
 				Hangzhou  Zhejiang  310024
 				CN
+
+00-03-46   (hex)		KOKUSAI DENKI Electric Inc.
+000346     (base 16)		KOKUSAI DENKI Electric Inc.
+				32 Miyuki-cho
+				Kodaira-shi  Tokyo  00000
+				JP
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -87985,6 +87985,18 @@ B845EB     (base 16)		Apple, Inc.
 				32 Xuanwumen West Street,Xicheng District
 				Beijing    100053
 				CN
+
+2C-FB-0F   (hex)		Sagemcom Broadband SAS
+2CFB0F     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+BC-D5-ED   (hex)		Sagemcom Broadband SAS
+BCD5ED     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -131966,6 +131978,12 @@ C4D6D3     (base 16)		Dell Inc.
 				Solothurn    4500
 				CH
 
+C4-B7-57   (hex)		ALPSALPINE CO,.LTD
+C4B757     (base 16)		ALPSALPINE CO,.LTD
+				nishida  6-1 
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -164999,12 +165017,6 @@ A07332     (base 16)		Cashmaster International Limited
 				Leuven  Brabant  3012
 				BE
 
-00-0C-E7   (hex)		MediaTek Inc.
-000CE7     (base 16)		MediaTek Inc.
-				1F, No. 13, Innovation Road 1,
-				Hsinchu    300
-				TW
-
 00-0C-E4   (hex)		NeuroCom International, Inc.
 000CE4     (base 16)		NeuroCom International, Inc.
 				9570 SE Lawnfield Rd
@@ -176399,11 +176411,35 @@ C0C7DB     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-00-40-31   (hex)		 Hitachi Kokusai
-004031     (base 16)		 Hitachi Kokusai
+00-0C-E7   (hex)		MediaTek Inc
+000CE7     (base 16)		MediaTek Inc
+				No. 1, Dusing 1st Rd. 
+				Hsinchu    200
+				TW
+
+00-40-31   (hex)		KOKUSAI DENKI Electric Inc.
+004031     (base 16)		KOKUSAI DENKI Electric Inc.
 				32 Miyuki-cho
 				Kodaira-shi  Tokyo  00000
 				JP
+
+D4-19-72   (hex)		Hewlett Packard Enterprise
+D41972     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
+
+B8-C0-51   (hex)		VusionGroup
+B8C051     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
+
+A4-EA-4F   (hex)		VusionGroup
+A4EA4F     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -220334,12 +220370,6 @@ E466E5     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
 				 Nanjing  Jiangsu  210012
 				CN
 
-00-17-A5   (hex)		MediaTek Inc.
-0017A5     (base 16)		MediaTek Inc.
-				Suite 215, Bldg 53. 195-61 Sec.4, Chung Hsing Rd,
-				Chutung  Hsinchu  310
-				TW
-
 04-A8-5A   (hex)		SZ DJI TECHNOLOGY CO.,LTD
 04A85A     (base 16)		SZ DJI TECHNOLOGY CO.,LTD
 				DJI Sky City, No55 Xianyuan Road, Nanshan District
@@ -220387,3 +220417,21 @@ E466E5     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+00-17-A5   (hex)		MediaTek Inc
+0017A5     (base 16)		MediaTek Inc
+				No. 1, Dusing 1st Rd. , Hsinchu Science Park
+				Hsin-Chu Science Park  Hsin-chu City   200
+				TW
+
+08-B6-57   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+08B657     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+				Alt-Moabit 95
+				Berlin  Berlin  10559
+				DE
+
+0C-F0-7B   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+0CF07B     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
