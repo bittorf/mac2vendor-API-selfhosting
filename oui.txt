@@ -132002,29 +132002,23 @@ C4D6D3     (base 16)		Dell Inc.
 				Round Rock   TX  78682
 				US
 
-40-B3-FA   (hex)		Apple, Inc.
-40B3FA     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 30-0A-9D   (hex)		Axino Solutions AG
 300A9D     (base 16)		Axino Solutions AG
 				Glutz – Blotzheim – Strasse 1
 				Solothurn    4500
 				CH
 
-C4-B7-57   (hex)		ALPSALPINE CO,.LTD
-C4B757     (base 16)		ALPSALPINE CO,.LTD
-				nishida  6-1 
-				Kakuda-City  Miyagi-Pref  981-1595
-				JP
-
 2C-D8-AE   (hex)		Shenzhen SEI Robotics Co.,Ltd
 2CD8AE     (base 16)		Shenzhen SEI Robotics Co.,Ltd
 				11th Floor, Kangtai Group Building, No. 222 Kefa Road, Science and Technology Park Community, Yuehai Street, Nanshan District, Shenzhen
 				Shenzhen  Guangdong  518000
 				CN
+
+C4-B7-57   (hex)		ALPSALPINE CO,.LTD
+C4B757     (base 16)		ALPSALPINE CO,.LTD
+				nishida  6-1 
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
 
 88-F7-15   (hex)		Arista Networks
 88F715     (base 16)		Arista Networks
@@ -132036,6 +132030,12 @@ C4B757     (base 16)		ALPSALPINE CO,.LTD
 90E643     (base 16)		Tesla,Inc.
 				3500 Deer Creek Rd.
 				PALO ALTO  CA  94304
+				US
+
+40-B3-FA   (hex)		Apple, Inc.
+40B3FA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
@@ -176465,12 +176465,6 @@ F83DC6     (base 16)		AzureWave Technology Inc.
 				Stockholm    SE-164 80
 				SE
 
-00-40-31   (hex)		KOKUSAI DENKI Electric Inc.
-004031     (base 16)		KOKUSAI DENKI Electric Inc.
-				32 Miyuki-cho
-				Kodaira-shi  Tokyo  00000
-				JP
-
 D4-19-72   (hex)		Hewlett Packard Enterprise
 D41972     (base 16)		Hewlett Packard Enterprise
 				6280 America Center Dr
@@ -176513,6 +176507,12 @@ B47B1A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+38-25-F3   (hex)		Mellanox Technologies, Inc.
+3825F3     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100 
+				Sunnyvale  CA  94085
+				US
+
 8C-A5-CF   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 8CA5CF     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -176531,11 +176531,11 @@ B47B1A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Hsinchu City   Hsinchu  200
 				TW
 
-38-25-F3   (hex)		Mellanox Technologies, Inc.
-3825F3     (base 16)		Mellanox Technologies, Inc.
-				350 Oakmead Parkway, Suite 100 
-				Sunnyvale  CA  94085
-				US
+00-40-31   (hex)		KOKUSAI DENKI Electric Inc.
+004031     (base 16)		KOKUSAI DENKI Electric Inc.
+				32 Miyuki-cho
+				Kodaira-shi  Tokyo  00000
+				JP
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -220579,3 +220579,9 @@ A0AD9F     (base 16)		ASUSTek COMPUTER INC.
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
 				CN
+
+60-92-C8   (hex)		Roku, Inc
+6092C8     (base 16)		Roku, Inc
+				1155 Coleman Ave
+				San Jose  CA  95110
+				US
