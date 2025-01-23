@@ -44342,6 +44342,18 @@ A8B57C     (base 16)		Roku, Inc
 				San Jose  CA  95110
 				US
 
+3C-56-6E   (hex)		Infinix mobility limited
+3C566E     (base 16)		Infinix mobility limited
+				RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG
+				HongKong  HongKong  999077
+				HK
+
+00-A6-2B   (hex)		Shanghai High-Flying Electronics Technology Co.,Ltd
+00A62B     (base 16)		Shanghai High-Flying Electronics Technology Co.,Ltd
+				#17 Building, No.1500 Zu Chongzhi Road, Pudong District, 201203, Shanghai, China
+				SHANGHAI  SHANGHAI  201200
+				CN
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -132074,6 +132086,18 @@ BCD7D4     (base 16)		Roku, Inc
 				Hong Kong  Hong Kong  999077
 				HK
 
+A8-2B-D5   (hex)		Xiaomi Communications Co Ltd
+A82BD5     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+D0-C1-BF   (hex)		Xiaomi Communications Co Ltd
+D0C1BF     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -176597,6 +176621,12 @@ BC9829     (base 16)		vivo Mobile Communication Co., Ltd.
 				Dongguan  Guangdong  523860
 				CN
 
+10-51-DB   (hex)		Espressif Inc.
+1051DB     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -220598,23 +220628,11 @@ F46802     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Piscataway  NJ  08554
 				US
 
-A0-AD-9F   (hex)		ASUSTek COMPUTER INC.
-A0AD9F     (base 16)		ASUSTek COMPUTER INC.
-				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
-				Taipei  Taiwan  112
+00-0A-00   (hex)		MediaTek Inc
+000A00     (base 16)		MediaTek Inc
+				No. 1, Dusing 1st Rd. , Hsinchu Science Park,
+				Hsin-Chu Science Park  Hsin-Chu City  200
 				TW
-
-78-5F-6C   (hex)		Arista Networks
-785F6C     (base 16)		Arista Networks
-				5453 Great America Parkway
-				Santa Clara  CA  95054
-				US
-
-64-33-AA   (hex)		Mellanox Technologies, Inc.
-6433AA     (base 16)		Mellanox Technologies, Inc.
-				350 Oakmead Parkway, Suite 100 
-				Sunnyvale  CA  94085
-				US
 
 44-FE-EF   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 44FEEF     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -220628,11 +220646,35 @@ A0AD9F     (base 16)		ASUSTek COMPUTER INC.
 				DONG GUAN  GUANG DONG  523860
 				CN
 
-60-92-C8   (hex)		Roku, Inc
-6092C8     (base 16)		Roku, Inc
-				1155 Coleman Ave
-				San Jose  CA  95110
+64-33-AA   (hex)		Mellanox Technologies, Inc.
+6433AA     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100 
+				Sunnyvale  CA  94085
 				US
+
+A0-AD-9F   (hex)		ASUSTek COMPUTER INC.
+A0AD9F     (base 16)		ASUSTek COMPUTER INC.
+				15,Li-Te Rd., Peitou, Taipei 112, Taiwan
+				Taipei  Taiwan  112
+				TW
+
+68-25-DD   (hex)		Espressif Inc.
+6825DD     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+78-5F-6C   (hex)		Arista Networks
+785F6C     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+FC-5A-DC   (hex)		Keenetic Limited
+FC5ADC     (base 16)		Keenetic Limited
+				1202, 12/F., AT TOWER, 180 ELECTRIC ROAD, NORTH POINT
+				HONG KONG    852
+				HK
 
 84-EA-ED   (hex)		Roku, Inc
 84EAED     (base 16)		Roku, Inc
@@ -220640,14 +220682,26 @@ A0AD9F     (base 16)		ASUSTek COMPUTER INC.
 				San Jose  CA  95110
 				US
 
-00-0A-00   (hex)		MediaTek Inc
-000A00     (base 16)		MediaTek Inc
-				No. 1, Dusing 1st Rd. , Hsinchu Science Park,
-				Hsin-Chu Science Park  Hsin-Chu City  200
+60-92-C8   (hex)		Roku, Inc
+6092C8     (base 16)		Roku, Inc
+				1155 Coleman Ave
+				San Jose  CA  95110
+				US
+
+20-34-62   (hex)		Xiaomi Communications Co Ltd
+203462     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+60-45-E8   (hex)		Arcadyan Corporation
+6045E8     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
 				TW
 
-FC-5A-DC   (hex)		Keenetic Limited
-FC5ADC     (base 16)		Keenetic Limited
-				1202, 12/F., AT TOWER, 180 ELECTRIC ROAD, NORTH POINT
-				HONG KONG    852
-				HK
+C0-DC-AB   (hex)		LG Innotek
+C0DCAB     (base 16)		LG Innotek
+				26, HANAMSANDAN 5BEON-RO
+				Gwangju  Gwangsan-gu  506-731
+				KR
