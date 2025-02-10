@@ -44402,6 +44402,24 @@ E0EFBF     (base 16)		Nintendo Co.,Ltd
 				KYOTO  KYOTO  601-8501
 				JP
 
+88-2A-E1   (hex)		MRC INC.
+882AE1     (base 16)		MRC INC.
+				6-19, Namhangseo-ro, Yeongdo-gu
+				Busan  Yeongdo-gu  49050
+				KR
+
+98-52-07   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+985207     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+A8-0D-E1   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+A80DE1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -132290,6 +132308,24 @@ F814DD     (base 16)		Cisco Systems, Inc
 				Las Lagunas- Mijas  Malaga  29651
 				ES
 
+5C-5E-BB   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+5C5EBB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+B0-C6-1C   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B0C61C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+44-BE-0B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+44BE0B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -138211,12 +138247,6 @@ B4CDF5     (base 16)		CUB ELECPARTS INC.
 				No. 6, Lane 546, Sec. 6, Changlu Road
 				Fuhsin Township, Changhua County  Taiwan  50648
 				TW
-
-6C-CF-39   (hex)		Guangdong Starfive Technology Co., Ltd.
-6CCF39     (base 16)		Guangdong Starfive Technology Co., Ltd.
-				Room S201, Zone A, No.2 Haoyang Road, Yunlu Community, Daliang Street, Shunde District, Foshan, Guangdong, 528309, China
-				Foshan  Guangdong  528309
-				CN
 
 D8-8C-73   (hex)		zte corporation
 D88C73     (base 16)		zte corporation
@@ -176849,23 +176879,17 @@ B04F3C     (base 16)		Genuine Optics
 				San Jose  CA  95110
 				US
 
-00-25-DF   (hex)		Axon Enterprise, Inc.
-0025DF     (base 16)		Axon Enterprise, Inc.
-				17800 N 85th St.
-				Scottsdale  AZ  85255
-				US
-
 08-0F-E5   (hex)		Cisco Systems, Inc
 080FE5     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
 
-60-4A-77   (hex)		Finder SpA
-604A77     (base 16)		Finder SpA
-				via Drubiaglio 14
-				Almese  TO  10040
-				IT
+6C-CF-39   (hex)		Shanghai StarFive Semiconductor Co., Ltd.
+6CCF39     (base 16)		Shanghai StarFive Semiconductor Co., Ltd.
+				Room 506, Building 2, No. 61 Shengxia Rd.,
+				Shanghai  Shanghai  201203
+				CN
 
 08-4B-44   (hex)		Robert Bosch Elektronika Kft. 
 084B44     (base 16)		Robert Bosch Elektronika Kft. 
@@ -176873,11 +176897,47 @@ B04F3C     (base 16)		Genuine Optics
 				Hatvan  Heves  3000
 				HU
 
+00-25-DF   (hex)		Axon Enterprise, Inc.
+0025DF     (base 16)		Axon Enterprise, Inc.
+				17800 N 85th St.
+				Scottsdale  AZ  85255
+				US
+
 90-F9-64   (hex)		Rawasi Co
 90F964     (base 16)		Rawasi Co
 				6-20, 206, Rokubancho
 				Chiyoda City  Tokyo  102-0085
 				JP
+
+60-4A-77   (hex)		Finder SpA
+604A77     (base 16)		Finder SpA
+				via Drubiaglio 14
+				Almese  TO  10040
+				IT
+
+58-83-36   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+588336     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+FC-E1-A6   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+FCE1A6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+0C-07-F3   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+0C07F3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+98-24-7B   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+98247B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -220993,3 +221053,15 @@ C4224E     (base 16)		Telink Micro LLC
 				KHR Asnawi
 				Kudus  Jawa Tengah  59332
 				ID
+
+B4-2F-03   (hex)		Quectel Wireless Solutions Co.,Ltd.
+B42F03     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
+20-1E-1D   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+201E1D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
