@@ -44420,12 +44420,6 @@ B4E9B8     (base 16)		Dell Inc.
 				Round Rock   TX  78682
 				US
 
-D4-2D-C5   (hex)		i-PRO Co., Ltd.
-D42DC5     (base 16)		i-PRO Co., Ltd.
-				14th Floor, Shinagawa Intercity Building A, 2-15-1
-				 Minato-ku  Konan  812-8531
-				JP
-
 A4-BA-70   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
 A4BA70     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
@@ -44437,6 +44431,18 @@ A4BA70     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				Unit No.1301,13F,Sunbeam Plaza,1155 Canton Road,Mongkok,Kowloon,Hong Kong
 				Hong Kong    999077
 				CN
+
+60-6E-53   (hex)		Beijing Wisdomstar Technology Co., Ltd
+606E53     (base 16)		Beijing Wisdomstar Technology Co., Ltd
+				Room 9210 Building 1, Fuxing Road Haidian District
+				Beijing  Beijing  100000
+				CN
+
+D4-2D-C5   (hex)		i-PRO Co., Ltd.
+D42DC5     (base 16)		i-PRO Co., Ltd.
+				14th Floor, Shinagawa Intercity Building A, 2-15-1
+				 Minato-ku  Konan  0000000
+				JP
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -88243,6 +88249,30 @@ E0280A     (base 16)		TP-Link Systems Inc.
 				Maurice Wilkes Building, St Johns Innovation Park
 				Cambridge  Cambridgeshire  CB4 0DS
 				GB
+
+70-8B-97   (hex)		INSYS icom GmbH
+708B97     (base 16)		INSYS icom GmbH
+				Hermann-Köhl-Str. 22
+				Regensburg    93049
+				DE
+
+1C-71-26   (hex)		snom technology GmbH
+1C7126     (base 16)		snom technology GmbH
+				Aroser Allee 66
+				Berlin    13407
+				DE
+
+5C-8D-E5   (hex)		Delta Electronics, Inc.
+5C8DE5     (base 16)		Delta Electronics, Inc.
+				186 Ruey Kuang Road, Neihu,
+				Taipei    114
+				TW
+
+EC-1B-CF   (hex)		Brain Technologies, Inc.
+EC1BCF     (base 16)		Brain Technologies, Inc.
+				2121 S El Camino RealFloor 9
+				San Mateo  CA  94403
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -132356,12 +132386,6 @@ B0C61C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Piscataway  NJ  08554
 				US
 
-34-97-D7   (hex)		YEALINK(XIAMEN) NETWORK TECHNOLOGY CO.,LTD.
-3497D7     (base 16)		YEALINK(XIAMEN) NETWORK TECHNOLOGY CO.,LTD.
-				309, 3th Floor, No.16, Yun Ding North Road, Huli District
-				xiamen  Fujian  361015
-				CN
-
 14-39-2F   (hex)		LEAR
 14392F     (base 16)		LEAR
 				Carrer Fuster 54
@@ -132374,11 +132398,23 @@ B0C61C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Foshan  Guangdong  528311
 				CN
 
+34-97-D7   (hex)		YEALINK(XIAMEN) NETWORK TECHNOLOGY CO.,LTD.
+3497D7     (base 16)		YEALINK(XIAMEN) NETWORK TECHNOLOGY CO.,LTD.
+				309, 3th Floor, No.16, Yun Ding North Road, Huli District
+				xiamen  Fujian  361015
+				CN
+
 68-F6-2B   (hex)		ITEL MOBILE LIMITED
 68F62B     (base 16)		ITEL MOBILE LIMITED
 				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
 				Hong Kong  KOWLOON  999077
 				HK
+
+24-7B-A4   (hex)		China Mobile Group Device Co.,Ltd.
+247BA4     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District
+				Beijing    100053
+				CN
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -176998,6 +177034,12 @@ BCA68D     (base 16)		Continetal Automotive Systems Sibiu
 				Str. Salzburg nr.8
 				Sibiu    550018
 				RO
+
+2C-DA-3F   (hex)		DongGuan Ramaxel Memory Technology Limited
+2CDA3F     (base 16)		DongGuan Ramaxel Memory Technology Limited
+				32 Industrial East Road, Songshan Lake High-tech Industrial Development Zone
+				Dongguan  Guangdong  523000
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
