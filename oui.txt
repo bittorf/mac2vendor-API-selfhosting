@@ -44456,16 +44456,16 @@ D09288     (base 16)		Powertek Limited
 				Piscataway  NJ  08554
 				US
 
-8C-A4-01   (hex)		Shenzhen New Chip Intelligence Co.,LTD
-8CA401     (base 16)		Shenzhen New Chip Intelligence Co.,LTD
-				Block B1604, BC, Huizhi R & D Center, Longteng Community, Xixiang Street, Baoan District, ShenZhen
-				shenzhen    518000
+F0-96-02   (hex)		Earda Technologies co Ltd
+F09602     (base 16)		Earda Technologies co Ltd
+				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
+				Guangzhou  Guangdong  511455
 				CN
 
-24-B2-31   (hex)		Dongguan Liesheng Electronic Co., Ltd.
-24B231     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
-				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
-				dongguan   guangdong  523000
+18-7E-20   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+187E20     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
+				19-22# Building, Star-net Science Plaza, Juyuanzhou,
+				FUZHOU  FUJIAN  350002
 				CN
 
 30-29-2B   (hex)		eero inc.
@@ -44480,11 +44480,17 @@ C049BD     (base 16)		EM Microelectronic
 				Marin-Epagnier  Neuchatel  2074
 				CH
 
-68-82-F2   (hex)		FIXME GmbH
-6882F2     (base 16)		FIXME GmbH
-				Am Wassermann 25
-				Cologne  NW  50829
-				DE
+24-B2-31   (hex)		Dongguan Liesheng Electronic Co., Ltd.
+24B231     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
+				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
+				dongguan   guangdong  523000
+				CN
+
+8C-A4-01   (hex)		Shenzhen New Chip Intelligence Co.,LTD
+8CA401     (base 16)		Shenzhen New Chip Intelligence Co.,LTD
+				Block B1604, BC, Huizhi R & D Center, Longteng Community, Xixiang Street, Baoan District, ShenZhen
+				shenzhen    518000
+				CN
 
 14-37-5E   (hex)		Symbotic LLC
 14375E     (base 16)		Symbotic LLC
@@ -44492,17 +44498,11 @@ C049BD     (base 16)		EM Microelectronic
 				Wilmington  MA  01887
 				US
 
-F0-96-02   (hex)		Earda Technologies co Ltd
-F09602     (base 16)		Earda Technologies co Ltd
-				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
-				Guangzhou  Guangdong  511455
-				CN
-
-18-7E-20   (hex)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-187E20     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
-				19-22# Building, Star-net Science Plaza, Juyuanzhou,
-				FUZHOU  FUJIAN  350002
-				CN
+68-82-F2   (hex)		FIXME GmbH
+6882F2     (base 16)		FIXME GmbH
+				Am Wassermann 25
+				Cologne  NW  50829
+				DE
 
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
@@ -132625,6 +132625,12 @@ EC1BFA     (base 16)		EM Microelectronic
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
+
+20-1B-A5   (hex)		Vizio, Inc
+201BA5     (base 16)		Vizio, Inc
+				39 Tesla
+				Irvine  CA  92618
+				US
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
