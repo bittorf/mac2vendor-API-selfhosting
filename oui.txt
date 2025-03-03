@@ -88424,6 +88424,12 @@ C02242     (base 16)		Chauvet
 				 Irvine  CA  92618
 				US
 
+48-7B-2F   (hex)		Microsoft Corporation
+487B2F     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -132602,11 +132608,11 @@ A44BD9     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				Goleta  CA  93117
 				US
 
-EC-1B-FA   (hex)		EM Microelectronic
-EC1BFA     (base 16)		EM Microelectronic
-				Rue des Sors 3
-				Marin-Epagnier  Neuchatel  2074
-				CH
+18-A9-ED   (hex)		eero inc.
+18A9ED     (base 16)		eero inc.
+				660 3rd Street
+				San Francisco  CA  94107
+				US
 
 4C-D0-F9   (hex)		Cisco Systems, Inc
 4CD0F9     (base 16)		Cisco Systems, Inc
@@ -132614,11 +132620,11 @@ EC1BFA     (base 16)		EM Microelectronic
 				San Jose  CA  94568
 				US
 
-18-A9-ED   (hex)		eero inc.
-18A9ED     (base 16)		eero inc.
-				660 3rd Street
-				San Francisco  CA  94107
-				US
+30-E2-71   (hex)		Fsas Technologies Inc.
+30E271     (base 16)		Fsas Technologies Inc.
+				JR Kawasaki Tower, 1-5 Omiya-cho, Saiwai-ku
+				Kawasaki City  Kanagawa Prefecture  212-0014
+				JP
 
 98-A3-16   (hex)		Espressif Inc.
 98A316     (base 16)		Espressif Inc.
@@ -132626,17 +132632,23 @@ EC1BFA     (base 16)		EM Microelectronic
 				Shanghai  Shanghai  201203
 				CN
 
+EC-1B-FA   (hex)		EM Microelectronic
+EC1BFA     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
+A4-7A-72   (hex)		Arista Networks
+A47A72     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
 20-1B-A5   (hex)		Vizio, Inc
 201BA5     (base 16)		Vizio, Inc
 				39 Tesla
 				Irvine  CA  92618
 				US
-
-30-E2-71   (hex)		Fsas Technologies Inc.
-30E271     (base 16)		Fsas Technologies Inc.
-				JR Kawasaki Tower, 1-5 Omiya-cho, Saiwai-ku
-				Kawasaki City  Kanagawa Prefecture  212-0014
-				JP
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -221614,3 +221626,15 @@ B0EA19     (base 16)		TPV Audio and Visual Technology (Shenzhen) Co.,Ltd.
 				3-20-8 Noda
 				Kita-Ku  Okayama  700-0971
 				JP
+
+B0-F5-C8   (hex)		AMPAK Technology Inc.
+B0F5C8     (base 16)		AMPAK Technology Inc.
+				6F., No23, Huanke 1st Rd.
+				Zhubei City  Hsinchu County  302047
+				TW
+
+B0-D4-1F   (hex)		MOBITITECABSOLUT S.A.
+B0D41F     (base 16)		MOBITITECABSOLUT S.A.
+				INTITUTO EMPRESARIAL DO TÂMEGA, TÂMEGAPARK - EDIFÍCIO MERCURIO FRACÇÃO A/C
+				AMARANTE    4600-758
+				PT
