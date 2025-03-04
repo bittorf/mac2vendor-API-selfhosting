@@ -8657,12 +8657,6 @@ B440A4     (base 16)		Apple, Inc.
 				Hangzhou  Zhejiang  310052
 				CN
 
-64-F2-FB   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-64F2FB     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
 6C-0D-34   (hex)		Nokia
 6C0D34     (base 16)		Nokia
 				600 March Road
@@ -42899,12 +42893,6 @@ A46011     (base 16)		Verifone, Inc.
 				Ji'an  Jiangxi  343100
 				CN
 
-94-EC-13   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-94EC13     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
 6C-4F-89   (hex)		Zyxel Communications Corporation
 6C4F89     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
@@ -44503,6 +44491,18 @@ C049BD     (base 16)		EM Microelectronic
 				Audiometer Allé 1
 				Middelfart  DK  5500
 				DK
+
+64-F2-FB   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+64F2FB     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+94-EC-13   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+94EC13     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -50094,12 +50094,6 @@ A029BD     (base 16)		Team Group Inc
 606EE8     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
-				CN
-
-EC-97-E0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-EC97E0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
 				CN
 
 D0-B6-6F   (hex)		SERNET (SUZHOU) TECHNOLOGIES CORPORATION
@@ -88441,6 +88435,18 @@ A49791     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
 				Morrisville  NC  27560
 				US
+
+30-56-0F   (hex)		GIGA-BYTE TECHNOLOGY CO. , Ltd.
+30560F     (base 16)		GIGA-BYTE TECHNOLOGY CO. , Ltd.
+				No.215 Nan-Ping Road
+				Taoyuan     324
+				TW
+
+EC-97-E0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+EC97E0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -135860,12 +135866,6 @@ F0CCE0     (base 16)		Shenzhen All-Smartlink Technology Co.,Ltd.
 				Cupertino  CA  95014
 				US
 
-78-C1-AE   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-78C1AE     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
 30-C6-D7   (hex)		New H3C Technologies Co., Ltd
 30C6D7     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -137125,12 +137125,6 @@ E8AEC5     (base 16)		Arista Networks
 				5453 Great America Parkway
 				Santa Clara  CA  95054
 				US
-
-58-8F-CF   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-588FCF     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
 
 40-17-F6   (hex)		TKH SECURITY,S.L.U.
 4017F6     (base 16)		TKH SECURITY,S.L.U.
@@ -139453,12 +139447,6 @@ D4475A     (base 16)		ScreenBeam, Inc.
 				3301 Olcott St
 				Santa Clara  CA  95054
 				US
-
-78-A6-A0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-78A6A0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
 
 F4-6B-8C   (hex)		Hon Hai Precision Industry Co., Ltd.
 F46B8C     (base 16)		Hon Hai Precision Industry Co., Ltd.
@@ -173225,12 +173213,6 @@ E85540     (base 16)		WUXI FUNIDE DIGITAL CO.,LTD
 				WUXI  JIANGSU  214101
 				CN
 
-54-D6-0D   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-54D60D     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
 58-96-71   (hex)		Wistron Neweb Corporation
 589671     (base 16)		Wistron Neweb Corporation
 				No.20,Park Avenue II,Hsinchu Science Park
@@ -177335,6 +177317,36 @@ E0E258     (base 16)		Intel Corporate
 				Oota ku  Tokyo  00000
 				JP
 
+78-A6-A0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+78A6A0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+58-8F-CF   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+588FCF     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+78-C1-AE   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+78C1AE     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+68-C9-5D   (hex)		SZ Knowact Robot Technology Co., Ltd
+68C95D     (base 16)		SZ Knowact Robot Technology Co., Ltd
+				Room C3-A081, Building C,Kexing Science Park, No.15, Kevuan Road, Science Park Community,Yuehai Street, Nanshan District
+				shenzhen  guangdong  518057
+				CN
+
+24-5E-E1   (hex)		United Automotive Electronic Systems Co.,Ltd.
+245EE1     (base 16)		United Automotive Electronic Systems Co.,Ltd.
+				No.555 Rong Qiao Road,Pudong New Area,Shanghai 201206,P.R.China
+				Shanghai  Shanghai  201206
+				CN
+
 88-7A-BC   (hex)		Cisco Systems, Inc
 887ABC     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -177347,23 +177359,17 @@ E0E258     (base 16)		Intel Corporate
 				San Jose  CA  94568
 				US
 
-24-5E-E1   (hex)		United Automotive Electronic Systems Co.,Ltd.
-245EE1     (base 16)		United Automotive Electronic Systems Co.,Ltd.
-				No.555 Rong Qiao Road,Pudong New Area,Shanghai 201206,P.R.China
-				Shanghai  Shanghai  201206
-				CN
-
-68-C9-5D   (hex)		SZ Knowact Robot Technology Co., Ltd
-68C95D     (base 16)		SZ Knowact Robot Technology Co., Ltd
-				Room C3-A081, Building C,Kexing Science Park, No.15, Kevuan Road, Science Park Community,Yuehai Street, Nanshan District
-				shenzhen  guangdong  518057
-				CN
-
 F0-FD-45   (hex)		Silicon Laboratories
 F0FD45     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
 				Austin  TX  78701
 				US
+
+54-D6-0D   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+54D60D     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -178180,12 +178186,6 @@ C8A362     (base 16)		ASIX Electronics Corporation
 				4F, No. 8, Hsin Ann Road, Hsinchu Science Park
 				Hsinchu    30078
 				TW
-
-20-BB-BC   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-20BBBC     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
 
 24-FD-FA   (hex)		Private
 24FDFA     (base 16)		Private
@@ -218543,12 +218543,6 @@ B83B8F     (base 16)		Hangzhou Hylin IoT Techonology Co.,Ltd.
 				Hangzhou    310012
 				CN
 
-34-C6-DD   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-34C6DD     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				Room 302, Unit B, Building 2, 399 Danfeng Road,Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
 34-CF-B5   (hex)		Robotic d.o.o.
 34CFB5     (base 16)		Robotic d.o.o.
 				Srednjaci 10
@@ -221591,23 +221585,17 @@ C43875     (base 16)		Sonos, Inc.
 				Hsinchu City  Hsinchu  30071
 				TW
 
-38-9E-4C   (hex)		Hewlett Packard Enterprise
-389E4C     (base 16)		Hewlett Packard Enterprise
-				6280 America Center Dr
-				San Jose  CA  95002
-				US
+B0-F5-C8   (hex)		AMPAK Technology Inc.
+B0F5C8     (base 16)		AMPAK Technology Inc.
+				6F., No23, Huanke 1st Rd.
+				Zhubei City  Hsinchu County  302047
+				TW
 
-18-94-A3   (hex)		Wistron Service(Kunshan) Co., Ltd.
-1894A3     (base 16)		Wistron Service(Kunshan) Co., Ltd.
-				Wistron Service(Kunshan) Co., Ltd.Standard factory No.35, First AvenueIntegrated Free Trade Zone, Kun Shan, Jiang Su, China
-				Kunshan  Jingsu  215300
-				CN
-
-F8-68-FF   (hex)		Cisco Systems, Inc
-F868FF     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
+B0-D4-1F   (hex)		MOBITITECABSOLUT S.A.
+B0D41F     (base 16)		MOBITITECABSOLUT S.A.
+				INTITUTO EMPRESARIAL DO TÂMEGA, TÂMEGAPARK - EDIFÍCIO MERCURIO FRACÇÃO A/C
+				AMARANTE    4600-758
+				PT
 
 0C-EF-15   (hex)		TP-Link Systems Inc.
 0CEF15     (base 16)		TP-Link Systems Inc.
@@ -221633,26 +221621,44 @@ B0EA19     (base 16)		TPV Audio and Visual Technology (Shenzhen) Co.,Ltd.
 				Kita-Ku  Okayama  700-0971
 				JP
 
-00-0F-EC   (hex)		GopherTec Inc.
-000FEC     (base 16)		GopherTec Inc.
-				3-20-8 Noda
-				Kita-Ku  Okayama  700-0971
-				JP
+20-BB-BC   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+20BBBC     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
 
-B0-F5-C8   (hex)		AMPAK Technology Inc.
-B0F5C8     (base 16)		AMPAK Technology Inc.
-				6F., No23, Huanke 1st Rd.
-				Zhubei City  Hsinchu County  302047
-				TW
+34-C6-DD   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+34C6DD     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
 
-B0-D4-1F   (hex)		MOBITITECABSOLUT S.A.
-B0D41F     (base 16)		MOBITITECABSOLUT S.A.
-				INTITUTO EMPRESARIAL DO TÂMEGA, TÂMEGAPARK - EDIFÍCIO MERCURIO FRACÇÃO A/C
-				AMARANTE    4600-758
-				PT
+18-94-A3   (hex)		Wistron Service(Kunshan) Co., Ltd.
+1894A3     (base 16)		Wistron Service(Kunshan) Co., Ltd.
+				Wistron Service(Kunshan) Co., Ltd.Standard factory No.35, First AvenueIntegrated Free Trade Zone, Kun Shan, Jiang Su, China
+				Kunshan  Jingsu  215300
+				CN
 
 40-3F-43   (hex)		Extreme Networks Headquarters
 403F43     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
 				Morrisville  NC  27560
 				US
+
+38-9E-4C   (hex)		Hewlett Packard Enterprise
+389E4C     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
+
+F8-68-FF   (hex)		Cisco Systems, Inc
+F868FF     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+00-0F-EC   (hex)		GopherTec Inc.
+000FEC     (base 16)		GopherTec Inc.
+				3-20-8 Noda
+				Kita-Ku  Okayama  700-0971
+				JP
