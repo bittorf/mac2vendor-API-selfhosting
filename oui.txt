@@ -88430,18 +88430,6 @@ C02242     (base 16)		Chauvet
 				Davie  FL  33314
 				US
 
-64-A4-0E   (hex)		Tianyi Telecom Terminals Company Limited
-64A40E     (base 16)		Tianyi Telecom Terminals Company Limited
-				12-19 floors inside 101, Floor 4-33, Building 1, Yard 1, Fenghuang Zui Street, Fengtai District, Beijing
-				Beijing    100073
-				CN
-
-2C-C6-82   (hex)		Quectel Wireless Solutions Co.,Ltd.
-2CC682     (base 16)		Quectel Wireless Solutions Co.,Ltd.
-				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
-				Shanghai    200233
-				CN
-
 48-7B-2F   (hex)		Microsoft Corporation
 487B2F     (base 16)		Microsoft Corporation
 				One Microsoft Way
@@ -88460,16 +88448,34 @@ A49791     (base 16)		Extreme Networks Headquarters
 				Morrisville  NC  27560
 				US
 
+64-A4-0E   (hex)		Tianyi Telecom Terminals Company Limited
+64A40E     (base 16)		Tianyi Telecom Terminals Company Limited
+				12-19 floors inside 101, Floor 4-33, Building 1, Yard 1, Fenghuang Zui Street, Fengtai District, Beijing
+				Beijing    100073
+				CN
+
+EC-97-E0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+EC97E0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+2C-C6-82   (hex)		Quectel Wireless Solutions Co.,Ltd.
+2CC682     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
 30-56-0F   (hex)		GIGA-BYTE TECHNOLOGY CO. , Ltd.
 30560F     (base 16)		GIGA-BYTE TECHNOLOGY CO. , Ltd.
 				No.215 Nan-Ping Road
 				Taoyuan     324
 				TW
 
-EC-97-E0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-EC97E0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
-				Hangzhou  Zhejiang  310051
+DC-84-03   (hex)		shenzhen trolink  Technology Co.,Ltd
+DC8403     (base 16)		shenzhen trolink  Technology Co.,Ltd
+				F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao'an ,Shenzhen 
+				shenzhen  gangdong  518101
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -132727,6 +132733,12 @@ F80D4B     (base 16)		Nextracker, Inc.
 				39 Tesla
 				Irvine  CA  92618
 				US
+
+58-23-9B   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+58239B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
 
 B4-C7-99   (hex)		Extreme Networks Headquarters
 B4C799     (base 16)		Extreme Networks Headquarters
@@ -177401,18 +177413,6 @@ E0E258     (base 16)		Intel Corporate
 				San Jose  CA  94568
 				US
 
-F0-FD-45   (hex)		Silicon Laboratories
-F0FD45     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-78-A6-A0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-78A6A0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
-				Hangzhou  Zhejiang  310051
-				CN
-
 58-8F-CF   (hex)		Hangzhou Ezviz Software Co.,Ltd.
 588FCF     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
 				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
@@ -177431,11 +177431,29 @@ F0FD45     (base 16)		Silicon Laboratories
 				Hangzhou  Zhejiang  310051
 				CN
 
+78-A6-A0   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+78A6A0     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
+B8-DF-D4   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+B8DFD4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
+				CN
+
 B4-39-4C   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 B4394C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+F0-FD-45   (hex)		Silicon Laboratories
+F0FD45     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
 
 00-DA-27   (hex)		Palo Alto Networks
 00DA27     (base 16)		Palo Alto Networks
@@ -221769,4 +221787,28 @@ F868FF     (base 16)		Cisco Systems, Inc
 7CFE62     (base 16)		ShenZhen XinZhongXin Technology Co.， Ltd
 				Building A2,Donghuan Industrial Zone,No.293,Nanpu Road,Xinqiao Sub-district,Bao'an District,Shenzhen City,Guangdong Province
 				ShenZhen    518104
+				CN
+
+C4-CC-F9   (hex)		zte corporation
+C4CCF9     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+20-20-51   (hex)		zte corporation
+202051     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+78-52-37   (hex)		zte corporation
+785237     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+E0-0E-CE   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+E00ECE     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
 				CN
