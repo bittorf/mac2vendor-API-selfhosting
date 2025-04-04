@@ -88766,34 +88766,10 @@ D0B3C2     (base 16)		Meta Platforms, Inc.
 				San Jose  CA  94568
 				US
 
-08-FD-52   (hex)		Silicon Laboratories
-08FD52     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
 C4-CA-67   (hex)		Chongqing ZQZER Technology Co., LTD
 C4CA67     (base 16)		Chongqing ZQZER Technology Co., LTD
 				No.102, Building B, Guanggu Zhichuang Park, No.35 Jingyang Road, University Town, Shapingba District, Chongqing
 				Chongqing  Chongqing  400030
-				CN
-
-7C-B8-DA   (hex)		Murata Manufacturing Co., Ltd.
-7CB8DA     (base 16)		Murata Manufacturing Co., Ltd.
-				1-10-1, Higashikotari
-				Nagaokakyo-shi  Kyoto  617-8555
-				JP
-
-38-91-48   (hex)		zte corporation
-389148     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-54-2B-76   (hex)		zte corporation
-542B76     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
 				CN
 
 20-A8-BF   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -88813,6 +88789,30 @@ C4CA67     (base 16)		Chongqing ZQZER Technology Co., LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+38-91-48   (hex)		zte corporation
+389148     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+54-2B-76   (hex)		zte corporation
+542B76     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+7C-B8-DA   (hex)		Murata Manufacturing Co., Ltd.
+7CB8DA     (base 16)		Murata Manufacturing Co., Ltd.
+				1-10-1, Higashikotari
+				Nagaokakyo-shi  Kyoto  617-8555
+				JP
+
+08-FD-52   (hex)		Silicon Laboratories
+08FD52     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -178103,6 +178103,18 @@ B417A8     (base 16)		Meta Platforms, Inc.
 				Menlo Park  CA  94025
 				US
 
+A4-C1-E8   (hex)		Nintendo Co.,Ltd
+A4C1E8     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
+D0-EE-47   (hex)		Hitron Technologies. Inc
+D0EE47     (base 16)		Hitron Technologies. Inc
+				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
+				Hsin-chu  Taiwan  300
+				TW
+
 E8-79-A3   (hex)		Cisco Systems, Inc
 E879A3     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -178115,18 +178127,6 @@ E02A66     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-D0-EE-47   (hex)		Hitron Technologies. Inc
-D0EE47     (base 16)		Hitron Technologies. Inc
-				No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C
-				Hsin-chu  Taiwan  300
-				TW
-
-28-B2-21   (hex)		Sienda Multimedia Ltd
-28B221     (base 16)		Sienda Multimedia Ltd
-				Church Path Workshop, Stonepark
-				Ashburton    TQ13 7RH
-				GB
-
 F4-FC-49   (hex)		zte corporation
 F4FC49     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -178137,6 +178137,18 @@ F4FC49     (base 16)		zte corporation
 0455B8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
+				CN
+
+28-B2-21   (hex)		Sienda Multimedia Ltd
+28B221     (base 16)		Sienda Multimedia Ltd
+				Church Path Workshop, Stonepark
+				Ashburton    TQ13 7RH
+				GB
+
+60-83-E2   (hex)		Shanghai Notion Information Technology Co., Ltd
+6083E2     (base 16)		Shanghai Notion Information Technology Co., Ltd
+				Room 501-502,Building 5,NO 289，Bisheng Rd Street，Pudong District
+				Shanghai  Shanghai  201203
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
@@ -222602,17 +222614,17 @@ D032C3     (base 16)		D-Link Corporation
 				Taipei City     114
 				TW
 
+AC-1C-26   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+AC1C26     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
+				Hangzhou  Zhejiang  310051
+				CN
+
 A8-D8-61   (hex)		ITEL MOBILE LIMITED
 A8D861     (base 16)		ITEL MOBILE LIMITED
 				RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K
 				Hong Kong  KOWLOON  999077
 				HK
-
-48-C0-30   (hex)		Kogniza Inc.
-48C030     (base 16)		Kogniza Inc.
-				7405 GLISTEN AVE
-				Atlanta  GA  30328
-				US
 
 A8-46-16   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 A84616     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -222620,8 +222632,8 @@ A84616     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-AC-1C-26   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-AC1C26     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				No.188 Qizhi East Street, Xixing Subdistrict, Binjiang District,
-				Hangzhou  Zhejiang  310051
-				CN
+48-C0-30   (hex)		Kogniza Inc.
+48C030     (base 16)		Kogniza Inc.
+				7405 GLISTEN AVE
+				Atlanta  GA  30328
+				US
