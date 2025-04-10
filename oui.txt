@@ -44678,17 +44678,17 @@ B0A187     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
 				Piscataway  NJ  08554
 				US
 
-34-FC-99   (hex)		SJIT Co., Ltd.
-34FC99     (base 16)		SJIT Co., Ltd.
-				54-33 Dongtanhana 1-gil
-				Hwaseong-si  Gyeonggi-do  18423
-				KR
-
 F0-2B-18   (hex)		Nanjing Jiahao Technology Co., Ltd.
 F02B18     (base 16)		Nanjing Jiahao Technology Co., Ltd.
 				Moling Industrial Park, Development Zone, Jiangning, Nanjing
 				Nanjing  Jiangsu  211111
 				CN
+
+34-FC-99   (hex)		SJIT Co., Ltd.
+34FC99     (base 16)		SJIT Co., Ltd.
+				54-33 Dongtanhana 1-gil
+				Hwaseong-si  Gyeonggi-do  18423
+				KR
 
 DC-76-C3   (hex)		IEEE Registration Authority
 DC76C3     (base 16)		IEEE Registration Authority
@@ -133283,6 +133283,12 @@ AC915D     (base 16)		Digital Control Technology Limited
 				Shenzhen  Guangdong  518057
 				CN
 
+D0-B2-70   (hex)		Visteon Portuguesa, Ltd
+D0B270     (base 16)		Visteon Portuguesa, Ltd
+				Estrada Nacional 252-km12
+				Palmela    2951-503
+				PT
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -178220,6 +178226,12 @@ C8D995     (base 16)		Juniper Networks
 				TAIPEI  66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI   33859
 				CN
 
+08-27-A8   (hex)		Arcadyan Corporation
+0827A8     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -222712,3 +222724,9 @@ C8102F     (base 16)		NETGEAR
 				350 East Plumeria Drive
 				San Jose  CA  95134
 				US
+
+D4-7A-EC   (hex)		Funshion Online Technologies Co.,Ltd
+D47AEC     (base 16)		Funshion Online Technologies Co.,Ltd
+				2101, Floor 1-2, Building 9, Anzhen Xili District 3, Chaoyang District, Beijing
+				Beijing    100029
+				CN
