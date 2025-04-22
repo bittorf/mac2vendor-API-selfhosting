@@ -133487,60 +133487,6 @@ D0B270     (base 16)		Visteon Portuguesa, Ltd
 				Palmela    2951-503
 				PT
 
-70-21-7F   (hex)		Xiaomi Communications Co Ltd
-70217F     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
-4C-0A-4E   (hex)		Extreme Networks Headquarters
-4C0A4E     (base 16)		Extreme Networks Headquarters
-				2121 RDU Center Drive 
-				Morrisville  NC  27560
-				US
-
-EC-2F-90   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-EC2F90     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
-A8-88-CE   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-A888CE     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
-2C-DA-46   (hex)		Samsung Electronics Co.,Ltd
-2CDA46     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-48-EF-1C   (hex)		Samsung Electronics Co.,Ltd
-48EF1C     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-EC-B5-50   (hex)		Samsung Electronics Co.,Ltd
-ECB550     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-BC-7E-C3   (hex)		Zyxel Communications Corporation
-BC7EC3     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
-78-20-51   (hex)		TP-Link Systems Inc.
-782051     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
-				US
-
 94-A4-CE   (hex)		Sensear Pty Ltd
 94A4CE     (base 16)		Sensear Pty Ltd
 				4 Hehir Street
@@ -133565,11 +133511,53 @@ A09921     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 				Dongguan    523808
 				CN
 
-F4-81-C4   (hex)		Apple, Inc.
-F481C4     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
+EC-2F-90   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+EC2F90     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+A8-88-CE   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+A888CE     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+4C-0A-4E   (hex)		Extreme Networks Headquarters
+4C0A4E     (base 16)		Extreme Networks Headquarters
+				2121 RDU Center Drive 
+				Morrisville  NC  27560
 				US
+
+BC-7E-C3   (hex)		Zyxel Communications Corporation
+BC7EC3     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+78-20-51   (hex)		TP-Link Systems Inc.
+782051     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+2C-DA-46   (hex)		Samsung Electronics Co.,Ltd
+2CDA46     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+48-EF-1C   (hex)		Samsung Electronics Co.,Ltd
+48EF1C     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+EC-B5-50   (hex)		Samsung Electronics Co.,Ltd
+ECB550     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 E4-43-89   (hex)		Apple, Inc.
 E44389     (base 16)		Apple, Inc.
@@ -133589,8 +133577,20 @@ E44389     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
+70-21-7F   (hex)		Xiaomi Communications Co Ltd
+70217F     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
 B8-4F-A7   (hex)		Apple, Inc.
 B84FA7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F4-81-C4   (hex)		Apple, Inc.
+F481C4     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
@@ -223186,3 +223186,9 @@ D463C0     (base 16)		Apple, Inc.
 				3/F, A5 Building, Zhiyuan Community, No. 1001, Xueyuan Road, Nanshan District
 				Shenzhen    518071
 				CN
+
+D4-0A-9E   (hex)		GO development GmbH
+D40A9E     (base 16)		GO development GmbH
+				Strohgäustrasse 3
+				Neuhausen    73765
+				DE
