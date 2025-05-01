@@ -178820,6 +178820,12 @@ F89497     (base 16)		BUFFALO.INC
 				Bengaluru  Karnataka  560038
 				IN
 
+AC-FB-C2   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+ACFBC2     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -209417,12 +209423,6 @@ E80B13     (base 16)		Akib Systems Taiwan, INC
 				Larbert  Scotland  FK5 4RU
 				GB
 
-00-16-45   (hex)		Power Distribution, Inc.
-001645     (base 16)		Power Distribution, Inc.
-				4200 Oakleys Ct.
-				Richmond  VA  23223
-				US
-
 00-16-3F   (hex)		CReTE SYSTEMS Inc.
 00163F     (base 16)		CReTE SYSTEMS Inc.
 				7F,No.250,Sec.3,Pei Shen Rd.,Shen Keng Hsiang
@@ -223403,24 +223403,6 @@ D40A9E     (base 16)		GO development GmbH
 				Neuhausen    73765
 				DE
 
-F0-12-04   (hex)		IEEE Registration Authority
-F01204     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-B0-34-FB   (hex)		ShenZhen Microtest Automation Co.,Ltd
-B034FB     (base 16)		ShenZhen Microtest Automation Co.,Ltd
-				1st Floor, No.2, Dongtang Industrial Park, Chuangxin Road, Shatou, Shajing, Bao'an District
-				Shenzhen City  Guangdong Province  518104
-				CN
-
-60-DC-0D   (hex)		TAIWAN SHIN KONG SECURITY CO., LTD
-60DC0D     (base 16)		TAIWAN SHIN KONG SECURITY CO., LTD
-				No. 128, Xing'ai Rd., Neihu Dist.,
-				Taipei City    114508
-				TW
-
 2C-1B-3A   (hex)		Hui Zhou Gaoshengda Technology Co.,LTD
 2C1B3A     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
 				No.2,Jin-da Road,Huinan Industrial Park
@@ -223438,3 +223420,27 @@ DC813D     (base 16)		SHANGHAI XIANGCHENG COMMUNICATION TECHNOLOGY CO., LTD
 				24th Floor, Building C, Mall of Maoye Center,No. 28, North Section, Tianfu Avenue
 				Chengdu  Sichuan  610000
 				CN
+
+B0-34-FB   (hex)		ShenZhen Microtest Automation Co.,Ltd
+B034FB     (base 16)		ShenZhen Microtest Automation Co.,Ltd
+				1st Floor, No.2, Dongtang Industrial Park, Chuangxin Road, Shatou, Shajing, Bao'an District
+				Shenzhen City  Guangdong Province  518104
+				CN
+
+60-DC-0D   (hex)		TAIWAN SHIN KONG SECURITY CO., LTD
+60DC0D     (base 16)		TAIWAN SHIN KONG SECURITY CO., LTD
+				No. 128, Xing'ai Rd., Neihu Dist.,
+				Taipei City    114508
+				TW
+
+F0-12-04   (hex)		IEEE Registration Authority
+F01204     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+00-16-45   (hex)		Eaton Corporation
+001645     (base 16)		Eaton Corporation
+				4200 Oakleys Ct.
+				Richmond  VA  23223
+				US
