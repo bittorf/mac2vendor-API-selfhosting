@@ -44864,11 +44864,17 @@ C89009     (base 16)		Budderfly, LLC
 				Shelton  CT  06484
 				US
 
-A8-ED-71   (hex)		Analogue Enterprises Limited
-A8ED71     (base 16)		Analogue Enterprises Limited
-				2-6 Foo Ming Street, 2J Po Ming Building
-				Causeway Bay    999077
-				HK
+0C-8D-DB   (hex)		Cisco Meraki
+0C8DDB     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+CC-03-D9   (hex)		Cisco Meraki
+CC03D9     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 10-D6-57   (hex)		Siemens Industrial Automation Products Ltd., Chengdu
 10D657     (base 16)		Siemens Industrial Automation Products Ltd., Chengdu
@@ -44882,11 +44888,11 @@ A8ED71     (base 16)		Analogue Enterprises Limited
 				shenzhen   guangdong  518057
 				CN
 
-48-C3-81   (hex)		TP-Link Systems Inc.
-48C381     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
-				US
+A8-ED-71   (hex)		Analogue Enterprises Limited
+A8ED71     (base 16)		Analogue Enterprises Limited
+				2-6 Foo Ming Street, 2J Po Ming Building
+				Causeway Bay    999077
+				HK
 
 0C-1C-31   (hex)		MERCUSYS TECHNOLOGIES CO., LTD.
 0C1C31     (base 16)		MERCUSYS TECHNOLOGIES CO., LTD.
@@ -44900,16 +44906,10 @@ A8ED71     (base 16)		Analogue Enterprises Limited
 				 Shanghai    200233
 				CN
 
-0C-8D-DB   (hex)		Cisco Meraki
-0C8DDB     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
-CC-03-D9   (hex)		Cisco Meraki
-CC03D9     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
+48-C3-81   (hex)		TP-Link Systems Inc.
+48C381     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
 				US
 
 A8-46-9D   (hex)		Cisco Meraki
@@ -44935,6 +44935,12 @@ C877F3     (base 16)		VusionGroup
 				Kalsdorfer Straße 12
 				Fernitz-Mellach  Steiermark  8072
 				AT
+
+8C-4E-46   (hex)		Motorola Mobility LLC, a Lenovo Company
+8C4E46     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -89283,6 +89289,12 @@ FC-A2-DF   (hex)		IEEE Registration Authority
 FCA2DF     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
+				US
+
+C4-49-3E   (hex)		Motorola Mobility LLC, a Lenovo Company
+C4493E     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -133931,12 +133943,6 @@ F4F50B     (base 16)		TP-Link Systems Inc.
 				 Irvine  CA  92618
 				US
 
-A4-D5-30   (hex)		Avaya LLC
-A4D530     (base 16)		Avaya LLC
-				350 Mt Kimble
-				Morristown  NJ  07960
-				US
-
 34-56-FE   (hex)		Cisco Meraki
 3456FE     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
@@ -133947,6 +133953,12 @@ B8-07-56   (hex)		Cisco Meraki
 B80756     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
 				San Francisco    94158
+				US
+
+A4-D5-30   (hex)		Avaya LLC
+A4D530     (base 16)		Avaya LLC
+				350 Mt Kimble
+				Morristown  NJ  07960
 				US
 
 A4-DB-4C   (hex)		RAI Institute
@@ -179066,17 +179078,23 @@ E467A6     (base 16)		BSH Hausgeräte GmbH
 				Suzhou    215000
 				CN
 
-74-A5-7E   (hex)		Panasonic Ecology Systems
-74A57E     (base 16)		Panasonic Ecology Systems
-				4017, Azashimonakata, Takaki-cho
-				Kasugai  Aichi  4868522
-				JP
-
 7C-E9-13   (hex)		Fantasia Trading LLC
 7CE913     (base 16)		Fantasia Trading LLC
 				5350 Ontario Mills Pkwy, Suite 100
 				Ontario  CA  91764
 				US
+
+38-2A-8B   (hex)		nFore Technology Co., Ltd.
+382A8B     (base 16)		nFore Technology Co., Ltd.
+				5F, No.31, Ln. 258, Ruiguang Rd., Neihu Dist., 
+				Taipei city    114
+				TW
+
+74-A5-7E   (hex)		Panasonic Ecology Systems
+74A57E     (base 16)		Panasonic Ecology Systems
+				4017, Azashimonakata, Takaki-cho
+				Kasugai  Aichi  4868522
+				JP
 
 E0-CB-BC   (hex)		Cisco Meraki
 E0CBBC     (base 16)		Cisco Meraki
@@ -179102,23 +179120,17 @@ F89E28     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
-38-2A-8B   (hex)		nFore Technology Co., Ltd.
-382A8B     (base 16)		nFore Technology Co., Ltd.
-				5F, No.31, Ln. 258, Ruiguang Rd., Neihu Dist., 
-				Taipei city    114
-				TW
+30-D5-1F   (hex)		Prolights
+30D51F     (base 16)		Prolights
+				Via Adriano Olivetti snc
+				Minturno  Latina  04026
+				IT
 
 18-FB-8E   (hex)		VusionGroup
 18FB8E     (base 16)		VusionGroup
 				Kalsdorfer Straße 12
 				Fernitz-Mellach  Steiermark  8072
 				AT
-
-30-D5-1F   (hex)		Prolights
-30D51F     (base 16)		Prolights
-				Via Adriano Olivetti snc
-				Minturno  Latina  04026
-				IT
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
