@@ -44912,18 +44912,6 @@ A8ED71     (base 16)		Analogue Enterprises Limited
 				 Irvine  CA  92618
 				US
 
-A8-46-9D   (hex)		Cisco Meraki
-A8469D     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
-6C-DE-A9   (hex)		Cisco Meraki
-6CDEA9     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
 F0-40-EC   (hex)		RainX PTE. LTD.
 F040EC     (base 16)		RainX PTE. LTD.
 				83B Tanjong Pagar Road
@@ -44935,12 +44923,6 @@ C877F3     (base 16)		VusionGroup
 				Kalsdorfer Straße 12
 				Fernitz-Mellach  Steiermark  8072
 				AT
-
-8C-4E-46   (hex)		Motorola Mobility LLC, a Lenovo Company
-8C4E46     (base 16)		Motorola Mobility LLC, a Lenovo Company
-				222 West Merchandise Mart Plaza
-				Chicago  IL  60654
-				US
 
 40-24-D2   (hex)		Huawei Device Co., Ltd.
 4024D2     (base 16)		Huawei Device Co., Ltd.
@@ -44959,6 +44941,24 @@ C877F3     (base 16)		VusionGroup
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
 				CN
+
+8C-4E-46   (hex)		Motorola Mobility LLC, a Lenovo Company
+8C4E46     (base 16)		Motorola Mobility LLC, a Lenovo Company
+				222 West Merchandise Mart Plaza
+				Chicago  IL  60654
+				US
+
+A8-46-9D   (hex)		Cisco Meraki
+A8469D     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+6C-DE-A9   (hex)		Cisco Meraki
+6CDEA9     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -89331,6 +89331,18 @@ FC-A2-DF   (hex)		IEEE Registration Authority
 FCA2DF     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
+				US
+
+18-CE-DF   (hex)		Quectel Wireless Solutions Co.,Ltd.
+18CEDF     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
+00-33-7A   (hex)		Tuya Smart Inc.
+00337A     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -134032,6 +134044,12 @@ F8EFB1     (base 16)		Hangzhou Zhongxinhui lntelligent Technology Co.,Ltd.
 				Room 809, Building B, No. 567 Yueming Road, Xixing Street,
 				Hangzhou  Binjiang Distric  310000
 				CN
+
+BC-35-1E   (hex)		Tuya Smart Inc.
+BC351E     (base 16)		Tuya Smart Inc.
+				160 Greentree Drive, Suite 101
+				Dover  DE  19904
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
