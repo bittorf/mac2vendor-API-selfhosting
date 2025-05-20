@@ -44846,11 +44846,17 @@ C89009     (base 16)		Budderfly, LLC
 				Shelton  CT  06484
 				US
 
-A8-ED-71   (hex)		Analogue Enterprises Limited
-A8ED71     (base 16)		Analogue Enterprises Limited
-				2-6 Foo Ming Street, 2J Po Ming Building
-				Causeway Bay    999077
-				HK
+0C-8D-DB   (hex)		Cisco Meraki
+0C8DDB     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+CC-03-D9   (hex)		Cisco Meraki
+CC03D9     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 10-D6-57   (hex)		Siemens Industrial Automation Products Ltd., Chengdu
 10D657     (base 16)		Siemens Industrial Automation Products Ltd., Chengdu
@@ -44864,11 +44870,11 @@ A8ED71     (base 16)		Analogue Enterprises Limited
 				shenzhen   guangdong  518057
 				CN
 
-48-C3-81   (hex)		TP-Link Systems Inc.
-48C381     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
-				US
+A8-ED-71   (hex)		Analogue Enterprises Limited
+A8ED71     (base 16)		Analogue Enterprises Limited
+				2-6 Foo Ming Street, 2J Po Ming Building
+				Causeway Bay    999077
+				HK
 
 0C-1C-31   (hex)		MERCUSYS TECHNOLOGIES CO., LTD.
 0C1C31     (base 16)		MERCUSYS TECHNOLOGIES CO., LTD.
@@ -44882,16 +44888,10 @@ A8ED71     (base 16)		Analogue Enterprises Limited
 				 Shanghai    200233
 				CN
 
-0C-8D-DB   (hex)		Cisco Meraki
-0C8DDB     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
-CC-03-D9   (hex)		Cisco Meraki
-CC03D9     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
+48-C3-81   (hex)		TP-Link Systems Inc.
+48C381     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
 				US
 
 F0-40-EC   (hex)		RainX PTE. LTD.
@@ -89267,6 +89267,18 @@ A4AD9E     (base 16)		NEXAIOT
 				Shenzhen  Guangdong  518057
 				CN
 
+94-EF-50   (hex)		TP-Link Systems Inc.
+94EF50     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+90-3F-C3   (hex)		Huawei Device Co., Ltd.
+903FC3     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 A8-0C-CA   (hex)		Shenzhen Sundray Technologies company Limited
 A80CCA     (base 16)		Shenzhen Sundray Technologies company Limited
 				6th Floor,Block A1, Nanshan iPark, No.1001 XueYuan Road, Nanshan District
@@ -89285,12 +89297,6 @@ A80CCA     (base 16)		Shenzhen Sundray Technologies company Limited
 				Shenzhen  Guangdong  518057
 				CN
 
-90-3F-C3   (hex)		Huawei Device Co., Ltd.
-903FC3     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 60-98-49   (hex)		Nokia solutions and networks Pvt Ltd
 609849     (base 16)		Nokia solutions and networks Pvt Ltd
 				Radiance Ivy terrace, Block 4, 9R, Egattur, Chennai
@@ -89301,12 +89307,6 @@ C4-49-3E   (hex)		Motorola Mobility LLC, a Lenovo Company
 C4493E     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
-				US
-
-94-EF-50   (hex)		TP-Link Systems Inc.
-94EF50     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
 				US
 
 8C-DD-0B   (hex)		eero inc.
@@ -133991,23 +133991,23 @@ F4F50B     (base 16)		TP-Link Systems Inc.
 				 Irvine  CA  92618
 				US
 
-A4-D5-30   (hex)		Avaya LLC
-A4D530     (base 16)		Avaya LLC
-				350 Mt Kimble
-				Morristown  NJ  07960
-				US
-
 34-56-FE   (hex)		Cisco Meraki
 3456FE     (base 16)		Cisco Meraki
 				500 Terry A. Francois Blvd
 				San Francisco    94158
 				US
 
-4C-EF-56   (hex)		Shenzhen Sundray Technologies company Limited
-4CEF56     (base 16)		Shenzhen Sundray Technologies company Limited
-				5th Floor, Block A4, Nanshan ipark,NO.1001 Xue Yuan Road, Nanshan District, Shenzhen 518055, P.R. China
-				Shenzhen  Guangdong  518057
-				CN
+B8-07-56   (hex)		Cisco Meraki
+B80756     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
+
+A4-D5-30   (hex)		Avaya LLC
+A4D530     (base 16)		Avaya LLC
+				350 Mt Kimble
+				Morristown  NJ  07960
+				US
 
 94-14-57   (hex)		Shenzhen Sundray Technologies company Limited
 941457     (base 16)		Shenzhen Sundray Technologies company Limited
@@ -134027,17 +134027,29 @@ C8A23B     (base 16)		Shenzhen Sundray Technologies company Limited
 				Shenzhen  Guangdong  518057
 				CN
 
+7C-15-2D   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
+7C152D     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
+				Phase 3, Bayan Lepas FIZ
+				Bayan Lepas  Penang  11900
+				MY
+
+D8-F1-2E   (hex)		TP-Link Systems Inc.
+D8F12E     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
 A0-88-5E   (hex)		Anhui Xiangyao New Energy Technology Co., Ltd.
 A0885E     (base 16)		Anhui Xiangyao New Energy Technology Co., Ltd.
 				No. 2, District 4, Intelligent Industrial Park, South District, Lieshan Economic Development Zone
 				Huaibei City  Anhui Province  235065
 				CN
 
-7C-15-2D   (hex)		Renesas Electronics (Penang) Sdn. Bhd.
-7C152D     (base 16)		Renesas Electronics (Penang) Sdn. Bhd.
-				Phase 3, Bayan Lepas FIZ
-				Bayan Lepas  Penang  11900
-				MY
+4C-EF-56   (hex)		Shenzhen Sundray Technologies company Limited
+4CEF56     (base 16)		Shenzhen Sundray Technologies company Limited
+				5th Floor, Block A4, Nanshan ipark,NO.1001 Xue Yuan Road, Nanshan District, Shenzhen 518055, P.R. China
+				Shenzhen  Guangdong  518057
+				CN
 
 A4-DB-4C   (hex)		RAI Institute
 A4DB4C     (base 16)		RAI Institute
@@ -134049,12 +134061,6 @@ A4DB4C     (base 16)		RAI Institute
 34BC5E     (base 16)		eero inc.
 				660 3rd Street
 				San Francisco  CA  94107
-				US
-
-B8-07-56   (hex)		Cisco Meraki
-B80756     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
 				US
 
 F8-EF-B1   (hex)		Hangzhou Zhongxinhui lntelligent Technology Co.,Ltd.
@@ -134123,10 +134129,10 @@ E00855     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 				Berlin  Berlin  10559
 				DE
 
-D8-F1-2E   (hex)		TP-Link Systems Inc.
-D8F12E     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
+10-1D-6E   (hex)		44081
+101D6E     (base 16)		44081
+				3333 Scott Blvd
+				6280 America Center Dr  CA  95002
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -179186,23 +179192,17 @@ E467A6     (base 16)		BSH Hausgeräte GmbH
 				Suzhou    215000
 				CN
 
-74-A5-7E   (hex)		Panasonic Ecology Systems
-74A57E     (base 16)		Panasonic Ecology Systems
-				4017, Azashimonakata, Takaki-cho
-				Kasugai  Aichi  4868522
-				JP
+30-D5-1F   (hex)		Prolights
+30D51F     (base 16)		Prolights
+				Via Adriano Olivetti snc
+				Minturno  Latina  04026
+				IT
 
-7C-E9-13   (hex)		Fantasia Trading LLC
-7CE913     (base 16)		Fantasia Trading LLC
-				5350 Ontario Mills Pkwy, Suite 100
-				Ontario  CA  91764
-				US
-
-E0-CB-BC   (hex)		Cisco Meraki
-E0CBBC     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
+18-FB-8E   (hex)		VusionGroup
+18FB8E     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
 
 68-3A-1E   (hex)		Cisco Meraki
 683A1E     (base 16)		Cisco Meraki
@@ -179222,23 +179222,35 @@ F89E28     (base 16)		Cisco Meraki
 				San Francisco    94158
 				US
 
+74-A5-7E   (hex)		Panasonic Ecology Systems
+74A57E     (base 16)		Panasonic Ecology Systems
+				4017, Azashimonakata, Takaki-cho
+				Kasugai  Aichi  4868522
+				JP
+
+6C-15-DB   (hex)		Arcadyan Corporation
+6C15DB     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
+7C-E9-13   (hex)		Fantasia Trading LLC
+7CE913     (base 16)		Fantasia Trading LLC
+				5350 Ontario Mills Pkwy, Suite 100
+				Ontario  CA  91764
+				US
+
 38-2A-8B   (hex)		nFore Technology Co., Ltd.
 382A8B     (base 16)		nFore Technology Co., Ltd.
 				5F, No.31, Ln. 258, Ruiguang Rd., Neihu Dist., 
 				Taipei city    114
 				TW
 
-18-FB-8E   (hex)		VusionGroup
-18FB8E     (base 16)		VusionGroup
-				Kalsdorfer Straße 12
-				Fernitz-Mellach  Steiermark  8072
-				AT
-
-30-D5-1F   (hex)		Prolights
-30D51F     (base 16)		Prolights
-				Via Adriano Olivetti snc
-				Minturno  Latina  04026
-				IT
+E0-CB-BC   (hex)		Cisco Meraki
+E0CBBC     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 D4-68-BA   (hex)		Shenzhen Sundray Technologies company Limited
 D468BA     (base 16)		Shenzhen Sundray Technologies company Limited
@@ -179256,6 +179268,12 @@ D468BA     (base 16)		Shenzhen Sundray Technologies company Limited
 186F2D     (base 16)		Shenzhen Sundray Technologies company Limited
 				5th Floor, Block A4, Nanshan ipark,NO.1001 Xue Yuan Road, Nanshan District, Shenzhen 518055, P.R. China
 				Shenzhen  Guangdong  518057
+				CN
+
+08-B3-D6   (hex)		Huawei Device Co., Ltd.
+08B3D6     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
 				CN
 
 78-2B-60   (hex)		Huawei Device Co., Ltd.
@@ -179276,17 +179294,11 @@ FC79DD     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
-F4-14-BF   (hex)		LG Innotek
-F414BF     (base 16)		LG Innotek
-				26, HANAMSANDAN 5BEON-RO
-				Gwangju  Gwangsan-gu  506-731
-				KR
-
-5C-49-79   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
-5C4979     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
-				Alt-Moabit 95 
-				Berlin  Berlin  10559
-				DE
+C8-53-E1   (hex)		Douyin Vision Co., Ltd
+C853E1     (base 16)		Douyin Vision Co., Ltd
+				No.1 Building, Zhonghang Square, West Road of the Northern 3rd Circuit, Haidian Distrct
+				Beijing  Beijing  100098
+				CN
 
 DC-39-6F   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 DC396F     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
@@ -179294,17 +179306,11 @@ DC396F     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 				Berlin  Berlin  10559
 				DE
 
-C8-53-E1   (hex)		Douyin Vision Co., Ltd
-C853E1     (base 16)		Douyin Vision Co., Ltd
-				No.1 Building, Zhonghang Square, West Road of the Northern 3rd Circuit, Haidian Distrct
-				Beijing  Beijing  100098
-				CN
-
-08-B3-D6   (hex)		Huawei Device Co., Ltd.
-08B3D6     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
+5C-49-79   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+5C4979     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+				Alt-Moabit 95 
+				Berlin  Berlin  10559
+				DE
 
 2C-6F-37   (hex)		Nokia
 2C6F37     (base 16)		Nokia
@@ -179318,17 +179324,17 @@ C853E1     (base 16)		Douyin Vision Co., Ltd
 				Kanata  Ontario  K2K 2E6
 				CA
 
-6C-15-DB   (hex)		Arcadyan Corporation
-6C15DB     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
-
 58-79-61   (hex)		Microsoft Corporation
 587961     (base 16)		Microsoft Corporation
 				One Microsoft Way
 				REDMOND  WA  98052
 				US
+
+F4-14-BF   (hex)		LG Innotek
+F414BF     (base 16)		LG Innotek
+				26, HANAMSANDAN 5BEON-RO
+				Gwangju  Gwangsan-gu  506-731
+				KR
 
 50-E6-36   (hex)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 50E636     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
@@ -223973,18 +223979,6 @@ A083B4     (base 16)		Velorum B.V
 				Haps    5443NA
 				NL
 
-8C-05-72   (hex)		Huawei Device Co., Ltd.
-8C0572     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
-9C-7D-C0   (hex)		Tech4home, Lda
-9C7DC0     (base 16)		Tech4home, Lda
-				Rua de Fundoes N151
-				Sao Joao da Madeira  Aveiro  3700-121
-				PT
-
 60-0A-8C   (hex)		Shenzhen Sundray Technologies company Limited
 600A8C     (base 16)		Shenzhen Sundray Technologies company Limited
 				1st Floor Building A1, Nanshan i Park, No.1001 Xueyuan Road, Nanshan District, Shenzhen, Guangdong Province, P. R. China
@@ -224003,11 +223997,23 @@ B00B22     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+8C-05-72   (hex)		Huawei Device Co., Ltd.
+8C0572     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
 10-25-CE   (hex)		ELKA - Torantriebe GmbH u. Co. Betriebs KG
 1025CE     (base 16)		ELKA - Torantriebe GmbH u. Co. Betriebs KG
 				Dithmarscher Straße 9
 				Tönning    25832
 				DE
+
+9C-7D-C0   (hex)		Tech4home, Lda
+9C7DC0     (base 16)		Tech4home, Lda
+				Rua de Fundoes N151
+				Sao Joao da Madeira  Aveiro  3700-121
+				PT
 
 B4-E5-3E   (hex)		Ruckus Wireless
 B4E53E     (base 16)		Ruckus Wireless
