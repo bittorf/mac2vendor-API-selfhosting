@@ -7487,24 +7487,6 @@ A085FC     (base 16)		Microsoft Corporation
 				REDMOND  WA  98052
 				US
 
-14-A9-D0   (hex)		F5 Networks, Inc.
-14A9D0     (base 16)		F5 Networks, Inc.
-				801 5th Avenue
-				Seattle  WA  98104
-				US
-
-00-0A-49   (hex)		F5 Networks, Inc.
-000A49     (base 16)		F5 Networks, Inc.
-				401 Elliott Ave. W.
-				Seattle  WA  98119
-				US
-
-00-94-A1   (hex)		F5 Networks, Inc.
-0094A1     (base 16)		F5 Networks, Inc.
-				401 Elliott Ave. W.
-				Seattle  WA  98119
-				US
-
 80-F1-F1   (hex)		Tech4home, Lda
 80F1F1     (base 16)		Tech4home, Lda
 				Rua de Fundoes N151
@@ -35615,12 +35597,6 @@ A09805     (base 16)		OpenVox Communication Co Ltd
 				Taejeon  Republic  of Korea 305
 				KR
 
-00-01-D7   (hex)		F5 Networks, Inc.
-0001D7     (base 16)		F5 Networks, Inc.
-				1322 N. Whitman Lane
-				Liberty Lake  WA  99019
-				US
-
 00-01-DE   (hex)		Trango Systems, Inc.
 0001DE     (base 16)		Trango Systems, Inc.
 				9939 V/A Pasar
@@ -44684,12 +44660,6 @@ A401DE     (base 16)		SERCOMM PHILIPPINES INC
 				Singapore    408533
 				SG
 
-C8-90-09   (hex)		Budderfly, LLC
-C89009     (base 16)		Budderfly, LLC
-				2 Trap Falls Road
-				Shelton  CT  06484
-				US
-
 A8-ED-71   (hex)		Analogue Enterprises Limited
 A8ED71     (base 16)		Analogue Enterprises Limited
 				2-6 Foo Ming Street, 2J Po Ming Building
@@ -45115,6 +45085,42 @@ E04934     (base 16)		Calix Inc.
 				2777 Orchard Pkwy
 				San Jose  CA  95131
 				US
+
+C8-90-09   (hex)		Budderfly Inc
+C89009     (base 16)		Budderfly Inc
+				2 Trap Falls Road
+				Shelton  CT  06484
+				US
+
+00-94-A1   (hex)		F5 Inc.
+0094A1     (base 16)		F5 Inc.
+				401 Elliott Ave. W.
+				Seattle  WA  98119
+				US
+
+00-0A-49   (hex)		F5 Inc.
+000A49     (base 16)		F5 Inc.
+				401 Elliott Ave. W.
+				Seattle  WA  98119
+				US
+
+14-A9-D0   (hex)		F5 Inc.
+14A9D0     (base 16)		F5 Inc.
+				801 5th Avenue
+				Seattle  WA  98104
+				US
+
+00-01-D7   (hex)		F5 Inc.
+0001D7     (base 16)		F5 Inc.
+				1322 N. Whitman Lane
+				Liberty Lake  WA  99019
+				US
+
+78-CE-A5   (hex)		Vital link vietnam company limited
+78CEA5     (base 16)		Vital link vietnam company limited
+				Factory RBF.C1, Lot E1, Thuan Thanh III Industrial Park, Zone B, Gia Dong Ward, Thuan Thanh Town
+				Bac Ninh    16000
+				VN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -110387,12 +110393,6 @@ E4907E     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				HungHom  Kowloon  00000
 				HK
 
-F4-15-63   (hex)		F5 Networks, Inc.
-F41563     (base 16)		F5 Networks, Inc.
-				1322 North Whitman Lane
-				Liberty Lake  WA  99019
-				US
-
 8C-8B-83   (hex)		Texas Instruments
 8C8B83     (base 16)		Texas Instruments
 				12500 TI Blvd
@@ -134423,6 +134423,12 @@ D8B2AA     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
+F4-15-63   (hex)		F5 Inc.
+F41563     (base 16)		F5 Inc.
+				1322 North Whitman Lane
+				Liberty Lake  WA  99019
+				US
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -142179,12 +142185,6 @@ FC449F     (base 16)		zte corporation
 0C8B7D     (base 16)		Vizio, Inc
 				39 Tesla
 				Irvine  CA  92618
-				US
-
-00-23-E9   (hex)		F5 Networks, Inc.
-0023E9     (base 16)		F5 Networks, Inc.
-				401 Elliott Ave. W.
-				Seattle  WA  98119
 				US
 
 3C-7C-3F   (hex)		ASUSTek COMPUTER INC.
@@ -179683,6 +179683,12 @@ E83A4B     (base 16)		China Mobile Group Device Co.,Ltd.
 				Building C01,Haier Information Park,No.1 Haier Road
 				Qingdao    266101
 				CN
+
+00-23-E9   (hex)		F5 Inc.
+0023E9     (base 16)		F5 Inc.
+				401 Elliott Ave. W.
+				Seattle  WA  98119
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
