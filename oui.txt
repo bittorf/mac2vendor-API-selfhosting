@@ -89621,6 +89621,18 @@ E0E6E3     (base 16)		TeamF1 Networks Pvt Limited
 				Beijing     100029
 				CN
 
+4C-FA-C9   (hex)		BWS IoT
+4CFAC9     (base 16)		BWS IoT
+				Calçada Acácias, 31
+				Barueri  Sao Paulo  06453-054
+				BR
+
+68-24-99   (hex)		Quectel Wireless Solutions Co.,Ltd.
+682499     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -224513,30 +224525,6 @@ B0F3E9     (base 16)		PATEO CONNECT (Xiamen) Co., Ltd.
 				Xiamen  fujian  361115
 				CN
 
-40-A7-86   (hex)		TECNO MOBILE LIMITED
-40A786     (base 16)		TECNO MOBILE LIMITED
-				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
-				Hong Kong  Hong Kong  999077
-				HK
-
-00-C8-4E   (hex)		Hewlett Packard Enterprise
-00C84E     (base 16)		Hewlett Packard Enterprise
-				6280 America Center Dr
-				San Jose  CA  95002
-				US
-
-9C-13-9E   (hex)		Espressif Inc.
-9C139E     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-88-DA-36   (hex)		Calix Inc.
-88DA36     (base 16)		Calix Inc.
-				2777 Orchard Pkwy
-				San Jose  CA  95131
-				US
-
 30-4A-C4   (hex)		Barrot Technology Co.,LTD
 304AC4     (base 16)		Barrot Technology Co.,LTD
 				A1009, Block A, Jia Hua Building, No.9 Shangdisanjie St, Haidian District, 
@@ -224566,3 +224554,27 @@ D47AEC     (base 16)		Funshion Online Technologies Co.,Ltd
 				2101, Floor 1-2, Building 9, Anzhen Xili District 3, Chaoyang District, Beijing
 				Beijing     100029
 				CN
+
+40-A7-86   (hex)		TECNO MOBILE LIMITED
+40A786     (base 16)		TECNO MOBILE LIMITED
+				ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG
+				Hong Kong  Hong Kong  999077
+				HK
+
+9C-13-9E   (hex)		Espressif Inc.
+9C139E     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+00-C8-4E   (hex)		Hewlett Packard Enterprise
+00C84E     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
+
+88-DA-36   (hex)		Calix Inc.
+88DA36     (base 16)		Calix Inc.
+				2777 Orchard Pkwy
+				San Jose  CA  95131
+				US
