@@ -45086,12 +45086,6 @@ E04934     (base 16)		Calix Inc.
 				San Jose  CA  95131
 				US
 
-C8-90-09   (hex)		Budderfly Inc
-C89009     (base 16)		Budderfly Inc
-				2 Trap Falls Road
-				Shelton  CT  06484
-				US
-
 00-94-A1   (hex)		F5 Inc.
 0094A1     (base 16)		F5 Inc.
 				401 Elliott Ave. W.
@@ -45121,6 +45115,15 @@ C89009     (base 16)		Budderfly Inc
 				Factory RBF.C1, Lot E1, Thuan Thanh III Industrial Park, Zone B, Gia Dong Ward, Thuan Thanh Town
 				Bac Ninh    16000
 				VN
+
+CC-BA-BD   (hex)		TP-Link Systems Inc.
+CCBABD     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
+				US
+
+5C-E7-53   (hex)		Private
+5CE753     (base 16)		Private
 
 B4-5B-86   (hex)		Funshion Online Technologies Co.,Ltd
 B45B86     (base 16)		Funshion Online Technologies Co.,Ltd
@@ -45152,32 +45155,29 @@ AC017A     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 				Chengdu  Sichuan  611330
 				CN
 
-78-0F-81   (hex)		Cisco Meraki
-780F81     (base 16)		Cisco Meraki
-				500 Terry A. Francois Blvd
-				San Francisco    94158
-				US
-
 58-E6-C5   (hex)		Espressif Inc.
 58E6C5     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
 
-CC-BA-BD   (hex)		TP-Link Systems Inc.
-CCBABD     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
-				US
-
-5C-E7-53   (hex)		Private
-5CE753     (base 16)		Private
-
 08-73-6F   (hex)		EM Microelectronic
 08736F     (base 16)		EM Microelectronic
 				Rue des Sors 3
 				Marin-Epagnier  Neuchatel  2074
 				CH
+
+C8-90-09   (hex)		Budderfly Inc
+C89009     (base 16)		Budderfly Inc
+				2 Trap Falls Road
+				Shelton  CT  06484
+				US
+
+78-0F-81   (hex)		Cisco Meraki
+780F81     (base 16)		Cisco Meraki
+				500 Terry A. Francois Blvd
+				San Francisco    94158
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -89695,6 +89695,12 @@ E0E6E3     (base 16)		TeamF1 Networks Pvt Limited
 				Level 1, 18-20 Orion Road
 				Sydney  NSW  2066
 				AU
+
+64-75-DA   (hex)		Arcadyan Corporation
+6475DA     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
