@@ -52469,12 +52469,6 @@ C03FDD     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Beijing  Beijing  100000
 				CN
 
-18-EE-86   (hex)		Novatel Wireless Solutions, Inc.
-18EE86     (base 16)		Novatel Wireless Solutions, Inc.
-				9710 Scranton Rd., Suite 200
-				San Diego  CA  92121
-				US
-
 00-13-91   (hex)		OUEN CO.,LTD.
 001391     (base 16)		OUEN CO.,LTD.
 				Gotanda NT Bldg.7F,
@@ -58925,12 +58919,6 @@ FC8B97     (base 16)		SHENZHEN GONGJIN ELECTRONICS CO.,LT
 				Shenzhen  Guangdong  518067
 				CN
 
-28-80-A2   (hex)		Novatel Wireless Solutions, Inc.
-2880A2     (base 16)		Novatel Wireless Solutions, Inc.
-				9710 Scranton Rd., Suite 200
-				San Diego  CA  92121
-				US
-
 84-A1-D1   (hex)		Sagemcom Broadband SAS
 84A1D1     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
@@ -60160,12 +60148,6 @@ CC2D83     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
 				CN
-
-00-15-FF   (hex)		Novatel Wireless Solutions, Inc.
-0015FF     (base 16)		Novatel Wireless Solutions, Inc.
-				9710 Scranton Rd., Suite 200
-				San Diego  CA  92121
-				US
 
 D4-6E-0E   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
 D46E0E     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
@@ -89743,6 +89725,24 @@ FC9F2A     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
 				Hsichu  Taiwan  300
 				TW
+
+00-15-FF   (hex)		Inseego Wireless, Inc
+0015FF     (base 16)		Inseego Wireless, Inc
+				9710 Scranton Rd., Suite 200
+				San Diego  CA  92121
+				US
+
+28-80-A2   (hex)		Inseego Wireless, Inc
+2880A2     (base 16)		Inseego Wireless, Inc
+				9710 Scranton Rd., Suite 200
+				San Diego  CA  92121
+				US
+
+18-EE-86   (hex)		Inseego Wireless, Inc
+18EE86     (base 16)		Inseego Wireless, Inc
+				9710 Scranton Rd., Suite 200
+				San Diego  CA  92121
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -138032,12 +138032,6 @@ B4BA9D     (base 16)		SKY UK LIMITED
 				Brentwood  Essex  08854
 				GB
 
-E0-86-14   (hex)		Novatel Wireless Solutions, Inc.
-E08614     (base 16)		Novatel Wireless Solutions, Inc.
-				9710 Scranton Rd., Suite 200
-				San Diego  CA  92121
-				US
-
 40-F8-DF   (hex)		CANON INC.
 40F8DF     (base 16)		CANON INC.
 				30-2 Shimomaruko 3-chome,
@@ -179920,6 +179914,12 @@ E8CA50     (base 16)		Bouffalo Lab (Nanjing) Co., Ltd.
 				5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China
 				Nanjing  Jiangsu  211800
 				CN
+
+E0-86-14   (hex)		Inseego Wireless, Inc
+E08614     (base 16)		Inseego Wireless, Inc
+				9710 Scranton Rd., Suite 200
+				San Diego  CA  92121
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -224833,3 +224833,9 @@ D853AD     (base 16)		Cisco Meraki
 				No.2,Jin-da Road,Huinan Industrial Park
 				Hui Zhou  Guangdong  516025
 				CN
+
+CC-EA-27   (hex)		GE Appliances
+CCEA27     (base 16)		GE Appliances
+				4000 Buechel Bank Road
+				Louisville  KY  40225
+				US
