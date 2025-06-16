@@ -89636,12 +89636,6 @@ B4B9E6     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
-74-67-5F   (hex)		5653
-74675F     (base 16)		5653
-				 NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZON
-				KUNSHAN  SUZHOU  215300
-				CN
-
 D8-3E-EF   (hex)		COOSEA GROUP (HK) COMPANY LIMITED
 D83EEF     (base 16)		COOSEA GROUP (HK) COMPANY LIMITED
 				Unit 56 16F Multifield Plaza,37A Part Avenue.Tsim Sha Tsui,KL,Hong Kong,SAR CHINA
@@ -89732,12 +89726,6 @@ C87F2B     (base 16)		INGRAM MICRO SERVICES
 				Spring  TX  77389
 				US
 
-64-75-DA   (hex)		Arcadyan Corporation
-6475DA     (base 16)		Arcadyan Corporation
-				No.8, Sec.2, Guangfu Rd.
-				Hsinchu City  Hsinchu  30071
-				TW
-
 DC-BB-3D   (hex)		Extreme Networks Headquarters
 DCBB3D     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -89750,17 +89738,17 @@ DCBB3D     (base 16)		Extreme Networks Headquarters
 				San Francisco  CA  94107
 				US
 
-B0-CC-CE   (hex)		IEEE Registration Authority
-B0CCCE     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
+FC-B2-14   (hex)		Apple, Inc.
+FCB214     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
-FC-9F-2A   (hex)		Zyxel Communications Corporation
-FC9F2A     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
+2C-95-20   (hex)		Apple, Inc.
+2C9520     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
 
 00-15-FF   (hex)		Inseego Wireless, Inc
 0015FF     (base 16)		Inseego Wireless, Inc
@@ -89798,17 +89786,29 @@ F8E252     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-FC-B2-14   (hex)		Apple, Inc.
-FCB214     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
+FC-9F-2A   (hex)		Zyxel Communications Corporation
+FC9F2A     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+64-75-DA   (hex)		Arcadyan Corporation
+6475DA     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
+B0-CC-CE   (hex)		IEEE Registration Authority
+B0CCCE     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
 				US
 
-2C-95-20   (hex)		Apple, Inc.
-2C9520     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
+74-67-5F   (hex)		COMPAL INFO (KUNSHAN) CO., LTD
+74675F     (base 16)		COMPAL INFO (KUNSHAN) CO., LTD
+				 NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZON
+				KUNSHAN  SUZHOU  215300
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -134682,6 +134682,12 @@ CC67D8     (base 16)		Telin Semiconductor (Wuhan) Co.,Ltd
 2CF814     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+64-AC-2B   (hex)		Juniper Networks
+64AC2B     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -180017,6 +180023,18 @@ D842F7     (base 16)		Tozed Kangwei Tech Co.,Ltd
 				GuangZhou    511466
 				CN
 
+08-76-71   (hex)		Juniper Networks
+087671     (base 16)		Juniper Networks
+				1133 Innovation Way
+				Sunnyvale  CA  94089
+				US
+
+A4-6B-1F   (hex)		eero inc.
+A46B1F     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -224971,3 +224989,9 @@ B8011F     (base 16)		Apple, Inc.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
+
+80-40-05   (hex)		Guangdong COROS Sports Technology Co.,Ltd
+804005     (base 16)		Guangdong COROS Sports Technology Co.,Ltd
+				Room 601 & 701, Bld. 2, No.2, Science and Technology 9 Rd, Songshan Lake Hi-Tech Zone, Dongguan 523808, Guandong, China
+				Dongguan  Guangdong  523808
+				CN
