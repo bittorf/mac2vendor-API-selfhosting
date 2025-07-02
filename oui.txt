@@ -45365,6 +45365,24 @@ B07C8E     (base 16)		Brother Industries, LTD.
 				NAGOYA    4678561
 				JP
 
+A0-1B-D6   (hex)		Nautitech Mining Systems Pty. Ltd.
+A01BD6     (base 16)		Nautitech Mining Systems Pty. Ltd.
+				3/9 Packard AvenueCastle Hill
+				CASTLE HILL    2154
+				AU
+
+F0-7A-55   (hex)		zte corporation
+F07A55     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+D4-61-95   (hex)		zte corporation
+D46195     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -90037,6 +90055,12 @@ AC3DCB     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+94-CD-FD   (hex)		eero inc.
+94CDFD     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -134948,17 +134972,17 @@ CCFAF1     (base 16)		Sagemcom Broadband SAS
 				Irvine  CA  92618
 				US
 
-A8-6D-04   (hex)		Siemens AG
-A86D04     (base 16)		Siemens AG
-				Hermann-Papst-Strasse 1 
-				St. Georgen    78112
-				DE
-
 84-D0-DB   (hex)		Guangdong Juan Intelligent Technology Joint Stock Co., Ltd.
 84D0DB     (base 16)		Guangdong Juan Intelligent Technology Joint Stock Co., Ltd.
 				The first and second floors of Building 2  (Plant No. 2), West Side of Shanxi Village, Dashi Street,Panyu District, Guangzhou
 				Guangzhou  Guangdong  510000
 				CN
+
+A8-6D-04   (hex)		Siemens AG
+A86D04     (base 16)		Siemens AG
+				Hermann-Papst-Strasse 1 
+				St. Georgen    78112
+				DE
 
 4C-46-D1   (hex)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
 4C46D1     (base 16)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
@@ -134966,17 +134990,23 @@ A86D04     (base 16)		Siemens AG
 				Guangzhou  Guangdong  510663
 				CN
 
-44-38-8C   (hex)		Sumitomo Electric Industries, Ltd
-44388C     (base 16)		Sumitomo Electric Industries, Ltd
-				1-1-3, Shimaya, Konohana-ku
-				Osaka    554-0024
-				JP
-
 DC-70-35   (hex)		Shengzhen Gongjin Electronics
 DC7035     (base 16)		Shengzhen Gongjin Electronics
 				No. 2 Danzi North Road, Kengzi Street, Pingshan District
 				Shenzhen  Guangdong  518122
 				CN
+
+EC-ED-04   (hex)		Intel Corporate
+ECED04     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+9C-97-1B   (hex)		Intel Corporate
+9C971B     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
 
 F8-CF-52   (hex)		Intel Corporate
 F8CF52     (base 16)		Intel Corporate
@@ -134990,17 +135020,11 @@ F8CF52     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
-EC-ED-04   (hex)		Intel Corporate
-ECED04     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-9C-97-1B   (hex)		Intel Corporate
-9C971B     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
+44-38-8C   (hex)		Sumitomo Electric Industries, Ltd
+44388C     (base 16)		Sumitomo Electric Industries, Ltd
+				1-1-3, Shimaya, Konohana-ku
+				Osaka    554-0024
+				JP
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -180431,6 +180455,18 @@ E03AAA     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
+54-78-F0   (hex)		zte corporation
+5478F0     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+64-68-1A   (hex)		DASAN Network Solutions
+64681A     (base 16)		DASAN Network Solutions
+				401, 20, Gwacheon-daero 7-gil,
+				Gwacheon-si  Gyeonggi-do  13493
+				KR
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -225484,3 +225520,9 @@ B48931     (base 16)		Silicon Laboratories
 				Lot 8, Jalan Hi-Tech 2/3  
 				Kulim  Kedah  09000
 				MY
+
+14-C2-4D   (hex)		ATW TECHNOLOGY, INC.
+14C24D     (base 16)		ATW TECHNOLOGY, INC.
+				1F, No.236 Ba’ai Street, Shulin District
+				New Taipei City    23845
+				TW
