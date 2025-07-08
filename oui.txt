@@ -90080,11 +90080,17 @@ B43A96     (base 16)		Arista Networks
 				San Francisco  CA  94107
 				US
 
-50-2E-91   (hex)		AzureWave Technology Inc.
-502E91     (base 16)		AzureWave Technology Inc.
-				8F., No. 94, Baozhong Rd.
-				New Taipei City  Taiwan  231
-				TW
+74-67-5F   (hex)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
+74675F     (base 16)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
+				 NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZON
+				KUNSHAN  SUZHOU  215300
+				CN
+
+6C-2F-1C   (hex)		Nexus Raytek Pty Ltd
+6C2F1C     (base 16)		Nexus Raytek Pty Ltd
+				160/425 Smith Street 
+				Fitzroy  Victoria  3065
+				AU
 
 E4-9F-7D   (hex)		Samsung Electronics Co.,Ltd
 E49F7D     (base 16)		Samsung Electronics Co.,Ltd
@@ -90104,17 +90110,11 @@ E49F7D     (base 16)		Samsung Electronics Co.,Ltd
 				Chennai  TamilNadu  600130
 				IN
 
-74-67-5F   (hex)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
-74675F     (base 16)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
-				 NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZON
-				KUNSHAN  SUZHOU  215300
-				CN
-
-6C-2F-1C   (hex)		Nexus Raytek Pty Ltd
-6C2F1C     (base 16)		Nexus Raytek Pty Ltd
-				160/425 Smith Street 
-				Fitzroy  Victoria  3065
-				AU
+50-2E-91   (hex)		AzureWave Technology Inc.
+502E91     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -135080,18 +135080,6 @@ F8CF52     (base 16)		Intel Corporate
 				Osaka    554-0024
 				JP
 
-7C-7B-BF   (hex)		Samsung Electronics Co.,Ltd
-7C7BBF     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-8C-2E-72   (hex)		Samsung Electronics Co.,Ltd
-8C2E72     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
 BC-51-5F   (hex)		Nokia Solutions and Networks India Private Limited
 BC515F     (base 16)		Nokia Solutions and Networks India Private Limited
 				Plot 45, Fathima NagarNemilicherry,Chrompet
@@ -135109,6 +135097,18 @@ D49D9D     (base 16)		Shenzhen Goodocom lnformation Technology Co.,Ltd.
 				3rd Floor, Xia Valley,Meisheng Huigu Science and Technology Industrial Park, 83 Dabao Road, Baoan District 33, Shenzhen
 				Shenzhen    518000
 				CN
+
+7C-7B-BF   (hex)		Samsung Electronics Co.,Ltd
+7C7BBF     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+8C-2E-72   (hex)		Samsung Electronics Co.,Ltd
+8C2E72     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -180563,6 +180563,12 @@ E03AAA     (base 16)		Intel Corporate
 				Kulim  Kedah  09000
 				MY
 
+34-39-16   (hex)		Google, Inc.
+343916     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -225646,3 +225652,9 @@ E8C913     (base 16)		Samsung Electronics Co.,Ltd
 				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
 				Changsha  Hunan  410329
 				CN
+
+98-3A-1F   (hex)		Google, Inc.
+983A1F     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
