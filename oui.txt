@@ -45443,29 +45443,11 @@ FC9D05     (base 16)		Micro-Star INTL CO., LTD.
 				Zhonghe Dist.,  New Taipei City  235
 				TW
 
-10-2B-AA   (hex)		Sagemcom Broadband SAS
-102BAA     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
-
 00-2B-90   (hex)		Zelus(Shenzhen) Technology Ltd.
 002B90     (base 16)		Zelus(Shenzhen) Technology Ltd.
 				503, Building No.4, Block No.1, Shenzhen Bay ECO-Technology Park, No.22, Gaoxin Nanhuan Road, Nanshan District, Shenzhen, China 
 				Shenzhen  Guangdong  518000
 				CN
-
-BC-21-06   (hex)		Adtran Inc
-BC2106     (base 16)		Adtran Inc
-				901 Explorer Blvd.
-				Huntsville  AL  35806-2807
-				US
-
-24-2D-4B   (hex)		F5 Inc.
-242D4B     (base 16)		F5 Inc.
-				801 5th Ave
-				Seattle  WA  98104
-				US
 
 EC-BB-78   (hex)		Cisco Systems, Inc
 ECBB78     (base 16)		Cisco Systems, Inc
@@ -45479,11 +45461,35 @@ ECBB78     (base 16)		Cisco Systems, Inc
 				San Jose  CA  95126
 				US
 
+10-2B-AA   (hex)		Sagemcom Broadband SAS
+102BAA     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+54-9B-24   (hex)		Mellanox Technologies, Inc.
+549B24     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
+
 50-62-45   (hex)		Annapurna labs
 506245     (base 16)		Annapurna labs
 				Matam Scientific Industries Center,   Building 8.2
 				Mail box 15123  Haifa  3508409
 				IL
+
+BC-21-06   (hex)		Adtran Inc
+BC2106     (base 16)		Adtran Inc
+				901 Explorer Blvd.
+				Huntsville  AL  35806-2807
+				US
+
+24-2D-4B   (hex)		F5 Inc.
+242D4B     (base 16)		F5 Inc.
+				801 5th Ave
+				Seattle  WA  98104
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -180850,6 +180856,12 @@ F8554B     (base 16)		WirelessMobility Engineering Centre SDN. BHD
 				SummerSkye Square, NO. 1-2-13 & 1-2, 13A, Jalan Sungai Tiram 8, 11900 Bayan Lepas
 				Penang    11900
 				MY
+
+8C-91-3A   (hex)		Mellanox Technologies, Inc.
+8C913A     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
