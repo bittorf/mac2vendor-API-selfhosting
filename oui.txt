@@ -40178,12 +40178,6 @@ CC115A     (base 16)		Apple, Inc.
 				Shenzhen   Guangdong  518040
 				CN
 
-18-95-78   (hex)		DENSO Corporation
-189578     (base 16)		DENSO Corporation
-				1-1, Showa-cho
-				Kariya  Aichi  448-8661
-				JP
-
 14-7F-67   (hex)		LG Innotek
 147F67     (base 16)		LG Innotek
 				26, HANAMSANDAN 5BEON-RO
@@ -45490,6 +45484,27 @@ BC2106     (base 16)		Adtran Inc
 				801 5th Ave
 				Seattle  WA  98104
 				US
+
+18-95-78   (hex)		DENSO CORPORATION
+189578     (base 16)		DENSO CORPORATION
+				1-1, Showa-cho
+				Kariya  Aichi  448-8661
+				JP
+
+38-B9-AF   (hex)		NXP Semiconductors Taiwan Ltd.
+38B9AF     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+38-92-01   (hex)		Tianyi Telecom Terminals Company Limited
+389201     (base 16)		Tianyi Telecom Terminals Company Limited
+				12-19 floors inside 101, Floor 4-33, Building 1, Yard 1, Fenghuang Zui Street, Fengtai District, Beijing
+				Beijing    100073
+				CN
+
+D8-1F-65   (hex)		Private
+D81F65     (base 16)		Private
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -90259,6 +90274,12 @@ D801EB     (base 16)		Infinity Electronics Ltd
 				167-169 Great Portland Street
 				London  Surrey  W1W 5PF
 				GB
+
+D0-B1-CA   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+D0B1CA     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -135284,22 +135305,28 @@ D49D9D     (base 16)		Shenzhen Goodocom lnformation Technology Co.,Ltd.
 				San Jose  CA  95110
 				US
 
-58-87-85   (hex)		Adtran Inc
-588785     (base 16)		Adtran Inc
-				901 Explorer Blvd.
-				Huntsville  AL  35806-2807
-				US
-
 0C-80-2F   (hex)		Murata Manufacturing Co., Ltd.
 0C802F     (base 16)		Murata Manufacturing Co., Ltd.
 				1-10-1, Higashikotari
 				Nagaokakyo-shi  Kyoto  617-8555
 				JP
 
+58-87-85   (hex)		Adtran Inc
+588785     (base 16)		Adtran Inc
+				901 Explorer Blvd.
+				Huntsville  AL  35806-2807
+				US
+
 EC-9E-EA   (hex)		Xtra Technology LLC
 EC9EEA     (base 16)		Xtra Technology LLC
 				3422 Old Capitol Trail, Suite 700
 				WiImington    19808-6124
+				US
+
+C4-DB-AD   (hex)		Ring LLC
+C4DBAD     (base 16)		Ring LLC
+				12515 Cerise Ave
+				Hawthorne  CA  12515
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -180863,6 +180890,18 @@ F8554B     (base 16)		WirelessMobility Engineering Centre SDN. BHD
 				Sunnyvale  CA  94085
 				US
 
+20-10-B1   (hex)		Amazon Technologies Inc.
+2010B1     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+84-53-CD   (hex)		China Mobile Group Device Co.,Ltd.
+8453CD     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District 
+				Beijing    100053
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -225988,3 +226027,15 @@ AC1065     (base 16)		KT Micro, Inc.
 				Building 76, National Cybersecurity Industry Park, Beiwucun Road 23, Haidian District, Beijing
 				Beijing    100195
 				CN
+
+D4-FF-26   (hex)		OHSUNG
+D4FF26     (base 16)		OHSUNG
+				335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA
+				GUMI  GYEONG BUK  730-030
+				KR
+
+00-86-21   (hex)		Amazon Technologies Inc.
+008621     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
