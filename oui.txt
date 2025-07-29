@@ -135467,6 +135467,12 @@ D096FB     (base 16)		Zhone Technologies, Inc.
 				Seongnam-si  Gyeonggi-do  13493
 				KR
 
+D4-7B-6B   (hex)		Shanghai Cygnus Semiconductor Co., Ltd.
+D47B6B     (base 16)		Shanghai Cygnus Semiconductor Co., Ltd.
+				Rooms 401 and 402, Building 5, 690 Bibo Road, China (Shanghai) Pilot Free Trade Zone
+				Shanghai  Shanghai  201203
+				CN
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -181004,36 +181010,6 @@ C0AFF2     (base 16)		Dyson Limited
 				Shanghai    200000
 				CN
 
-20-10-B1   (hex)		Amazon Technologies Inc.
-2010B1     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
-84-53-CD   (hex)		China Mobile Group Device Co.,Ltd.
-8453CD     (base 16)		China Mobile Group Device Co.,Ltd.
-				32 Xuanwumen West Street,Xicheng District 
-				Beijing    100053
-				CN
-
-3C-40-15   (hex)		12mm Health Technology (Hainan) Co., Ltd.
-3C4015     (base 16)		12mm Health Technology (Hainan) Co., Ltd.
-				Room A20-860, 5th Floor, Building A,Entrepreneurship Incubation Center,No. 266 Nanhai Avenue,National Hi-Tech Industrial Development Zone,Haikou City, Hainan Province, China
-				Haikou  Hainan  570100
-				CN
-
-98-F6-7A   (hex)		Chipsea Technologies (Shenzhen) Crop.
-98F67A     (base 16)		Chipsea Technologies (Shenzhen) Crop.
-				Room 301, Building 1, Shenzhen Bay Innovation and Technology Center, Keyuan Avenue, High-tech Zone Community, Yuehai Subdistrict, Nanshan District, Shenzhen
-				Shenzhen    518000
-				CN
-
-C4-9A-31   (hex)		Zyxel Communications Corporation
-C49A31     (base 16)		Zyxel Communications Corporation
-				No. 6 Innovation Road II, Science Park
-				Hsichu  Taiwan  300
-				TW
-
 AC-84-FA   (hex)		Zhejiang Weilai Jingling Artificial Intelligence Technology Co., Ltd.
 AC84FA     (base 16)		Zhejiang Weilai Jingling Artificial Intelligence Technology Co., Ltd.
 				B2, 6th Floor (6-7 section), Xixi Campus, Ai Cheng Street, Wuchang Sub-district, Yuhang District, Hangzhou, Zhejiang Province, China
@@ -181063,6 +181039,42 @@ AC84FA     (base 16)		Zhejiang Weilai Jingling Artificial Intelligence Technolog
 				5700 Tennyson Parkway, Suite 400
 				Plano  TX  75024
 				US
+
+3C-40-15   (hex)		12mm Health Technology (Hainan) Co., Ltd.
+3C4015     (base 16)		12mm Health Technology (Hainan) Co., Ltd.
+				Room A20-860, 5th Floor, Building A,Entrepreneurship Incubation Center,No. 266 Nanhai Avenue,National Hi-Tech Industrial Development Zone,Haikou City, Hainan Province, China
+				Haikou  Hainan  570100
+				CN
+
+20-10-B1   (hex)		Amazon Technologies Inc.
+2010B1     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+84-53-CD   (hex)		China Mobile Group Device Co.,Ltd.
+8453CD     (base 16)		China Mobile Group Device Co.,Ltd.
+				32 Xuanwumen West Street,Xicheng District 
+				Beijing    100053
+				CN
+
+98-F6-7A   (hex)		Chipsea Technologies (Shenzhen) Crop.
+98F67A     (base 16)		Chipsea Technologies (Shenzhen) Crop.
+				Room 301, Building 1, Shenzhen Bay Innovation and Technology Center, Keyuan Avenue, High-tech Zone Community, Yuehai Subdistrict, Nanshan District, Shenzhen
+				Shenzhen    518000
+				CN
+
+C4-9A-31   (hex)		Zyxel Communications Corporation
+C49A31     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+0C-1A-61   (hex)		Neox FZCO
+0C1A61     (base 16)		Neox FZCO
+				S60517 Jebel Ali Freezone
+				Dubai    00000
+				AE
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -226218,4 +226230,10 @@ D4FF26     (base 16)		OHSUNG
 003052     (base 16)		Zhone Technologies, Inc.
 				6120 WINDWARD PARKWAY -STE#100
 				ALPHARETTA  GA  30005
+				US
+
+24-2B-D6   (hex)		Ring LLC
+242BD6     (base 16)		Ring LLC
+				1523 26th St
+				Santa Monica  CA  90404
 				US
