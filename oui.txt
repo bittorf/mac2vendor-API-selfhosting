@@ -45734,6 +45734,30 @@ FC8B1F     (base 16)		GUTOR Electronic
 				Wettingen    5430
 				CH
 
+F4-B0-FF   (hex)		Shanghai Baud Data Communication Co.,Ltd.
+F4B0FF     (base 16)		Shanghai Baud Data Communication Co.,Ltd.
+				NO.123 JULI RD
+				PUDONG ZHANGJIANG HIGH-TECH PARK  SHANGHAI  201203
+				CN
+
+30-7A-05   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+307A05     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+74-FC-77   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+74FC77     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+28-96-B0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+2896B0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -90437,12 +90461,6 @@ C0CDD6     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-50-51-4F   (hex)		Sapphire Brands Limited
-50514F     (base 16)		Sapphire Brands Limited
-				Hudsun Chambers, P.O.Box 986, Road Town
-				Tortola    VG1110
-				VG
-
 88-B9-51   (hex)		Xiaomi Communications Co Ltd
 88B951     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
@@ -90729,6 +90747,60 @@ D885AC     (base 16)		Espressif Inc.
 60C418     (base 16)		TPV Display Technology (Xiamen) Co.,Ltd.
 				No.1, Xianghai Road, Xiamen Torch Hi-Tech Industrial Development Zone
 				XM  Fujian  361101
+				CN
+
+1C-D1-1A   (hex)		Fortinet, Inc.
+1CD11A     (base 16)		Fortinet, Inc.
+				899 Kifer Road
+				Sunnyvale    94086
+				US
+
+50-51-4F   (hex)		Netbeam Technology Limited
+50514F     (base 16)		Netbeam Technology Limited
+				Hudsun Chambers, P.O.Box 986, Road Town
+				Tortola    VG1110
+				VG
+
+F8-D0-0E   (hex)		Vantiva USA LLC
+F8D00E     (base 16)		Vantiva USA LLC
+				4855 Peachtree Industrial Blvd, Suite 200
+				Norcross  GA  30902
+				US
+
+94-62-6D   (hex)		Beijing Xiaomi Electronics Co.,Ltd
+94626D     (base 16)		Beijing Xiaomi Electronics Co.,Ltd
+				Xiaomi Campus
+				Beijing  Beijing  100085
+				CN
+
+E4-BD-96   (hex)		Chengdu Hurray Data Technology co., Ltd.
+E4BD96     (base 16)		Chengdu Hurray Data Technology co., Ltd.
+				No.503, 5th Floor, Unit 2, Building 2, lc Design Industrial Park, No.2 Heshun Road, High-tech West District, Chengdu
+				Chengdu    610000
+				CN
+
+84-00-55   (hex)		VusionGroup
+840055     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
+
+14-B9-03   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+14B903     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+50-0B-23   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+500B23     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+C8-B7-8A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+C8B78A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -135959,23 +136031,35 @@ E0233B     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-E4-56-CA   (hex)		Fractal BMS
-E456CA     (base 16)		Fractal BMS
-				8656 W Hwy 71
-				AUSTIN  TX  78735
-				US
-
 88-33-74   (hex)		ASKEY COMPUTER CORP
 883374     (base 16)		ASKEY COMPUTER CORP
 				10F,No.119,JIANKANG RD,ZHONGHE DIST
 				NEW TAIPEI  TAIWAN  23585
 				TW
 
+E4-56-CA   (hex)		Fractal BMS
+E456CA     (base 16)		Fractal BMS
+				8656 W Hwy 71
+				AUSTIN  TX  78735
+				US
+
 48-08-EB   (hex)		IEEE Registration Authority
 4808EB     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
+
+08-FD-58   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+08FD58     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+B4-43-89   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+B44389     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -181730,17 +181814,29 @@ B014DF     (base 16)		MitraStar Technology Corp.
 				Hsinchu    300
 				TW
 
+10-E6-6B   (hex)		Kaon Broadband CO., LTD.
+10E66B     (base 16)		Kaon Broadband CO., LTD.
+				884-3, Seongnam-daero, Bundang-gu
+				Seongnam-si    13517
+				KR
+
 AC-F4-66   (hex)		HP Inc.
 ACF466     (base 16)		HP Inc.
 				10300 Energy Dr
 				Spring  TX  77389
 				US
 
-10-E6-6B   (hex)		Kaon Broadband CO., LTD.
-10E66B     (base 16)		Kaon Broadband CO., LTD.
-				884-3, Seongnam-daero, Bundang-gu
-				Seongnam-si    13517
-				KR
+74-68-59   (hex)		SUNITEC TECHNOLOGY CO.,LIMITED
+746859     (base 16)		SUNITEC TECHNOLOGY CO.,LIMITED
+				Floor 1-4, building C, Weixlangtal industrial park, no, 725, Dasan Village、Xingfu community, Fucheng Street, Longhua district
+				Shenzhen    518110
+				CN
+
+C0-62-F2   (hex)		Beijing Cotytech Co.,LTD
+C062F2     (base 16)		Beijing Cotytech Co.,LTD
+				Room 702, Building 7, Zone 2, Hanwei International, No. 186, South Fourth Ring Road West, Fengtai District, Beijing
+				Beijing    100071
+				CN
 
 28-05-A5   (hex)		Espressif Inc.
 2805A5     (base 16)		Espressif Inc.
@@ -181748,10 +181844,10 @@ ACF466     (base 16)		HP Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-74-68-59   (hex)		SUNITEC TECHNOLOGY CO.,LIMITED
-746859     (base 16)		SUNITEC TECHNOLOGY CO.,LIMITED
-				Floor 1-4, building C, Weixlangtal industrial park, no, 725, Dasan Village、Xingfu community, Fucheng Street, Longhua district
-				Shenzhen    518110
+28-B2-7C   (hex)		Sailing Northern Technology
+28B27C     (base 16)		Sailing Northern Technology
+				Unit A4009, 4th floor, BuiIding 1, No. 2 Yongcheng North Road
+				Beijing    100094
 				CN
 
 24-EE-5D   (hex)		Vizio, Inc
@@ -181760,16 +181856,28 @@ ACF466     (base 16)		HP Inc.
 				Irvine  CA  92618
 				US
 
-C0-62-F2   (hex)		Beijing Cotytech Co.,LTD
-C062F2     (base 16)		Beijing Cotytech Co.,LTD
-				Room 702, Building 7, Zone 2, Hanwei International, No. 186, South Fourth Ring Road West, Fengtai District, Beijing
-				Beijing    100071
+68-CC-AE   (hex)		Fortinet, Inc.
+68CCAE     (base 16)		Fortinet, Inc.
+				899 Kifer Road
+				Sunnyvale    94086
+				US
+
+40-3E-22   (hex)		VusionGroup
+403E22     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
+
+D4-A2-54   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+D4A254     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
-28-B2-7C   (hex)		Sailing Northern Technology
-28B27C     (base 16)		Sailing Northern Technology
-				Unit A4009, 4th floor, BuiIding 1, No. 2 Yongcheng North Road
-				Beijing    100094
+EC-81-52   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+EC8152     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
