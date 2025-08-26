@@ -90749,18 +90749,6 @@ D885AC     (base 16)		Espressif Inc.
 				Marin-Epagnier  Neuchatel  2074
 				CH
 
-0C-3D-5E   (hex)		Nanjing Qinheng Microelectronics Co., Ltd.
-0C3D5E     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
-				No.18, Ningshuang Road
-				 Nanjing  Jiangsu  210012
-				CN
-
-60-C4-18   (hex)		TPV Display Technology (Xiamen) Co.,Ltd.
-60C418     (base 16)		TPV Display Technology (Xiamen) Co.,Ltd.
-				No.1, Xianghai Road, Xiamen Torch Hi-Tech Industrial Development Zone
-				XM  Fujian  361101
-				CN
-
 1C-D1-1A   (hex)		Fortinet, Inc.
 1CD11A     (base 16)		Fortinet, Inc.
 				899 Kifer Road
@@ -90791,6 +90779,24 @@ E4BD96     (base 16)		Chengdu Hurray Data Technology co., Ltd.
 				Chengdu    610000
 				CN
 
+18-69-0A   (hex)		Silicon Laboratories
+18690A     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+A4-6B-40   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
+A46B40     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
+				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
+				ShenZhen    518100
+				CN
+
+74-52-CE   (hex)		Hengtai Intelligent Technology (Zhongshan) Co., LTD
+7452CE     (base 16)		Hengtai Intelligent Technology (Zhongshan) Co., LTD
+				Area A, 1st Floor, Building 3, No. 138, Lefeng South Road, Lianfeng, Xiaolan Town, Zhongshan City
+				Zhongshan  Guangdong  528400
+				CN
+
 84-00-55   (hex)		VusionGroup
 840055     (base 16)		VusionGroup
 				Kalsdorfer Straße 12
@@ -90815,28 +90821,22 @@ C8B78A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-18-69-0A   (hex)		Silicon Laboratories
-18690A     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-A4-6B-40   (hex)		CHINA DRAGON TECHNOLOGY LIMITED
-A46B40     (base 16)		CHINA DRAGON TECHNOLOGY LIMITED
-				B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City
-				ShenZhen    518100
-				CN
-
-74-52-CE   (hex)		Hengtai Intelligent Technology (Zhongshan) Co., LTD
-7452CE     (base 16)		Hengtai Intelligent Technology (Zhongshan) Co., LTD
-				Area A, 1st Floor, Building 3, No. 138, Lefeng South Road, Lianfeng, Xiaolan Town, Zhongshan City
-				Zhongshan  Guangdong  528400
+60-C4-18   (hex)		TPV Display Technology (Xiamen) Co.,Ltd.
+60C418     (base 16)		TPV Display Technology (Xiamen) Co.,Ltd.
+				No.1, Xianghai Road, Xiamen Torch Hi-Tech Industrial Development Zone
+				XM  Fujian  361101
 				CN
 
 B0-2E-BA   (hex)		Earda Technologies co Ltd
 B02EBA     (base 16)		Earda Technologies co Ltd
 				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
 				Guangzhou  Guangdong  511455
+				CN
+
+0C-3D-5E   (hex)		Nanjing Qinheng Microelectronics Co., Ltd.
+0C3D5E     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
+				No.18, Ningshuang Road
+				 Nanjing  Jiangsu  210012
 				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -181934,6 +181934,12 @@ EC8152     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+10-BD-43   (hex)		Robert Bosch Elektronikai Kft.
+10BD43     (base 16)		Robert Bosch Elektronikai Kft.
+				Robert Bosch út 1.
+				Hatvan  Heves  3000
+				HU
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -227228,16 +227234,40 @@ A4DCD5     (base 16)		Cisco Systems, Inc
 				Berlin    12489
 				DE
 
-84-9D-4B   (hex)		Shenzhen Boomtech Industrial Corporation
-849D4B     (base 16)		Shenzhen Boomtech Industrial Corporation
-				905/906,BuildingA, Huizhi R&D Center. Xixiang,Bao'an District
-				Shenzhen    518100
+44-F7-9F   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+44F79F     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+10-C3-4D   (hex)		SHENZHEN WATER WORLD CO.,LTD.
+10C34D     (base 16)		SHENZHEN WATER WORLD CO.,LTD.
+				Room 1201, 12F, Block B, Qinghua Information Port No.1, Songpingshan Xindong Road, Songpingshan Community, Xili Subdistrict, Nanshan District, Shenzhen
+				Shenzhen  GuangDong  518000
+				CN
+
+88-49-2D   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+88492D     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
+				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
+				shenzhen  guangdong  518000
 				CN
 
 A4-3A-39   (hex)		AURORA TECHNOLOGIES CO.,LTD.
 A43A39     (base 16)		AURORA TECHNOLOGIES CO.,LTD.
 				ROOM 1006, BLOCK B, QIANHAI ECONOMIC AND TRADE CENTER, CHINA MERCHANTS GROUP, NO.151 WEST FREE TRADE STREET, QIANHAI,
 				SHENZHEN    518000
+				CN
+
+34-E1-D7   (hex)		NXP Semiconductors Taiwan Ltd.
+34E1D7     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+84-9D-4B   (hex)		Shenzhen Boomtech Industrial Corporation
+849D4B     (base 16)		Shenzhen Boomtech Industrial Corporation
+				905/906,BuildingA, Huizhi R&D Center. Xixiang,Bao'an District
+				Shenzhen    518100
 				CN
 
 70-A3-A4   (hex)		Beijing Guming Communication Technology Co., Ltd.
@@ -227258,38 +227288,20 @@ A43A39     (base 16)		AURORA TECHNOLOGIES CO.,LTD.
 				Hsinchu City  Hsinchu  30071
 				TW
 
-84-D9-E0   (hex)		eero inc.
-84D9E0     (base 16)		eero inc.
-				660 3rd Street 
-				San Francisco  CA  94107
-				US
-
-44-F7-9F   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-44F79F     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
-				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
-				Nanning  Guangxi  530007
-				CN
-
-10-C3-4D   (hex)		SHENZHEN WATER WORLD CO.,LTD.
-10C34D     (base 16)		SHENZHEN WATER WORLD CO.,LTD.
-				Room 1201, 12F, Block B, Qinghua Information Port No.1, Songpingshan Xindong Road, Songpingshan Community, Xili Subdistrict, Nanshan District, Shenzhen
-				Shenzhen  GuangDong  518000
-				CN
-
-88-49-2D   (hex)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-88492D     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
-				NO.268， Fuqian Rd, Jutang community, Guanlan Town, Longhua New district
-				shenzhen  guangdong  518000
-				CN
-
 20-36-D0   (hex)		Motorola Mobility LLC, a Lenovo Company
 2036D0     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
 				US
 
-34-E1-D7   (hex)		NXP Semiconductors Taiwan Ltd.
-34E1D7     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
+84-D9-E0   (hex)		eero inc.
+84D9E0     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
+
+C0-2E-1D   (hex)		Nokia Solutions and Networks GmbH & Co. KG
+C02E1D     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
+				Werinherstrasse 91
+				München  Bavaria  D-81541
+				DE
