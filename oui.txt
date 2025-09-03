@@ -45758,12 +45758,6 @@ F4B0FF     (base 16)		Shanghai Baud Data Communication Co.,Ltd.
 				Chicago  IL  60654
 				US
 
-DC-D8-3B   (hex)		Cisco Systems, Inc
-DCD83B     (base 16)		Cisco Systems, Inc
-				80 West Tasman Drive
-				San Jose  CA  94568
-				US
-
 04-C8-B0   (hex)		Google, Inc.
 04C8B0     (base 16)		Google, Inc.
 				1600 Amphitheatre Parkway
@@ -45775,30 +45769,6 @@ D86DD0     (base 16)		InnoCare Optoelectronics
 				Room B, No.2, Sec.2, Huansi Rd.
 				Tainan    74144
 				TW
-
-C4-D4-D0   (hex)		SHENZHEN TECNO TECHNOLOGY 
-C4D4D0     (base 16)		SHENZHEN TECNO TECHNOLOGY 
-				101,Building 24,Waijing Industrial Park,Fumin Community,Fucheng Street,Longhua District,Shenzhen City,P.R.China
-				Shenzhen  guangdong  518000
-				CN
-
-94-EC-13   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-94EC13     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
-64-F2-FB   (hex)		Hangzhou Ezviz Software Co.,Ltd.
-64F2FB     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
-				17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District
-				Hangzhou  Zhejiang  310051
-				CN
-
-68-E6-D4   (hex)		FURUNO SYSTEMS CO.,LTD.
-68E6D4     (base 16)		FURUNO SYSTEMS CO.,LTD.
-				6F, JEI Ryogoku Building, 3-25-5 Ryogoku
-				Sumida-ku  Tokyo  130-0026
-				JP
 
 A0-F7-C3   (hex)		FICOSA ELECTRONICS SLU
 A0F7C3     (base 16)		FICOSA ELECTRONICS SLU
@@ -45816,6 +45786,42 @@ D4-A7-EA   (hex)		Solar76
 D4A7EA     (base 16)		Solar76
 				400 Maple Street
 				Commerce  TX  75428
+				US
+
+C4-D4-D0   (hex)		SHENZHEN TECNO TECHNOLOGY 
+C4D4D0     (base 16)		SHENZHEN TECNO TECHNOLOGY 
+				101,Building 24,Waijing Industrial Park,Fumin Community,Fucheng Street,Longhua District,Shenzhen City,P.R.China
+				Shenzhen  guangdong  518000
+				CN
+
+64-F2-FB   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+64F2FB     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
+94-EC-13   (hex)		Hangzhou Ezviz Software Co.,Ltd.
+94EC13     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
+				17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District
+				Hangzhou  Zhejiang  310051
+				CN
+
+68-E6-D4   (hex)		FURUNO SYSTEMS CO.,LTD.
+68E6D4     (base 16)		FURUNO SYSTEMS CO.,LTD.
+				6F, JEI Ryogoku Building, 3-25-5 Ryogoku
+				Sumida-ku  Tokyo  130-0026
+				JP
+
+DC-D8-3B   (hex)		Cisco Systems, Inc
+DCD83B     (base 16)		Cisco Systems, Inc
+				80 West Tasman Drive
+				San Jose  CA  94568
+				US
+
+C8-6C-9A   (hex)		SNUC System
+C86C9A     (base 16)		SNUC System
+				495 Round Rock West Drive
+				Round Rock  TX  78681
 				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -136211,11 +136217,11 @@ B44389     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Suzhou  Jiangsu  215412
 				CN
 
-6C-D8-FB   (hex)		Qorvo Utrecht B.V.
-6CD8FB     (base 16)		Qorvo Utrecht B.V.
-				Leidseveer 10
-				Utrecht  Utrecht  3511 SB
-				NL
+B0-97-E6   (hex)		FUJIAN FUCAN WECON CO LTD
+B097E6     (base 16)		FUJIAN FUCAN WECON CO LTD
+				Wecon Tech Park, No.58 Jiangbin East Avenue, Mawei, Fuzhou, China
+				FUZHOU  FUJIAN  350015
+				CN
 
 B8-FE-90   (hex)		Cisco Systems, Inc
 B8FE90     (base 16)		Cisco Systems, Inc
@@ -136229,18 +136235,6 @@ B8FE90     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-64-84-34   (hex)		BEMER Int. AG
-648434     (base 16)		BEMER Int. AG
-				Austrasse 15
-				Triesen    9495
-				LI
-
-B0-97-E6   (hex)		FUJIAN FUCAN WECON CO LTD
-B097E6     (base 16)		FUJIAN FUCAN WECON CO LTD
-				Wecon Tech Park, No.58 Jiangbin East Avenue, Mawei, Fuzhou, China
-				FUZHOU  FUJIAN  350015
-				CN
-
 B4-5C-B5   (hex)		Mellanox Technologies, Inc.
 B45CB5     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100  
@@ -136252,6 +136246,18 @@ E8F60A     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
+
+6C-D8-FB   (hex)		Qorvo Utrecht B.V.
+6CD8FB     (base 16)		Qorvo Utrecht B.V.
+				Leidseveer 10
+				Utrecht  Utrecht  3511 SB
+				NL
+
+64-84-34   (hex)		BEMER Int. AG
+648434     (base 16)		BEMER Int. AG
+				Austrasse 15
+				Triesen    9495
+				LI
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
