@@ -136670,29 +136670,11 @@ A46185     (base 16)		Tools for Humanity Corporation
 				San Francisco  CA  94103
 				US
 
-00-1B-B1   (hex)		WNC Corporation
-001BB1     (base 16)		WNC Corporation
-				No. 10-1, Li-hsin Road I, Hsinchu Science Park,
-				Hsinchu    300
-				TW
-
-2C-DC-AD   (hex)		WNC Corporation
-2CDCAD     (base 16)		WNC Corporation
-				No.20,Park Avenue II,Hsinchu Science Park
-				Hsin-Chu  R.O.C.  308
-				TW
-
-B8-B7-F1   (hex)		WNC Corporation
-B8B7F1     (base 16)		WNC Corporation
-				No.20,Park Avenue II,Hsinchu Science Park
-				Hsin-Chu  R.O.C.  308
-				TW
-
-44-E4-EE   (hex)		WNC Corporation
-44E4EE     (base 16)		WNC Corporation
-				No.20,Park Avenue II,Hsinchu Science Park
-				Hsin-Chu  R.O.C.  308
-				TW
+D4-4F-14   (hex)		Tesla,Inc.
+D44F14     (base 16)		Tesla,Inc.
+				3500 Deer Creek Rd.
+				PALO ALTO  CA  94304
+				US
 
 2C-9F-FB   (hex)		WNC Corporation
 2C9FFB     (base 16)		WNC Corporation
@@ -136730,6 +136712,42 @@ B8B7F1     (base 16)		WNC Corporation
 				Hsin-Chu  R.O.C.  308
 				TW
 
+00-1B-B1   (hex)		WNC Corporation
+001BB1     (base 16)		WNC Corporation
+				No. 10-1, Li-hsin Road I, Hsinchu Science Park,
+				Hsinchu    300
+				TW
+
+2C-DC-AD   (hex)		WNC Corporation
+2CDCAD     (base 16)		WNC Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
+
+B8-B7-F1   (hex)		WNC Corporation
+B8B7F1     (base 16)		WNC Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
+
+44-E4-EE   (hex)		WNC Corporation
+44E4EE     (base 16)		WNC Corporation
+				No.20,Park Avenue II,Hsinchu Science Park
+				Hsin-Chu  R.O.C.  308
+				TW
+
+7C-A2-36   (hex)		Verizon Connect
+7CA236     (base 16)		Verizon Connect
+				5055 North Point Pkwy
+				Alpharetta  GA  30022
+				US
+
+88-A6-8D   (hex)		Shanghai MXCHIP Information Technology Co., Ltd.
+88A68D     (base 16)		Shanghai MXCHIP Information Technology Co., Ltd.
+				9th Floor, No. 5 Building, 2145 Jinshajiang Rd., Putuo District
+				Shanghai    200333
+				CN
+
 28-2E-89   (hex)		WNC Corporation
 282E89     (base 16)		WNC Corporation
 				No.20,Park Avenue II,Hsinchu Science Park
@@ -136748,10 +136766,10 @@ B8B7F1     (base 16)		WNC Corporation
 				Hsin-Chu  R.O.C.  308
 				TW
 
-D4-4F-14   (hex)		Tesla,Inc.
-D44F14     (base 16)		Tesla,Inc.
-				3500 Deer Creek Rd.
-				PALO ALTO  CA  94304
+68-EF-A8   (hex)		AutomationDirect.com
+68EFA8     (base 16)		AutomationDirect.com
+				3505 Hutchinson Road
+				Cumming  GA  30040
 				US
 
 00-1E-D1   (hex)		TKH Security B.V.
@@ -136759,24 +136777,6 @@ D44F14     (base 16)		Tesla,Inc.
 				Paasheuvelweg 20
 				Amsterdam  NH  1105 BJ
 				NL
-
-68-EF-A8   (hex)		AutomationDirect.com
-68EFA8     (base 16)		AutomationDirect.com
-				3505 Hutchinson Road
-				Cumming  GA  30040
-				US
-
-7C-A2-36   (hex)		Verizon Connect
-7CA236     (base 16)		Verizon Connect
-				5055 North Point Pkwy
-				Alpharetta  GA  30022
-				US
-
-88-A6-8D   (hex)		Shanghai MXCHIP Information Technology Co., Ltd.
-88A68D     (base 16)		Shanghai MXCHIP Information Technology Co., Ltd.
-				9th Floor, No. 5 Building, 2145 Jinshajiang Rd., Putuo District
-				Shanghai    200333
-				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -182777,18 +182777,6 @@ F46C68     (base 16)		WNC Corporation
 				Saint Maur    94100
 				FR
 
-D8-33-2A   (hex)		Ruijie Networks Co.,LTD
-D8332A     (base 16)		Ruijie Networks Co.,LTD
-				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
-				Fuzhou    35000
-				CN
-
-C4-67-A1   (hex)		Accelight Technologies (Wuhan) Inc.
-C467A1     (base 16)		Accelight Technologies (Wuhan) Inc.
-				777 Guanggu 3rd, Bldg. #16, 5th Floor,
-				Wuhan  Hubei, P. R.  430205
-				CN
-
 24-D5-3B   (hex)		Motorola Mobility LLC, a Lenovo Company
 24D53B     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
@@ -182807,11 +182795,29 @@ C834E5     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
+C4-67-A1   (hex)		Accelight Technologies (Wuhan) Inc.
+C467A1     (base 16)		Accelight Technologies (Wuhan) Inc.
+				777 Guanggu 3rd, Bldg. #16, 5th Floor,
+				Wuhan  Hubei, P. R.  430205
+				CN
+
+D8-33-2A   (hex)		Ruijie Networks Co.,LTD
+D8332A     (base 16)		Ruijie Networks Co.,LTD
+				Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District
+				Fuzhou    35000
+				CN
+
 88-18-F1   (hex)		Nokia
 8818F1     (base 16)		Nokia
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+50-92-6A   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+50926A     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -228382,3 +228388,45 @@ F4E1FC     (base 16)		Hewlett Packard Enterprise
 				6280 America Center Dr
 				San Jose  CA  95002
 				US
+
+98-5B-76   (hex)		Vantiva Connected Home - Orange Belgium
+985B76     (base 16)		Vantiva Connected Home - Orange Belgium
+				4855 Pearchtree Industrial Blvd
+				Norcross  GA  30092
+				US
+
+5C-45-46   (hex)		Shenzhen Water World Information Co.,Ltd.
+5C4546     (base 16)		Shenzhen Water World Information Co.,Ltd.
+				1F, Building 3, DexinChang Wisdom Park, No. 23, Heping Road, Qinghua Community, Longhua Subdistrict, Longhua District
+				Shenzhen  Guangdong  518109
+				CN
+
+E4-7C-1A   (hex)		mercury corperation
+E47C1A     (base 16)		mercury corperation
+				90,gajaeul-ro,seo-gu,incheon
+				incheon    22830
+				KR
+
+28-B4-46   (hex)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+28B446     (base 16)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
+				Unit East Block22-24/F,Skyworth semiconductor design  Bldg., Gaoxin Ave.4.S.,Nanshan District,Shenzhen,China
+				SHENZHEN  GUANGDONG  518057
+				CN
+
+EC-3A-56   (hex)		AzureWave Technology Inc.
+EC3A56     (base 16)		AzureWave Technology Inc.
+				8F., No. 94, Baozhong Rd.
+				New Taipei City  Taiwan  231
+				TW
+
+08-F9-7E   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+08F97E     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
+50-FE-39   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+50FE39     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
