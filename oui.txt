@@ -25352,12 +25352,6 @@ B4C44E     (base 16)		VXL eTech Pvt Ltd
 				Gumi City  Gyeongsangbuk-Do  730-010
 				KR
 
-F8-10-37   (hex)		Atopia Systems, LP
-F81037     (base 16)		Atopia Systems, LP
-				681 N. Plano Road
-				Richardson  TX  75082
-				US
-
 70-7E-DE   (hex)		NASTEC LTD.
 707EDE     (base 16)		NASTEC LTD.
 				111-D, Krasnorechenskaya str.
@@ -46165,6 +46159,12 @@ BCD767     (base 16)		BAE Systems Apllied Intelligence
 				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
 				dongguan   guangdong  523000
 				CN
+
+F8-10-37   (hex)		ENTOUCH Controls
+F81037     (base 16)		ENTOUCH Controls
+				681 N. Plano Road
+				Richardson  TX  75082
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -137191,6 +137191,18 @@ F03012     (base 16)		Continental Autonomous Mobility Germany
 				1600 Amphitheatre Parkway
 				Mountain View  CA  94043
 				US
+
+D8-3A-36   (hex)		AltoBeam Inc.
+D83A36     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+F0-55-82   (hex)		Arashi Vision Inc.
+F05582     (base 16)		Arashi Vision Inc.
+				Room 1101, 1102, 1103, 11th Floor, Building 2, Jinlitong Financial Center, 1100 Xingye Road, Haiwang Community, Xin'an Street, Bao'an District, Shenzhen, Guangdong, China
+				Shenzhen    518000
+				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -229073,23 +229085,11 @@ E8F6D7     (base 16)		IEEE Registration Authority
 				Piscataway  NJ  08554
 				US
 
-04-39-CB   (hex)		Qingdao HaierTechnology Co.,Ltd
-0439CB     (base 16)		Qingdao HaierTechnology Co.,Ltd
-				Building C01,Haier Information Park,No.1 Haier Road
-				Qingdao    266101
-				CN
-
 38-9B-73   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 389B73     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
 				HO CHI MINH CITY  HO CHI MINH  820000
 				VN
-
-14-A4-54   (hex)		Mist Systems, Inc.
-14A454     (base 16)		Mist Systems, Inc.
-				1601 South De Anza Blvd, Suite 248
-				Cupertino  CA  95014
-				US
 
 28-BB-B2   (hex)		Infinix mobility limited
 28BBB2     (base 16)		Infinix mobility limited
@@ -229099,3 +229099,15 @@ E8F6D7     (base 16)		IEEE Registration Authority
 
 2C-AF-C4   (hex)		Private
 2CAFC4     (base 16)		Private
+
+14-A4-54   (hex)		Mist Systems, Inc.
+14A454     (base 16)		Mist Systems, Inc.
+				1601 South De Anza Blvd, Suite 248
+				Cupertino  CA  95014
+				US
+
+04-39-CB   (hex)		Qingdao HaierTechnology Co.,Ltd
+0439CB     (base 16)		Qingdao HaierTechnology Co.,Ltd
+				Building C01,Haier Information Park,No.1 Haier Road
+				Qingdao    266101
+				CN
