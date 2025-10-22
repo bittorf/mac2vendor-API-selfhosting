@@ -46148,12 +46148,6 @@ B85384     (base 16)		Xiaomi Communications Co Ltd
 				Ballerup    2750
 				DK
 
-BC-D7-67   (hex)		BAE Systems Apllied Intelligence
-BCD767     (base 16)		BAE Systems Apllied Intelligence
-				Waterside House, 170 Priestley Road, Surrey Research Park
-				Guildford  Surrey  GU2 7RQ
-				GB
-
 9C-CD-42   (hex)		Dongguan Liesheng Electronic Co., Ltd.
 9CCD42     (base 16)		Dongguan Liesheng Electronic Co., Ltd.
 				F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci
@@ -46165,6 +46159,12 @@ F81037     (base 16)		ENTOUCH Controls
 				681 N. Plano Road
 				Richardson  TX  75082
 				US
+
+BC-D7-67   (hex)		BAE Systems
+BCD767     (base 16)		BAE Systems
+				Waterside House, 170 Priestley Road, Surrey Research Park
+				Guildford  Surrey  GU2 7RQ
+				GB
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -91532,12 +91532,6 @@ F04EA4     (base 16)		HP Inc.
 				Spring  TX  77389
 				US
 
-0C-BF-B4   (hex)		IEEE Registration Authority
-0CBFB4     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 C8-33-74   (hex)		Zyxel Communications Corporation
 C83374     (base 16)		Zyxel Communications Corporation
 				No. 6 Innovation Road II, Science Park
@@ -91550,16 +91544,16 @@ A8DD9F     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				Shanghai    200233
 				CN
 
-74-67-5F   (hex)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
-74675F     (base 16)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
-				No.25 , THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE
-				KUNSHAN  SUZHOU  215300
-				CN
-
 E0-72-A1   (hex)		Espressif Inc.
 E072A1     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
+				CN
+
+74-67-5F   (hex)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
+74675F     (base 16)		COMPAL INFORMATION(KUNSHAN)CO.,LTD.
+				No.25 , THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE
+				KUNSHAN  SUZHOU  215300
 				CN
 
 AC-A7-04   (hex)		Espressif Inc.
@@ -91567,6 +91561,12 @@ ACA704     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
+
+0C-BF-B4   (hex)		IEEE Registration Authority
+0CBFB4     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 00-24-AE   (hex)		IDEMIA FRANCE SAS
 0024AE     (base 16)		IDEMIA FRANCE SAS
@@ -183412,6 +183412,12 @@ DC44B1     (base 16)		Hilti Corporation
 				Feldkircherstrasse 100
 				Schaan    9494
 				LI
+
+80-9F-E4   (hex)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
+809FE4     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
+				6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China
+				Shenzhen    518052
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
