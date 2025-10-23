@@ -55202,12 +55202,6 @@ FCE14F     (base 16)		BRK Brands, Inc.
 				Englewood  CO  80112
 				US
 
-3C-28-A6   (hex)		Alcatel-Lucent Enterprise (China)
-3C28A6     (base 16)		Alcatel-Lucent Enterprise (China)
-				2/F, Building 1, No.60 Naxian Road,Pudong
-				Shanghai  Shanghai  201210
-				CN
-
 50-50-A4   (hex)		Samsung Electronics Co.,Ltd
 5050A4     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
@@ -91579,6 +91573,18 @@ ACA704     (base 16)		Espressif Inc.
 				2 Place Samuel de Champlain
 				Courbevoie    92400
 				FR
+
+50-61-3F   (hex)		eero inc.
+50613F     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
+
+3C-28-A6   (hex)		ALE International
+3C28A6     (base 16)		ALE International
+				2/F, Building 1, No.60 Naxian Road,Pudong
+				Shanghai  Shanghai  201210
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -183437,6 +183443,12 @@ E0A366     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				Chicago  IL  60654
 				US
 
+F4-52-5B   (hex)		Antare Technology Ltd
+F4525B     (base 16)		Antare Technology Ltd
+				7 Bell Yard
+				London    WC2A 2JR
+				GB
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -192757,12 +192769,6 @@ E447B3     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen  guangdong  518057
 				CN
-
-FC-DB-21   (hex)		SAMSARA NETWORKS INC
-FCDB21     (base 16)		SAMSARA NETWORKS INC
-				525 York St
-				San Francisco  CA  94110
-				US
 
 E4-67-1E   (hex)		SHEN ZHEN NUO XIN CHENG TECHNOLOGY co., Ltd.
 E4671E     (base 16)		SHEN ZHEN NUO XIN CHENG TECHNOLOGY co., Ltd.
@@ -229141,3 +229147,15 @@ E8F6D7     (base 16)		IEEE Registration Authority
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
 				US
+
+FC-DB-21   (hex)		SAMSARA NETWORKS INC
+FCDB21     (base 16)		SAMSARA NETWORKS INC
+				1 De Haro St
+				San Francisco  CA  94103
+				US
+
+DC-83-BF   (hex)		Seiko Epson Corporation
+DC83BF     (base 16)		Seiko Epson Corporation
+				2070 Kotobuki Koaka
+				Matsumoto-shi  Nagano-ken  399-8702
+				JP
