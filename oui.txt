@@ -46130,6 +46130,12 @@ F81037     (base 16)		ENTOUCH Controls
 				Richardson  TX  75082
 				US
 
+20-2B-DA   (hex)		IEEE Registration Authority
+202BDA     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
 70-4B-CA   (hex)		Espressif Inc.
 704BCA     (base 16)		Espressif Inc.
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
@@ -46141,36 +46147,6 @@ F81037     (base 16)		ENTOUCH Controls
 				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
 				Shanghai  Shanghai  201203
 				CN
-
-C4-3D-C7   (hex)		NETGEAR
-C43DC7     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-4C-60-DE   (hex)		NETGEAR
-4C60DE     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-08-BD-43   (hex)		NETGEAR
-08BD43     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-B0-7F-B9   (hex)		NETGEAR
-B07FB9     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-78-D2-94   (hex)		NETGEAR
-78D294     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
 
 10-0C-6B   (hex)		NETGEAR
 100C6B     (base 16)		NETGEAR
@@ -46196,10 +46172,34 @@ B07FB9     (base 16)		NETGEAR
 				Dongguan  Guangdong  523860
 				CN
 
-20-2B-DA   (hex)		IEEE Registration Authority
-202BDA     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
+B0-7F-B9   (hex)		NETGEAR
+B07FB9     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+78-D2-94   (hex)		NETGEAR
+78D294     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+C4-3D-C7   (hex)		NETGEAR
+C43DC7     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+4C-60-DE   (hex)		NETGEAR
+4C60DE     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+08-BD-43   (hex)		NETGEAR
+08BD43     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
 				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -183497,29 +183497,29 @@ ACE6BB     (base 16)		Google, Inc.
 				San Jose  CA  95134
 				US
 
-30-46-9A   (hex)		NETGEAR
-30469A     (base 16)		NETGEAR
+E4-1B-43   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
+E41B43     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
+				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
+				Beijing  Beijing  100085
+				CN
+
+38-0F-E4   (hex)		Dedicated Network Partners Oy
+380FE4     (base 16)		Dedicated Network Partners Oy
+				Valimotie 13a
+				Helsinki    00380 
+				FI
+
+54-07-7D   (hex)		NETGEAR
+54077D     (base 16)		NETGEAR
 				3553 N. First Street
 				San Jose  CA  95134
 				US
 
-E0-46-9A   (hex)		NETGEAR
-E0469A     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-50-4A-6E   (hex)		NETGEAR
-504A6E     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-A0-04-60   (hex)		NETGEAR
-A00460     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
+E8-97-44   (hex)		LCFC(Hefei) Electronics Technology co., ltd
+E89744     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
+				No. 3188-1 Yungu Road (Comprehensive Bonded Zone), Hefei Economic & Technological Development Area，Anhui
+				HEFEI  ANHUI  230601
+				CN
 
 3C-37-86   (hex)		NETGEAR
 3C3786     (base 16)		NETGEAR
@@ -183551,18 +183551,6 @@ BCA511     (base 16)		NETGEAR
 				San Jose  CA  95134
 				US
 
-54-07-7D   (hex)		NETGEAR
-54077D     (base 16)		NETGEAR
-				3553 N. First Street
-				San Jose  CA  95134
-				US
-
-E8-97-44   (hex)		LCFC(Hefei) Electronics Technology co., ltd
-E89744     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
-				No. 3188-1 Yungu Road (Comprehensive Bonded Zone), Hefei Economic & Technological Development Area，Anhui
-				HEFEI  ANHUI  230601
-				CN
-
 60-A9-54   (hex)		Cisco Systems, Inc
 60A954     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
@@ -183575,17 +183563,35 @@ E89744     (base 16)		LCFC(Hefei) Electronics Technology co., ltd
 				San Jose  CA  94568
 				US
 
-E4-1B-43   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
-E41B43     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
-				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
-				Beijing  Beijing  100085
-				CN
+30-46-9A   (hex)		NETGEAR
+30469A     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
 
-38-0F-E4   (hex)		Dedicated Network Partners Oy
-380FE4     (base 16)		Dedicated Network Partners Oy
-				Valimotie 13a
-				Helsinki    00380 
-				FI
+E0-46-9A   (hex)		NETGEAR
+E0469A     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+A0-04-60   (hex)		NETGEAR
+A00460     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+50-4A-6E   (hex)		NETGEAR
+504A6E     (base 16)		NETGEAR
+				3553 N. First Street
+				San Jose  CA  95134
+				US
+
+28-B6-7C   (hex)		KEBODA Intelligent TECHNOLOGY CO., LTD.
+28B67C     (base 16)		KEBODA Intelligent TECHNOLOGY CO., LTD.
+				Building 7, Lane 36, Xuelin Road, Pudong New Area
+				Shanghai  Shanghai  200120
+				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
