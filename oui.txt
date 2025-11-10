@@ -23027,12 +23027,6 @@ A01917     (base 16)		Bertel S.p.a.
 				Fidenza  Parma  43036
 				IT
 
-24-F2-DD   (hex)		Radiant Zemax LLC
-24F2DD     (base 16)		Radiant Zemax LLC
-				22908 NE Alder Crest Dr NE Ste 100
-				Redmond  WA  98053
-				US
-
 A4-6E-79   (hex)		DFT System Co.Ltd
 A46E79     (base 16)		DFT System Co.Ltd
 				Room 6B XINHAOFANG Building
@@ -46262,6 +46256,12 @@ AC8AC7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+DC-04-5A   (hex)		Nanjing Qinheng Microelectronics Co., Ltd.
+DC045A     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
+				No.18, Ningshuang Road
+				 Nanjing  Jiangsu  210012
+				CN
+
 24-DB-94   (hex)		Juniper Networks
 24DB94     (base 16)		Juniper Networks
 				1133 Innovation Way
@@ -46274,11 +46274,17 @@ AC8AC7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Sunnyvale  CA  94089
 				US
 
-DC-04-5A   (hex)		Nanjing Qinheng Microelectronics Co., Ltd.
-DC045A     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
-				No.18, Ningshuang Road
-				 Nanjing  Jiangsu  210012
-				CN
+8C-77-79   (hex)		Arcadyan Corporation
+8C7779     (base 16)		Arcadyan Corporation
+				No.8, Sec.2, Guangfu Rd.
+				Hsinchu City  Hsinchu  30071
+				TW
+
+24-F2-DD   (hex)		Radiant Vision Systems, LLC
+24F2DD     (base 16)		Radiant Vision Systems, LLC
+				18640 NE 67th Ct.
+				Redmond  WA  98052
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -50082,12 +50088,6 @@ D8-9C-8E   (hex)		Comcast Cable Corporation
 D89C8E     (base 16)		Comcast Cable Corporation
 				1800 Arch Street
 				Philadelphia  PA  19103
-				US
-
-00-25-CA   (hex)		Laird Connectivity
-0025CA     (base 16)		Laird Connectivity
-				W66 N220 Commerce Court
-				Cedarburg  WI  53012
 				US
 
 E0-6C-C5   (hex)		Huawei Device Co., Ltd.
@@ -91766,6 +91766,24 @@ FC7288     (base 16)		Cisco Systems, Inc
 				Longmont  CO  80501
 				US
 
+60-B7-05   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+60B705     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+64-EB-94   (hex)		zte corporation
+64EB94     (base 16)		zte corporation
+				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
+				shenzhen   guangdong  518057
+				CN
+
+1C-70-55   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+1C7055     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
 BC-12-1F   (hex)		ACCTON TECHNOLOGY CORPORATION
 BC121F     (base 16)		ACCTON TECHNOLOGY CORPORATION
 				No.1, Creation Road 3, Hsinchu Science Park,
@@ -91784,23 +91802,11 @@ A0B53C     (base 16)		Vantiva Technologies Belgium
 				Edegem - Belgium    B-2650
 				BE
 
-64-EB-94   (hex)		zte corporation
-64EB94     (base 16)		zte corporation
-				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
-				shenzhen   guangdong  518057
-				CN
-
-1C-70-55   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-1C7055     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
-60-B7-05   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-60B705     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
+00-25-CA   (hex)		Ezurio, LLC
+0025CA     (base 16)		Ezurio, LLC
+				W66 N220 Commerce Court
+				Cedarburg  WI  53012
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -92854,12 +92860,6 @@ D452C7     (base 16)		Beijing L&S Lancom Platform Tech. Co., Ltd.
 				1 Infinite Loop
 				Cupertino  CA  95014
 				US
-
-B0-FB-15   (hex)		Laird Connectivity
-B0FB15     (base 16)		Laird Connectivity
-				3F.-1, No.145, Xianzheng 9th Rd.,
-				Zhubei    30251
-				TW
 
 80-C4-5D   (hex)		IPG Laser GmbH
 80C45D     (base 16)		IPG Laser GmbH
@@ -94909,12 +94909,6 @@ E838A0     (base 16)		Vizio, Inc
 				39 Tesla
 				Irvine  CA  92618
 				US
-
-EC-C0-7A   (hex)		Laird Connectivity
-ECC07A     (base 16)		Laird Connectivity
-				3F.-1, No.145, Xianzheng 9th Rd.,
-				Zhubei    30251
-				TW
 
 C8-1E-C2   (hex)		ITEL MOBILE LIMITED
 C81EC2     (base 16)		ITEL MOBILE LIMITED
@@ -137456,17 +137450,29 @@ E046EE     (base 16)		NETGEAR
 				Santa Clara    95054
 				US
 
-D8-78-F0   (hex)		Silicon Laboratories
-D878F0     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
+AC-EA-70   (hex)		ZUNDA Inc.
+ACEA70     (base 16)		ZUNDA Inc.
+				3/F Kamon Bldg, Shibuya 2-6-11
+				Shibuya-ku  Tokyo  150-0002
+				JP
+
+20-E1-5D   (hex)		TP-Link Systems Inc.
+20E15D     (base 16)		TP-Link Systems Inc.
+				10 Mauchly
+				 Irvine  CA  92618
 				US
 
-58-98-35   (hex)		Vantiva Technologies Belgium
-589835     (base 16)		Vantiva Technologies Belgium
-				Prins Boudewijnlaan 47
-				Edegem - Belgium    B-2650
-				BE
+1C-04-60   (hex)		NXP Semiconductors Taiwan Ltd.
+1C0460     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+38-FB-A0   (hex)		Shenzhen Baseus Technology CoLtd
+38FBA0     (base 16)		Shenzhen Baseus Technology CoLtd
+				2nd Floor, Building B, Baseus Intelligence Park, No.2008, Xuegang Rd,Gangtou Community,Bantian Street, Longgang District
+				Shenzhen    518172
+				CN
 
 C4-EA-1D   (hex)		Vantiva Technologies Belgium
 C4EA1D     (base 16)		Vantiva Technologies Belgium
@@ -137486,17 +137492,11 @@ D4351D     (base 16)		Vantiva Technologies Belgium
 				Edegem - Belgium    B-2650
 				BE
 
-38-FB-A0   (hex)		Shenzhen Baseus Technology CoLtd
-38FBA0     (base 16)		Shenzhen Baseus Technology CoLtd
-				2nd Floor, Building B, Baseus Intelligence Park, No.2008, Xuegang Rd,Gangtou Community,Bantian Street, Longgang District
-				Shenzhen    518172
+EC-5B-71   (hex)		Inventec(Chongqing) Corporation
+EC5B71     (base 16)		Inventec(Chongqing) Corporation
+				No.66 West District 2nd Rd, Shapingba District
+				Chongqing  Chongqing  401331
 				CN
-
-2C-2F-F4   (hex)		eero inc.
-2C2FF4     (base 16)		eero inc.
-				660 3rd Street 
-				San Francisco  CA  94107
-				US
 
 74-D0-82   (hex)		HISENSE VISUAL TECHNOLOGY CO.,LTD
 74D082     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
@@ -137504,35 +137504,41 @@ D4351D     (base 16)		Vantiva Technologies Belgium
 				Qingdao  Shandong  266510
 				CN
 
-AC-EA-70   (hex)		ZUNDA Inc.
-ACEA70     (base 16)		ZUNDA Inc.
-				3/F Kamon Bldg, Shibuya 2-6-11
-				Shibuya-ku  Tokyo  150-0002
-				JP
-
-20-E1-5D   (hex)		TP-Link Systems Inc.
-20E15D     (base 16)		TP-Link Systems Inc.
-				10 Mauchly
-				 Irvine  CA  92618
-				US
-
-1C-04-60   (hex)		NXP Semiconductors Taiwan Ltd.
-1C0460     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
-
 98-53-5F   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 98535F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
 
-EC-5B-71   (hex)		Inventec(Chongqing) Corporation
-EC5B71     (base 16)		Inventec(Chongqing) Corporation
-				No.66 West District 2nd Rd, Shapingba District
-				Chongqing  Chongqing  401331
-				CN
+D8-78-F0   (hex)		Silicon Laboratories
+D878F0     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+2C-2F-F4   (hex)		eero inc.
+2C2FF4     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
+
+58-98-35   (hex)		Vantiva Technologies Belgium
+589835     (base 16)		Vantiva Technologies Belgium
+				Prins Boudewijnlaan 47
+				Edegem - Belgium    B-2650
+				BE
+
+B0-FB-15   (hex)		Ezurio, LLC
+B0FB15     (base 16)		Ezurio, LLC
+				3F.-1, No.145, Xianzheng 9th Rd.,
+				Zhubei    30251
+				TW
+
+EC-C0-7A   (hex)		Ezurio, LLC
+ECC07A     (base 16)		Ezurio, LLC
+				3F.-1, No.145, Xianzheng 9th Rd.,
+				Zhubei    30251
+				TW
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -141438,12 +141444,6 @@ FCA05A     (base 16)		Oray.com co., LTD.
 90486C     (base 16)		Ring LLC
 				1523 26th St
 				Santa Monica  CA  90404
-				US
-
-C0-EE-40   (hex)		Laird Connectivity
-C0EE40     (base 16)		Laird Connectivity
-				50 South Main St
-				Akron    44308
 				US
 
 30-04-5C   (hex)		Shenzhen SuperElectron Technology Co.,Ltd.
@@ -183857,6 +183857,24 @@ FCA27E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+C0-EE-40   (hex)		Ezurio, LLC
+C0EE40     (base 16)		Ezurio, LLC
+				50 South Main St
+				Akron    44308
+				US
+
+64-F6-4D   (hex)		CELESTICA INC.
+64F64D     (base 16)		CELESTICA INC.
+				1900-5140 Yonge Street PO Box 42   
+				Toronto  Ontario  M2N 6L7
+				CA
+
+48-FC-7C   (hex)		Shenzhen Huidu Technology Co., Ltd.
+48FC7C     (base 16)		Shenzhen Huidu Technology Co., Ltd.
+				18F, No. 196 Tangtou Street, Shiyan Town, Baoan District, Shenzhen
+				Shenzhen    518000
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -186013,12 +186031,6 @@ CC5830     (base 16)		Sagemcom Broadband SAS
 				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
 				Beijing  Beijing  100085
 				CN
-
-D8-03-1A   (hex)		Laird Connectivity
-D8031A     (base 16)		Laird Connectivity
-				3F.-1, No.145, Xianzheng 9th Rd.,
-				Zhubei    30251
-				TW
 
 00-2B-F5   (hex)		BUFFALO.INC
 002BF5     (base 16)		BUFFALO.INC
@@ -188281,12 +188293,6 @@ BC2247     (base 16)		New H3C Technologies Co., Ltd
 				656 West Randolph, Suite 2E
 				Chicago  IL  60661
 				US
-
-18-C2-93   (hex)		Laird Connectivity
-18C293     (base 16)		Laird Connectivity
-				3F.-1, No.145, Xianzheng 9th Rd.,
-				Zhubei    30251
-				TW
 
 00-0A-C2   (hex)		Wuhan FiberHome Digital Technology Co.,Ltd.
 000AC2     (base 16)		Wuhan FiberHome Digital Technology Co.,Ltd.
@@ -223532,12 +223538,6 @@ D802C0     (base 16)		Extreme Networks Headquarters
 				Reno  NV  89507
 				US
 
-E8-CB-F5   (hex)		Laird Connectivity
-E8CBF5     (base 16)		Laird Connectivity
-				3F.-1, No.145, Xianzheng 9th Rd.,
-				Zhubei    30251
-				TW
-
 98-1C-42   (hex)		LAIIER
 981C42     (base 16)		LAIIER
 				98 Commercial Street
@@ -228941,12 +228941,6 @@ D42F4B     (base 16)		Hon Hai Precision Industry Co.,LTD
 				TAIPEI  66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI   33859
 				CN
 
-20-0E-0F   (hex)		Panasonic Marketing Middle East & Africa FZE
-200E0F     (base 16)		Panasonic Marketing Middle East & Africa FZE
-				P.OBox17985JebelAli
-				Dubai  Dubai  17985
-				AE
-
 90-29-62   (hex)		Linkpower Microelectronics Co., Ltd.
 902962     (base 16)		Linkpower Microelectronics Co., Ltd.
 				905, B1, 999-8, Gaolang East Road, Wuxi Economic Development Zone, Jiangsu Province
@@ -229639,3 +229633,33 @@ ACA7F1     (base 16)		TP-Link Systems Inc.
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+20-0E-0F   (hex)		Panasonic Marketing Middle East & Africa FZE
+200E0F     (base 16)		Panasonic Marketing Middle East & Africa FZE
+				P.O Box 17985 Jebel Ali
+				Dubai  Dubai  17985
+				AE
+
+E8-CB-F5   (hex)		Ezurio, LLC
+E8CBF5     (base 16)		Ezurio, LLC
+				3F.-1, No.145, Xianzheng 9th Rd.,
+				Zhubei    30251
+				TW
+
+D8-03-1A   (hex)		Ezurio, LLC
+D8031A     (base 16)		Ezurio, LLC
+				3F.-1, No.145, Xianzheng 9th Rd.,
+				Zhubei    30251
+				TW
+
+18-C2-93   (hex)		Ezurio, LLC
+18C293     (base 16)		Ezurio, LLC
+				3F.-1, No.145, Xianzheng 9th Rd.,
+				Zhubei    30251
+				TW
+
+88-F9-C0   (hex)		KTS Kommunikationstechnik und Systeme GmbH
+88F9C0     (base 16)		KTS Kommunikationstechnik und Systeme GmbH
+				Schlossstrasse 123
+				Moenchengladbach  NRW  41238
+				DE
