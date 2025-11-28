@@ -46436,6 +46436,12 @@ E01ADF     (base 16)		Google, Inc.
 				Mountain View  CA  94043
 				US
 
+C8-91-43   (hex)		Nintendo Co.,Ltd
+C89143     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -184343,12 +184349,6 @@ CC7645     (base 16)		Microsoft Corporation
 				Singapore    068902
 				SG
 
-C8-74-1B   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
-C8741B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
-				No.5 DongXin Road
-				Wuhan  Hubei  430074
-				CN
-
 C8-AD-E7   (hex)		Shenzhen Shengxi Industrial Co.,Ltd
 C8ADE7     (base 16)		Shenzhen Shengxi Industrial Co.,Ltd
 				Unit 402, Building 10, Yuanling New Village, Yuanling Community
@@ -184361,19 +184361,22 @@ AC3DFA     (base 16)		Hangzhou Huacheng Network Technology Co.,Ltd
 				Hangzhou    311200
 				CN
 
-8C-A4-54   (hex)		Private
-8CA454     (base 16)		Private
-
-64-A3-37   (hex)		Garmin International
-64A337     (base 16)		Garmin International
-				1200 E. 151st St
-				Olathe  KS  66062
-				US
-
 54-56-18   (hex)		Huawei Device Co., Ltd.
 545618     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+8C-5D-54   (hex)		Kisi
+8C5D54     (base 16)		Kisi
+				45 Main St
+				Brooklyn  NY  11210
+				US
+
+C8-74-1B   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
+C8741B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+				No.5 DongXin Road
+				Wuhan  Hubei  430074
 				CN
 
 F0-16-1D   (hex)		Espressif Inc.
@@ -184382,11 +184385,14 @@ F0161D     (base 16)		Espressif Inc.
 				Shanghai  Shanghai  201203
 				CN
 
-8C-5D-54   (hex)		Kisi
-8C5D54     (base 16)		Kisi
-				45 Main St
-				Brooklyn  NY  11210
+64-A3-37   (hex)		Garmin International
+64A337     (base 16)		Garmin International
+				1200 E. 151st St
+				Olathe  KS  66062
 				US
+
+8C-A4-54   (hex)		Private
+8CA454     (base 16)		Private
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
