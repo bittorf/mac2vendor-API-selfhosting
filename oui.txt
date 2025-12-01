@@ -46448,6 +46448,18 @@ D098B1     (base 16)		GScoolink Microelectronics (Beijing) Co.,LTD
 				Beijing  Beijing  100193
 				CN
 
+70-3A-8C   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+703A8C     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+18-6C-60   (hex)		Jifeline Networks B.V.
+186C60     (base 16)		Jifeline Networks B.V.
+				Zweihaak 1
+				Werkendam    4251 LT
+				NL
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -137894,30 +137906,6 @@ B082E2     (base 16)		ASUSTek COMPUTER INC.
 				Cupertino  CA  95014
 				US
 
-6C-68-A4   (hex)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
-6C68A4     (base 16)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
-				13/F, Building 1, No.13 Bohua 4th Road,  Huangpu District
-				Guangzhou  Guangdong  510663
-				CN
-
-90-C9-52   (hex)		Durin, Inc
-90C952     (base 16)		Durin, Inc
-				440 N Wolfe Rd
-				Sunnyvale  CA  94085
-				US
-
-A0-FD-D9   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
-A0FDD9     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
-				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
-				Huizhou  Guangdong  516025
-				CN
-
-BC-2B-1E   (hex)		Cresyn Co., Ltd.
-BC2B1E     (base 16)		Cresyn Co., Ltd.
-				CRESYN B/D, Gangnam-daero 107-gil, Seocho-gu, Seoul
-				Seoul  CRESYN B/D, Gangnam-daero 107-gil  06254
-				KR
-
 EC-1A-C3   (hex)		Ugreen Group Limited
 EC1AC3     (base 16)		Ugreen Group Limited
 				4F, Plant 6, 1F-6/F, Block 7, YuAn Zone, Gaofeng Community, Dalang Street, Longhua District
@@ -137936,11 +137924,35 @@ BCBCCA     (base 16)		Huawei Device Co., Ltd.
 				Dongguan  Guangdong  523808
 				CN
 
+A0-FD-D9   (hex)		UNIONMAN TECHNOLOGY CO.,LTD
+A0FDD9     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
+				No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway
+				Huizhou  Guangdong  516025
+				CN
+
+BC-2B-1E   (hex)		Cresyn Co., Ltd.
+BC2B1E     (base 16)		Cresyn Co., Ltd.
+				CRESYN B/D, Gangnam-daero 107-gil, Seocho-gu, Seoul
+				Seoul  CRESYN B/D, Gangnam-daero 107-gil  06254
+				KR
+
+6C-68-A4   (hex)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
+6C68A4     (base 16)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
+				13/F, Building 1, No.13 Bohua 4th Road,  Huangpu District
+				Guangzhou  Guangdong  510663
+				CN
+
 A4-C0-B0   (hex)		Drivenets
 A4C0B0     (base 16)		Drivenets
 				1st Zarhin St.
 				Raanana  Israel  4366235
 				IL
+
+90-C9-52   (hex)		Durin, Inc
+90C952     (base 16)		Durin, Inc
+				440 N Wolfe Rd
+				Sunnyvale  CA  94085
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -184406,6 +184418,12 @@ F0161D     (base 16)		Espressif Inc.
 				Chicago  IL  60654
 				US
 
+58-50-9F   (hex)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+58509F     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+				B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China
+				Nanning  Guangxi  530007
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -230322,4 +230340,10 @@ F8-91-F5   (hex)		Dingtian Technologies Co., Ltd
 F891F5     (base 16)		Dingtian Technologies Co., Ltd
 				Rm.3306, Building6, Runyueshan, No.33 Huangzhukeng Rd.,Biling Street,Pingshan District
 				Shenzhen  Guangdong  518100
+				CN
+
+4C-43-F6   (hex)		SZ DJI TECHNOLOGY CO.,LTD
+4C43F6     (base 16)		SZ DJI TECHNOLOGY CO.,LTD
+				DJI Sky City, No55 Xianyuan Road, Nanshan District
+				Shenzhen  Guangdong  518057
 				CN
