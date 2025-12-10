@@ -46484,30 +46484,6 @@ C8AFF0     (base 16)		CDVI Wireless SpA
 				San Francisco    94158
 				US
 
-70-AD-43   (hex)		Blink by Amazon 
-70AD43     (base 16)		Blink by Amazon 
-				100 Riverpark Drive
-				North Reading   MA  01864
-				US
-
-88-5E-54   (hex)		Samsung Electronics Co.,Ltd
-885E54     (base 16)		Samsung Electronics Co.,Ltd
-				129, Samsung-ro, Youngtongl-Gu
-				Suwon  Gyeonggi-Do  16677
-				KR
-
-5C-3A-A2   (hex)		Silicon Laboratories
-5C3AA2     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-CC-AF-E3   (hex)		Amazon Technologies Inc.
-CCAFE3     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
 44-0F-B4   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 440FB4     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
@@ -46526,11 +46502,29 @@ E4FAE4     (base 16)		Shenzhen SDMC Technology CP,.LTD
 				Gumi  Gyeongbuk  730-350
 				KR
 
+88-5E-54   (hex)		Samsung Electronics Co.,Ltd
+885E54     (base 16)		Samsung Electronics Co.,Ltd
+				129, Samsung-ro, Youngtongl-Gu
+				Suwon  Gyeonggi-Do  16677
+				KR
+
 8C-A3-EC   (hex)		Samsung Electronics Co.,Ltd
 8CA3EC     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+5C-3A-A2   (hex)		Silicon Laboratories
+5C3AA2     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
+CC-AF-E3   (hex)		Amazon Technologies Inc.
+CCAFE3     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
 
 14-C1-9F   (hex)		Espressif Inc.
 14C19F     (base 16)		Espressif Inc.
@@ -46542,6 +46536,12 @@ AC-3A-E2   (hex)		NVIDIA Corporation
 AC3AE2     (base 16)		NVIDIA Corporation
 				2701 San Tomas Expressway
 				Santa Clara  CA  95050
+				US
+
+70-AD-43   (hex)		Blink by Amazon 
+70AD43     (base 16)		Blink by Amazon 
+				100 Riverpark Drive
+				North Reading   MA  01864
 				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -92286,6 +92286,18 @@ AC-D3-FB   (hex)		Arycs Technologies Inc
 ACD3FB     (base 16)		Arycs Technologies Inc
 				718 University Ave Suite 200
 				Los Gatos    95032
+				US
+
+2C-9D-90   (hex)		Mellanox Technologies, Inc.
+2C9D90     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
+
+E4-6D-AB   (hex)		Mellanox Technologies, Inc.
+E46DAB     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
