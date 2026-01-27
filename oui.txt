@@ -186161,6 +186161,12 @@ C47BE3     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+B8-CC-38   (hex)		Shenzhen Yinwang Intelligent Technologies Co., Ltd.
+B8CC38     (base 16)		Shenzhen Yinwang Intelligent Technologies Co., Ltd.
+				Room101, Building A1, No.1, Jingyue Road, Jiulongshan Community, Fucheng Street, Longhua District 
+				Shenzhen  Guangdong  518110
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -232445,52 +232451,16 @@ A4CB8F     (base 16)		Espressif Inc.
 				GUMI  GYEONG BUK  730-030
 				KR
 
-44-61-DF   (hex)		Skyquad Electronics & Appliances Pvt. Ltd.
-4461DF     (base 16)		Skyquad Electronics & Appliances Pvt. Ltd.
-				12-50/4/A, Adj to Industrial Estate, MedchalR R District, Hyderabad - 501401, Telangana, India.
-				Hyderabad  Telangana  501401
-				IN
+4C-30-6A   (hex)		Nintendo Co.,Ltd
+4C306A     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
 
-60-A1-FE   (hex)		HPRO-Control
-60A1FE     (base 16)		HPRO-Control
-				8500 Balboa Blvd
-				Northridge  CA  91329
-				US
-
-68-09-47   (hex)		Espressif Inc.
-680947     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-70-AF-09   (hex)		Espressif Inc.
-70AF09     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
-90-47-C2   (hex)		Intel Corporate
-9047C2     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-48-40-D5   (hex)		Intel Corporate
-4840D5     (base 16)		Intel Corporate
-				Lot 8, Jalan Hi-Tech 2/3  
-				Kulim  Kedah  09000
-				MY
-
-EC-58-65   (hex)		Shenzhen Xinguodu Technology Co., Ltd
-EC5865     (base 16)		Shenzhen Xinguodu Technology Co., Ltd
-				17B, Jinson Building, Tairan 4th Road, Shatou Subdistrict, Futian District
-				Shenzhen  Guangdong  518048
-				CN
-
-1C-8C-6E   (hex)		Arista Networks
-1C8C6E     (base 16)		Arista Networks
-				5453 Great America Parkway
-				Santa Clara  CA  95054
+2C-2B-DB   (hex)		eero inc.
+2C2BDB     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
 				US
 
 DC-F3-4C   (hex)		PT HAN SUNG ELECTORONICS INDONESIA
@@ -232511,14 +232481,50 @@ FCEFD7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
-4C-30-6A   (hex)		Nintendo Co.,Ltd
-4C306A     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
+EC-58-65   (hex)		Shenzhen Xinguodu Technology Co., Ltd
+EC5865     (base 16)		Shenzhen Xinguodu Technology Co., Ltd
+				17B, Jinson Building, Tairan 4th Road, Shatou Subdistrict, Futian District
+				Shenzhen  Guangdong  518048
+				CN
 
-2C-2B-DB   (hex)		eero inc.
-2C2BDB     (base 16)		eero inc.
-				660 3rd Street 
-				San Francisco  CA  94107
+68-09-47   (hex)		Espressif Inc.
+680947     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+70-AF-09   (hex)		Espressif Inc.
+70AF09     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+44-61-DF   (hex)		Skyquad Electronics & Appliances Pvt. Ltd.
+4461DF     (base 16)		Skyquad Electronics & Appliances Pvt. Ltd.
+				12-50/4/A, Adj to Industrial Estate, MedchalR R District, Hyderabad - 501401, Telangana, India.
+				Hyderabad  Telangana  501401
+				IN
+
+60-A1-FE   (hex)		HPRO-Control
+60A1FE     (base 16)		HPRO-Control
+				8500 Balboa Blvd
+				Northridge  CA  91329
+				US
+
+90-47-C2   (hex)		Intel Corporate
+9047C2     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+48-40-D5   (hex)		Intel Corporate
+4840D5     (base 16)		Intel Corporate
+				Lot 8, Jalan Hi-Tech 2/3  
+				Kulim  Kedah  09000
+				MY
+
+1C-8C-6E   (hex)		Arista Networks
+1C8C6E     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
 				US
