@@ -46904,6 +46904,12 @@ E4729D     (base 16)		Nokia Shanghai Bell Co., Ltd.
 				HEFEI  ANHUI  230601
 				CN
 
+A4-08-53   (hex)		Nokia Solutions and Networks India Private Limited
+A40853     (base 16)		Nokia Solutions and Networks India Private Limited
+				Plot 45, Fathima NagarNemilicherry,Chrompet
+				Chennai  Taminadu  600044
+				IN
+
 24-C0-13   (hex)		zte corporation
 24C013     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
@@ -46922,11 +46928,11 @@ A02605     (base 16)		Belden Hirschmann industries (Suzhou) Limited
 				 Suzhou   Jiangsu   215332
 				CN
 
-A4-08-53   (hex)		Nokia Solutions and Networks India Private Limited
-A40853     (base 16)		Nokia Solutions and Networks India Private Limited
-				Plot 45, Fathima NagarNemilicherry,Chrompet
-				Chennai  Taminadu  600044
-				IN
+C0-2F-CD   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+C02FCD     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
 
 F8-84-75   (hex)		i5LED, LLC
 F88475     (base 16)		i5LED, LLC
@@ -46939,6 +46945,12 @@ F88475     (base 16)		i5LED, LLC
 				5701 N Pima Rd
 				Scottsdale  AZ  85250
 				US
+
+04-DB-D9   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+04DBD9     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -93106,6 +93118,12 @@ E8EA7C     (base 16)		Shenzhen Amazwear Holdings Co., Ltd
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+68-12-68   (hex)		Quectel Wireless Solutions Co.,Ltd.
+681268     (base 16)		Quectel Wireless Solutions Co.,Ltd.
+				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
+				Shanghai    200233
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -139421,6 +139439,30 @@ E4C801     (base 16)		BLU Products Inc
 				San Jose  CA  94568
 				US
 
+44-63-C2   (hex)		Zyxel Communications Corporation
+4463C2     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
+
+F0-74-C1   (hex)		Blink by Amazon 
+F074C1     (base 16)		Blink by Amazon 
+				100 Riverpark Drive
+				North Reading   MA  01864
+				US
+
+18-14-54   (hex)		CIG SHANGHAI CO LTD
+181454     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+9C-FA-96   (hex)		T3 Technology Co., Ltd.
+9CFA96     (base 16)		T3 Technology Co., Ltd.
+				No.65/113, Chamnan Phenjati, 12A Floor, Rama9 road
+				Bangkok  Bangkok  10310
+				TH
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -159331,9 +159373,6 @@ F4E926     (base 16)		Tianjin Zanpu Technology Inc.
 				3F Haiyi International Center, Huayuan Industrial Park, Tianjin
 				Tianjin  Tianjin  300384
 				CN
-
-90-6F-18   (hex)		Private
-906F18     (base 16)		Private
 
 98-CB-27   (hex)		Galore Networks Pvt. Ltd.
 98CB27     (base 16)		Galore Networks Pvt. Ltd.
@@ -186417,6 +186456,24 @@ D489C1     (base 16)		Ubiquiti Inc
 847CEE     (base 16)		Cisco Systems, Inc
 				80 West Tasman Drive
 				San Jose  CA  94568
+				US
+
+08-95-36   (hex)		Actiontec Electronics Inc.
+089536     (base 16)		Actiontec Electronics Inc.
+				2445 Augustine Dr #501
+				Santa Clara   CA  95054
+				US
+
+08-9B-27   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+089B27     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
+				HO CHI MINH CITY  HO CHI MINH  820000
+				VN
+
+90-6F-18   (hex)		Afero, Inc.
+906F18     (base 16)		Afero, Inc.
+				4410 El Camino Real, Suite 200
+				Los Altos    94022
 				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
@@ -232840,3 +232897,9 @@ E8A927     (base 16)		LEAR
 				80 West Tasman Drive
 				San Jose  CA  94568
 				US
+
+80-C4-29   (hex)		Renesas Electronics Operations Services Limited
+80C429     (base 16)		Renesas Electronics Operations Services Limited
+				Dukes Meadow, Millboard Raod Bourne End BU
+				Bourne End BU    SL8 5FH
+				GB
