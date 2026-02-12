@@ -46784,12 +46784,6 @@ ECF33C     (base 16)		Intel Corporate
 				Shanghai  Shanghai  201203
 				CN
 
-50-EE-87   (hex)		HPRO-Control
-50EE87     (base 16)		HPRO-Control
-				8500 Balboa Blvd
-				Northridge  CA  91329
-				US
-
 E4-06-E0   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 E406E0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -46990,6 +46984,12 @@ EC73F6     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Anzhou, Industrial Park
 				Mianyang  Sichuan  622650
 				CN
+
+50-EE-87   (hex)		HPRO
+50EE87     (base 16)		HPRO
+				8500 Balboa Blvd
+				Northridge  CA  91329
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -93192,6 +93192,12 @@ B4C0C3     (base 16)		TP-Link Systems Inc.
 0005BA     (base 16)		XK22 Enterprises, LLC
 				2646 Wooster Rd. 
 				Rocky River  OH  44116
+				US
+
+D0-C6-BE   (hex)		HPRO-Video
+D0C6BE     (base 16)		HPRO-Video
+				8500 Balboa Blvd
+				Northridge  CA  91329
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -189098,12 +189104,6 @@ A43F51     (base 16)		Shenzhen Benew Technology  Co.,Ltd.
 				Shenzhen    518057
 				CN
 
-A4-18-94   (hex)		Bosch Security Systems B.V.
-A41894     (base 16)		Bosch Security Systems B.V.
-				Torenalle 49
-				Eindhoven    5617 BA
-				NL
-
 8C-CD-FE   (hex)		AMPAK Technology,Inc.
 8CCDFE     (base 16)		AMPAK Technology,Inc.
 				3F, No.15-1 Zhonghua Road, Hsinchu Industrail Park, Hukou,
@@ -232925,12 +232925,6 @@ EC5865     (base 16)		Shenzhen Xinguodu Technology Co., Ltd
 				Hyderabad  Telangana  501401
 				IN
 
-60-A1-FE   (hex)		HPRO-Control
-60A1FE     (base 16)		HPRO-Control
-				8500 Balboa Blvd
-				Northridge  CA  91329
-				US
-
 90-47-C2   (hex)		Intel Corporate
 9047C2     (base 16)		Intel Corporate
 				Lot 8, Jalan Hi-Tech 2/3  
@@ -233074,3 +233068,15 @@ B03731     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 				Room 1316, 1st Floor, Building 12, Jianzhong Road, Xisanqi Building Materials City, Haidian District, Beijing, China
 				Beijing    100096
 				CN
+
+60-A1-FE   (hex)		HPRO
+60A1FE     (base 16)		HPRO
+				8500 Balboa Blvd
+				Northridge  CA  91329
+				US
+
+A4-18-94   (hex)		IQSIGHT B.V.
+A41894     (base 16)		IQSIGHT B.V.
+				Achtseweg Zuid 173
+				Eindhoven    5651 GW
+				NL
