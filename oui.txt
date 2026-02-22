@@ -46592,12 +46592,6 @@ D02C39     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-00-26-89   (hex)		General Dynamics Land Systems Inc.
-002689     (base 16)		General Dynamics Land Systems Inc.
-				1231 Tech Court
-				Westminster  MD  21157
-				US
-
 1C-FF-3F   (hex)		Cust2mate
 1CFF3F     (base 16)		Cust2mate
 				4 Ariel Sharon St
@@ -46940,18 +46934,6 @@ F88475     (base 16)		i5LED, LLC
 				Scottsdale  AZ  85250
 				US
 
-04-DB-D9   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-04DBD9     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
-				NO.18 HAIBIN ROAD,
-				DONG GUAN  GUANG DONG  523860
-				CN
-
-FC-8F-A4   (hex)		NXP Semiconductors Taiwan Ltd.
-FC8FA4     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
-
 A4-61-77   (hex)		AMOSENSE
 A46177     (base 16)		AMOSENSE
 				Narutu street 56
@@ -46967,12 +46949,6 @@ A46177     (base 16)		AMOSENSE
 				Guangzhou  Guangdong  510530
 				CN
 
-90-DF-06   (hex)		Ciena Corporation
-90DF06     (base 16)		Ciena Corporation
-				7035 Ridge Road
-				Hanover  MD  21076
-				US
-
 50-EE-9B   (hex)		AltoBeam Inc.
 50EE9B     (base 16)		AltoBeam Inc.
 				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
@@ -46985,10 +46961,46 @@ EC73F6     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Mianyang  Sichuan  622650
 				CN
 
+04-DB-D9   (hex)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+04DBD9     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+				NO.18 HAIBIN ROAD,
+				DONG GUAN  GUANG DONG  523860
+				CN
+
+FC-8F-A4   (hex)		NXP Semiconductors Taiwan Ltd.
+FC8FA4     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
+2C-DE-F5   (hex)		TVS REGZA Corporation
+2CDEF5     (base 16)		TVS REGZA Corporation
+				19F, Kowa Kawasaki West Exit Building66-2 Horikawa-cho, Saiwai-ku
+				Kawasaki-shi  Kanagawa  2120013
+				JP
+
+90-DF-06   (hex)		Ciena Corporation
+90DF06     (base 16)		Ciena Corporation
+				7035 Ridge Road
+				Hanover  MD  21076
+				US
+
 50-EE-87   (hex)		HPRO
 50EE87     (base 16)		HPRO
 				8500 Balboa Blvd
 				Northridge  CA  91329
+				US
+
+00-26-89   (hex)		General Dynamics Land Systems Inc.
+002689     (base 16)		General Dynamics Land Systems Inc.
+				38500 Mound Road
+				Sterling Heights  MI  48310-3200
+				US
+
+0C-6F-8B   (hex)		Apple, Inc.
+0C6F8B     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
@@ -93176,12 +93188,6 @@ B4C0C3     (base 16)		TP-Link Systems Inc.
 				Rocky River  OH  44116
 				US
 
-20-33-89   (hex)		Google, Inc.
-203389     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
-
 34-4A-86   (hex)		Honor Device Co., Ltd.
 344A86     (base 16)		Honor Device Co., Ltd.
 				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
@@ -93194,16 +93200,64 @@ DC69CC     (base 16)		LG Innotek
 				Gwangju  Gwangsan-gu  506-731
 				KR
 
+C0-2D-10   (hex)		MOHAN ELECTRONICS AND SYSTEMS
+C02D10     (base 16)		MOHAN ELECTRONICS AND SYSTEMS
+				571, STREET NO. 6, CHANDERLOK, SHAHDARA, DELHI
+				DELHI  DELHI  110093
+				IN
+
+74-98-F4   (hex)		BUFFALO.INC
+7498F4     (base 16)		BUFFALO.INC
+				AKAMONDORI Bld.,30-20,Ohsu 3-chome,Naka-ku
+				Nagoya  Aichi Pref.  460-8315
+				JP
+
+0C-83-F4   (hex)		Canopy Works, Inc.
+0C83F4     (base 16)		Canopy Works, Inc.
+				1875 Mission St, Ste 103
+				San Francisco  CA  94103
+				US
+
+20-33-89   (hex)		Google, Inc.
+203389     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
+
 D0-C6-BE   (hex)		HPRO-Video
 D0C6BE     (base 16)		HPRO-Video
 				8500 Balboa Blvd
 				Northridge  CA  91329
 				US
 
-0C-83-F4   (hex)		Canopy Works, Inc.
-0C83F4     (base 16)		Canopy Works, Inc.
-				1875 Mission St, Ste 103
-				San Francisco  CA  94103
+F8-1E-49   (hex)		Apple, Inc.
+F81E49     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+BC-74-EA   (hex)		Apple, Inc.
+BC74EA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+70-AE-2A   (hex)		Apple, Inc.
+70AE2A     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+18-B8-42   (hex)		Apple, Inc.
+18B842     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+2C-1C-F7   (hex)		Apple, Inc.
+2C1CF7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
@@ -139586,6 +139640,30 @@ BC0023     (base 16)		Honor Device Co., Ltd.
 				Beijing  Beijing  100192
 				CN
 
+8C-4E-BB   (hex)		Amazon Technologies Inc.
+8C4EBB     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+EC-31-5F   (hex)		Amazon Technologies Inc.
+EC315F     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+70-96-84   (hex)		Apple, Inc.
+709684     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+CC-BE-61   (hex)		Apple, Inc.
+CCBE61     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District
@@ -146677,12 +146755,6 @@ FCD436     (base 16)		Motorola Mobility LLC, a Lenovo Company
 				222 West Merchandise Mart Plaza
 				Chicago  IL  60654
 				US
-
-18-4F-5D   (hex)		JRC Mobility Inc.
-184F5D     (base 16)		JRC Mobility Inc.
-				NAKANO CENTRAL PARK EAST 10-1, Nakano 4-chome
-				Nakano-ku  Tokyo  164-8570
-				JP
 
 10-3F-44   (hex)		Xiaomi Communications Co Ltd
 103F44     (base 16)		Xiaomi Communications Co Ltd
@@ -186623,6 +186695,42 @@ C03A55     (base 16)		TP-Link Systems Inc.
 				Los Altos    94022
 				US
 
+B8-87-88   (hex)		HP Inc.
+B88788     (base 16)		HP Inc.
+				10300 Energy Dr
+				Spring  TX  77389
+				US
+
+A8-5F-61   (hex)		Apple, Inc.
+A85F61     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+C4-F4-45   (hex)		Apple, Inc.
+C4F445     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+58-56-AA   (hex)		Apple, Inc.
+5856AA     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+F8-CB-15   (hex)		Apple, Inc.
+F8CB15     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+18-4F-5D   (hex)		Japan Radio Co., Ltd
+184F5D     (base 16)		Japan Radio Co., Ltd
+				NAKANO CENTRAL PARK EAST 10-1, Nakano 4-chome
+				Nakano-ku  Tokyo  164-8570
+				JP
+
 6C-28-13   (hex)		nFore Technology Co., Ltd.
 6C2813     (base 16)		nFore Technology Co., Ltd.
 				5F, No.31, Ln. 258, Ruiguang Rd., Neihu Dist., 
@@ -186633,6 +186741,18 @@ C03A55     (base 16)		TP-Link Systems Inc.
 08357D     (base 16)		Microsoft Corporation
 				One Microsoft Way
 				REDMOND  WA  98052
+				US
+
+D4-CE-40   (hex)		Apple, Inc.
+D4CE40     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+88-70-15   (hex)		Apple, Inc.
+887015     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
 				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
@@ -233033,18 +233153,6 @@ E8A927     (base 16)		LEAR
 				5651 GW Eindhoven  Eindhoven  5651
 				NL
 
-58-8C-CF   (hex)		Silicon Laboratories
-588CCF     (base 16)		Silicon Laboratories
-				 400 West Cesar Chavez
-				Austin  TX  78701
-				US
-
-44-10-30   (hex)		Google, Inc.
-441030     (base 16)		Google, Inc.
-				1600 Amphitheatre Parkway
-				Mountain View  CA  94043
-				US
-
 50-C3-A2   (hex)		nFore Technology Co., Ltd.
 50C3A2     (base 16)		nFore Technology Co., Ltd.
 				5F., No.31, Ln. 258, Ruiguang Rd. Neihu Dist., Taipei City 114, Taiwan
@@ -233069,17 +233177,17 @@ B03731     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 				FUZHOU  FUJIAN  350002
 				CN
 
-24-99-00   (hex)		FRITZ! Technology GmbH
-249900     (base 16)		FRITZ! Technology GmbH
-				Alt-Moabit 95
-				Berlin  Berlin  10559
-				DE
-
 6C-40-33   (hex)		Beijing Megwang Technology Co., Ltd.
 6C4033     (base 16)		Beijing Megwang Technology Co., Ltd.
 				Room 1316, 1st Floor, Building 12, Jianzhong Road, Xisanqi Building Materials City, Haidian District, Beijing, China
 				Beijing    100096
 				CN
+
+44-10-30   (hex)		Google, Inc.
+441030     (base 16)		Google, Inc.
+				1600 Amphitheatre Parkway
+				Mountain View  CA  94043
+				US
 
 60-A1-FE   (hex)		HPRO
 60A1FE     (base 16)		HPRO
@@ -233087,8 +233195,62 @@ B03731     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 				Northridge  CA  91329
 				US
 
+24-99-00   (hex)		FRITZ! Technology GmbH
+249900     (base 16)		FRITZ! Technology GmbH
+				Alt-Moabit 95
+				Berlin  Berlin  10559
+				DE
+
+58-8C-CF   (hex)		Silicon Laboratories
+588CCF     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
 A4-18-94   (hex)		IQSIGHT B.V.
 A41894     (base 16)		IQSIGHT B.V.
 				Achtseweg Zuid 173
 				Eindhoven    5651 GW
 				NL
+
+E8-8F-8E   (hex)		Hoags Technologies India Private Limited
+E88F8E     (base 16)		Hoags Technologies India Private Limited
+				M-138, 9TH A MAIN, JEEVAN BHEEMA NAGAR,
+				Bangalore  KA  560075
+				IN
+
+18-A0-84   (hex)		Apple, Inc.
+18A084     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+58-2A-93   (hex)		Apple, Inc.
+582A93     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+64-C9-05   (hex)		Apple, Inc.
+64C905     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+3C-BF-D7   (hex)		Apple, Inc.
+3CBFD7     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+88-7E-9B   (hex)		Apple, Inc.
+887E9B     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+54-2A-43   (hex)		Apple, Inc.
+542A43     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
