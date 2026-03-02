@@ -22799,12 +22799,6 @@ D42751     (base 16)		Infopia Co., Ltd
 				Regensburg  Bayern  93059
 				DE
 
-F4-C6-D7   (hex)		blackned GmbH
-F4C6D7     (base 16)		blackned GmbH
-				Am Hartholz 21
-				Alling  Bavaria  82239
-				DE
-
 4C-CA-53   (hex)		Skyera, Inc.
 4CCA53     (base 16)		Skyera, Inc.
 				1704 Automation Pkwy
@@ -47068,6 +47062,12 @@ D49FF9     (base 16)		Earda Technologies co Ltd
 				660 3rd Street 
 				San Francisco  CA  94107
 				US
+
+F4-C6-D7   (hex)		blackned GmbH
+F4C6D7     (base 16)		blackned GmbH
+				Zugspitzstrasse 1
+				Bavaria  Heimertingen  87751 
+				DE
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -93320,16 +93320,22 @@ D0C6BE     (base 16)		HPRO-Video
 				Northridge  CA  91329
 				US
 
-C8-26-91   (hex)		Arista Networks, Inc.
-C82691     (base 16)		Arista Networks, Inc.
-				5453 Great America Parkway
-				Santa Clara    95054
-				US
-
 84-AE-DE   (hex)		Xiaomi Communications Co Ltd
 84AEDE     (base 16)		Xiaomi Communications Co Ltd
 				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
 				Beijing  Haidian District  100085
+				CN
+
+CC-0C-9C   (hex)		CIG SHANGHAI CO LTD
+CC0C9C     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
+				CN
+
+A4-D7-D6   (hex)		Shenzhen Linkoh Network Technology Co;Ltd
+A4D7D6     (base 16)		Shenzhen Linkoh Network Technology Co;Ltd
+				Yangguang Industrial Park, Hangcheng, Bao'an
+				Shenzhen  Guangdong  518000
 				CN
 
 B8-0B-9A   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -93338,23 +93344,17 @@ B80B9A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Dongguan    523808
 				CN
 
+C8-26-91   (hex)		Arista Networks, Inc.
+C82691     (base 16)		Arista Networks, Inc.
+				5453 Great America Parkway
+				Santa Clara    95054
+				US
+
 00-13-AE   (hex)		Radiance Technologies, Inc.
 0013AE     (base 16)		Radiance Technologies, Inc.
 				310 Bob Heath Dr.
 				Huntsville    35806
 				US
-
-A4-D7-D6   (hex)		Shenzhen Linkoh Network Technology Co;Ltd
-A4D7D6     (base 16)		Shenzhen Linkoh Network Technology Co;Ltd
-				Yangguang Industrial Park, Hangcheng, Bao'an
-				Shenzhen  Guangdong  518000
-				CN
-
-CC-0C-9C   (hex)		CIG SHANGHAI CO LTD
-CC0C9C     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road 
-				SHANGHAI    201114
-				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -139794,6 +139794,12 @@ E40274     (base 16)		FW Murphy Production Controls
 38E158     (base 16)		Flaircomm Microelectronics,Inc.
 				7F，Guomai Building,Guomai Science and Technology Park,116 Jiangbin East Avenue,Mawei District,Fuzhou City
 				Fuzhou  FUJIAN  350015
+				CN
+
+40-79-55   (hex)		Datacolor
+407955     (base 16)		Datacolor
+				2 Shengpu Road, Suzhou Industrial Park, Export Processing Zone B, Suzhou, Jiangsu, P.R. China
+				Suzhou     215000
 				CN
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -233423,12 +233429,6 @@ E8FC5F     (base 16)		Ruckus Wireless
 				Sunnyvale  CA  94089
 				US
 
-00-0C-DE   (hex)		ABB AG.
-000CDE     (base 16)		ABB AG.
-				Eppelheimer Straße 82
-				Heidelberg  Baden-Württemberg  69123
-				DE
-
 50-63-82   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
 506382     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
@@ -233470,3 +233470,9 @@ A493FE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
 				Dongguan    523808
 				CN
+
+00-0C-DE   (hex)		ABB AG
+000CDE     (base 16)		ABB AG
+				Eppelheimer Straße 82
+				Heidelberg  Baden-Württemberg  69123
+				DE
