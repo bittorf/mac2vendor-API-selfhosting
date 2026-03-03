@@ -139760,24 +139760,6 @@ B857D6     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-3C-7F-6E   (hex)		Xiaomi Communications Co Ltd
-3C7F6E     (base 16)		Xiaomi Communications Co Ltd
-				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
-				Beijing  Haidian District  100085
-				CN
-
-00-07-8B   (hex)		Wegener Communications, Inc.
-00078B     (base 16)		Wegener Communications, Inc.
-				930 Interstate Ridge Drive, Ste. A,
-				Gainesville  GA  30501
-				US
-
-90-64-9B   (hex)		Espressif Inc.
-90649B     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
-				CN
-
 E4-02-74   (hex)		FW Murphy Production Controls
 E40274     (base 16)		FW Murphy Production Controls
 				4646 S Harvard Ave
@@ -139796,12 +139778,6 @@ E40274     (base 16)		FW Murphy Production Controls
 				Fuzhou  FUJIAN  350015
 				CN
 
-40-79-55   (hex)		Datacolor
-407955     (base 16)		Datacolor
-				2 Shengpu Road, Suzhou Industrial Park, Export Processing Zone B, Suzhou, Jiangsu, P.R. China
-				Suzhou     215000
-				CN
-
 00-7F-1D   (hex)		Fantasia Trading LLC
 007F1D     (base 16)		Fantasia Trading LLC
 				5350 Ontario Mills Pkwy, Suite 100
@@ -139813,6 +139789,30 @@ E40274     (base 16)		FW Murphy Production Controls
 				Room 1208, No. 999 West Zhongshan Road, Changning District, Shanghai, China
 				shanghai  shanghai  200030
 				CN
+
+3C-7F-6E   (hex)		Xiaomi Communications Co Ltd
+3C7F6E     (base 16)		Xiaomi Communications Co Ltd
+				#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road
+				Beijing  Haidian District  100085
+				CN
+
+90-64-9B   (hex)		Espressif Inc.
+90649B     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
+				CN
+
+40-79-55   (hex)		Datacolor
+407955     (base 16)		Datacolor
+				2 Shengpu Road, Suzhou Industrial Park, Export Processing Zone B, Suzhou, Jiangsu, P.R. China
+				Suzhou     215000
+				CN
+
+00-07-8B   (hex)		Wegener Communications, Inc.
+00078B     (base 16)		Wegener Communications, Inc.
+				930 Interstate Ridge Drive, Ste. A,
+				Gainesville  GA  30501
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -233512,3 +233512,9 @@ B0F079     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 				NO.18 HAIBIN ROAD,
 				DONG GUAN  GUANG DONG  523860
 				CN
+
+40-BA-09   (hex)		Dell Inc.
+40BA09     (base 16)		Dell Inc.
+				One Dell Way
+				Round Rock   TX  78682
+				US
