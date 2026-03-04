@@ -47045,17 +47045,23 @@ FC500C     (base 16)		Sitehop Ltd
 				Shanghai  Shanghai  201203
 				CN
 
-C8-C8-73   (hex)		CHIPSEN INC.
-C8C873     (base 16)		CHIPSEN INC.
-				501, Gwangmyeong M-cluster 17, Deogan-ro 104beon-gil
-				Gwangmyeong-si  Gyeonggi-do  14353
-				KR
-
 D4-9F-F9   (hex)		Earda Technologies co Ltd
 D49FF9     (base 16)		Earda Technologies co Ltd
 				Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District
 				Guangzhou  Guangdong  511455
 				CN
+
+48-AA-BB   (hex)		Sagemcom Broadband SAS
+48AABB     (base 16)		Sagemcom Broadband SAS
+				250, route de l'Empereur
+				Rueil Malmaison Cedex  hauts de seine  92848
+				FR
+
+C8-C8-73   (hex)		CHIPSEN INC.
+C8C873     (base 16)		CHIPSEN INC.
+				501, Gwangmyeong M-cluster 17, Deogan-ro 104beon-gil
+				Gwangmyeong-si  Gyeonggi-do  14353
+				KR
 
 90-0E-84   (hex)		eero inc.
 900E84     (base 16)		eero inc.
@@ -47068,12 +47074,6 @@ F4C6D7     (base 16)		blackned GmbH
 				Zugspitzstrasse 1
 				Bavaria  Heimertingen  87751 
 				DE
-
-48-AA-BB   (hex)		Sagemcom Broadband SAS
-48AABB     (base 16)		Sagemcom Broadband SAS
-				250, route de l'Empereur
-				Rueil Malmaison Cedex  hauts de seine  92848
-				FR
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -92303,12 +92303,6 @@ ACA704     (base 16)		Espressif Inc.
 				Piscataway  NJ  08554
 				US
 
-00-24-AE   (hex)		IDEMIA FRANCE SAS
-0024AE     (base 16)		IDEMIA FRANCE SAS
-				2 Place Samuel de Champlain
-				Courbevoie    92400
-				FR
-
 50-61-3F   (hex)		eero inc.
 50613F     (base 16)		eero inc.
 				660 3rd Street 
@@ -93367,6 +93361,18 @@ FCE421     (base 16)		zhejiang Dusun Electron Co.,Ltd
 				NO.640 FengQing str.,
 				DeQing   ZheJiang  313000
 				CN
+
+20-41-BC   (hex)		ANY Electronics Co., Ltd
+2041BC     (base 16)		ANY Electronics Co., Ltd
+				9, Sanbon-ro 86beon-gil
+				Gunpo-si  Gyeonggi-do  15847
+				KR
+
+00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
+0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
+				2 Place Samuel de Champlain
+				Courbevoie    92400
+				FR
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -186941,12 +186947,6 @@ D862CA     (base 16)		Cisco Systems, Inc
 				San Jose  CA  94568
 				US
 
-44-78-31   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
-447831     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
-				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
-				Dongguan    523808
-				CN
-
 50-37-CD   (hex)		Quectel Wireless Solutions Co., Ltd.
 5037CD     (base 16)		Quectel Wireless Solutions Co., Ltd.
 				Building 5, Shanghai Business Park Phase III (Area B), No.1016 Tianlin Road, Minhang District
@@ -186977,17 +186977,23 @@ D862CA     (base 16)		Cisco Systems, Inc
 				Beijing    100083
 				CN
 
-38-B1-4E   (hex)		IEEE Registration Authority
-38B14E     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
 D4-50-39   (hex)		Sagemcom Broadband SAS
 D45039     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+44-78-31   (hex)		HUAWEI TECHNOLOGIES CO.,LTD
+447831     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+				No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park
+				Dongguan    523808
+				CN
+
+38-B1-4E   (hex)		IEEE Registration Authority
+38B14E     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
