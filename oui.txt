@@ -93374,23 +93374,11 @@ C82691     (base 16)		Arista Networks, Inc.
 				Huntsville    35806
 				US
 
-FC-E4-21   (hex)		zhejiang Dusun Electron Co.,Ltd
-FCE421     (base 16)		zhejiang Dusun Electron Co.,Ltd
-				NO.640 FengQing str.,
-				DeQing   ZheJiang  313000
+B4-B6-50   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+B4B650     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
 				CN
-
-20-41-BC   (hex)		ANY Electronics Co., Ltd
-2041BC     (base 16)		ANY Electronics Co., Ltd
-				9, Sanbon-ro 86beon-gil
-				Gunpo-si  Gyeonggi-do  15847
-				KR
-
-00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
-0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
-				2 Place Samuel de Champlain
-				Courbevoie    92400
-				FR
 
 68-C8-C0   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 68C8C0     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
@@ -93410,17 +93398,29 @@ D46663     (base 16)		Shenzhen Detran Technology Co.,Ltd.
 				Shenzhen  Guangdong  518052
 				CN
 
+FC-E4-21   (hex)		zhejiang Dusun Electron Co.,Ltd
+FCE421     (base 16)		zhejiang Dusun Electron Co.,Ltd
+				NO.640 FengQing str.,
+				DeQing   ZheJiang  313000
+				CN
+
+20-41-BC   (hex)		ANY Electronics Co., Ltd
+2041BC     (base 16)		ANY Electronics Co., Ltd
+				9, Sanbon-ro 86beon-gil
+				Gunpo-si  Gyeonggi-do  15847
+				KR
+
 5C-A9-31   (hex)		38436
 5CA931     (base 16)		38436
 				Flat/RM 1202, 12/F, AT Tower 
 				North Point  Hong Kong  180
 				HK
 
-B4-B6-50   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-B4B650     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
-				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
-				Chongqing   China  401120
-				CN
+00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
+0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
+				2 Place Samuel de Champlain
+				Courbevoie    92400
+				FR
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -187097,6 +187097,12 @@ EC72F7     (base 16)		DJI BAIWANG TECHNOLOGY CO LTD
 				Shenzhen  Guangdong  518057
 				CN
 
+B8-D5-AD   (hex)		Nokia
+B8D5AD     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -233668,3 +233674,15 @@ E823FB     (base 16)		Redder
 				Eppelheimer Straße 82
 				Heidelberg  Baden-Württemberg  69123
 				DE
+
+BC-C4-36   (hex)		Nokia
+BCC436     (base 16)		Nokia
+				600 March Road
+				Kanata  Ontario  K2K 2E6
+				CA
+
+DC-B8-7D   (hex)		Hewlett Packard Enterprise
+DCB87D     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
