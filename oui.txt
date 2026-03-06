@@ -93350,16 +93350,16 @@ C82691     (base 16)		Arista Networks, Inc.
 				Huntsville    35806
 				US
 
-A4-D7-D6   (hex)		Shenzhen Linkoh Network Technology Co;Ltd
-A4D7D6     (base 16)		Shenzhen Linkoh Network Technology Co;Ltd
-				Yangguang Industrial Park, Hangcheng, Bao'an
-				Shenzhen  Guangdong  518000
-				CN
+68-C8-C0   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+68C8C0     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
+				HO CHI MINH CITY  HO CHI MINH  820000
+				VN
 
-CC-0C-9C   (hex)		CIG SHANGHAI CO LTD
-CC0C9C     (base 16)		CIG SHANGHAI CO LTD
-				5th Floor, Building 8 No 2388 Chenhang Road 
-				SHANGHAI    201114
+68-EE-8F   (hex)		Espressif Inc.
+68EE8F     (base 16)		Espressif Inc.
+				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
+				Shanghai  Shanghai  201203
 				CN
 
 FC-E4-21   (hex)		zhejiang Dusun Electron Co.,Ltd
@@ -93374,22 +93374,10 @@ FCE421     (base 16)		zhejiang Dusun Electron Co.,Ltd
 				Gunpo-si  Gyeonggi-do  15847
 				KR
 
-00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
-0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
-				2 Place Samuel de Champlain
-				Courbevoie    92400
-				FR
-
-68-C8-C0   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-68C8C0     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
-				HO CHI MINH CITY  HO CHI MINH  820000
-				VN
-
-68-EE-8F   (hex)		Espressif Inc.
-68EE8F     (base 16)		Espressif Inc.
-				Room 204, Building 2, 690 Bibo Rd, Pudong New Area
-				Shanghai  Shanghai  201203
+CC-0C-9C   (hex)		CIG SHANGHAI CO LTD
+CC0C9C     (base 16)		CIG SHANGHAI CO LTD
+				5th Floor, Building 8 No 2388 Chenhang Road 
+				SHANGHAI    201114
 				CN
 
 D4-66-63   (hex)		Shenzhen Detran Technology Co.,Ltd.
@@ -93398,11 +93386,29 @@ D46663     (base 16)		Shenzhen Detran Technology Co.,Ltd.
 				Shenzhen  Guangdong  518052
 				CN
 
+A4-D7-D6   (hex)		Shenzhen Linkoh Network Technology Co;Ltd
+A4D7D6     (base 16)		Shenzhen Linkoh Network Technology Co;Ltd
+				Yangguang Industrial Park, Hangcheng, Bao'an
+				Shenzhen  Guangdong  518000
+				CN
+
 5C-A9-31   (hex)		38436
 5CA931     (base 16)		38436
 				Flat/RM 1202, 12/F, AT Tower 
 				North Point  Hong Kong  180
 				HK
+
+00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
+0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
+				2 Place Samuel de Champlain
+				Courbevoie    92400
+				FR
+
+B4-B6-50   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+B4B650     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
+				CN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -187049,6 +187055,18 @@ F41AF7     (base 16)		zte corporation
 				shenzhen   guangdong  518057
 				CN
 
+F8-1B-2E   (hex)		G.Tech Technology Ltd.
+F81B2E     (base 16)		G.Tech Technology Ltd.
+				No.8,Jinyuan 1st Road,Tangjiawan Town, High-tech Zone
+				Zhuhai  Guangdong  519085
+				CN
+
+E4-FB-1E   (hex)		Microsoft Corporation
+E4FB1E     (base 16)		Microsoft Corporation
+				One Microsoft Way
+				REDMOND  WA  98052
+				US
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -233613,4 +233631,10 @@ A493FE     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 449A52     (base 16)		zte corporation
 				12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China
 				shenzhen   guangdong  518057
+				CN
+
+64-CA-80   (hex)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+64CA80     (base 16)		Realme Chongqing Mobile Telecommunications Corp.,Ltd.
+				No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing.
+				Chongqing   China  401120
 				CN
