@@ -93794,12 +93794,6 @@ FCE421     (base 16)		zhejiang Dusun Electron Co.,Ltd
 				Gunpo-si  Gyeonggi-do  15847
 				KR
 
-5C-A9-31   (hex)		38436
-5CA931     (base 16)		38436
-				Flat/RM 1202, 12/F, AT Tower 
-				North Point  Hong Kong  180
-				HK
-
 00-24-AE   (hex)		IDEMIA PUBLIC SECURITY FRANCE
 0024AE     (base 16)		IDEMIA PUBLIC SECURITY FRANCE
 				2 Place Samuel de Champlain
@@ -94171,6 +94165,12 @@ F42F97     (base 16)		Embrava USA, Inc
 				1st floor, Experimental Factory, Skyworth Technology Industrial Park, Tangtou Community, Shiyan Street, Bao'an District
 				Shenzhen  Guangdong  518108
 				CN
+
+5C-A9-31   (hex)		Ubee Interactive Co., Limited
+5CA931     (base 16)		Ubee Interactive Co., Limited
+				Flat/RM 1202, 12/F, AT Tower 
+				North Point  Hong Kong  180
+				HK
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -140883,6 +140883,12 @@ A43CD4     (base 16)		JBL Professional
 3C8B6E     (base 16)		Mellanox Technologies, Inc.
 				350 Oakmead Parkway, Suite 100  
 				Sunnyvale  CA  94085
+				US
+
+C4-96-9F   (hex)		Amazon Technologies Inc.
+C4969F     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
 				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
@@ -188402,6 +188408,18 @@ CC7A8B     (base 16)		SHENZHEN TECNO TECHNOLOGY
 				Shenzhen  guangdong  518000
 				CN
 
+70-2D-81   (hex)		Infinix mobility limited
+702D81     (base 16)		Infinix mobility limited
+				RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG
+				HongKong  HongKong  999077
+				HK
+
+94-59-15   (hex)		Amazon Technologies Inc.
+945915     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -235324,3 +235342,9 @@ A8DDEC     (base 16)		Hangzhou BroadLink Technology Co., Ltd
 				No.18-9 Baohong Avenue, Wangjia Street, Yubei District, Chongqing 
 				Chongqing  Yubei  4001120
 				CN
+
+50-E4-67   (hex)		Ring LLC
+50E467     (base 16)		Ring LLC
+				1523 26th St
+				Santa Monica  CA  90404
+				US
