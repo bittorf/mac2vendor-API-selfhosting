@@ -94274,42 +94274,6 @@ F42F97     (base 16)		Embrava USA, Inc
 				New York  NY  10001
 				US
 
-E8-B8-53   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-E8B853     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
-				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
-				HO CHI MINH CITY  HO CHI MINH  820000
-				VN
-
-AC-24-77   (hex)		Shenzhen Tinno Mobile Technology Corp
-AC2477     (base 16)		Shenzhen Tinno Mobile Technology Corp
-				3F.15F(N).24-28F, Tianlong Mobile Headquarters BuildingTongfa South Road, Xilli Community, Xili Street, Nanshan DistrictShenzhen City, Guangdong Province, P. R. China
-				Shenzhen  Guangdong  518053
-				CN
-
-50-85-7C   (hex)		eero inc.
-50857C     (base 16)		eero inc.
-				660 3rd Street 
-				San Francisco  CA  94107
-				US
-
-94-64-42   (hex)		CELESTICA INC.
-946442     (base 16)		CELESTICA INC.
-				1900-5140 Yonge Street PO Box 42   
-				Toronto  Ontario  M2N 6L7
-				CA
-
-B0-64-E0   (hex)		Samsung Electronics Co.,Ltd
-B064E0     (base 16)		Samsung Electronics Co.,Ltd
-				#94-1, Imsoo-Dong
-				Gumi  Gyeongbuk  730-350
-				KR
-
-DC-8E-6D   (hex)		Huawei Device Co., Ltd.
-DC8E6D     (base 16)		Huawei Device Co., Ltd.
-				No.2 of Xincheng Road, Songshan Lake Zone
-				Dongguan  Guangdong  523808
-				CN
-
 CC-A3-0C   (hex)		Silicon Laboratories
 CCA30C     (base 16)		Silicon Laboratories
 				 400 West Cesar Chavez
@@ -94321,6 +94285,42 @@ CCA30C     (base 16)		Silicon Laboratories
 				Maurice Wilkes Building, St Johns Innovation Park
 				Cambridge  Cambridgeshire  CB4 0DS
 				GB
+
+AC-24-77   (hex)		Shenzhen Tinno Mobile Technology Corp
+AC2477     (base 16)		Shenzhen Tinno Mobile Technology Corp
+				3F.15F(N).24-28F, Tianlong Mobile Headquarters BuildingTongfa South Road, Xilli Community, Xili Street, Nanshan DistrictShenzhen City, Guangdong Province, P. R. China
+				Shenzhen  Guangdong  518053
+				CN
+
+E8-B8-53   (hex)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+E8B853     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
+				PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD
+				HO CHI MINH CITY  HO CHI MINH  820000
+				VN
+
+DC-8E-6D   (hex)		Huawei Device Co., Ltd.
+DC8E6D     (base 16)		Huawei Device Co., Ltd.
+				No.2 of Xincheng Road, Songshan Lake Zone
+				Dongguan  Guangdong  523808
+				CN
+
+B0-64-E0   (hex)		Samsung Electronics Co.,Ltd
+B064E0     (base 16)		Samsung Electronics Co.,Ltd
+				#94-1, Imsoo-Dong
+				Gumi  Gyeongbuk  730-350
+				KR
+
+94-64-42   (hex)		CELESTICA INC.
+946442     (base 16)		CELESTICA INC.
+				1900-5140 Yonge Street PO Box 42   
+				Toronto  Ontario  M2N 6L7
+				CA
+
+50-85-7C   (hex)		eero inc.
+50857C     (base 16)		eero inc.
+				660 3rd Street 
+				San Francisco  CA  94107
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -188712,6 +188712,12 @@ E06CA6     (base 16)		Creotech Quantum SA
 5C8505     (base 16)		Huawei Device Co., Ltd.
 				No.2 of Xincheng Road, Songshan Lake Zone
 				Dongguan  Guangdong  523808
+				CN
+
+BC-A6-E7   (hex)		Sichuan Odot Automation System Co., Ltd.
+BCA6E7     (base 16)		Sichuan Odot Automation System Co., Ltd.
+				Plant Building No. 204, Mianyang High-tech Zone,No.261 Eastern Section of Feiyun Avenue,Mianyang city Sichuan Province,China.
+				Mian Yang    621000
 				CN
 
 C8-5C-E2   (hex)		IEEE Registration Authority
