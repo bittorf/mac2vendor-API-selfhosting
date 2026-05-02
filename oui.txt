@@ -47615,6 +47615,18 @@ F8C9D6     (base 16)		IEEE Registration Authority
 				Santa Clara  CA  95050
 				US
 
+B4-1C-AF   (hex)		UAB TELTONIKA NETWORKS
+B41CAF     (base 16)		UAB TELTONIKA NETWORKS
+				K. Baršausko g. 66
+				Kaunas  Kauno m. sav.  LT -51436
+				LT
+
+8C-08-3C   (hex)		EM Microelectronic
+8C083C     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -141179,17 +141191,23 @@ C0A4CF     (base 16)		Nintendo Co.,Ltd
 				KYOTO  KYOTO  601-8501
 				JP
 
-08-76-18   (hex)		ViTrox Technologies Sdn. Bhd
-087618     (base 16)		ViTrox Technologies Sdn. Bhd
-				no. 85-A, Lintang Bayan Lepas 11,
-				Bayan Lepas  Penang  11900
-				MY
-
 60-F7-23   (hex)		Beijing Xiaomi Mobile Software Co., Ltd
 60F723     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 				The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District
 				Beijing  Beijing  100085
 				CN
+
+08-76-18   (hex)		ViTrox Technologies Sdn. Bhd
+087618     (base 16)		ViTrox Technologies Sdn. Bhd
+				746, Persiaran Cassia Selatan 3 Batu Kawan Industrial Park
+				Bandar Cassia  Penang  14110 
+				MY
+
+A0-5D-0E   (hex)		ALPSALPINE CO.,LTD.
+A05D0E     (base 16)		ALPSALPINE CO.,LTD.
+				nishida 6-1
+				Kakuda-City  Miyagi-Pref  981-1595
+				JP
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -188774,6 +188792,12 @@ BCA6E7     (base 16)		Sichuan Odot Automation System Co., Ltd.
 				Sunnyvale  CA  94089
 				US
 
+DC-33-0E   (hex)		Qingdao Haier Technology Co.Ltd
+DC330E     (base 16)		Qingdao Haier Technology Co.Ltd
+				Building C01,Haier Information Park,No.1 Haier Road
+				Qingdao    266101
+				CN
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -235780,3 +235804,9 @@ B0DE31     (base 16)		Samsung Electronics Co.,Ltd
 				#94-1, Imsoo-Dong
 				Gumi  Gyeongbuk  730-350
 				KR
+
+DC-CB-35   (hex)		EM Microelectronic
+DCCB35     (base 16)		EM Microelectronic
+				Rue des Sors 3
+				Marin-Epagnier  Neuchatel  2074
+				CH
