@@ -47645,6 +47645,18 @@ D8B1DE     (base 16)		Hewlett Packard Enterprise
 				San Jose  CA  95002
 				US
 
+DC-F1-44   (hex)		Ocean Solution Technology 
+DCF144     (base 16)		Ocean Solution Technology 
+				203-1 Arifukucho
+				Sasebo City  NAGASAKI  859-3241
+				JP
+
+F8-E7-3C   (hex)		Ufispace Co., LTD.
+F8E73C     (base 16)		Ufispace Co., LTD.
+				9F., No. 81 Jhongcheng Rd., Tucheng Dist.,
+				New Taipei    23674
+				TW
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -141155,29 +141167,23 @@ D8A756     (base 16)		Sagemcom Broadband SAS
 				Beijing  Beijing  100085
 				CN
 
-B8-66-85   (hex)		Sagemcom Broadband SAS
-B86685     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
+6C-A6-13   (hex)		AltoBeam Inc.
+6CA613     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
 
-D4-F8-29   (hex)		Sagemcom Broadband SAS
-D4F829     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
+58-18-B4   (hex)		Chengdu Quanjing Intelligent Technology Co.,Ltd
+5818B4     (base 16)		Chengdu Quanjing Intelligent Technology Co.,Ltd
+				Building A2, Chi Yuen Technology Park, 1001 College Avenue, Nanshan District, Shenzhen,P.R.C.
+				Shenzhen  Guangdong  518000
+				CN
 
-8C-C5-B4   (hex)		Sagemcom Broadband SAS
-8CC5B4     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
-
-6C-BA-B8   (hex)		Sagemcom Broadband SAS
-6CBAB8     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
+70-23-93   (hex)		Polytech A/S
+702393     (base 16)		Polytech A/S
+				Thalkirchner Str. 210, Geb. 6
+				81371 München       0
+				DE
 
 E4-C0-E2   (hex)		Sagemcom Broadband SAS
 E4C0E2     (base 16)		Sagemcom Broadband SAS
@@ -141197,20 +141203,20 @@ C4EB39     (base 16)		Sagemcom Broadband SAS
 				Messageries  Bois Colombes  92270 
 				FR
 
-94-3C-96   (hex)		Sagemcom Broadband SAS
-943C96     (base 16)		Sagemcom Broadband SAS
+D4-F8-29   (hex)		Sagemcom Broadband SAS
+D4F829     (base 16)		Sagemcom Broadband SAS
 				 4 Allée des
 				Messageries  Bois Colombes  92270 
 				FR
 
-C4-EB-41   (hex)		Sagemcom Broadband SAS
-C4EB41     (base 16)		Sagemcom Broadband SAS
+8C-C5-B4   (hex)		Sagemcom Broadband SAS
+8CC5B4     (base 16)		Sagemcom Broadband SAS
 				 4 Allée des
 				Messageries  Bois Colombes  92270 
 				FR
 
-C4-EB-43   (hex)		Sagemcom Broadband SAS
-C4EB43     (base 16)		Sagemcom Broadband SAS
+6C-BA-B8   (hex)		Sagemcom Broadband SAS
+6CBAB8     (base 16)		Sagemcom Broadband SAS
 				 4 Allée des
 				Messageries  Bois Colombes  92270 
 				FR
@@ -141251,23 +141257,29 @@ FC6637     (base 16)		Sagemcom Broadband SAS
 				Messageries  Bois Colombes  92270 
 				FR
 
-70-23-93   (hex)		Polytech A/S
-702393     (base 16)		Polytech A/S
-				Thalkirchner Str. 210, Geb. 6
-				81371 München       0
-				DE
+94-3C-96   (hex)		Sagemcom Broadband SAS
+943C96     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
 
-6C-A6-13   (hex)		AltoBeam Inc.
-6CA613     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
+C4-EB-41   (hex)		Sagemcom Broadband SAS
+C4EB41     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
 
-58-18-B4   (hex)		Chengdu Quanjing Intelligent Technology Co.,Ltd
-5818B4     (base 16)		Chengdu Quanjing Intelligent Technology Co.,Ltd
-				Building A2, Chi Yuen Technology Park, 1001 College Avenue, Nanshan District, Shenzhen,P.R.C.
-				Shenzhen  Guangdong  518000
-				CN
+C4-EB-43   (hex)		Sagemcom Broadband SAS
+C4EB43     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
+
+B8-66-85   (hex)		Sagemcom Broadband SAS
+B86685     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
