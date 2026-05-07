@@ -47579,8 +47579,50 @@ E8ADA6     (base 16)		Sagemcom Broadband SAS
 				Santa Clara  CA  95050
 				US
 
-B0-FC-88   (hex)		Sagemcom Broadband SAS
-B0FC88     (base 16)		Sagemcom Broadband SAS
+D8-B1-DE   (hex)		Hewlett Packard Enterprise
+D8B1DE     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
+
+F8-75-28   (hex)		IEEE Registration Authority
+F87528     (base 16)		IEEE Registration Authority
+				445 Hoes Lane
+				Piscataway  NJ  08554
+				US
+
+C0-8B-27   (hex)		FN-LINK TECHNOLOGY Ltd.
+C08B27     (base 16)		FN-LINK TECHNOLOGY Ltd.
+				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
+				Changsha  Hunan  410329
+				CN
+
+DC-F1-44   (hex)		Ocean Solution Technology 
+DCF144     (base 16)		Ocean Solution Technology 
+				203-1 Arifukucho
+				Sasebo City  NAGASAKI  859-3241
+				JP
+
+F8-E7-3C   (hex)		Ufispace Co., LTD.
+F8E73C     (base 16)		Ufispace Co., LTD.
+				9F., No. 81 Jhongcheng Rd., Tucheng Dist.,
+				New Taipei    23674
+				TW
+
+7C-D4-A8   (hex)		Sagemcom Broadband SAS
+7CD4A8     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
+
+48-AA-BB   (hex)		Sagemcom Broadband SAS
+48AABB     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
+
+24-4E-CD   (hex)		Sagemcom Broadband SAS
+244ECD     (base 16)		Sagemcom Broadband SAS
 				 4 Allée des
 				Messageries  Bois Colombes  92270 
 				FR
@@ -47609,59 +47651,23 @@ B0924A     (base 16)		Sagemcom Broadband SAS
 				Messageries  Bois Colombes  92270 
 				FR
 
-7C-D4-A8   (hex)		Sagemcom Broadband SAS
-7CD4A8     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
-
-48-AA-BB   (hex)		Sagemcom Broadband SAS
-48AABB     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
-
-24-4E-CD   (hex)		Sagemcom Broadband SAS
-244ECD     (base 16)		Sagemcom Broadband SAS
-				 4 Allée des
-				Messageries  Bois Colombes  92270 
-				FR
-
-F8-75-28   (hex)		IEEE Registration Authority
-F87528     (base 16)		IEEE Registration Authority
-				445 Hoes Lane
-				Piscataway  NJ  08554
-				US
-
-C0-8B-27   (hex)		FN-LINK TECHNOLOGY Ltd.
-C08B27     (base 16)		FN-LINK TECHNOLOGY Ltd.
-				No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China
-				Changsha  Hunan  410329
-				CN
-
-D8-B1-DE   (hex)		Hewlett Packard Enterprise
-D8B1DE     (base 16)		Hewlett Packard Enterprise
-				6280 America Center Dr
-				San Jose  CA  95002
-				US
-
-DC-F1-44   (hex)		Ocean Solution Technology 
-DCF144     (base 16)		Ocean Solution Technology 
-				203-1 Arifukucho
-				Sasebo City  NAGASAKI  859-3241
-				JP
-
-F8-E7-3C   (hex)		Ufispace Co., LTD.
-F8E73C     (base 16)		Ufispace Co., LTD.
-				9F., No. 81 Jhongcheng Rd., Tucheng Dist.,
-				New Taipei    23674
-				TW
-
 B4-3B-52   (hex)		Sagemcom Broadband SAS
 B43B52     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+B0-FC-88   (hex)		Sagemcom Broadband SAS
+B0FC88     (base 16)		Sagemcom Broadband SAS
+				 4 Allée des
+				Messageries  Bois Colombes  92270 
+				FR
+
+78-6B-A5   (hex)		Changchun Jetty Automotive Technology Co., LTD
+786BA5     (base 16)		Changchun Jetty Automotive Technology Co., LTD
+				1st Floor, No. 957 Shunda Road,High-tech Development Zone
+				Changchun  Jilin  130012
+				CN
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -82535,12 +82541,6 @@ CC0080     (base 16)		BETTINI SRL
 				Taichung  Taiwan  403, R.O.C.
 				TW
 
-00-03-74   (hex)		Control Microsystems
-000374     (base 16)		Control Microsystems
-				48 Steacie Drive
-				Ottawa  Ontario  K2K 2A9
-				CA
-
 00-03-76   (hex)		Graphtec Technology, Inc.
 000376     (base 16)		Graphtec Technology, Inc.
 				45 Parker, Suite A
@@ -94436,6 +94436,12 @@ EC50A6     (base 16)		Sagemcom Broadband SAS
 				Cambridge  Cambridgeshire  CB19NJ
 				GB
 
+00-03-74   (hex)		Schneider Electric
+000374     (base 16)		Schneider Electric
+				48 Steacie Drive
+				Ottawa  Ontario  K2K 2A9
+				CA
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -102618,12 +102624,6 @@ C88314     (base 16)		Tempo Communications
 98ED5C     (base 16)		Tesla,Inc.
 				3500 Deer Creek Road
 				Palo Alto  CA  94304
-				US
-
-C4-42-68   (hex)		CRESTRON ELECTRONICS, INC.
-C44268     (base 16)		CRESTRON ELECTRONICS, INC.
-				15 Volvo Drive
-				Rockleigh  NJ  07647
 				US
 
 40-F5-20   (hex)		Espressif Inc.
@@ -128936,12 +128936,6 @@ B4B5AF     (base 16)		Minsung Electronics
 				Rogersville  TN  37857
 				US
 
-00-05-21   (hex)		Control Microsystems
-000521     (base 16)		Control Microsystems
-				48 Steacie Drive
-				Ottawa  Ontario  K2K 2A9
-				CA
-
 00-05-1F   (hex)		Taijin Media Co., Ltd.
 00051F     (base 16)		Taijin Media Co., Ltd.
 				640-8 Tungchon-Dong
@@ -141286,6 +141280,18 @@ B86685     (base 16)		Sagemcom Broadband SAS
 				 4 Allée des
 				Messageries  Bois Colombes  92270 
 				FR
+
+00-05-21   (hex)		Schneider Electric
+000521     (base 16)		Schneider Electric
+				48 Steacie Drive
+				Ottawa  Ontario  K2K 2A9
+				CA
+
+C4-42-68   (hex)		CRESTRON ELECTRONICS, INC.
+C44268     (base 16)		CRESTRON ELECTRONICS, INC.
+				88 Ramland Road
+				Orangeburg  NJ  10962
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -225524,12 +225530,6 @@ E80B13     (base 16)		Akib Systems Taiwan, INC
 				64625 BENSHEIM    
 				DE
 
-00-10-7F   (hex)		CRESTRON ELECTRONICS, INC.
-00107F     (base 16)		CRESTRON ELECTRONICS, INC.
-				15 Volvo Drive
-				Rockleigh  NJ  07647
-				US
-
 00-10-D4   (hex)		STORAGE COMPUTER CORPORATION
 0010D4     (base 16)		STORAGE COMPUTER CORPORATION
 				11 RIVERSIDE STREET
@@ -235948,3 +235948,15 @@ E04F95     (base 16)		Sagemcom Broadband SAS
 				250, route de l'Empereur
 				Rueil Malmaison Cedex  hauts de seine  92848
 				FR
+
+00-10-7F   (hex)		CRESTRON ELECTRONICS, INC.
+00107F     (base 16)		CRESTRON ELECTRONICS, INC.
+				88 Ramland Road
+				Orangeburg  NJ  10962
+				US
+
+94-88-35   (hex)		CRESTRON ELECTRONICS, INC.
+948835     (base 16)		CRESTRON ELECTRONICS, INC.
+				88 Ramland Road
+				Orangeburg  NJ  10962
+				US
