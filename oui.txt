@@ -47663,35 +47663,11 @@ B0FC88     (base 16)		Sagemcom Broadband SAS
 				Messageries  Bois Colombes  92270 
 				FR
 
-78-6B-A5   (hex)		Changchun Jetty Automotive Technology Co., LTD
-786BA5     (base 16)		Changchun Jetty Automotive Technology Co., LTD
-				1st Floor, No. 957 Shunda Road,High-tech Development Zone
-				Changchun  Jilin  130012
-				CN
-
-D0-13-C1   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-D013C1     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
-				4F,Block A, Skyworth?Building,
-				Shenzhen  Guangdong  518057
-				CN
-
-20-93-95   (hex)		nVent
-209395     (base 16)		nVent
-				1665 Utica Avenue, Suite 700
-				St. Louis Park  MN  55416
-				US
-
 F8-32-BA   (hex)		VusionGroup
 F832BA     (base 16)		VusionGroup
 				Kalsdorfer Straße 12
 				Fernitz-Mellach  Steiermark  8072
 				AT
-
-10-B0-6E   (hex)		Shenzhen Phaten Tech. LTD
-10B06E     (base 16)		Shenzhen Phaten Tech. LTD
-				C-6 ideamonto industril 7002 Songbai Road Guangming District Shenzhen City Guangdong, China
-				Shenzhen    518108
-				CN
 
 F8-D8-11   (hex)		Quectel Wireless Solutions Co.,Ltd.
 F8D811     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -47704,6 +47680,30 @@ F8D811     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 				1202, No.6, Zhongguancun South Street, Haidian District,
 				beijing    100080
 				CN
+
+78-6B-A5   (hex)		Changchun Jetty Automotive Technology Co., LTD
+786BA5     (base 16)		Changchun Jetty Automotive Technology Co., LTD
+				1st Floor, No. 957 Shunda Road,High-tech Development Zone
+				Changchun  Jilin  130012
+				CN
+
+D0-13-C1   (hex)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+D013C1     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
+				4F,Block A, Skyworth?Building,
+				Shenzhen  Guangdong  518057
+				CN
+
+10-B0-6E   (hex)		Shenzhen Phaten Tech. LTD
+10B06E     (base 16)		Shenzhen Phaten Tech. LTD
+				C-6 ideamonto industril 7002 Songbai Road Guangming District Shenzhen City Guangdong, China
+				Shenzhen    518108
+				CN
+
+20-93-95   (hex)		nVent
+209395     (base 16)		nVent
+				1665 Utica Avenue, Suite 700
+				St. Louis Park  MN  55416
+				US
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -94466,29 +94466,17 @@ EC50A6     (base 16)		Sagemcom Broadband SAS
 				Regensburg    93059
 				DE
 
-00-03-74   (hex)		Schneider Electric
-000374     (base 16)		Schneider Electric
-				35 Rue Joseph Monier
-				Rueil-Malmaison    92500
-				CA
-
-0C-54-27   (hex)		Dongguan Huayin Electronic Technology Co., Ltd.
-0C5427     (base 16)		Dongguan Huayin Electronic Technology Co., Ltd.
-				Room 101, No.8 Xinglong 3rd Road, Shipai Town
-				Dongguan  Guangdong  523000
-				CN
-
 98-9E-85   (hex)		Honor Device Co., Ltd.
 989E85     (base 16)		Honor Device Co., Ltd.
 				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
 				Shenzhen   Guangdong  518040
 				CN
 
-00-02-31   (hex)		Ingersoll-Rand
-000231     (base 16)		Ingersoll-Rand
-				53 Frontage Road Suite 250
-				Hampton  NJ  08827
-				US
+0C-54-27   (hex)		Dongguan Huayin Electronic Technology Co., Ltd.
+0C5427     (base 16)		Dongguan Huayin Electronic Technology Co., Ltd.
+				Room 101, No.8 Xinglong 3rd Road, Shipai Town
+				Dongguan  Guangdong  523000
+				CN
 
 BC-4F-2D   (hex)		Apple, Inc.
 BC4F2D     (base 16)		Apple, Inc.
@@ -94531,6 +94519,24 @@ D846CE     (base 16)		Apple, Inc.
 				No. 6 Innovation Road II, Science Park
 				Hsichu  Taiwan  300
 				TW
+
+00-02-31   (hex)		Ingersoll-Rand
+000231     (base 16)		Ingersoll-Rand
+				53 Frontage Road Suite 250
+				Hampton  NJ  08827
+				US
+
+00-03-74   (hex)		Schneider Electric
+000374     (base 16)		Schneider Electric
+				35 Rue Joseph Monier
+				Rueil-Malmaison    92500
+				CA
+
+44-99-5B   (hex)		GX India Pvt Ltd
+44995B     (base 16)		GX India Pvt Ltd
+				595, SECTOR-8, IMT MANESAR
+				GURGAON  Haryana  122051
+				IN
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -141484,6 +141490,18 @@ FCB948     (base 16)		McScience Inc.
 				8F, 20, Pangyoyeok-ro 241 beon-gil, Bundang-gu
 				Seongnam-si  Gyeonggi-do  13494
 				KR
+
+58-F6-58   (hex)		Edifier International
+58F658     (base 16)		Edifier International
+				Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway
+				Hong Kong    070
+				CN
+
+E0-D2-39   (hex)		TECHNOLID, LLC
+E0D239     (base 16)		TECHNOLID, LLC
+				Nobelya, 7
+				Moscow    121205
+				RU
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
