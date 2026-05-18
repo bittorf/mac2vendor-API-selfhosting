@@ -141425,24 +141425,6 @@ C44268     (base 16)		CRESTRON ELECTRONICS, INC.
 				Orangeburg  NJ  10962
 				US
 
-A0-87-BE   (hex)		Apple, Inc.
-A087BE     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-34-F8-DD   (hex)		Apple, Inc.
-34F8DD     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
-7C-D6-2C   (hex)		Apple, Inc.
-7CD62C     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 30-09-16   (hex)		Apple, Inc.
 300916     (base 16)		Apple, Inc.
 				1 Infinite Loop
@@ -141473,12 +141455,6 @@ F4A1A6     (base 16)		Apple, Inc.
 				Brooklyn  NY  11205
 				US
 
-6C-68-8A   (hex)		Amazon Technologies Inc.
-6C688A     (base 16)		Amazon Technologies Inc.
-				P.O Box 8102 
-				Reno  NV  89507
-				US
-
 FC-B9-48   (hex)		McScience Inc.
 FCB948     (base 16)		McScience Inc.
 				B-1102, Digital Empire Bldg. 1556-16 Deogyeong Blvd., Yeongtong
@@ -141502,6 +141478,30 @@ E0D239     (base 16)		TECHNOLID, LLC
 				Nobelya, 7
 				Moscow    121205
 				RU
+
+A0-87-BE   (hex)		Apple, Inc.
+A087BE     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+34-F8-DD   (hex)		Apple, Inc.
+34F8DD     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+7C-D6-2C   (hex)		Apple, Inc.
+7CD62C     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+6C-68-8A   (hex)		Amazon Technologies Inc.
+6C688A     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -236237,18 +236237,6 @@ E04F95     (base 16)		Sagemcom Broadband SAS
 				Regensburg    93059
 				DE
 
-B4-90-E5   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
-B490E5     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
-				Midea Global Innovation Center,Beijiao Town,Shunde
-				Foshan  Guangdong  528311
-				CN
-
-B8-DC-7D   (hex)		VusionGroup
-B8DC7D     (base 16)		VusionGroup
-				Kalsdorfer Straße 12
-				Fernitz-Mellach  Steiermark  8072
-				AT
-
 F8-63-47   (hex)		Sichuan AI-Link Technology Co., Ltd.
 F86347     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Anzhou, Industrial Park
@@ -236266,6 +236254,24 @@ F86347     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 				Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District 
 				Shenzhen   Guangdong  518040
 				CN
+
+B4-90-E5   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+B490E5     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
+B8-DC-7D   (hex)		VusionGroup
+B8DC7D     (base 16)		VusionGroup
+				Kalsdorfer Straße 12
+				Fernitz-Mellach  Steiermark  8072
+				AT
+
+8C-65-EC   (hex)		TUBITAK MAM
+8C65EC     (base 16)		TUBITAK MAM
+				Gebze Yerleskesi Marmara Arastirma Merkezi 
+				KOCAELI  TR  41470
+				TR
 
 20-1F-55   (hex)		DJI Osmo Technology Co., Ltd.
 201F55     (base 16)		DJI Osmo Technology Co., Ltd.
@@ -236296,9 +236302,3 @@ ECDCAA     (base 16)		Apple, Inc.
 				445 Hoes Lane
 				Piscataway  NJ  08554
 				US
-
-8C-65-EC   (hex)		TUBITAK MAM
-8C65EC     (base 16)		TUBITAK MAM
-				Gebze Yerleskesi Marmara Arastirma Merkezi 
-				KOCAELI  TR  41470
-				TR
