@@ -44354,9 +44354,6 @@ CCBABD     (base 16)		TP-Link Systems Inc.
 				 Irvine  CA  92618
 				US
 
-5C-E7-53   (hex)		Private
-5CE753     (base 16)		Private
-
 B4-5B-86   (hex)		Funshion Online Technologies Co.,Ltd
 B45B86     (base 16)		Funshion Online Technologies Co.,Ltd
 				2101, Floor 1-2, Building 9, Anzhen Xili District 3, Chaoyang District, Beijing
@@ -47776,6 +47773,12 @@ A4EF15     (base 16)		AltoBeam Inc.
 				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
 				Beijing  Beijing  100083
 				CN
+
+5C-E7-53   (hex)		Shenzhen Intellirocks Tech. Co. Ltd.
+5CE753     (base 16)		Shenzhen Intellirocks Tech. Co. Ltd.
+				
+				    
+				
 
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
@@ -141793,6 +141796,18 @@ F4B19C     (base 16)		AltoBeam Inc.
 				Via Piero e Alberto Pirelli 25
 				Milan  Lombardia  20126
 				IT
+
+9C-BC-A6   (hex)		Hewlett Packard Enterprise
+9CBCA6     (base 16)		Hewlett Packard Enterprise
+				6280 America Center Dr
+				San Jose  CA  95002
+				US
+
+98-2A-C3   (hex)		Silicon Laboratories
+982AC3     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -236768,6 +236783,18 @@ B43A45     (base 16)		Espressif Inc.
 				Suwon  Gyeonggi-Do  16677
 				KR
 
+FC-93-4E   (hex)		REALTEK SEMICONDUCTOR CORP.
+FC934E     (base 16)		REALTEK SEMICONDUCTOR CORP.
+				1F, NO. 11, INDUSTRY E. RD. IX
+				HSINCHU 300    
+				TW
+
+4C-45-53   (hex)		Silicon Laboratories
+4C4553     (base 16)		Silicon Laboratories
+				 400 West Cesar Chavez
+				Austin  TX  78701
+				US
+
 C0-25-A2   (hex)		NEC Platforms, Ltd.
 C025A2     (base 16)		NEC Platforms, Ltd.
 				14-1, Shiba 4-chome
@@ -236780,11 +236807,11 @@ C025A2     (base 16)		NEC Platforms, Ltd.
 				Minato-ku  Tokyo  108-8556
 				JP
 
-FC-93-4E   (hex)		REALTEK SEMICONDUCTOR CORP.
-FC934E     (base 16)		REALTEK SEMICONDUCTOR CORP.
-				1F, NO. 11, INDUSTRY E. RD. IX
-				HSINCHU 300    
-				TW
+38-BE-AB   (hex)		AltoBeam Inc.
+38BEAB     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
 
 A0-B1-5C   (hex)		Google, Inc.
 A0B15C     (base 16)		Google, Inc.
@@ -236803,9 +236830,3 @@ AC2BA2     (base 16)		The Chamberlain Group, Inc
 				300 Windsor Drive
 				Oak Brook    60523
 				US
-
-38-BE-AB   (hex)		AltoBeam Inc.
-38BEAB     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
