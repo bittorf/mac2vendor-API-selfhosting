@@ -47786,6 +47786,12 @@ D03745     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				New York  NY  New York NY 10017
 				US
 
+04-23-A3   (hex)		Mellanox Technologies, Inc.
+0423A3     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
+
 00-01-30   (hex)		Extreme Networks Headquarters
 000130     (base 16)		Extreme Networks Headquarters
 				2121 RDU Center Drive 
@@ -94685,33 +94691,6 @@ D826D3     (base 16)		eero inc.
 				San Francisco  CA  94107
 				US
 
-B4-FB-E3   (hex)		AltoBeam Inc.
-B4FBE3     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
-
-88-28-7D   (hex)		AltoBeam Inc.
-88287D     (base 16)		AltoBeam Inc.
-				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
-				Beijing  Beijing  100083
-				CN
-
-2C-3F-87   (hex)		Private
-2C3F87     (base 16)		Private
-
-48-7F-80   (hex)		FRITZ! Technology GmbH
-487F80     (base 16)		FRITZ! Technology GmbH
-				Alt-Moabit 95
-				Berlin  Berlin  10559
-				DE
-
-88-99-86   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
-889986     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
-				2-7th floors of South Building and 3-11th floors of North Building, No. 396, Jucai Road, Changhe Street, Binjiang District
-				Hangzhou City  Zhejiang Province,  310000
-				CN
-
 74-39-89   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
 743989     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				2-7th floors of South Building and 3-11th floors of North Building, No. 396, Jucai Road, Changhe Street, Binjiang District
@@ -94730,11 +94709,56 @@ DC0077     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				Hangzhou City  Zhejiang Province,  310000
 				CN
 
+88-99-86   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
+889986     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+				2-7th floors of South Building and 3-11th floors of North Building, No. 396, Jucai Road, Changhe Street, Binjiang District
+				Hangzhou City  Zhejiang Province,  310000
+				CN
+
 60-32-B1   (hex)		TP-LINK TECHNOLOGIES CO.,LTD.
 6032B1     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				2-7th floors of South Building and 3-11th floors of North Building, No. 396, Jucai Road, Changhe Street, Binjiang District
 				Hangzhou City  Zhejiang Province,  310000
 				CN
+
+B4-FB-E3   (hex)		AltoBeam Inc.
+B4FBE3     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+88-28-7D   (hex)		AltoBeam Inc.
+88287D     (base 16)		AltoBeam Inc.
+				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
+				Beijing  Beijing  100083
+				CN
+
+48-7F-80   (hex)		FRITZ! Technology GmbH
+487F80     (base 16)		FRITZ! Technology GmbH
+				Alt-Moabit 95
+				Berlin  Berlin  10559
+				DE
+
+2C-3F-87   (hex)		Private
+2C3F87     (base 16)		Private
+
+0C-16-6E   (hex)		WirelessMobility Engineering Centre SDN. BHD
+0C166E     (base 16)		WirelessMobility Engineering Centre SDN. BHD
+				SummerSkye Square, NO. 1-2-13 & 1-2, 13A, Jalan Sungai Tiram 8, 11900 Bayan Lepas
+				Penang    11900
+				MY
+
+D8-FB-58   (hex)		Mellanox Technologies, Inc.
+D8FB58     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
+
+18-D0-E1   (hex)		Mellanox Technologies, Inc.
+18D0E1     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
+				US
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -189632,6 +189656,12 @@ B09575     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 				Hangzhou City  Zhejiang Province,  310000
 				CN
 
+10-30-89   (hex)		Resideo
+103089     (base 16)		Resideo
+				2 Corporate Center Dr.
+				Melville  NY  11747
+				US
+
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
 				445 Hoes Lane
@@ -236877,4 +236907,10 @@ D8-C2-62   (hex)		Ubiquiti Inc
 D8C262     (base 16)		Ubiquiti Inc
 				685 Third Avenue, 27th Floor
 				New York  NY  New York NY 10017
+				US
+
+38-C2-2D   (hex)		Mellanox Technologies, Inc.
+38C22D     (base 16)		Mellanox Technologies, Inc.
+				350 Oakmead Parkway, Suite 100  
+				Sunnyvale  CA  94085
 				US
