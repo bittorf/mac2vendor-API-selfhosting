@@ -47978,6 +47978,18 @@ BCC8CC     (base 16)		Seiko Epson Corporation
 				Chicago  IL  60654
 				US
 
+B8-FE-96   (hex)		Amazon Technologies Inc.
+B8FE96     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
+				US
+
+8C-A9-FD   (hex)		Copper Mountain Technologies
+8CA9FD     (base 16)		Copper Mountain Technologies
+				631 E New York St
+				Indianapolis  IN  46202
+				US
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -142370,12 +142382,6 @@ ECD508     (base 16)		Apple, Inc.
 				Cupertino  CA  95014
 				US
 
-10-A4-C9   (hex)		Apple, Inc.
-10A4C9     (base 16)		Apple, Inc.
-				1 Infinite Loop
-				Cupertino  CA  95014
-				US
-
 E0-2A-25   (hex)		Shenzhen Intellirocks Tech. Co. Ltd.
 E02A25     (base 16)		Shenzhen Intellirocks Tech. Co. Ltd.
 				No. 3301, Block C, Section 1, Chuangzhi Yuncheng Building, Liuxian Avenue,Xili Community, Xili Street, Nanshan District
@@ -142400,16 +142406,10 @@ E02A25     (base 16)		Shenzhen Intellirocks Tech. Co. Ltd.
 				Yongin-si  Gyeonggi-do  17121
 				KR
 
-34-76-C5   (hex)		I-O DATA, INC.
-3476C5     (base 16)		I-O DATA, INC.
-				3-10, SAKURADA-MACHI
-				KANAZAWA  ISHIKAWA  920-8512
-				JP
-
-24-81-4E   (hex)		AMD
-24814E     (base 16)		AMD
-				2485 Augustine Dr.
-				Santa Clara  CA  95054
+64-C9-F1   (hex)		Amazon Technologies Inc.
+64C9F1     (base 16)		Amazon Technologies Inc.
+				P.O Box 8102 
+				Reno  NV  89507
 				US
 
 0C-1B-7B   (hex)		Microsoft Corporation
@@ -142417,6 +142417,24 @@ E02A25     (base 16)		Shenzhen Intellirocks Tech. Co. Ltd.
 				One Microsoft Way
 				REDMOND  WA  98052
 				US
+
+10-A4-C9   (hex)		Apple, Inc.
+10A4C9     (base 16)		Apple, Inc.
+				1 Infinite Loop
+				Cupertino  CA  95014
+				US
+
+24-81-4E   (hex)		AMD
+24814E     (base 16)		AMD
+				2485 Augustine Dr.
+				Santa Clara  CA  95054
+				US
+
+34-76-C5   (hex)		I-O DATA, INC.
+3476C5     (base 16)		I-O DATA, INC.
+				3-10, SAKURADA-MACHI
+				KANAZAWA  ISHIKAWA  920-8512
+				JP
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -237804,4 +237822,10 @@ F8-29-80   (hex)		Dongguan Ruilian Xiangtong Technology Co., Ltd
 F82980     (base 16)		Dongguan Ruilian Xiangtong Technology Co., Ltd
 				 Room 203, Building 3, No.5-1 Gaoyuan Road, Tangxia Town
 				Dongguan City   Guangdong Province  523710
+				CN
+
+D8-A3-12   (hex)		Taicang T&W Electronics
+D8A312     (base 16)		Taicang T&W Electronics
+				89# Jiang Nan RD
+				Suzhou  Jiangsu  215412
 				CN
