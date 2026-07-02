@@ -9719,12 +9719,6 @@ A091A2     (base 16)		OnePlus Electronics (Shenzhen) Co., Ltd.
 				SAN JOSE  CA  95131
 				US
 
-00-A0-B0   (hex)		I-O DATA DEVICE,INC.
-00A0B0     (base 16)		I-O DATA DEVICE,INC.
-				24-1, SAKURADA-MACHI
-				KANAZAWA, ISHIKAWA 920    na
-				JP
-
 9C-49-7F   (hex)		Integrated Device Technology (Malaysia) Sdn. Bhd.
 9C497F     (base 16)		Integrated Device Technology (Malaysia) Sdn. Bhd.
 				Phase 3, Bayan Lepas FIZ
@@ -47966,6 +47960,12 @@ A426CA     (base 16)		Intel Corporate
 				Austin  TX  78701
 				US
 
+00-A0-B0   (hex)		I-O DATA, INC.
+00A0B0     (base 16)		I-O DATA, INC.
+				24-1, SAKURADA-MACHI
+				KANAZAWA, ISHIKAWA 920    na
+				JP
+
 00-74-9C   (hex)		Ruijie Networks Co.,LTD
 00749C     (base 16)		Ruijie Networks Co.,LTD
 				19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road
@@ -58141,12 +58141,6 @@ F848FD     (base 16)		China Mobile Group Device Co.,Ltd.
 				32 Xuanwumen West Street,Xicheng District
 				Beijing    100053
 				CN
-
-50-41-B9   (hex)		I-O DATA DEVICE,INC.
-5041B9     (base 16)		I-O DATA DEVICE,INC.
-				3-10,Sakurada-machi
-				Kanazawa  Ishikawa  920-8512
-				JP
 
 80-DA-BC   (hex)		Megafone Limited
 80DABC     (base 16)		Megafone Limited
@@ -95099,6 +95093,12 @@ B0FC4B     (base 16)		Shenzhen Phaten Tech. LTD
 				Kulim  Kedah  09000
 				MY
 
+50-41-B9   (hex)		I-O DATA, INC.
+5041B9     (base 16)		I-O DATA, INC.
+				3-10,Sakurada-machi
+				Kanazawa  Ishikawa  920-8512
+				JP
+
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
 				466 Changhe Road, Binjiang District
@@ -104866,12 +104866,6 @@ F8DFE1     (base 16)		MyLight Systems
 				Elisabeth von Hübschs gate 6
 				MOSS    1534
 				NO
-
-34-76-C5   (hex)		I-O DATA DEVICE,INC.
-3476C5     (base 16)		I-O DATA DEVICE,INC.
-				3-10, SAKURADA-MACHI
-				KANAZAWA  ISHIKAWA  920-8512
-				JP
 
 60-D2-DD   (hex)		Shenzhen Baitong Putian Technology Co.,Ltd.
 60D2DD     (base 16)		Shenzhen Baitong Putian Technology Co.,Ltd.
@@ -142381,6 +142375,18 @@ E02A25     (base 16)		Shenzhen Intellirocks Tech. Co. Ltd.
 				479-11 Gyeonggidong-ro Namsa-eup Cheoin-gu
 				Yongin-si  Gyeonggi-do  17121
 				KR
+
+34-76-C5   (hex)		I-O DATA, INC.
+3476C5     (base 16)		I-O DATA, INC.
+				3-10, SAKURADA-MACHI
+				KANAZAWA  ISHIKAWA  920-8512
+				JP
+
+24-81-4E   (hex)		AMD
+24814E     (base 16)		AMD
+				2485 Augustine Dr.
+				Santa Clara  CA  95054
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
