@@ -94055,12 +94055,6 @@ E096E8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Warsaw  Mazowieckie  00-898
 				PL
 
-90-AF-59   (hex)		Choice IT Global LLC
-90AF59     (base 16)		Choice IT Global LLC
-				14900 James Rd #200
-				Rogers  MN  55374
-				US
-
 F0-C8-8B   (hex)		Wyze Labs Inc
 F0C88B     (base 16)		Wyze Labs Inc
 				 22522 29TH DR SE L101
@@ -97595,6 +97589,12 @@ FCA23A     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 				San Jose   CA  94568
 				US
 
+78-73-6B   (hex)		NXP Semiconductors Taiwan Ltd.
+78736B     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
 98-B0-1F   (hex)		Shenzhen Jielong Storage Technology Co., Ltd
 98B01F     (base 16)		Shenzhen Jielong Storage Technology Co., Ltd
 				Room 601, Building 3, Yufengda Industrial Park, No. 1008 Guangqiao Avenue, Yulü Community, Yutang Subdistrict, Guangming District
@@ -97619,12 +97619,6 @@ E83269     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 				Nanning  Guangxi  530007
 				CN
 
-78-73-6B   (hex)		NXP Semiconductors Taiwan Ltd.
-78736B     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
-
 0C-77-18   (hex)		AltoBeam Inc.
 0C7718     (base 16)		AltoBeam Inc.
 				B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian
@@ -97643,10 +97637,22 @@ DC47C8     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				Wuhan  Hubei  430074
 				CN
 
+D0-DC-38   (hex)		Nintendo Co.,Ltd
+D0DC38     (base 16)		Nintendo Co.,Ltd
+				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
+				KYOTO  KYOTO  601-8501
+				JP
+
 DC-E5-80   (hex)		Juniper Networks
 DCE580     (base 16)		Juniper Networks
 				1133 Innovation Way
 				Sunnyvale  CA  94089
+				US
+
+90-AF-59   (hex)		DataLight Optics
+90AF59     (base 16)		DataLight Optics
+				14900 James Rd #200
+				Rogers  MN  55374
 				US
 
 70-EE-86   (hex)		eero inc.
@@ -97655,11 +97661,11 @@ DCE580     (base 16)		Juniper Networks
 				San Francisco  CA  94107
 				US
 
-D0-DC-38   (hex)		Nintendo Co.,Ltd
-D0DC38     (base 16)		Nintendo Co.,Ltd
-				11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU
-				KYOTO  KYOTO  601-8501
-				JP
+28-23-99   (hex)		Zyxel Communications Corporation
+282399     (base 16)		Zyxel Communications Corporation
+				No. 6 Innovation Road II, Science Park
+				Hsichu  Taiwan  300
+				TW
 
 6C-87-20   (hex)		New H3C Technologies Co., Ltd
 6C8720     (base 16)		New H3C Technologies Co., Ltd
@@ -146425,6 +146431,18 @@ B4717E     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 				600 March Road
 				Kanata  Ontario  K2K 2E6
 				CA
+
+18-63-52   (hex)		Arista Networks
+186352     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
+
+88-71-70   (hex)		Arista Networks
+887170     (base 16)		Arista Networks
+				5453 Great America Parkway
+				Santa Clara  CA  95054
+				US
 
 B0-0C-9D   (hex)		Quectel Wireless Solutions Co.,Ltd.
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
@@ -195641,23 +195659,29 @@ BC89B6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 				Ballerup    2750
 				DK
 
-4C-58-03   (hex)		NXP Semiconductors Taiwan Ltd.
-4C5803     (base 16)		NXP Semiconductors Taiwan Ltd.
-				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
-				Nanzi Dist.  Kaohsiung  811643
-				TW
-
 F8-71-6A   (hex)		Fiberhome Telecommunication Technologies Co.,LTD
 F8716A     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 				No.5 DongXin Road
 				Wuhan  Hubei  430074
 				CN
 
+4C-58-03   (hex)		NXP Semiconductors Taiwan Ltd.
+4C5803     (base 16)		NXP Semiconductors Taiwan Ltd.
+				No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan
+				Nanzi Dist.  Kaohsiung  811643
+				TW
+
 00-CD-E5   (hex)		Juniper Networks
 00CDE5     (base 16)		Juniper Networks
 				1133 Innovation Way
 				Sunnyvale  CA  94089
 				US
+
+54-97-29   (hex)		MOZ-SOURCE,SA
+549729     (base 16)		MOZ-SOURCE,SA
+				Mao Tse Tung  Av.Nr 253Maputo, 1100, Mozambique
+				Maputo    1100
+				MZ
 
 C8-5C-E2   (hex)		IEEE Registration Authority
 C85CE2     (base 16)		IEEE Registration Authority
@@ -244375,3 +244399,15 @@ F884D0     (base 16)		Dell Inc.
 				Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area
 				Shanghai  Shanghai  201204
 				CN
+
+A4-C8-92   (hex)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+A4C892     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
+				Midea Global Innovation Center,Beijiao Town,Shunde
+				Foshan  Guangdong  528311
+				CN
+
+14-1D-51   (hex)		OLANIX Inc.
+141D51     (base 16)		OLANIX Inc.
+				7F, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist.
+				Taipei    105408
+				TW
